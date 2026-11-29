@@ -15,7 +15,7 @@ SRC, B = ROOT / "_src", ROOT / "_build"
 errors = []
 VER = str(int(time.time()))
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">')
+         '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet">')
 EARLY = ("<script>try{var p=JSON.parse(localStorage.getItem('tnusrb2:prefs')||'{}');"
          "if(p.sideOff)document.documentElement.classList.add('side-off');if(p.tocOff)document.documentElement.classList.add('toc-off');"
          "if(p.theme&&p.theme!=='system')document.documentElement.setAttribute('data-theme',p.theme);"
