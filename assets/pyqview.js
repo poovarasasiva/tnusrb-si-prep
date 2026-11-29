@@ -36,7 +36,8 @@
       '<button class="btn" id="qpDone" type="button"></button><button class="btn" id="qpLock" type="button" hidden>Lock papers</button></div>' +
       '<div id="qpBody"></div>' +
       '<nav class="pager" aria-label="Previous and next paper">' + (prev ? link(prev, '', '← Newer') : '<span></span>') + (next ? link(next, 'next', 'Older →') : '<span></span>') + '</nav>' +
-      (same.length ? '<div class="sectitle"><h2>More from ' + p.year + '</h2></div><div class="qp-more">' + same.map(q => '<a class="qp-chip" href="' + vurl(q) + '">' + esc(q.title) + '</a>').join('') + '</div>' : '');
+      (same.length ? '<div class="sectitle"><h2>More from ' + p.year + '</h2></div><div class="qp-more">' + same.map(q => '<a class="qp-chip" href="' + vurl(q) + '">' + esc(q.title) + '</a>').join('') + '</div>' : '') +
+      '<p class="qp-note">For personal study only. Not for commercial use. Papers belong to TNUSRB and the sources named above.</p>';
 
     const body = D.getElementById('qpBody'), nb = D.getElementById('qpNew'), dl = D.getElementById('qpDl'), lk = D.getElementById('qpLock');
     const setLinks = on => { [nb, dl].forEach(a => { a.setAttribute('aria-disabled', on ? 'false' : 'true'); if (on) a.href = blobUrl; else a.removeAttribute('href'); }); };

@@ -206,8 +206,17 @@
         if (id === 'HB') { h += '<a class="it' + (KIND === 'handbook' ? ' on' : '') + '" href="' + href('D2-Exam-Intelligence-Handbook.html') + '"><span class="ico">🎯</span><span class="lbl">Exam handbook &amp; cheat sheets</span></a>'; return; }
         if (id === 'FL') { h += '<a class="it' + (KIND === 'flash' ? ' on' : '') + '" href="' + href('flashcards.html') + '"><span class="ico">🃏</span><span class="lbl">Flashcards</span></a>'; return; }
         if (id === 'PQ') {
-          const on = KIND === 'pyq' || KIND === 'pyqview'; const ys = Array.from(new Set((SITE.pyq || []).map(p => p.year))).sort((a, b) => b - a);
-          h += '<details' + (on ? ' open' : '') + '><summary><span class="ico">🗂️</span><span class="lbl">Past question papers</span><span class="pct">' + (SITE.pyq || []).length + '</span></summary><div class="sub"><a href="' + href('question-papers.html') + '"' + (KIND === 'pyq' ? ' class="on"' : '') + '>All papers</a><div class="h2">By year</div>' + ys.map(y => '<a href="' + href('question-papers.html#y' + y) + '">' + y + ' <span class="pct" style="margin-left:auto">' + SITE.pyq.filter(p => p.year === y).length + '</span></a>').join('') + '</div></details>';
+          const on = KIND === 'pyq' || KIND === 'pyqview'; const list = SITE.pyq || [];
+          const ys = Array.from(new Set(list.map(p => p.year))).sort((a, b) => b - a);
+          const cid = KIND === 'pyqview' ? new URLSearchParams(location.search).get('p') : ''; const cp = list.find(p => p.id === cid);
+          const vurl = p => href('D4-Question-Papers/viewer.html?p=' + encodeURIComponent(p.id));
+          let s = '<a data-all="1" href="' + href('question-papers.html') + '"' + (KIND === 'pyq' ? ' class="on"' : '') + '><span>All papers</span><span class="pct">' + list.length + '</span></a><div class="h2">By year</div>';
+          ys.forEach(y => {
+            const yp = list.filter(p => p.year === y), open = !!cp && cp.year === y;
+            s += '<a data-year="' + y + '" href="' + href('question-papers.html#y' + y) + '"' + (open ? ' class="on"' : '') + '><span>' + y + '</span><span class="pct">' + yp.length + '</span></a>';
+            if (open) s += '<div class="sub2">' + yp.map(p => '<a href="' + vurl(p) + '"' + (p.id === cp.id ? ' class="on" aria-current="page"' : '') + '>' + esc(p.title) + '</a>').join('') + '</div>';
+          });
+          h += '<details' + (on ? ' open' : '') + '><summary><span class="ico">🗂️</span><span class="lbl">Past question papers</span></summary><div class="sub">' + s + '</div></details>';
           return;
         }
         if (id === 'DB') { h += '<a class="it' + (KIND === 'dash' ? ' on' : '') + '" href="' + href('dashboard.html') + '"><span class="ico">📊</span><span class="lbl">My progress</span></a>'; return; }

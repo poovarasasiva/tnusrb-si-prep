@@ -614,10 +614,7 @@ body[data-kind="handbook"] .main-in{max-width:calc(900px + var(--toc-w) + 48px)}
 .qp-tile.qp-done{border-color:var(--good);background:linear-gradient(0deg,var(--good-soft),var(--good-soft)),var(--surface)}
 .qp-tile.qp-done .pf{color:var(--good);font-weight:700}
 .qp-alts{margin:4px 0 8px}
-.qp-alts>summary{cursor:pointer;padding:10px 4px;font:600 13px var(--font);color:var(--fg-3);list-style:none;min-height:38px;display:flex;align-items:center}
-.qp-alts>summary::-webkit-details-marker{display:none}
-.qp-alts>summary::before{content:"▸";margin-right:8px;transition:transform .15s}
-.qp-alts[open]>summary::before{transform:rotate(90deg)}
+.qp-alts>summary{cursor:pointer;font:600 13px var(--font);color:var(--fg-3);min-height:38px;display:flex;align-items:center}
 .qp-alts>summary:hover{color:var(--primary)}
 .qp-empty{padding:40px 16px;text-align:center;color:var(--fg-3);border:1px dashed var(--line-2);border-radius:14px;margin-top:20px}
 .qp-note{margin-top:34px;font-size:12.5px;color:var(--fg-3);max-width:70ch}
@@ -667,3 +664,168 @@ html.toc-off body[data-kind="pyqview"] .main-in{max-width:1180px}
 .qp-spin{animation:pulse 1.4s ease-in-out infinite}
 .btn[aria-disabled="true"]{opacity:.45;pointer-events:none}
 .qp-actions .btn[hidden]{display:none}
+
+/* ---------- tidy expanders ---------- */
+/* The page-content arrow (details > summary::before) must not leak into the left menu or the scans row */
+.tree details > summary{position:static;padding:7px 10px;border-radius:8px;font-weight:inherit}
+.tree details > summary::before{content:none;display:none}
+.tree details[open] > summary{border-bottom:0;border-radius:8px;font-weight:600}
+.tree summary .pct{margin-left:auto;margin-right:8px;padding:1px 8px;border-radius:99px;background:var(--surface-3);color:var(--fg-3);font:600 11px var(--mono)}
+.tree summary .pct.full{background:var(--good-soft);color:var(--good)}
+.tree details > summary::after{margin-left:0}
+.qp-alts > summary{padding:10px 14px 10px 36px;border-bottom:0;border-radius:8px}
+.qp-alts[open] > summary{border-bottom:0;border-radius:8px}
+/* Past papers menu: years and the papers of the open year */
+.tree .sub a .pct{margin-left:auto;padding:0 7px;border-radius:99px;background:var(--surface-3);font:600 11px var(--mono);color:var(--fg-3)}
+.tree .sub a.on .pct{background:var(--primary-soft);color:var(--primary)}
+.tree .sub a[data-year]{align-items:center}
+.tree .sub .sub2{display:flex;flex-direction:column;gap:1px;margin:1px 0 6px 10px;padding-left:8px;border-left:1px solid var(--line)}
+.tree .sub .sub2 a{padding:4px 8px;font-size:12.5px;line-height:1.35}
+.qp-years a.on{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+.qp-year.flash .sectitle h2{animation:qpflash 1.2s ease-out}
+@keyframes qpflash{0%{color:var(--primary);transform:translateX(6px)}100%{transform:none}}
+.qp-note{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--fg-3);max-width:none}
+
+/* ---------- unlock panel (redesign) ---------- */
+.qp-lock{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:30px 22px;margin:0 0 18px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,var(--surface),var(--surface-2));box-shadow:var(--shadow)}
+.qp-lock-ic{flex:none;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--primary-soft);color:var(--primary);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--primary) 22%,transparent)}
+.qp-lock-ic svg{width:26px;height:26px}
+.qp-lock-main{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;max-width:440px;min-width:0}
+.qp-lock-main b{font-size:18px;letter-spacing:-.01em;background:none}
+.qp-lock-main p{margin:0}
+.qp-lockform{display:flex;gap:8px;width:100%;max-width:none;margin-top:8px}
+.qp-field{position:relative;flex:1 1 auto;min-width:0}
+.qp-field input{width:100%;height:46px;padding:0 48px 0 14px;border:1.5px solid var(--line-2);border-radius:12px;background:var(--bg);color:var(--fg);font:inherit;font-size:16px;letter-spacing:.03em;transition:border-color .15s,box-shadow .15s}
+.qp-field input::placeholder{letter-spacing:0;color:var(--fg-3)}
+.qp-field input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px var(--primary-soft)}
+.qp-field.bad input{border-color:var(--bad);box-shadow:0 0 0 4px var(--bad-soft)}
+.qp-eye{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:38px;height:38px;border:0;border-radius:9px;background:transparent;color:var(--fg-3);display:grid;place-items:center;padding:0;cursor:pointer}
+.qp-eye svg{width:19px;height:19px}
+.qp-eye:hover{background:var(--surface-3);color:var(--fg)}
+.qp-eye[aria-pressed="true"]{color:var(--primary)}
+.qp-lockform .btn{flex:none;height:46px;min-height:46px;padding:0 24px;border-radius:12px;font-size:15px}
+.qp-lockform .btn.busy{opacity:.7;cursor:progress}
+.qp-switch{display:inline-flex;align-items:center;gap:10px;min-height:34px;font-size:13px;color:var(--fg-2);cursor:pointer;user-select:none}
+.qp-switch input{position:absolute;opacity:0;width:1px;height:1px}
+.qp-track{position:relative;flex:none;width:36px;height:20px;border-radius:99px;background:var(--line-2);transition:background .15s}
+.qp-track::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .15s}
+.qp-switch input:checked + .qp-track{background:var(--primary)}
+.qp-switch input:checked + .qp-track::after{transform:translateX(16px)}
+.qp-switch input:focus-visible + .qp-track{outline:2px solid var(--primary);outline-offset:2px}
+.qp-err{margin:0;padding:8px 12px;border-radius:10px;background:var(--bad-soft);color:var(--bad)!important;font-weight:600;font-size:13px!important}
+.qp-lock.shake{animation:qpshake .38s}
+@keyframes qpshake{20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+/* compact row used on the library page */
+@media (min-width:760px){
+  .qp-lock--bar{flex-direction:row;align-items:center;text-align:left;gap:20px;padding:20px 24px}
+  .qp-lock--bar .qp-lock-main{align-items:flex-start;max-width:none;flex:1}
+  .qp-lock--bar .qp-lockform{max-width:480px}
+}
+@media (max-width:460px){.qp-lock{padding:24px 16px}.qp-lockform{flex-direction:column}.qp-lockform .btn{width:100%}}
+@media (prefers-reduced-motion:reduce){.qp-lock.shake{animation:none}}
+
+/* ---------- scans & extra copies: breathing room inside the box ---------- */
+.qp-alts > .grid2{margin:0;padding:8px 16px 16px}
+@media (max-width:640px){.qp-alts > .grid2{padding:8px 12px 12px}}
+
+/* ---------- unlock row: compact ---------- */
+@media (min-width:760px){
+  .qp-lock--bar{padding:12px 18px;gap:16px;margin-bottom:12px;border-radius:14px;box-shadow:none}
+  .qp-lock--bar .qp-lock-ic{width:40px;height:40px;border-radius:12px}
+  .qp-lock--bar .qp-lock-ic svg{width:20px;height:20px}
+  .qp-lock--bar .qp-lock-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,440px);column-gap:20px;row-gap:2px;align-items:center;max-width:none}
+  .qp-lock--bar .qp-lock-main b{grid-column:1;grid-row:1;font-size:15.5px}
+  .qp-lock--bar .qp-lock-main > p:not(.qp-err){grid-column:1;grid-row:2;font-size:13px}
+  .qp-lock--bar .qp-switch{grid-column:1;grid-row:3;min-height:26px;font-size:12.5px}
+  .qp-lock--bar .qp-lockform{grid-column:2;grid-row:1 / span 3;margin:0;max-width:none}
+  .qp-lock--bar .qp-err{grid-column:1 / -1;grid-row:4;margin-top:6px}
+  .qp-lock--bar .qp-field input,.qp-lock--bar .qp-lockform .btn{height:42px;min-height:42px}
+}
+@media (max-width:759px){
+  .qp-lock--bar{padding:14px;gap:8px;margin-bottom:10px;border-radius:14px;box-shadow:none;text-align:left;align-items:stretch}
+  .qp-lock--bar .qp-lock-ic{display:none}
+  .qp-lock--bar .qp-lock-main{align-items:stretch;gap:6px;max-width:none}
+  .qp-lock--bar .qp-lock-main b{font-size:15px}
+  .qp-lock--bar .qp-lock-main > p:not(.qp-err){font-size:13px}
+  .qp-lock--bar .qp-lockform{margin-top:2px}
+  .qp-lock--bar .qp-switch{min-height:28px}
+}
+/* unlock row: even slimmer. The title says what to do; the field placeholder says what to type. */
+.qp-lock--bar .qp-lock-main > p:not(.qp-err){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (min-width:760px){
+  .qp-lock--bar{padding:10px 16px}
+  .qp-lock--bar .qp-switch{grid-row:2}
+  .qp-lock--bar .qp-lockform{grid-row:1 / span 2}
+  .qp-lock--bar .qp-err{grid-row:3}
+}
+@media (max-width:759px){
+  .qp-lock--bar .qp-lockform{flex-direction:row;gap:8px}
+  .qp-lock--bar .qp-lockform .btn{width:auto;padding:0 18px}
+  .qp-lock--bar .qp-field input{height:42px}.qp-lock--bar .qp-lockform .btn{height:42px;min-height:42px}
+}
+
+/* unlock row, desktop: read top to bottom, left to right.
+   [ title ............ ] [ phrase field ........ ][ Unlock ]
+   [ one-line hint ..... ] [ Remember on this device ]        */
+@media (min-width:760px){
+  .qp-lock--bar .qp-lock-main{grid-template-columns:minmax(0,1fr) minmax(320px,470px);row-gap:6px;align-items:center}
+  .qp-lock--bar .qp-lock-main b{grid-column:1;grid-row:1;align-self:end}
+  .qp-lock--bar .qp-lock-main > p:not(.qp-err){position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;grid-column:1;grid-row:2;align-self:start;margin:0}
+  .qp-lock--bar .qp-lockform{grid-column:2;grid-row:1;align-self:end}
+  .qp-lock--bar .qp-switch{grid-column:2;grid-row:2;justify-self:start;align-self:start;min-height:24px}
+  .qp-lock--bar .qp-err{grid-column:1 / -1;grid-row:3}
+}
+@media (min-width:760px){
+  .qp-lock--bar{padding:8px 16px}
+  .qp-lock--bar .qp-lock-main{row-gap:2px}
+  .qp-lock--bar .qp-lock-main > p:not(.qp-err){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .qp-lock--bar .qp-switch{min-height:22px}
+}
+/* unlock form: never wrap the button under the field on phones */
+.qp-lockform{flex-wrap:nowrap;justify-content:flex-start}
+.qp-lockform .qp-field{flex:1 1 0;min-width:0}
+
+/* ---------- unlock card (final design) ---------- */
+.qp-gate{display:grid;grid-template-columns:240px minmax(0,1fr);margin:0 0 20px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow)}
+.qp-gate-side{display:flex;flex-direction:column;gap:14px;padding:24px 20px;background:var(--surface-2);border-right:1px solid var(--line)}
+.qp-gate-badge{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:var(--primary-soft);color:var(--primary);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--primary) 28%,transparent)}
+.qp-gate-badge svg{width:26px;height:26px}
+.qp-gate-name{font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--fg)}
+.qp-gate-sub,.qp-gate-meta{font-size:13px;color:var(--fg-3);margin-top:2px}
+.qp-gate-meta{display:none}
+.qp-gate-rows{display:flex;flex-direction:column;gap:7px}
+.qp-gate-row{display:flex;align-items:center;gap:9px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.qp-gate-row:nth-child(2){opacity:.7}.qp-gate-row:nth-child(3){opacity:.42}
+.qp-gate-row i{flex:none;width:26px;height:26px;border-radius:7px;background:var(--surface-3)}
+.qp-gate-row div{flex:1;min-width:0}
+.qp-gate-row .a,.qp-gate-row .b{display:block;height:7px;border-radius:4px;background:var(--line-2)}
+.qp-gate-row .a{width:72%;margin-bottom:5px}.qp-gate-row .b{width:46%;height:6px;opacity:.6}
+.qp-gate-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.qp-gate-tags span{padding:3px 10px;border:1px solid var(--line);border-radius:99px;background:var(--surface);font-size:12px;color:var(--fg-2)}
+.qp-gate-main{display:flex;flex-direction:column;gap:16px;min-width:0;padding:28px 32px}
+.qp-gate-title{font-size:22px;font-weight:700;letter-spacing:-.015em;line-height:1.25;color:var(--fg)}
+.qp-gate-help{margin:4px 0 0;font-size:14px;color:var(--fg-3);line-height:1.5}
+.qp-gate .qp-lockform{display:flex;flex-direction:column;align-items:stretch;gap:10px;width:100%;max-width:none;margin:0}
+.qp-label{font-size:12.5px;font-weight:600;color:var(--fg-2);margin-bottom:-4px}
+.qp-gate .qp-field{flex:none;width:100%}
+.qp-gate .qp-field input{height:48px}
+.qp-gate .qp-unlock{width:100%;height:48px;min-height:48px;padding:0 20px;border-radius:12px;font-size:15px;gap:9px}
+.qp-gate .qp-unlock svg{width:18px;height:18px}
+.qp-gate .qp-switch{align-items:flex-start;gap:12px;min-height:0;font-size:13.5px;color:var(--fg)}
+.qp-gate .qp-track{margin-top:2px}
+.qp-switch-t{display:flex;flex-direction:column;gap:1px}
+.qp-switch-t small{font-size:12px;color:var(--fg-3)}
+.qp-gate .qp-err{margin:0}
+.qp-gate-foot{display:flex;align-items:flex-start;gap:9px;margin:0;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.45;color:var(--fg-3)}
+.qp-gate-foot svg{flex:none;width:17px;height:17px;color:var(--primary);margin-top:1px}
+.qp-gate.shake{animation:qpshake .38s}
+@media (max-width:760px){
+  .qp-gate{grid-template-columns:1fr;border-radius:16px}
+  .qp-gate-side{flex-direction:row;align-items:center;gap:12px;padding:14px 16px;border-right:0;border-bottom:1px solid var(--line)}
+  .qp-gate-badge{width:42px;height:42px;border-radius:12px}.qp-gate-badge svg{width:21px;height:21px}
+  .qp-gate-name{font-size:15px}
+  .qp-gate-sub,.qp-gate-rows,.qp-gate-tags{display:none}
+  .qp-gate-meta{display:block;margin-top:0}
+  .qp-gate-main{padding:18px 16px;gap:14px}
+  .qp-gate-title{font-size:19px}
+}

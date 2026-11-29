@@ -21,7 +21,7 @@
       '<label class="qp-toggle"><input type="checkbox" id="qpScan"> <span>Expand scans &amp; extra copies</span></label></div>' +
       '<nav class="qp-years" aria-label="Jump to year">' + years.map(y => '<a href="#y' + y + '">' + y + '</a>').join('') + '</nav>' +
       '<div id="qpList"></div>' +
-      '<p class="qp-note">Question papers are published by TNUSRB. These copies come from the sources named on each card, were compressed for fast viewing, and are stored encrypted for a private study group. For anything official, check the TNUSRB website.</p>';
+      '<p class="qp-note">For personal study only. Not for commercial use. Papers belong to TNUSRB and the sources named on each card.</p>';
 
     const matches = p => { if (!q) return true; const hay = [p.year, p.title, p.date, p.lang, p.kind, p.src].join(' ').toLowerCase(); return q.split(/\s+/).every(w => hay.indexOf(w) >= 0); };
     function tile(p) {
@@ -58,7 +58,7 @@
     function paintAccess() {
       const host = D.getElementById('qpAccess'), V = W.TNVault; if (!host || !V) return;
       if (V.unlocked()) { host.innerHTML = '<div class="qp-unlocked"><span>🔓 Papers unlocked</span><button type="button" class="btn" id="qpRelock">Lock</button></div>'; D.getElementById('qpRelock').onclick = () => V.lock(); }
-      else V.form(host, { title: 'Unlock the papers', text: 'The PDFs are protected. Enter the access phrase you were given once and every paper below will open.', onUnlock: () => {} });
+      else V.form(host, { onUnlock: () => {} });
     }
     W.addEventListener('tn:vault', paintAccess);
     D.getElementById('qpQ').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); paint(); });
@@ -66,7 +66,35 @@
     app.querySelectorAll('.qp-chip').forEach(b => b.addEventListener('click', () => { type = b.dataset.t; app.querySelectorAll('.qp-chip').forEach(x => x.classList.toggle('on', x === b)); paint(); }));
     W.addEventListener('storage', e => { if (e.key && e.key.indexOf('tnusrb2:pyq') === 0) paint(); });
     W.addEventListener('pageshow', e => { if (e.persisted) paint(); });
-    paint(); paintAccess();
+    // Year links (menu and pills) scroll inside this page instead of reloading it, and follow you as you scroll.
+    const yearLinks = () => Array.from(D.querySelectorAll('#side a[data-year], .qp-years a'));
+    const yearOf = a => a.dataset.year || (a.getAttribute('href') || '').replace(/^.*#y/, '');
+    function goYear(y) {
+      const t = D.getElementById('y' + y); if (!t) return false;
+      t.scrollIntoView({ behavior: 'smooth', block: 'start' }); history.replaceState(null, '', '#y' + y);
+      t.classList.add('flash'); setTimeout(() => t.classList.remove('flash'), 1300);
+      forced = String(y); forcedUntil = Date.now() + 1800; curY = ''; spy(); return true;
+    }
+    D.addEventListener('click', e => {
+      const a = e.target.closest('#side a[data-year], #side a[data-all], .qp-years a'); if (!a) return;
+      if (a.dataset.all) { e.preventDefault(); W.scrollTo({ top: 0, behavior: 'smooth' }); history.replaceState(null, '', location.pathname); return; }
+      if (goYear(yearOf(a))) e.preventDefault();
+    });
+    let curY = '', raf = 0, forced = '', forcedUntil = 0;
+    function spy() {
+      raf = 0; let y = '';
+      const secs = Array.from(D.querySelectorAll('.qp-year'));
+      secs.forEach(s => { if (s.getBoundingClientRect().top <= 150) y = s.id.slice(1); });
+      // The last years can never reach the top of the page, so near the bottom pick the last one that is clearly on screen.
+      const de = D.documentElement; if (de.scrollHeight - W.scrollY - W.innerHeight < 8) secs.forEach(s => { if (s.getBoundingClientRect().top < W.innerHeight * 0.6) y = s.id.slice(1); });
+      // A year the user just clicked stays highlighted until they scroll on their own.
+      if (forced && Date.now() < forcedUntil) y = forced; else forced = '';
+      if (y === curY) return; curY = y;
+      yearLinks().forEach(a => { const on = !!y && yearOf(a) === y; a.classList.toggle('on', on); if (on) { const box = a.closest('#side') || a.closest('.qp-years'); if (box && box.offsetParent) { const ar = a.getBoundingClientRect(), br = box.getBoundingClientRect(); if (box.id === 'side') { if (ar.top < br.top + 40 || ar.bottom > br.bottom - 40) box.scrollTop += ar.top - br.top - br.height / 2; } else { box.scrollLeft += ar.left - br.left - br.width / 2; } } } });
+      const all = D.querySelector('#side a[data-all]'); if (all) all.classList.toggle('on', !y);
+    }
+    W.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(spy); }, { passive: true });
+    paint(); paintAccess(); spy();
     if (location.hash) { const t = D.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) setTimeout(() => t.scrollIntoView(), 60); }
   }
   if (W.TN) start(); else W.addEventListener('tn:ready', start);
