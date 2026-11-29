@@ -1,0 +1,5 @@
+Paper 10: replace these questions (each repeats another paper's question). Keep section, n, subject, difficulty, type, per-subject counts, answer-letter balance; write a DIFFERENT original question on a different fact of the same subject/topic (grep `_src/d3/parts` first). Edit the chunk file shown.
+- PSY Q88 in paper-10-psy-1.json [Communication – English / Question tags / M]: Choose the correct question tag: Let's go for a walk, ____?   (repeats Paper 9)
+- PSY Q111 in paper-10-psy-2.json [Mental Ability / Clocks – angle / H]: What is the angle between the hour hand and the minute hand of a clock at 7:20?   (repeats Paper 7)
+- PSY Q113 in paper-10-psy-2.json [Logical Analysis / Syllogism / H]: Statements: No cat is a dog. All dogs are animals. Conclusions: I. Some animals are not ca   (repeats Paper 9)
+- TET Q67 in paper-10-tet-4.json [Tamil Grammar / பிழை திருத்தம் – எழுத்துப் பிழை / M]: Choose the sentence without spelling errors.   (repeats Paper 1)

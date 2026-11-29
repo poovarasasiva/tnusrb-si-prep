@@ -1,0 +1,638 @@
+[
+ {
+  "id": "12-108",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-109",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-110",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-111",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-112",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-113",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-114",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-115",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-116",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-117",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-118",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-119",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-120",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-121",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-122",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-123",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-124",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-125",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-126",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-127",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-128",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Depends on unseen passage; picked by elimination/plausibility."
+ },
+ {
+  "id": "12-129",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Depends on unseen passage; picked by elimination/plausibility."
+ },
+ {
+  "id": "12-130",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-131",
+  "pick": "C",
+  "flag": "flaw",
+  "note": "Depends on unseen passage; picked by elimination/plausibility."
+ },
+ {
+  "id": "12-132",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Depends on unseen passage; picked by elimination/plausibility."
+ },
+ {
+  "id": "12-133",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Depends on unseen passage; picked by elimination/plausibility."
+ },
+ {
+  "id": "12-134",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen passage; picked by elimination/plausibility."
+ },
+ {
+  "id": "12-135",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-136",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-137",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen passage; picked by elimination/plausibility."
+ },
+ {
+  "id": "12-138",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-139",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-140",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-141",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-142",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-143",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-144",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-145",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-146",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-147",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-148",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-149",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-150",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-151",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-152",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-153",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-154",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-155",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-156",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-157",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-158",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-159",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-160",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-161",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-162",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-163",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-164",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-165",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-166",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-167",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-168",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-169",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-170",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-171",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-172",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-173",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-174",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-175",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-176",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-177",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-178",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-179",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-180",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-181",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-182",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-183",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-184",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-185",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-186",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-187",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-188",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-189",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-190",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-191",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-192",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-193",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-194",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-195",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-196",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-197",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-198",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-199",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-200",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-201",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-202",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-203",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-204",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-205",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-206",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-207",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-208",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-209",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-210",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-211",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-212",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "12-213",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ }
+]

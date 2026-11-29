@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Misc",
+  "topic": "Sports trophies – match",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "கோப்பையை விளையாட்டுடன் பொருத்துக:\na. ரஞ்சி கோப்பை – 1. ஹாக்கி\nb. டூரண்ட் கோப்பை – 2. இறகுப்பந்து\nc. தாமஸ் கோப்பை – 3. கிரிக்கெட்\nd. பெய்டன் கோப்பை – 4. கால்பந்து",
+  "q_en": "Match the trophy with the sport:\na. Ranji Trophy – 1. Hockey\nb. Durand Cup – 2. Badminton\nc. Thomas Cup – 3. Cricket\nd. Beighton Cup – 4. Football",
+  "o_ta": [
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-2, d-4",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-2, d-4",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "Ranji Trophy – domestic cricket; Durand Cup – football (one of the oldest football tournaments in Asia); Thomas Cup – men's team badminton; Beighton Cup – hockey.",
+  "exp_ta": "ரஞ்சி – கிரிக்கெட்; டூரண்ட் – கால்பந்து (ஆசியாவின் மிகப் பழைய கால்பந்துப் போட்டிகளுள் ஒன்று); தாமஸ் – ஆடவர் அணி இறகுப்பந்து; பெய்டன் – ஹாக்கி."
+ },
+ {
+  "n": 62,
+  "subject": "Physics",
+  "topic": "Conservative and non-conservative forces",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஒரு மூடிய பாதையில் பொருளை நகர்த்தும்போது உராய்வு விசை செய்யும் வேலை சுழி.\nII. ஒரு மூடிய பாதையில் பொருளை நகர்த்தும்போது புவியீர்ப்பு விசை செய்யும் வேலை சுழி.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. The work done by friction on a body moved around a closed path is zero.\nII. The work done by gravity on a body moved around a closed path is zero.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "B",
+  "exp_en": "Gravity is a conservative force: its work depends only on the start and end points, so over a closed path it is zero (II true). Friction is non-conservative; it always opposes motion and does negative work on every part of the path (I false).",
+  "exp_ta": "புவியீர்ப்பு ஒரு மாறா (conservative) விசை; அதன் வேலை தொடக்க, இறுதி நிலைகளை மட்டுமே சார்ந்தது; மூடிய பாதையில் சுழி (II சரி). உராய்வு மாறும் விசை; பாதை முழுவதும் எதிர்மறை வேலை செய்கிறது (I தவறு)."
+ },
+ {
+  "n": 63,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – mangroves",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சிதம்பரம் அருகே உள்ள பிச்சாவரம் அலையாத்திக் காடு தமிழ்நாட்டின் எந்த மாவட்டத்தில் உள்ளது?",
+  "q_en": "The Pichavaram mangrove forest, near Chidambaram, is in which district of Tamil Nadu?",
+  "o_ta": [
+   "நாகப்பட்டினம்",
+   "தூத்துக்குடி",
+   "இராமநாதபுரம்",
+   "கடலூர்"
+  ],
+  "o_en": [
+   "Nagapattinam",
+   "Thoothukudi",
+   "Ramanathapuram",
+   "Cuddalore"
+  ],
+  "ans": "D",
+  "exp_en": "Pichavaram, between the Vellar and Coleroon (Kollidam) estuaries near Chidambaram, is in Cuddalore district. Muthupet mangroves are in Tiruvarur district – a common confusion.",
+  "exp_ta": "வெள்ளாறு, கொள்ளிடம் கழிமுகங்களுக்கு இடையே சிதம்பரம் அருகே உள்ள பிச்சாவரம் கடலூர் மாவட்டத்தில் உள்ளது. முத்துப்பேட்டை அலையாத்திக் காடு திருவாரூர் மாவட்டத்தில் உள்ளது."
+ },
+ {
+  "n": 64,
+  "subject": "Polity",
+  "topic": "President – oath",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியக் குடியரசுத் தலைவருக்குப் பதவிப்பிரமாணம் செய்து வைப்பவர்",
+  "q_en": "Who administers the oath of office to the President of India?",
+  "o_ta": [
+   "இந்தியக் குடியரசுத் துணைத் தலைவர்",
+   "இந்தியத் தலைமை நீதிபதி",
+   "மக்களவைத் தலைவர்",
+   "இந்தியப் பிரதமர்"
+  ],
+  "o_en": [
+   "Vice-President of India",
+   "Chief Justice of India",
+   "Speaker of the Lok Sabha",
+   "Prime Minister of India"
+  ],
+  "ans": "B",
+  "exp_en": "Under Article 60 the Chief Justice of India (or, in his absence, the senior-most Supreme Court judge) administers the oath to the President. The President in turn administers the oath to the CJI.",
+  "exp_ta": "சரத்து 60-இன்படி இந்தியத் தலைமை நீதிபதி (அவர் இல்லையெனில் உச்ச நீதிமன்ற மூத்த நீதிபதி) குடியரசுத் தலைவருக்குப் பதவிப்பிரமாணம் செய்து வைக்கிறார்."
+ },
+ {
+  "n": 65,
+  "subject": "History",
+  "topic": "Sangam literature",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "சங்க இலக்கியம் குறித்த பின்வரும் கூற்றுகளைக் கவனி:\nI. சங்கப் பாடல்கள் அகம் (காதல், குடும்ப வாழ்க்கை), புறம் (போர், வீரம், பொது வாழ்க்கை) என இரு பெரும் பிரிவுகளாகப் பகுக்கப்படுகின்றன.\nII. சிலப்பதிகாரம் எட்டுத்தொகை நூல்களுள் ஒன்று.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements about Sangam literature:\nI. Sangam poems are broadly classified into Akam (love and family life) and Puram (war, valour and public life).\nII. Silappathikaram is one of the Ettuthogai (Eight Anthologies).\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "Sangam poetry is divided into Akam and Puram themes (I correct). Silappathikaram, by Ilango Adigal, is one of the Five Great Epics, not one of the Ettuthogai (Natrinai, Kurunthogai, Ainkurunuru, Pathitrupathu, Paripadal, Kalithogai, Akananuru, Purananuru), so II is wrong.",
+  "exp_ta": "சங்கப் பாடல்கள் அகம், புறம் எனப் பகுக்கப்படுகின்றன (I சரி). இளங்கோவடிகளின் சிலப்பதிகாரம் ஐம்பெருங்காப்பியங்களுள் ஒன்று; எட்டுத்தொகை (நற்றிணை, குறுந்தொகை, ஐங்குறுநூறு, பதிற்றுப்பத்து, பரிபாடல், கலித்தொகை, அகநானூறு, புறநானூறு) அல்ல; எனவே II தவறு."
+ },
+ {
+  "n": 66,
+  "subject": "Economy",
+  "topic": "Direct and indirect taxes",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் மறைமுக வரி எது?",
+  "q_en": "Which of the following is an indirect tax?",
+  "o_ta": [
+   "சரக்கு மற்றும் சேவை வரி",
+   "வருமான வரி",
+   "நிறுவன வரி",
+   "மூலதன ஆதாய வரி"
+  ],
+  "o_en": [
+   "Goods and Services Tax",
+   "Income tax",
+   "Corporation tax",
+   "Capital gains tax"
+  ],
+  "ans": "A",
+  "exp_en": "An indirect tax is collected from one person (the seller) but its burden is passed on to another (the consumer) – GST is the main example. Income tax, corporation tax and capital gains tax are direct taxes borne by the person on whom they are levied.",
+  "exp_ta": "மறைமுக வரி விற்பனையாளரிடம் வசூலிக்கப்பட்டாலும் அதன் சுமை நுகர்வோருக்கு மாற்றப்படுகிறது – GST முக்கிய எடுத்துக்காட்டு. வருமான வரி, நிறுவன வரி, மூலதன ஆதாய வரி நேரடி வரிகள்."
+ },
+ {
+  "n": 67,
+  "subject": "Chemistry",
+  "topic": "Noble gases – uses",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "விளம்பரப் பலகைக் குழாய்களில் பிரகாசமான செம்மஞ்சள் ஒளியைத் தரும் மந்த வாயு எது?",
+  "q_en": "Which noble gas gives the bright orange-red glow in advertisement sign tubes?",
+  "o_ta": [
+   "ஆர்கான்",
+   "ஹீலியம்",
+   "செனான்",
+   "நியான்"
+  ],
+  "o_en": [
+   "Argon",
+   "Helium",
+   "Xenon",
+   "Neon"
+  ],
+  "ans": "D",
+  "exp_en": "Neon glows orange-red in discharge tubes, hence 'neon signs'. Argon fills ordinary bulbs, helium fills balloons and is used in deep-sea breathing mixtures, xenon is used in flash lamps.",
+  "exp_ta": "மின்னிறக்கக் குழாயில் நியான் செம்மஞ்சள் ஒளி தரும் ('நியான் விளக்குகள்'). ஆர்கான் – சாதாரண மின்விளக்கு; ஹீலியம் – பலூன்கள்; செனான் – ஒளிப்பட மின்விளக்கு."
+ },
+ {
+  "n": 68,
+  "subject": "Current Affairs",
+  "topic": "Tamil Nadu Assembly election 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "2026 தமிழ்நாடு சட்டமன்றத் தேர்தலுக்குப் பின் சி. ஜோசப் விஜய் 2026 மே 10 அன்று முதலமைச்சராகப் பதவியேற்றார். அவர் தலைமை தாங்கும் கட்சி",
+  "q_en": "After the 2026 Tamil Nadu Assembly election, C. Joseph Vijay was sworn in as Chief Minister on 10 May 2026. Which party does he lead?",
+  "o_ta": [
+   "திராவிட முன்னேற்றக் கழகம் (திமுக)",
+   "அனைத்திந்திய அண்ணா திராவிட முன்னேற்றக் கழகம் (அதிமுக)",
+   "நாம் தமிழர் கட்சி (நாதக)",
+   "தமிழக வெற்றிக் கழகம் (தவெக)"
+  ],
+  "o_en": [
+   "Dravida Munnetra Kazhagam (DMK)",
+   "All India Anna Dravida Munnetra Kazhagam (AIADMK)",
+   "Naam Tamilar Katchi (NTK)",
+   "Tamilaga Vettri Kazhagam (TVK)"
+  ],
+  "ans": "D",
+  "exp_en": "TVK, contesting its first Assembly election, became the largest party (108 of 234 seats) and formed the government with the support of allies, ending about six decades of DMK/AIADMK rule.",
+  "exp_ta": "முதல் சட்டமன்றத் தேர்தலிலேயே தவெக 234-இல் 108 இடங்களுடன் தனிப்பெரும் கட்சியாகி, கூட்டணிக் கட்சிகளின் ஆதரவுடன் ஆட்சி அமைத்தது; சுமார் ஆறு தசாப்த திமுக/அதிமுக ஆட்சி முடிவுக்கு வந்தது."
+ },
+ {
+  "n": 69,
+  "subject": "Geography",
+  "topic": "Oceans – order by area",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "பெருங்கடல்களைப் பரப்பளவின் இறங்கு வரிசையில் அமைக்கவும்:\n1. இந்தியப் பெருங்கடல்\n2. அட்லாண்டிக் பெருங்கடல்\n3. ஆர்க்டிக் பெருங்கடல்\n4. தென் பெருங்கடல்\n5. பசிபிக் பெருங்கடல்",
+  "q_en": "Arrange the oceans in DECREASING order of area:\n1. Indian Ocean\n2. Atlantic Ocean\n3. Arctic Ocean\n4. Southern Ocean\n5. Pacific Ocean",
+  "o_ta": [
+   "5, 1, 2, 4, 3",
+   "5, 2, 1, 4, 3",
+   "5, 2, 1, 3, 4",
+   "2, 5, 1, 4, 3"
+  ],
+  "o_en": [
+   "5, 1, 2, 4, 3",
+   "5, 2, 1, 4, 3",
+   "5, 2, 1, 3, 4",
+   "2, 5, 1, 4, 3"
+  ],
+  "ans": "B",
+  "exp_en": "Pacific > Atlantic > Indian > Southern > Arctic. The Arctic is the smallest and shallowest ocean; the Southern Ocean around Antarctica is larger than it.",
+  "exp_ta": "பசிபிக் > அட்லாண்டிக் > இந்தியப் > தென் > ஆர்க்டிக். ஆர்க்டிக் மிகச் சிறிய, ஆழம் குறைந்த பெருங்கடல்."
+ },
+ {
+  "n": 70,
+  "subject": "Biology",
+  "topic": "Formation of blood cells",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "வளர்ந்த மனிதர்களில் இரத்தச் சிவப்பணுக்கள் முக்கியமாக உருவாகும் இடம்",
+  "q_en": "In adult humans, red blood cells are produced mainly in the",
+  "o_ta": [
+   "மண்ணீரல்",
+   "கல்லீரல்",
+   "சிவப்பு எலும்பு மஜ்ஜை",
+   "மஞ்சள் எலும்பு மஜ்ஜை"
+  ],
+  "o_en": [
+   "spleen",
+   "liver",
+   "red bone marrow",
+   "yellow bone marrow"
+  ],
+  "ans": "C",
+  "exp_en": "Erythropoiesis in adults takes place in the red bone marrow of flat bones (sternum, ribs, vertebrae, pelvis). The liver and spleen make RBCs in the foetus; the spleen later destroys old RBCs (life span about 120 days). Yellow marrow stores fat.",
+  "exp_ta": "வளர்ந்தவர்களில் தட்டை எலும்புகளின் (மார்பெலும்பு, விலா, முதுகெலும்பு, இடுப்பு) சிவப்பு மஜ்ஜையில் சிவப்பணுக்கள் உருவாகின்றன. கருவில் கல்லீரல், மண்ணீரல் உருவாக்கும்; பின்னர் மண்ணீரல் பழைய சிவப்பணுக்களை அழிக்கும் (ஆயுள் சுமார் 120 நாள்)."
+ },
+ {
+  "n": 71,
+  "subject": "Misc",
+  "topic": "Important days",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியாவில் ஆகஸ்ட் 29 அன்று தேசிய விளையாட்டு நாள் யாருடைய பிறந்த நாளைக் குறிக்கக் கொண்டாடப்படுகிறது?",
+  "q_en": "National Sports Day in India is observed on 29 August to mark the birth anniversary of",
+  "o_ta": [
+   "மேஜர் தியான் சந்த்",
+   "மில்கா சிங்",
+   "பி.டி. உஷா",
+   "சச்சின் டெண்டுல்கர்"
+  ],
+  "o_en": [
+   "Major Dhyan Chand",
+   "Milkha Singh",
+   "P.T. Usha",
+   "Sachin Tendulkar"
+  ],
+  "ans": "A",
+  "exp_en": "29 August is the birth anniversary of hockey wizard Major Dhyan Chand. India's highest sports award is now named the Major Dhyan Chand Khel Ratna.",
+  "exp_ta": "ஆகஸ்ட் 29 – ஹாக்கி மேதை மேஜர் தியான் சந்தின் பிறந்த நாள். இந்தியாவின் உயரிய விளையாட்டு விருது 'மேஜர் தியான் சந்த் கேல் ரத்னா' எனப் பெயரிடப்பட்டுள்ளது."
+ },
+ {
+  "n": 72,
+  "subject": "Environment",
+  "topic": "Ramsar Convention",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ராம்சர் உடன்படிக்கை முக்கியமாக ஓசோன் படலப் பாதுகாப்பைப் பற்றியது.\nII. சிலிகா ஏரியும் கேவலாதேவ் தேசியப் பூங்காவும் இந்தியாவின் முதல் ராம்சர் தளங்களுள் அடங்கும்.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. The Ramsar Convention deals mainly with the protection of the ozone layer.\nII. Chilika Lake and Keoladeo National Park were among India's first Ramsar sites.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "B",
+  "exp_en": "The Ramsar Convention (1971, Ramsar, Iran) is about wetlands of international importance, not ozone (that is Vienna/Montreal), so I is wrong. Chilika (Odisha) and Keoladeo (Rajasthan) were India's first Ramsar sites in 1981, so II is correct.",
+  "exp_ta": "ராம்சர் உடன்படிக்கை (1971, ஈரான்) பன்னாட்டு முக்கியத்துவம் வாய்ந்த ஈரநிலங்களைப் பற்றியது; ஓசோன் அல்ல (I தவறு). சிலிகா (ஒடிசா), கேவலாதேவ் (ராஜஸ்தான்) 1981-இல் இந்தியாவின் முதல் ராம்சர் தளங்கள் (II சரி)."
+ },
+ {
+  "n": 73,
+  "subject": "History",
+  "topic": "Battle of Plassey",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பிளாசிப் போரில் (1757) இராபர்ட் கிளைவ் தோற்கடித்தது",
+  "q_en": "In the Battle of Plassey (1757), Robert Clive defeated",
+  "o_ta": [
+   "மீர் காசிம்",
+   "ஷுஜா-உத்-தௌலா",
+   "சிராஜ்-உத்-தௌலா",
+   "திப்பு சுல்தான்"
+  ],
+  "o_en": [
+   "Mir Qasim",
+   "Shuja-ud-Daulah",
+   "Siraj-ud-Daulah",
+   "Tipu Sultan"
+  ],
+  "ans": "C",
+  "exp_en": "At Plassey (23 June 1757) Clive defeated Siraj-ud-Daulah, Nawab of Bengal, helped by Mir Jafar's betrayal. Mir Qasim and Shuja-ud-Daulah were defeated later at Buxar (1764).",
+  "exp_ta": "பிளாசியில் (23 ஜூன் 1757) மீர் ஜாஃபரின் துரோகத்தின் உதவியுடன் கிளைவ் வங்க நவாப் சிராஜ்-உத்-தௌலாவைத் தோற்கடித்தார். மீர் காசிம், ஷுஜா-உத்-தௌலா பின்னர் பக்சார் போரில் (1764) தோற்றனர்."
+ },
+ {
+  "n": 74,
+  "subject": "Economy",
+  "topic": "Reserve Bank of India",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்திய ரிசர்வ் வங்கி நிறுவப்பட்ட நாள்",
+  "q_en": "The Reserve Bank of India was established on",
+  "o_ta": [
+   "1 ஜனவரி 1949",
+   "1 ஏப்ரல் 1935",
+   "15 ஆகஸ்ட் 1947",
+   "1 ஏப்ரல் 1955"
+  ],
+  "o_en": [
+   "1 January 1949",
+   "1 April 1935",
+   "15 August 1947",
+   "1 April 1955"
+  ],
+  "ans": "B",
+  "exp_en": "The RBI began operations on 1 April 1935 under the RBI Act, 1934, and was nationalised on 1 January 1949. 1 July 1955 is when Imperial Bank became the State Bank of India.",
+  "exp_ta": "RBI சட்டம், 1934-இன் கீழ் 1935 ஏப்ரல் 1 அன்று RBI செயல்படத் தொடங்கியது; 1949 ஜனவரி 1 அன்று நாட்டுடைமையாக்கப்பட்டது."
+ },
+ {
+  "n": 75,
+  "subject": "Polity",
+  "topic": "Vice-President",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. குடியரசுத் துணைத் தலைவர் மாநிலங்களவையின் பதவிவழித் தலைவர் ஆவார்.\nII. நியமன உறுப்பினர்கள் உட்பட நாடாளுமன்ற இரு அவைகளின் அனைத்து உறுப்பினர்களும் அடங்கிய தேர்வாளர் குழு துணைத் தலைவரைத் தேர்ந்தெடுக்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. The Vice-President is the ex-officio Chairman of the Rajya Sabha.\nII. The Vice-President is elected by an electoral college of all members of both Houses of Parliament, including nominated members.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Article 64 makes the Vice-President ex-officio Chairman of the Rajya Sabha (I true). Under Article 66 all members of both Houses, elected and nominated, vote; state legislators do not (II true). Contrast this with the President's election.",
+  "exp_ta": "சரத்து 64 – துணைத் தலைவர் மாநிலங்களவையின் பதவிவழித் தலைவர் (I சரி). சரத்து 66 – இரு அவைகளின் தேர்ந்தெடுக்கப்பட்ட, நியமன உறுப்பினர்கள் அனைவரும் வாக்களிப்பர்; மாநிலச் சட்டமன்ற உறுப்பினர்கள் வாக்களிப்பதில்லை (II சரி)."
+ },
+ {
+  "n": 76,
+  "subject": "Physics",
+  "topic": "Pascal's law",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "வாகனப் பழுதுபார்க்கும் நிலையங்களில் பயன்படும் நீரியல் தூக்கி (hydraulic lift) செயல்படும் தத்துவம்",
+  "q_en": "The hydraulic lift used in service stations works on the principle of",
+  "o_ta": [
+   "ஆர்க்கிமிடீஸ் தத்துவம்",
+   "பெர்னௌலி தத்துவம்",
+   "ஹூக் விதி",
+   "பாஸ்கல் விதி"
+  ],
+  "o_en": [
+   "Archimedes' principle",
+   "Bernoulli's principle",
+   "Hooke's law",
+   "Pascal's law"
+  ],
+  "ans": "D",
+  "exp_en": "Pascal's law: pressure applied to an enclosed liquid is transmitted equally in all directions, so a small force on a small piston lifts a large load on a big piston. Archimedes' principle explains buoyancy.",
+  "exp_ta": "பாஸ்கல் விதி: அடைக்கப்பட்ட திரவத்தில் செலுத்தப்படும் அழுத்தம் எல்லாத் திசைகளிலும் சமமாகப் பரவும்; எனவே சிறிய பிஸ்டனில் சிறு விசை பெரிய பிஸ்டனில் பெரும் சுமையைத் தூக்கும்."
+ },
+ {
+  "n": 77,
+  "subject": "Current Affairs",
+  "topic": "Commonwealth Games 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கிளாஸ்கோ 2026 காமன்வெல்த் விளையாட்டுப் போட்டிகளில் இந்தியா பெற்ற நிலை",
+  "q_en": "At the Glasgow 2026 Commonwealth Games, India finished",
+  "o_ta": [
+   "61 பதக்கங்களுடன் மூன்றாம் இடம்",
+   "66 பதக்கங்களுடன் இரண்டாம் இடம்",
+   "39 பதக்கங்களுடன் பதக்கப் பட்டியலில் நான்காம் இடம்",
+   "39 பதக்கங்களுடன் ஐந்தாம் இடம்"
+  ],
+  "o_en": [
+   "third in the medal table with 61 medals",
+   "second in the medal table with 66 medals",
+   "fourth in the medal table with 39 medals",
+   "fifth in the medal table with 39 medals"
+  ],
+  "ans": "C",
+  "exp_en": "India won 39 medals (13 gold, 17 silver, 9 bronze) and finished fourth behind Australia, England and Canada; the Games ended on 2 August 2026. (61 medals and 3rd place was Birmingham 2022; 66 and 2nd was Gold Coast 2018.)",
+  "exp_ta": "இந்தியா 39 பதக்கங்கள் (13 தங்கம், 17 வெள்ளி, 9 வெண்கலம்) வென்று ஆஸ்திரேலியா, இங்கிலாந்து, கனடாவுக்கு அடுத்து நான்காம் இடம் பெற்றது; போட்டிகள் 2026 ஆகஸ்ட் 2 அன்று நிறைவடைந்தன."
+ },
+ {
+  "n": 78,
+  "subject": "Misc",
+  "topic": "Libraries in Tamil Nadu",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "2023 ஜூலையில் திறக்கப்பட்ட கலைஞர் நூற்றாண்டு நூலகம் அமைந்துள்ள நகரம்",
+  "q_en": "The Kalaignar Centenary Library, opened in July 2023, is located in",
+  "o_ta": [
+   "மதுரை",
+   "சென்னை",
+   "திருச்சிராப்பள்ளி",
+   "கோயம்புத்தூர்"
+  ],
+  "o_en": [
+   "Madurai",
+   "Chennai",
+   "Tiruchirappalli",
+   "Coimbatore"
+  ],
+  "ans": "A",
+  "exp_en": "The Kalaignar Centenary Library is in Madurai. Chennai has the Anna Centenary Library at Kotturpuram – the classic confusion.",
+  "exp_ta": "கலைஞர் நூற்றாண்டு நூலகம் மதுரையில் உள்ளது. சென்னை கோட்டூர்புரத்தில் இருப்பது அண்ணா நூற்றாண்டு நூலகம்."
+ },
+ {
+  "n": 79,
+  "subject": "Geography",
+  "topic": "India – rivers and waterfalls",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஆசியாவின் தொடக்ககால நீர்மின் நிலையங்களுள் ஒன்று (1902) அமைந்த சிவசமுத்திரம் நீர்வீழ்ச்சி எந்த ஆற்றில் உள்ளது?",
+  "q_en": "The Sivasamudram falls, site of one of Asia's earliest hydro-electric power stations (1902), are on which river?",
+  "o_ta": [
+   "கிருஷ்ணா",
+   "காவிரி",
+   "கோதாவரி",
+   "மகாநதி"
+  ],
+  "o_en": [
+   "Krishna",
+   "Kaveri",
+   "Godavari",
+   "Mahanadi"
+  ],
+  "ans": "B",
+  "exp_en": "Sivasamudram (Gaganachukki and Bharachukki falls) is on the Kaveri in Karnataka; its hydro-electric station began supplying power in 1902, including to the Kolar Gold Fields.",
+  "exp_ta": "சிவசமுத்திரம் (ககனசுக்கி, பரசுக்கி நீர்வீழ்ச்சிகள்) கர்நாடகாவில் காவிரியில் உள்ளது; அதன் நீர்மின் நிலையம் 1902-இல் மின்சாரம் வழங்கத் தொடங்கியது (கோலார் தங்கவயல் உட்பட)."
+ },
+ {
+  "n": 80,
+  "subject": "Misc",
+  "topic": "Sports awards",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "துரோணாச்சார்யா விருது வழங்கப்படுவது சிறந்த",
+  "q_en": "The Dronacharya Award is given to outstanding",
+  "o_ta": [
+   "இலக்கியத்தில் வாழ்நாள் சாதனை படைத்தவர்களுக்கு",
+   "விளையாட்டில் சிறந்த பல்கலைக்கழகங்களுக்கு",
+   "விளையாட்டுப் பயிற்சியாளர்களுக்கு",
+   "இளம் அறிவியலாளர்களுக்கு"
+  ],
+  "o_en": [
+   "sportspersons for lifetime achievement in literature",
+   "universities in sports",
+   "sports coaches",
+   "young scientists"
+  ],
+  "ans": "C",
+  "exp_en": "The Dronacharya Award (since 1985) honours coaches who produce medal-winning sportspersons. Universities receive the Maulana Abul Kalam Azad (MAKA) Trophy; players receive the Arjuna Award.",
+  "exp_ta": "துரோணாச்சார்யா விருது (1985 முதல்) பதக்கம் வெல்லும் வீரர்களை உருவாக்கும் பயிற்சியாளர்களுக்கு வழங்கப்படுகிறது. பல்கலைக்கழகங்களுக்கு மௌலானா அபுல் கலாம் ஆசாத் கோப்பை; வீரர்களுக்கு அர்ஜுனா விருது."
+ }
+]

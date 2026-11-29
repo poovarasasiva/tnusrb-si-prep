@@ -1,0 +1,2 @@
+Paper 5: replace these questions (each repeats another paper's question). Keep section, n, subject, difficulty, type, per-subject counts, answer-letter balance; write a DIFFERENT original question on a different fact of the same subject/topic (grep `_src/d3/parts` first). Edit the chunk file shown.
+- PSY Q138 in paper-05-psy-3.json [Mental Ability / Number series / E]: Find the next number: 2, 5, 10, 17, 26, ?   (repeats Paper 3)

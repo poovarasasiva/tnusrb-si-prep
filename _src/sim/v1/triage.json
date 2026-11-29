@@ -1,0 +1,1380 @@
+{
+"mis": [
+[
+"02-030",
+"A",
+"B",
+"ok",
+""
+],
+[
+"02-123",
+"B",
+"A",
+"ok",
+""
+],
+[
+"02-150",
+"C",
+"B",
+"flaw",
+"'கார்' is காலவாகுபெயர்; that option is absent, none correct."
+],
+[
+"02-310",
+"D",
+"A",
+"ok",
+""
+],
+[
+"02-312",
+"C",
+"A",
+"flaw",
+"கடப்பாரை/கடப்பாறை and கோத்தான்/கோர்த்தான் usage disputed"
+],
+[
+"03-048",
+"D",
+"A",
+"ok",
+""
+],
+[
+"03-196",
+"D",
+"A",
+"flaw",
+"Female infanticide novel attribution uncertain"
+],
+[
+"06-101",
+"A",
+"B",
+"ok",
+""
+],
+[
+"06-179",
+"C",
+"A",
+"ok",
+""
+],
+[
+"09-089",
+"D",
+"B",
+"flaw",
+"Post-cutoff; unverifiable"
+],
+[
+"09-106",
+"A",
+"C",
+"flaw",
+"Post-cutoff; unverifiable"
+],
+[
+"09-107",
+"C",
+"B",
+"ok",
+""
+],
+[
+"09-108",
+"D",
+"B",
+"flaw",
+"Post-cutoff; unverifiable"
+],
+[
+"09-136",
+"A",
+"B",
+"flaw",
+"Post-cutoff; medal count unverifiable"
+],
+[
+"09-137",
+"D",
+"A",
+"flaw",
+"Post-cutoff; unverifiable"
+],
+[
+"10-217",
+"B",
+"A",
+"flaw",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"10-218",
+"D",
+"A",
+"flaw",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"10-220",
+"C",
+"A",
+"flaw",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"10-221",
+"B",
+"A",
+"flaw",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"10-222",
+"D",
+"A",
+"flaw",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"10-224",
+"C",
+"A",
+"flaw",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"10-225",
+"B",
+"A",
+"flaw",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"10-226",
+"D",
+"A",
+"flaw",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"11-124",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-125",
+"B",
+"D",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-127",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-128",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-129",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-130",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-189",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-191",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-192",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-193",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-195",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-196",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-216",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-217",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-218",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-226",
+"D",
+"C",
+"flaw",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"12-096",
+"A",
+"C",
+"ok",
+""
+],
+[
+"13-176",
+"B",
+"A",
+"ok",
+""
+],
+[
+"13-177",
+"A",
+"B",
+"flaw",
+"Janaki Ramachandran (1988) preceded Jayalalithaa; many sources key Jayalalithaa"
+],
+[
+"14-001",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-002",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-004",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-021",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-022",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-023",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-025",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-026",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-029",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-030",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-032",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-033",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-034",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-036",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-037",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-039",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-040",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-041",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-042",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-044",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-046",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-047",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-048",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-049",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-051",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-053",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-054",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-055",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-060",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-061",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-062",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-063",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-065",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-066",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-068",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-081",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-082",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-084",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-086",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-087",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-088",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-089",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-091",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-093",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-094",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-095",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-097",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-098",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-100",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-101",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-102",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-103",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-105",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-106",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-108",
+"D",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-109",
+"B",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-110",
+"C",
+"A",
+"flaw",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"16-009",
+"A",
+"B",
+"flaw",
+"IPR 1948 also introduced mixed economy; 1956 usually expected"
+],
+[
+"17-001",
+"D",
+"C",
+"ok",
+""
+],
+[
+"18-019",
+"B",
+"C",
+"flaw",
+"'in athletics only' ambiguous"
+],
+[
+"18-110",
+"A",
+"B",
+"flaw",
+"Oct 2026 repo move beyond reliable knowledge"
+],
+[
+"18-204",
+"D",
+"A",
+"ok",
+""
+],
+[
+"18-221",
+"C",
+"A",
+"flaw",
+"60th Jnanpith winner unverifiable from my knowledge; Vairamuthu assumed from sibling Qs"
+],
+[
+"18-223",
+"D",
+"C",
+"ok",
+""
+],
+[
+"18-225",
+"C",
+"B",
+"flaw",
+"2025 Tamil Sahitya Akademi winner unverifiable"
+],
+[
+"18-278",
+"B",
+"A",
+"flaw",
+"TVK outright majority/Speaker unverifiable"
+],
+[
+"18-282",
+"D",
+"B",
+"ok",
+""
+],
+[
+"18-296",
+"C",
+"A",
+"ok",
+""
+]
+],
+"flag": [
+[
+"02-068",
+"மதிமுகம் could be உவமைத்தொகை or உருவகம்; ambiguous"
+],
+[
+"02-072",
+"Options unclear; தயிர்க்குடம் is normally a 4th-case/வேற்றுமைத்தொகை, which is not offered"
+],
+[
+"02-094",
+"Both ஓட்டினான் and ஓடுவித்தான் are valid causatives"
+],
+[
+"02-110",
+"Bharathi line: could be மரபு வழு or மரபு வழுவமைதி; ambiguous"
+],
+[
+"02-146",
+"Tense ambiguity: 'வலிக்கும்' could be உற்றது உரைத்தல் or உறுவது கூறல்."
+],
+[
+"02-218",
+"Same word, same meaning repeated: சொற்பொருள் பின்வருநிலை vs சொல் பின்வருநிலை arguable."
+],
+[
+"02-227",
+"Kural 475 cited as both பிறிதுமொழிதல் and எடுத்துக்காட்டு உவமை in sources."
+],
+[
+"02-253",
+"பூச்சோலை is also valid; option A's 'மட்டும்' is odd."
+],
+[
+"02-276",
+"All four are valid young-one maraburs (யானைக்கன்று is the strict form); no clear odd one"
+],
+[
+"02-292",
+"Both \"வீரரும் வென்றார்\" and \"வென்றனர்\" are acceptable"
+],
+[
+"02-297",
+"Cow shelter: தொழுவம் and கொட்டில் both used"
+],
+[
+"02-317",
+"Robot: தானியங்கி vs இயந்திர மனிதன்/எந்திரன் both defensible"
+],
+[
+"02-386",
+"Asks both meanings; A (தன்மை) and B (தண்மை) each correct"
+],
+[
+"03-008",
+"Tolkappiyam has 3 parts (3 defensible) vs traditional five-fold grammar (5)."
+],
+[
+"03-072",
+"Stem garbled (NOT venba vs asiriyappa); metre of Mudumozhikkanchi doubtful; D only by elimination."
+],
+[
+"03-141",
+"Traditional count of thoothu subjects (10) varies by source"
+],
+[
+"03-174",
+"Both Vanidasan and Kavimani are called Tamil Wordsworth in some sources"
+],
+[
+"03-187",
+"Bharathi introduced haiku; Abdul Rahman popularised it - two defensible"
+],
+[
+"03-235",
+"UNESCO phrase is Socrates of South East Asia, not South Asia"
+],
+[
+"03-264",
+"Author of lesson Sitragal Oli uncertain"
+],
+[
+"04-038",
+"Pataliputra founding credited variously to Ajatashatru (fort) or Udayin; two defensible options"
+],
+[
+"04-060",
+"Saka era founder attributed to Kanishka by tradition; scholarly attribution disputed"
+],
+[
+"04-140",
+"Commander Rajaditya (Parantaka I's son) was killed at Takkolam; Parantaka I best of options but statement imprecise."
+],
+[
+"04-250",
+"Order ambiguous: English company (1600) predates Dutch (1602) but textbooks often list Portuguese, Dutch, English, French; options A and B both defensible."
+],
+[
+"04-312",
+"Annie Besant (1917) was first woman president; Sarojini Naidu first Indian woman; Nellie Sengupta also listed; ambiguous."
+],
+[
+"04-367",
+"M.C. Rajah also attended the RTCs for depressed classes; Rettaimalai Srinivasan is the textbook answer"
+],
+[
+"04-455",
+"Justice lost power in 1926 (to Swarajists/independents) and again decisively in 1937; ambiguous"
+],
+[
+"04-469",
+"Both Rettaimalai Srinivasan and M.C. Rajah are defensible; textbook answer is Rettaimalai Srinivasan"
+],
+[
+"04-477",
+"Act passed 1968 but name took effect 14 Jan 1969; year choice ambiguous"
+],
+[
+"05-184",
+"Both Jayalalithaa and V.N. Janaki (1988, 23 days) are defensible; Janaki was the first woman CM, Jayalalithaa is the popular answer."
+],
+[
+"06-091",
+"Indira Point is India's southernmost point; Kanyakumari is the mainland tip - two defensible options."
+],
+[
+"06-145",
+"Gulf of Mannar Marine NP (1982) also defensible; Gulf of Kutch usually cited as first"
+],
+[
+"06-147",
+"DVC vs Hirakud/Bhakra both cited as first multipurpose project; ambiguous"
+],
+[
+"06-174",
+"Mundra (private) now handles more containers than JNPT; JNPT is largest among major ports"
+],
+[
+"06-276",
+"Sikkim has no railway; Meghalaya has one station since 2022 and 'exam context' wording is vague"
+],
+[
+"09-033",
+"Post-cutoff fact; repo level unverifiable"
+],
+[
+"09-069",
+"Post-cutoff; target figure unverifiable"
+],
+[
+"09-085",
+"Post-cutoff; renaming unverifiable"
+],
+[
+"09-086",
+"Post-cutoff; unverifiable"
+],
+[
+"09-093",
+"Post-cutoff; unverifiable"
+],
+[
+"09-095",
+"Post-cutoff; state unverifiable"
+],
+[
+"09-096",
+"Post-cutoff; appointee unverifiable"
+],
+[
+"09-097",
+"Post-cutoff; appointee unverifiable"
+],
+[
+"09-102",
+"Post-cutoff; seat count unverifiable"
+],
+[
+"09-104",
+"Post-cutoff; new governor unverifiable"
+],
+[
+"09-105",
+"Post-cutoff; unverifiable"
+],
+[
+"09-109",
+"Post-cutoff; unverifiable"
+],
+[
+"09-110",
+"Post-cutoff; unverifiable"
+],
+[
+"09-114",
+"BRICS member count ambiguous (10 full members; Saudi Arabia status unclear)"
+],
+[
+"09-121",
+"Post-cutoff; 2026 laureate unverifiable"
+],
+[
+"09-123",
+"Post-cutoff; unverifiable"
+],
+[
+"09-128",
+"Depends on whether any 2025/2026 Bharat Ratna conferred; unverifiable"
+],
+[
+"09-130",
+"Post-cutoff; unverifiable"
+],
+[
+"09-134",
+"Post-cutoff; unverifiable"
+],
+[
+"09-135",
+"Post-cutoff; unverifiable"
+],
+[
+"09-144",
+"Post-cutoff; GHI 2026 rank unverifiable"
+],
+[
+"10-121",
+"Total GST is 6% but each of CGST/SGST is 3%; 3% defensible; actual restaurant GST is 5%."
+],
+[
+"10-219",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"10-223",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"10-228",
+"Depends on unseen table/pie chart figure; cannot verify answer."
+],
+[
+"11-025",
+"Unrelated-looking train/flight cancellations: common cause (weather) is implied but not stated; independent is also defensible."
+],
+[
+"11-126",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-190",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-194",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-212",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-213",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-214",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-215",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-219",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-224",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-225",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"11-227",
+"Depends on unseen figure/table/passage/worked example; pick is a guess."
+],
+[
+"12-054",
+"'died of' vs 'died from' cholera both acceptable"
+],
+[
+"12-089",
+"'said what a beautiful sunrise it was' also defensible; answer relies on 'exclaimed' convention"
+],
+[
+"12-128",
+"Depends on unseen passage; picked by elimination/plausibility."
+],
+[
+"12-129",
+"Depends on unseen passage; picked by elimination/plausibility."
+],
+[
+"12-131",
+"Depends on unseen passage; picked by elimination/plausibility."
+],
+[
+"12-132",
+"Depends on unseen passage; picked by elimination/plausibility."
+],
+[
+"12-133",
+"Depends on unseen passage; picked by elimination/plausibility."
+],
+[
+"12-134",
+"Depends on unseen passage; picked by elimination/plausibility."
+],
+[
+"12-137",
+"Depends on unseen passage; picked by elimination/plausibility."
+],
+[
+"13-002",
+"Option naming varies (ஆட்டக்கரகம்/சக்திக்கரகம் is the usual pair); stage/street not standard"
+],
+[
+"13-032",
+"Telugu is South-Central Dravidian; textbook calls it central; classification varies"
+],
+[
+"13-068",
+"Annadurai was also programme director of Mangalyaan; two defensible"
+],
+[
+"14-003",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-010",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-024",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-027",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-031",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-035",
+"H, E, F all straight-line letters; S (curved) intended but H also defensible"
+],
+[
+"14-038",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-043",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-045",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-050",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-052",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-056",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-057",
+"Depends on unseen fold/hole position; 2^3=8 if hole not on crease"
+],
+[
+"14-058",
+"Depends on unseen fold/hole positions; 4 layers x 2 holes=8 if off-crease"
+],
+[
+"14-059",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-064",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-067",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-083",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-085",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-090",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-092",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-096",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-099",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-104",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"14-107",
+"Depends on unseen figure/diagram or missing data; cannot be answered from text"
+],
+[
+"15-074",
+"Bernoulli-only explanation of lift is contested (equal-transit fallacy); answer unaffected"
+],
+[
+"15-127",
+"Henry's law p=K_H*x can also relate pressure to mole fraction; pair is only loosely wrong"
+],
+[
+"15-140",
+"Pink is standard but Red is also seen in strong base; overlap"
+],
+[
+"15-186",
+"Ambiguous: C5H12 has 3 isomers including pentane itself, only 2 other than pentane"
+],
+[
+"15-300",
+"Textbook says 36-38 but modern figure is ~30-32 ATP; outdated."
+],
+[
+"16-059",
+"MRS introduced by 1956 amendment (effective 1957); sources differ"
+],
+[
+"16-139",
+"WPI base is 2011-12 but a 2022-23 series revision has been in progress; may be outdated/ambiguous"
+],
+[
+"16-149",
+"Karnataka presented the first separate agriculture budget (2011-12); TN was not first"
+],
+[
+"16-286",
+"ITU/UPU are older specialised agencies; ILO only oldest among options"
+],
+[
+"16-321",
+"Kamaraj began it in Madras 1956 but MGR launched statewide scheme 1982; ambiguous"
+],
+[
+"17-035",
+"Elbrus (5642m) is highest in Europe by Caucasus convention; Mont Blanc is highest in Western Europe/EU - two defensible."
+],
+[
+"17-053",
+"Sweden has the most islands; Indonesia is only the usual textbook answer."
+],
+[
+"17-068",
+"Kunchikal (455m) is tallest, but Jog is commonly cited in older sources."
+],
+[
+"17-078",
+"Norway is usual answer but Finland/Iceland also use the epithet."
+],
+[
+"17-134",
+"Radcliffe Line also separates India and Bangladesh (option C)."
+],
+[
+"17-230",
+"Two wrong pairs: Cariappa was not the first Field Marshal (Manekshaw) and the first Governor-General was Mountbatten, not Rajagopalachari"
+],
+[
+"18-035",
+"IPL 2026 final venue shift not verifiable"
+],
+[
+"18-046",
+"2026 Women's Candidates winner uncertain"
+],
+[
+"18-048",
+"2026 Olympiad result beyond reliable knowledge"
+],
+[
+"18-049",
+"Statement II (match finished by 27 Nov 2026) unverifiable"
+],
+[
+"18-050",
+"2026 Olympiad Open winner beyond reliable knowledge"
+],
+[
+"18-059",
+"2026 Winter Olympics flag-bearer uncertain"
+],
+[
+"18-093",
+"Premise wrong: old new-regime exemption was Rs 3 lakh, not 2.5"
+],
+[
+"18-106",
+"UPI single-day record date uncertain"
+],
+[
+"18-139",
+"Maha Kumbh began 13 Jan (Paush Purnima); first Amrit Snan was Makar Sankranti 14 Jan - ambiguous"
+],
+[
+"18-185",
+"Post-2026 event; cannot verify straw-poll leader"
+],
+[
+"18-186",
+"Item II unverifiable/doubtful; selection status as of 27 Nov 2026 unknown"
+],
+[
+"18-197",
+"Item I (G1 flown by Nov 2026) unverifiable"
+],
+[
+"18-199",
+"Option text garbled ('Failed - PSLV-C61 / EOS-09' merged into option D)"
+],
+[
+"18-217",
+"2026 Padma total unverified (131 assumed)"
+],
+[
+"18-219",
+"Item II (no Bharat Ratna in 2026) unverifiable"
+],
+[
+"18-236",
+"Unverifiable: 2024 Phalke winner announced Sep 2026 beyond reliable knowledge"
+],
+[
+"18-273",
+"Governor appointment of 12 Oct 2026 unverifiable"
+],
+[
+"18-274",
+"Venue of Vijay swearing-in unverifiable"
+],
+[
+"18-275",
+"Number of schemes in Vettri Thamizhagam unverifiable"
+],
+[
+"18-279",
+"Aug 2026 TN fiscal deficit figure unverifiable"
+],
+[
+"18-288",
+"Survey tabling date unverifiable (II is false: 11.19% is real growth)"
+],
+[
+"18-323",
+"Burnham PM date unverifiable"
+],
+[
+"18-329",
+"Gukesh-Sindarov match start date unverifiable"
+],
+[
+"18-331",
+"3rd CDS identity unverifiable"
+],
+[
+"18-335",
+"Governor appointment of 12 Oct 2026 unverifiable"
+],
+[
+"18-339",
+"Match end date 12 Dec 2026 unverifiable"
+]
+]
+}

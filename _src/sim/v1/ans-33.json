@@ -1,0 +1,686 @@
+[
+ {
+  "id": "16-115",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-116",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-117",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-118",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-119",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-120",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-121",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-122",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-123",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-124",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-125",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-126",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-127",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-128",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-129",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-130",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-131",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-132",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-133",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-134",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-135",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-136",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-137",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-138",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-139",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "WPI base is 2011-12 but a 2022-23 series revision has been in progress; may be outdated/ambiguous"
+ },
+ {
+  "id": "16-140",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-141",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-142",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-143",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-144",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-145",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-146",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-147",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-148",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-149",
+  "pick": "C",
+  "flag": "flaw",
+  "note": "Karnataka presented the first separate agriculture budget (2011-12); TN was not first"
+ },
+ {
+  "id": "16-150",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-151",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-152",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-153",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-154",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-155",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-156",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-157",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-158",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-159",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-160",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-161",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-162",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-163",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-164",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-165",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-166",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-167",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-168",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-169",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-170",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-171",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-172",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-173",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-174",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-175",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-176",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-177",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-178",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-179",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-180",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-181",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-182",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-183",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-184",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-185",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-186",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-187",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-188",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-189",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-190",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-191",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-192",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-193",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-194",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-195",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-196",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-197",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-198",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-199",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-200",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-201",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-202",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-203",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-204",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-205",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-206",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-207",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-208",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-209",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-210",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-211",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-212",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-213",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-214",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-215",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-216",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-217",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-218",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-219",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-220",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-221",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-222",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-223",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-224",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-225",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-226",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-227",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "16-228",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ }
+]

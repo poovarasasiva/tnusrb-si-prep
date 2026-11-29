@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Physics",
+  "topic": "Sound – propagation",
+  "diff": "E",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. Sound needs a material medium to travel and cannot pass through a vacuum.\nII. Sound travels faster in air than in steel.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஒலி பரவ ஒரு பொருள் ஊடகம் தேவை; அது வெற்றிடத்தில் பரவாது.\nII. எஃகில் பரவுவதைவிடக் காற்றில் ஒலி வேகமாகப் பரவும்.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "A",
+  "exp_en": "Sound is a mechanical wave, so it needs a medium and cannot cross a vacuum. Statement II is wrong: sound is fastest in solids (about 5000 m/s in steel) and slowest in gases (about 340 m/s in air).",
+  "exp_ta": "ஒலி ஓர் இயந்திர அலை; ஊடகம் இன்றிப் பரவாது. கூற்று II தவறு: திடப்பொருளில் (எஃகில் சுமார் 5000 மீ/வி) ஒலி மிக வேகமாகவும், வாயுவில் (காற்றில் சுமார் 340 மீ/வி) மெதுவாகவும் பரவும்."
+ },
+ {
+  "n": 2,
+  "subject": "Geography",
+  "topic": "India – plantation and fibre crops",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the crop with the leading producer state:\n(a) Tea – (1) Kerala\n(b) Coffee – (2) West Bengal\n(c) Jute – (3) Karnataka\n(d) Rubber – (4) Assam",
+  "q_ta": "பயிரை அதிகம் உற்பத்தி செய்யும் மாநிலத்துடன் பொருத்துக:\n(a) தேயிலை – (1) கேரளா\n(b) காபி – (2) மேற்கு வங்காளம்\n(c) சணல் – (3) கர்நாடகா\n(d) ரப்பர் – (4) அசாம்",
+  "o_en": [
+   "a-4, b-2, c-3, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-1, b-3, c-2, d-4"
+  ],
+  "o_ta": [
+   "a-4, b-2, c-3, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-1, b-3, c-2, d-4"
+  ],
+  "ans": "B",
+  "exp_en": "Assam leads in tea, Karnataka in coffee, West Bengal in jute and Kerala in natural rubber.",
+  "exp_ta": "தேயிலையில் அசாம், காபியில் கர்நாடகா, சணலில் மேற்கு வங்காளம், இயற்கை ரப்பரில் கேரளா முதலிடம் வகிக்கின்றன."
+ },
+ {
+  "n": 3,
+  "subject": "History",
+  "topic": "Mughals – Akbar",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "The Battle of Haldighati (1576) was fought between Akbar's army led by Raja Man Singh and",
+  "q_ta": "ஹல்திகாட்டி போர் (1576) ராஜா மான்சிங் தலைமையிலான அக்பரின் படைக்கும் யாருக்கும் இடையே நடைபெற்றது?",
+  "o_en": [
+   "Rana Sanga",
+   "Maharana Pratap",
+   "Hemu",
+   "Shivaji"
+  ],
+  "o_ta": [
+   "ராணா சங்கா",
+   "மகாராணா பிரதாப்",
+   "ஹேமு",
+   "சிவாஜி"
+  ],
+  "ans": "B",
+  "exp_en": "At Haldighati, Maharana Pratap of Mewar fought Akbar's forces under Man Singh. Rana Sanga fought Babur at Khanwa (1527); Hemu fought at the Second Battle of Panipat (1556).",
+  "exp_ta": "ஹல்திகாட்டியில் மேவார் அரசர் மகாராணா பிரதாப், மான்சிங் தலைமையிலான அக்பர் படையை எதிர்த்தார். ராணா சங்கா கான்வாவில் (1527) பாபரை எதிர்த்தார்; ஹேமு இரண்டாம் பானிபட் போரில் (1556) போரிட்டார்."
+ },
+ {
+  "n": 4,
+  "subject": "Polity",
+  "topic": "State executive – Governor",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "The Governor of a State is appointed by the",
+  "q_ta": "ஒரு மாநிலத்தின் ஆளுநரை நியமிப்பவர்",
+  "o_en": [
+   "Chief Minister of the State",
+   "Prime Minister",
+   "President",
+   "Chief Justice of the High Court"
+  ],
+  "o_ta": [
+   "மாநில முதலமைச்சர்",
+   "பிரதமர்",
+   "குடியரசுத் தலைவர்",
+   "உயர்நீதிமன்றத் தலைமை நீதிபதி"
+  ],
+  "ans": "C",
+  "exp_en": "Under Article 155, the President appoints the Governor by warrant under his/her hand and seal. The Governor holds office during the pleasure of the President (Article 156).",
+  "exp_ta": "சரத்து 155-இன்படி குடியரசுத் தலைவர் ஆளுநரை நியமிக்கிறார். ஆளுநர் குடியரசுத் தலைவரின் விருப்பம் உள்ளவரை பதவியில் இருப்பார் (சரத்து 156)."
+ },
+ {
+  "n": 5,
+  "subject": "Chemistry",
+  "topic": "Hydrocarbons – homologous series",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Which of the following hydrocarbons belongs to the alkyne series?",
+  "q_ta": "பின்வருவனவற்றுள் ஆல்கைன் வரிசையைச் சேர்ந்த ஹைட்ரோகார்பன் எது?",
+  "o_en": [
+   "CH₄",
+   "C₂H₄",
+   "C₃H₈",
+   "C₂H₂"
+  ],
+  "o_ta": [
+   "CH₄",
+   "C₂H₄",
+   "C₃H₈",
+   "C₂H₂"
+  ],
+  "ans": "D",
+  "exp_en": "Alkynes have the general formula CₙH₂ₙ₋₂ and a C≡C triple bond; C₂H₂ (ethyne/acetylene) fits. CH₄ and C₃H₈ are alkanes (CₙH₂ₙ₊₂); C₂H₄ is an alkene (CₙH₂ₙ).",
+  "exp_ta": "ஆல்கைன்களின் பொது வாய்பாடு CₙH₂ₙ₋₂; C≡C முப்பிணைப்பு உண்டு. C₂H₂ (ஈத்தைன்/அசிட்டிலீன்) ஆல்கைன். CH₄, C₃H₈ ஆல்கேன்கள்; C₂H₄ ஆல்கீன்."
+ },
+ {
+  "n": 6,
+  "subject": "Biology",
+  "topic": "Genetics – Mendel",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Gregor Mendel carried out his experiments on inheritance using",
+  "q_ta": "கிரிகர் மெண்டல் பாரம்பரியம் குறித்த தமது ஆய்வுகளை எதைக் கொண்டு மேற்கொண்டார்?",
+  "o_en": [
+   "Garden pea (Pisum sativum)",
+   "Fruit fly (Drosophila)",
+   "Maize (Zea mays)",
+   "Four o'clock plant (Mirabilis jalapa)"
+  ],
+  "o_ta": [
+   "தோட்டப் பட்டாணி (பைசம் சட்டைவம்)",
+   "பழ ஈ (டுரோசோஃபிலா)",
+   "மக்காச்சோளம் (சியா மேய்ஸ்)",
+   "அந்தி மந்தாரை (மிராபிலிஸ் ஜலாபா)"
+  ],
+  "ans": "A",
+  "exp_en": "Mendel, the Father of Genetics, studied seven contrasting traits of the garden pea. Drosophila was used by T.H. Morgan; Mirabilis is the classic example of incomplete dominance (Correns).",
+  "exp_ta": "மரபியலின் தந்தை மெண்டல் தோட்டப் பட்டாணியின் ஏழு எதிரெதிர்ப் பண்புகளை ஆய்ந்தார். டுரோசோஃபிலாவை டி.எச். மார்கன் பயன்படுத்தினார்; அந்தி மந்தாரை முழுமையற்ற ஓங்குதன்மைக்கு எடுத்துக்காட்டு."
+ },
+ {
+  "n": 7,
+  "subject": "Current Affairs",
+  "topic": "National – State renamed (Aug 2026)",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Under the Alteration of Name Act passed by Parliament in August 2026 (in force from 25 August 2026), the State of Kerala was officially renamed as",
+  "q_ta": "ஆகஸ்ட் 2026இல் நாடாளுமன்றம் நிறைவேற்றிய பெயர் மாற்றச் சட்டத்தின்படி (25 ஆகஸ்ட் 2026 முதல் நடைமுறை) கேரள மாநிலம் அதிகாரப்பூர்வமாக எவ்வாறு பெயர் மாற்றம் செய்யப்பட்டது?",
+  "o_en": [
+   "Keralapuram",
+   "Malanadu",
+   "Keralam",
+   "Kerala Pradesh"
+  ],
+  "o_ta": [
+   "கேரளபுரம்",
+   "மலைநாடு",
+   "கேரளம்",
+   "கேரளப் பிரதேசம்"
+  ],
+  "ans": "C",
+  "exp_en": "Parliament passed the Kerala (Alteration of Name) Bill, 2026 on 11–12 Aug 2026, and Kerala became 'Keralam' from 25 Aug 2026. The Union Cabinet had approved the proposal on 24 Feb 2026. A State's name is changed by Parliament under Article 3.",
+  "exp_ta": "கேரள (பெயர் மாற்ற) மசோதா 2026 நாடாளுமன்றத்தில் 11–12 ஆகஸ்ட் 2026இல் நிறைவேறியது; 25.08.2026 முதல் 'கேரளம்'. ஒன்றிய அமைச்சரவை 24.02.2026இல் ஒப்புதல் அளித்தது. மாநிலப் பெயர் மாற்றம் சரத்து 3இன் கீழ் நாடாளுமன்றம் செய்கிறது."
+ },
+ {
+  "n": 8,
+  "subject": "Misc",
+  "topic": "Important days – police",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "National Police Commemoration Day, which honours police personnel who laid down their lives on duty, is observed every year on",
+  "q_ta": "பணியின்போது உயிர்நீத்த காவலர்களை நினைவுகூரும் தேசியக் காவலர் நினைவு நாள் ஆண்டுதோறும் எந்நாளில் கடைப்பிடிக்கப்படுகிறது?",
+  "o_en": [
+   "26 November",
+   "21 October",
+   "15 September",
+   "30 January"
+  ],
+  "o_ta": [
+   "நவம்பர் 26",
+   "அக்டோபர் 21",
+   "செப்டம்பர் 15",
+   "ஜனவரி 30"
+  ],
+  "ans": "B",
+  "exp_en": "21 October recalls the CRPF personnel killed at Hot Springs, Ladakh, on 21 October 1959. 26 November is Constitution Day; 30 January is Martyrs' Day.",
+  "exp_ta": "1959 அக்டோபர் 21 அன்று லடாக்கின் ஹாட் ஸ்பிரிங்ஸில் வீரமரணம் அடைந்த காவலர்களின் நினைவாக அக்டோபர் 21 கடைப்பிடிக்கப்படுகிறது. நவம்பர் 26 அரசியலமைப்பு நாள்; ஜனவரி 30 தியாகிகள் நாள்."
+ },
+ {
+  "n": 9,
+  "subject": "Physics",
+  "topic": "Sound – echo (numerical)",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "A person claps near a cliff and hears the echo 3 s later. If the speed of sound in air is 340 m/s, how far is the cliff?",
+  "q_ta": "ஒருவர் ஒரு குன்றின் அருகே கைதட்டி 3 வினாடிகளுக்குப் பின் எதிரொலியைக் கேட்கிறார். காற்றில் ஒலியின் வேகம் 340 மீ/வி எனில் குன்று எவ்வளவு தொலைவில் உள்ளது?",
+  "o_en": [
+   "1020 m",
+   "680 m",
+   "510 m",
+   "255 m"
+  ],
+  "o_ta": [
+   "1020 மீ",
+   "680 மீ",
+   "510 மீ",
+   "255 மீ"
+  ],
+  "ans": "C",
+  "exp_en": "The sound travels to the cliff and back: 2d = v × t = 340 × 3 = 1020 m, so d = 510 m. 1020 m is the trap (forgetting the return path).",
+  "exp_ta": "ஒலி சென்று திரும்புகிறது: 2d = 340 × 3 = 1020 மீ; எனவே d = 510 மீ. 1020 மீ என்பது திரும்பும் பாதையை மறந்தால் வரும் தவறு."
+ },
+ {
+  "n": 10,
+  "subject": "Geography",
+  "topic": "India – cropping seasons",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Which of the following is a kharif crop?",
+  "q_ta": "பின்வருவனவற்றுள் காரிஃப் பருவப் பயிர் எது?",
+  "o_en": [
+   "Wheat",
+   "Mustard",
+   "Gram",
+   "Rice"
+  ],
+  "o_ta": [
+   "கோதுமை",
+   "கடுகு",
+   "கொண்டைக்கடலை",
+   "நெல்"
+  ],
+  "ans": "D",
+  "exp_en": "Kharif crops are sown with the onset of the south-west monsoon (June–July) and harvested in Sept–Oct: rice, maize, cotton, jowar. Wheat, mustard and gram are rabi crops.",
+  "exp_ta": "தென்மேற்குப் பருவமழைத் தொடக்கத்தில் விதைக்கப்படுவை காரிஃப் பயிர்கள்: நெல், மக்காச்சோளம், பருத்தி. கோதுமை, கடுகு, கொண்டைக்கடலை ராபி பயிர்கள்."
+ },
+ {
+  "n": 11,
+  "subject": "Environment",
+  "topic": "Biomagnification",
+  "diff": "M",
+  "type": "conceptual",
+  "q_en": "Non-biodegradable pesticides such as DDT reach their highest concentration in which level of a food chain?",
+  "q_ta": "DDT போன்ற மட்காத பூச்சிக்கொல்லிகள் உணவுச் சங்கிலியின் எந்த நிலையில் மிக அதிகச் செறிவை அடைகின்றன?",
+  "o_en": [
+   "Top carnivores",
+   "Producers",
+   "Primary consumers",
+   "Decomposers"
+  ],
+  "o_ta": [
+   "உச்ச ஊனுண்ணிகள்",
+   "உற்பத்தியாளர்கள்",
+   "முதல்நிலை நுகர்வோர்",
+   "சிதைப்பவைகள்"
+  ],
+  "ans": "A",
+  "exp_en": "Biomagnification: a persistent chemical is not broken down or excreted, so its concentration rises at each trophic level and is highest in top carnivores (e.g. fish-eating birds).",
+  "exp_ta": "உயிரியப் பெருக்கம்: சிதையாத வேதிப்பொருள் ஒவ்வொரு ஊட்ட நிலையிலும் செறிவு கூடி, உச்ச ஊனுண்ணிகளில் (எ.கா. மீன் உண்ணும் பறவைகள்) அதிகமாகிறது."
+ },
+ {
+  "n": 12,
+  "subject": "Economy",
+  "topic": "Agriculture – MSP",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Minimum Support Prices (MSP) for crops in India are announced by the Union Government on the recommendation of the",
+  "q_ta": "இந்தியாவில் பயிர்களுக்கான குறைந்தபட்ச ஆதரவு விலை (MSP) எந்த அமைப்பின் பரிந்துரையின் பேரில் ஒன்றிய அரசால் அறிவிக்கப்படுகிறது?",
+  "o_en": [
+   "NABARD",
+   "Commission for Agricultural Costs and Prices (CACP)",
+   "Food Corporation of India",
+   "NITI Aayog"
+  ],
+  "o_ta": [
+   "நபார்டு",
+   "வேளாண் செலவுகள் மற்றும் விலைகள் ஆணையம் (CACP)",
+   "இந்திய உணவுக் கழகம்",
+   "நிதி ஆயோக்"
+  ],
+  "ans": "B",
+  "exp_en": "CACP (set up in 1965) recommends MSPs. The FCI procures grain at MSP but does not fix it; NABARD is the apex rural-credit bank.",
+  "exp_ta": "1965-இல் அமைக்கப்பட்ட CACP குறைந்தபட்ச ஆதரவு விலையைப் பரிந்துரைக்கிறது. இந்திய உணவுக் கழகம் அந்த விலையில் கொள்முதல் செய்கிறது; விலையை நிர்ணயிப்பதில்லை."
+ },
+ {
+  "n": 13,
+  "subject": "Geography",
+  "topic": "India – location",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "The Tropic of Cancer passes through how many States of India?",
+  "q_ta": "கடகரேகை இந்தியாவின் எத்தனை மாநிலங்கள் வழியாகச் செல்கிறது?",
+  "o_en": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "o_ta": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "ans": "C",
+  "exp_en": "Eight: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+  "exp_ta": "எட்டு: குஜராத், ராஜஸ்தான், மத்தியப் பிரதேசம், சத்தீஸ்கர், ஜார்க்கண்ட், மேற்கு வங்காளம், திரிபுரா, மிசோரம்."
+ },
+ {
+  "n": 14,
+  "subject": "Biology",
+  "topic": "Genetics – dihybrid cross",
+  "diff": "M",
+  "type": "conceptual",
+  "q_en": "In Mendel's dihybrid cross, the phenotypic ratio obtained in the F₂ generation is",
+  "q_ta": "மெண்டலின் இருபண்புக் கலப்பில் F₂ தலைமுறையில் கிடைக்கும் புறத்தோற்ற விகிதம்",
+  "o_en": [
+   "3 : 1",
+   "1 : 2 : 1",
+   "1 : 1 : 1 : 1",
+   "9 : 3 : 3 : 1"
+  ],
+  "o_ta": [
+   "3 : 1",
+   "1 : 2 : 1",
+   "1 : 1 : 1 : 1",
+   "9 : 3 : 3 : 1"
+  ],
+  "ans": "D",
+  "exp_en": "Dihybrid F₂ phenotype = 9:3:3:1. 3:1 is the monohybrid phenotypic ratio, 1:2:1 the monohybrid genotypic ratio and 1:1:1:1 the dihybrid test-cross ratio.",
+  "exp_ta": "இருபண்புக் கலப்பின் F₂ புறத்தோற்ற விகிதம் 9:3:3:1. 3:1 ஒருபண்புப் புறத்தோற்ற விகிதம்; 1:2:1 ஒருபண்பு மரபணுவாக்க விகிதம்; 1:1:1:1 இருபண்புச் சோதனைக் கலப்பு விகிதம்."
+ },
+ {
+  "n": 15,
+  "subject": "History",
+  "topic": "Mughal architecture",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the monument with its builder:\n(a) Buland Darwaza – (1) Shah Jahan\n(b) Tomb of Itimad-ud-Daulah, Agra – (2) Jahangir\n(c) Red Fort, Delhi – (3) Akbar\n(d) Akbar's Tomb, Sikandra (completed) – (4) Nur Jahan",
+  "q_ta": "நினைவுச் சின்னத்தை அதைக் கட்டியவருடன் பொருத்துக:\n(a) புலந்த் தர்வாசா – (1) ஷாஜகான்\n(b) இதிமத்-உத்-தௌலா கல்லறை, ஆக்ரா – (2) ஜஹாங்கீர்\n(c) செங்கோட்டை, டெல்லி – (3) அக்பர்\n(d) சிக்கந்திராவில் அக்பரின் கல்லறை (நிறைவு) – (4) நூர்ஜஹான்",
+  "o_en": [
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-2, c-1, d-4",
+   "a-1, b-4, c-3, d-2",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "o_ta": [
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-2, c-1, d-4",
+   "a-1, b-4, c-3, d-2",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "ans": "A",
+  "exp_en": "Akbar built the Buland Darwaza at Fatehpur Sikri; Nur Jahan built her father's tomb (Itimad-ud-Daulah); Shah Jahan built the Red Fort at Shahjahanabad; Jahangir completed Akbar's tomb at Sikandra.",
+  "exp_ta": "புலந்த் தர்வாசா – அக்பர் (ஃபதேபூர் சிக்ரி); இதிமத்-உத்-தௌலா கல்லறை – நூர்ஜஹான் (தம் தந்தைக்கு); செங்கோட்டை – ஷாஜகான்; சிக்கந்திரா கல்லறையை நிறைவு செய்தவர் ஜஹாங்கீர்."
+ },
+ {
+  "n": 16,
+  "subject": "Physics",
+  "topic": "Sound – frequency ranges",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Sound waves with a frequency below 20 Hz are called",
+  "q_ta": "20 Hz-க்குக் குறைவான அதிர்வெண் கொண்ட ஒலி அலைகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+  "o_en": [
+   "Ultrasonic waves",
+   "Infrasonic waves",
+   "Audible waves",
+   "Supersonic waves"
+  ],
+  "o_ta": [
+   "மீயொலி அலைகள்",
+   "குற்றொலி (அகவொலி) அலைகள்",
+   "கேட்கக்கூடிய ஒலி அலைகள்",
+   "மீஒலிவேக அலைகள்"
+  ],
+  "ans": "B",
+  "exp_en": "Humans hear 20 Hz – 20 kHz. Below 20 Hz is infrasonic (used by elephants, produced by earthquakes); above 20 kHz is ultrasonic. 'Supersonic' refers to speed greater than that of sound, not frequency.",
+  "exp_ta": "மனிதர் கேட்கும் வரம்பு 20 Hz – 20 kHz. 20 Hz-க்குக் கீழ் குற்றொலி (யானைகள், நிலநடுக்கம்); 20 kHz-க்கு மேல் மீயொலி. 'சூப்பர்சோனிக்' என்பது வேகத்தைக் குறிக்கும், அதிர்வெண்ணை அல்ல."
+ },
+ {
+  "n": 17,
+  "subject": "Polity",
+  "topic": "State executive – Chief Minister",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Under which Article of the Constitution is the Chief Minister appointed by the Governor?",
+  "q_ta": "அரசியலமைப்பின் எந்தச் சரத்தின்படி முதலமைச்சர் ஆளுநரால் நியமிக்கப்படுகிறார்?",
+  "o_en": [
+   "Article 163",
+   "Article 167",
+   "Article 164",
+   "Article 154"
+  ],
+  "o_ta": [
+   "சரத்து 163",
+   "சரத்து 167",
+   "சரத்து 164",
+   "சரத்து 154"
+  ],
+  "ans": "C",
+  "exp_en": "Article 164(1): the Chief Minister is appointed by the Governor, and other ministers on the CM's advice. Art. 163 = Council of Ministers to aid and advise the Governor; Art. 167 = duties of the CM to inform the Governor; Art. 154 = executive power of the State.",
+  "exp_ta": "சரத்து 164(1): முதலமைச்சரை ஆளுநர் நியமிக்கிறார். சரத்து 163 – ஆளுநருக்கு உதவும் அமைச்சரவை; 167 – ஆளுநருக்குத் தகவல் தெரிவிக்கும் முதலமைச்சரின் கடமை; 154 – மாநில நிர்வாக அதிகாரம்."
+ },
+ {
+  "n": 18,
+  "subject": "Chemistry",
+  "topic": "Carbon – catenation",
+  "diff": "M",
+  "type": "conceptual",
+  "q_en": "The unique property of carbon to link with other carbon atoms and form long chains and rings is called",
+  "q_ta": "கார்பன் பிற கார்பன் அணுக்களுடன் இணைந்து நீண்ட சங்கிலிகளையும் வளையங்களையும் உருவாக்கும் தனித்தன்மை",
+  "o_en": [
+   "Allotropy",
+   "Isomerism",
+   "Tetravalency",
+   "Catenation"
+  ],
+  "o_ta": [
+   "புறவேற்றுமை",
+   "மாற்றியம்",
+   "நான்கு இணைதிறன்",
+   "சங்கிலித் தொடராக்கம் (கேட்டினேஷன்)"
+  ],
+  "ans": "D",
+  "exp_en": "Catenation is self-linking of carbon atoms, possible because C–C bonds are strong. Tetravalency (valency 4) helps but is a different property; allotropy means different physical forms (diamond, graphite).",
+  "exp_ta": "கார்பன் அணுக்கள் தமக்குள் இணைந்து சங்கிலியாவது கேட்டினேஷன்; C–C பிணைப்பு வலிமையாக இருப்பதால் இது சாத்தியம். நான்கு இணைதிறன் வேறு பண்பு; புறவேற்றுமை என்பது வைரம், கிராஃபைட் போன்ற வடிவங்கள்."
+ },
+ {
+  "n": 19,
+  "subject": "Geography",
+  "topic": "India – minerals",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Koderma in Jharkhand is famous for the mining of",
+  "q_ta": "ஜார்க்கண்டில் உள்ள கோடர்மா எந்தக் கனிமத்தின் சுரங்கத்திற்குப் புகழ்பெற்றது?",
+  "o_en": [
+   "Mica",
+   "Copper",
+   "Gold",
+   "Bauxite"
+  ],
+  "o_ta": [
+   "மைக்கா (அப்ரகம்)",
+   "தாமிரம்",
+   "தங்கம்",
+   "பாக்சைட்"
+  ],
+  "ans": "A",
+  "exp_en": "The Koderma–Gaya–Hazaribagh belt is India's classic mica belt; mica is used as an insulator in the electrical industry.",
+  "exp_ta": "கோடர்மா–கயா–ஹசாரிபாக் பகுதி இந்தியாவின் முக்கிய மைக்கா மண்டலம்; மைக்கா மின்துறையில் காப்புப் பொருளாகப் பயன்படுகிறது."
+ },
+ {
+  "n": 20,
+  "subject": "Misc",
+  "topic": "International organisations – headquarters",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "The International Court of Justice (ICJ) is located at",
+  "q_ta": "பன்னாட்டு நீதிமன்றம் (ICJ) அமைந்துள்ள இடம்",
+  "o_en": [
+   "Geneva",
+   "New York",
+   "The Hague",
+   "Vienna"
+  ],
+  "o_ta": [
+   "ஜெனீவா",
+   "நியூயார்க்",
+   "தி ஹேக்",
+   "வியன்னா"
+  ],
+  "ans": "C",
+  "exp_en": "The ICJ, the principal judicial organ of the UN, sits at the Peace Palace in The Hague, Netherlands. It is the only one of the six principal UN organs not located in New York.",
+  "exp_ta": "ஐ.நா.வின் முதன்மை நீதி அமைப்பான பன்னாட்டு நீதிமன்றம் நெதர்லாந்தின் தி ஹேக் நகரில் உள்ள அமைதி அரண்மனையில் இயங்குகிறது."
+ }
+]

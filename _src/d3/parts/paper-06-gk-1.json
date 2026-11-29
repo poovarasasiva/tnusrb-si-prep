@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Physics",
+  "topic": "Refraction of light",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஓர் ஊடகத்தின் ஒளிவிலகல் எண் = வெற்றிடத்தில் ஒளியின் வேகம் ÷ அந்த ஊடகத்தில் ஒளியின் வேகம்.\nII. அடர்மிகு ஊடகத்திலிருந்து அடர்குறை ஊடகத்திற்குச் செல்லும் ஒளி, குத்துக்கோட்டை நோக்கி விலகும்.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. Refractive index of a medium = speed of light in vacuum ÷ speed of light in that medium.\nII. Light passing from a denser medium to a rarer medium bends towards the normal.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "n = c/v, so I is correct. From denser to rarer medium light speeds up and bends AWAY from the normal, so II is wrong.",
+  "exp_ta": "n = c/v என்பதால் I சரி. அடர்மிகு ஊடகத்திலிருந்து அடர்குறை ஊடகத்திற்குச் செல்லும்போது ஒளியின் வேகம் கூடி, குத்துக்கோட்டை விட்டு விலகும்; எனவே II தவறு."
+ },
+ {
+  "n": 2,
+  "subject": "Chemistry",
+  "topic": "pH scale",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "25 °C வெப்பநிலையில் தூய நீரின் pH மதிப்பு என்ன?",
+  "q_en": "What is the pH of pure water at 25 °C?",
+  "o_ta": [
+   "0",
+   "7",
+   "14",
+   "1"
+  ],
+  "o_en": [
+   "0",
+   "7",
+   "14",
+   "1"
+  ],
+  "ans": "B",
+  "exp_en": "Pure water is neutral; at 25 °C [H⁺] = 10⁻⁷ M, so pH = 7. Below 7 is acidic, above 7 is basic.",
+  "exp_ta": "தூய நீர் நடுநிலையானது; 25 °C-இல் [H⁺] = 10⁻⁷ M, எனவே pH = 7. 7-க்குக் குறைவு அமிலம், அதிகம் காரம்."
+ },
+ {
+  "n": 3,
+  "subject": "Geography",
+  "topic": "Indian climate – pre-monsoon showers",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பருவமழைக்கு முன் பெய்யும் 'மாஞ்சாரல்' (Mango showers) எந்த மாநிலங்களில் மாம்பழம் விரைவில் பழுக்க உதவுகிறது?",
+  "q_en": "The pre-monsoon 'mango showers' that help in the early ripening of mangoes are common in which states?",
+  "o_ta": [
+   "பஞ்சாப், ஹரியானா",
+   "கேரளா, கர்நாடகா",
+   "மேற்கு வங்கம், அசாம்",
+   "ராஜஸ்தான், குஜராத்"
+  ],
+  "o_en": [
+   "Punjab and Haryana",
+   "Kerala and Karnataka",
+   "West Bengal and Assam",
+   "Rajasthan and Gujarat"
+  ],
+  "ans": "B",
+  "exp_en": "Mango showers occur in Kerala and coastal Karnataka before the monsoon. West Bengal and Assam get 'Kalbaisakhi' (Norwesters) storms instead.",
+  "exp_ta": "மாஞ்சாரல் கேரளா, கடலோரக் கர்நாடகாவில் பெய்யும். மேற்கு வங்கம், அசாமில் வீசுவது 'கால்பைசாகி' புயல்."
+ },
+ {
+  "n": 4,
+  "subject": "History",
+  "topic": "Delhi Sultanate – Alauddin Khalji",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "டெல்லி சுல்தான்களில் சந்தைச் சீர்திருத்தங்கள் மூலம் பொருட்களின் விலையைக் கட்டுப்படுத்தியவர் யார்?",
+  "q_en": "Which Delhi Sultan controlled the prices of goods through his market reforms?",
+  "o_ta": [
+   "இல்துத்மிஷ்",
+   "பால்பன்",
+   "முகமது பின் துக்ளக்",
+   "அலாவுதீன் கில்ஜி"
+  ],
+  "o_en": [
+   "Iltutmish",
+   "Balban",
+   "Muhammad bin Tughlaq",
+   "Alauddin Khalji"
+  ],
+  "ans": "D",
+  "exp_en": "Alauddin Khalji fixed prices of grain and other goods and appointed market officers (Shahna-i-Mandi) to pay his large army.",
+  "exp_ta": "பெரிய படையைப் பராமரிக்க அலாவுதீன் கில்ஜி தானியம் முதலிய பொருட்களுக்கு விலை நிர்ணயம் செய்து, சந்தை அலுவலர்களை (ஷாஹ்னா-இ-மண்டி) நியமித்தார்."
+ },
+ {
+  "n": 5,
+  "subject": "Polity",
+  "topic": "Writs – meanings",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na. ஆட்கொணர்வு நீதிப்பேராணை (Habeas Corpus)\nb. கட்டளையுறுத்தும் நீதிப்பேராணை (Mandamus)\nc. நெறிமுறை உணர்த்தும் நீதிப்பேராணை (Certiorari)\nd. தகுதிமுறை வினவும் நீதிப்பேராணை (Quo Warranto)\n1. எந்த அதிகாரத்தால்?\n2. நாங்கள் கட்டளையிடுகிறோம்\n3. உடலைக் கொண்டு வா\n4. சான்றளிக்கப்பட / தெரிவிக்கப்பட",
+  "q_en": "Match the writ with its literal meaning:\na. Habeas Corpus\nb. Mandamus\nc. Certiorari\nd. Quo Warranto\n1. By what authority\n2. We command\n3. To have the body\n4. To be certified / informed",
+  "o_ta": [
+   "a-3, b-4, c-2, d-1",
+   "a-2, b-3, c-4, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-1, b-2, c-4, d-3"
+  ],
+  "o_en": [
+   "a-3, b-4, c-2, d-1",
+   "a-2, b-3, c-4, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-1, b-2, c-4, d-3"
+  ],
+  "ans": "C",
+  "exp_en": "Habeas Corpus = 'to have the body'; Mandamus = 'we command'; Certiorari = 'to be certified'; Quo Warranto = 'by what authority'.",
+  "exp_ta": "Habeas Corpus – உடலைக் கொண்டு வா; Mandamus – நாங்கள் கட்டளையிடுகிறோம்; Certiorari – சான்றளிக்கப்பட; Quo Warranto – எந்த அதிகாரத்தால்."
+ },
+ {
+  "n": 6,
+  "subject": "Biology",
+  "topic": "Diseases – pathogens",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் புரோட்டோசோவாவால் ஏற்படும் நோய் எது?",
+  "q_en": "Which of the following diseases is caused by a protozoan?",
+  "o_ta": [
+   "மலேரியா",
+   "டைபாய்டு",
+   "காலரா",
+   "தட்டம்மை"
+  ],
+  "o_en": [
+   "Malaria",
+   "Typhoid",
+   "Cholera",
+   "Measles"
+  ],
+  "ans": "A",
+  "exp_en": "Malaria is caused by the protozoan Plasmodium. Typhoid and cholera are bacterial; measles is viral.",
+  "exp_ta": "மலேரியா பிளாஸ்மோடியம் என்ற புரோட்டோசோவாவால் ஏற்படுகிறது. டைபாய்டு, காலரா – பாக்டீரியா; தட்டம்மை – வைரஸ்."
+ },
+ {
+  "n": 7,
+  "subject": "Current Affairs",
+  "topic": "ICC Women's ODI World Cup 2025",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "2 நவம்பர் 2025 அன்று நவி மும்பையில் நடைபெற்ற ICC மகளிர் ஒருநாள் உலகக்கோப்பை இறுதிப் போட்டியில் இந்தியா எந்த அணியை வென்று முதல் முறையாகக் கோப்பையைக் கைப்பற்றியது?",
+  "q_en": "In the ICC Women's ODI World Cup final at Navi Mumbai on 2 November 2025, India won its first title by defeating which team?",
+  "o_ta": [
+   "ஆஸ்திரேலியா",
+   "இங்கிலாந்து",
+   "தென் ஆப்பிரிக்கா",
+   "நியூசிலாந்து"
+  ],
+  "o_en": [
+   "Australia",
+   "England",
+   "South Africa",
+   "New Zealand"
+  ],
+  "ans": "C",
+  "exp_en": "India beat South Africa by 52 runs at the DY Patil Stadium, Navi Mumbai. Deepti Sharma was Player of the Tournament.",
+  "exp_ta": "நவி மும்பை DY பாட்டீல் மைதானத்தில் இந்தியா தென் ஆப்பிரிக்காவை 52 ரன்களில் வென்றது. தீப்தி சர்மா தொடர் நாயகி."
+ },
+ {
+  "n": 8,
+  "subject": "Physics",
+  "topic": "Power of a lens",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு குவி லென்சின் குவியத் தொலைவு 50 cm எனில் அதன் திறன் என்ன?",
+  "q_en": "A convex lens has a focal length of 50 cm. What is its power?",
+  "o_ta": [
+   "+0.5 D",
+   "+2 D",
+   "−2 D",
+   "+50 D"
+  ],
+  "o_en": [
+   "+0.5 D",
+   "+2 D",
+   "−2 D",
+   "+50 D"
+  ],
+  "ans": "B",
+  "exp_en": "P = 1/f (in metres) = 1/0.5 m = +2 D. A convex lens has positive power; −2 D would be a concave lens.",
+  "exp_ta": "P = 1/f (மீட்டரில்) = 1/0.5 = +2 D. குவி லென்சின் திறன் நேர்க்குறி; −2 D குழி லென்சுக்கு உரியது."
+ },
+ {
+  "n": 9,
+  "subject": "Economy",
+  "topic": "Poverty estimation committees",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. சுரேஷ் டெண்டுல்கர் குழு (2009) முந்தைய கலோரி உட்கொள்ளல் அளவுகோலுக்குப் பதிலாக, நுகர்வுப் பொருள்–சேவைத் தொகுப்பின் அடிப்படையில் வறுமையை அளக்கப் பரிந்துரைத்தது.\nII. ரங்கராஜன் குழு (அறிக்கை 2014) 2011–12 ஆண்டுக்கான வறுமை விகிதத்தை மதிப்பிட்டது.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. The Suresh Tendulkar Committee (2009) recommended measuring poverty by a basket of consumption goods and services instead of the earlier calorie-intake norm.\nII. The Rangarajan Committee (report 2014) estimated the poverty ratio for 2011–12.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Tendulkar (2009) dropped the calorie norm for a consumption basket (MRP-based). Rangarajan (2014) re-estimated poverty for 2011–12 at about 29.5%. Both correct.",
+  "exp_ta": "டெண்டுல்கர் குழு (2009) கலோரி அளவுகோலைக் கைவிட்டு நுகர்வுத் தொகுப்பை ஏற்றது. ரங்கராஜன் குழு (2014) 2011–12 வறுமையை சுமார் 29.5% என மதிப்பிட்டது. இரண்டும் சரி."
+ },
+ {
+  "n": 10,
+  "subject": "Geography",
+  "topic": "Indian soils – black soil",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'ரீகர்' (Regur) என அழைக்கப்படும், பருத்தி சாகுபடிக்கு மிகவும் ஏற்ற மண் எது?",
+  "q_en": "Which soil, known as 'Regur', is best suited for cotton cultivation?",
+  "o_ta": [
+   "கரிசல் (கருப்பு) மண்",
+   "வண்டல் மண்",
+   "சரளை (லேட்டரைட்) மண்",
+   "செம்மண்"
+  ],
+  "o_en": [
+   "Black soil",
+   "Alluvial soil",
+   "Laterite soil",
+   "Red soil"
+  ],
+  "ans": "A",
+  "exp_en": "Black (Regur) soil, formed from Deccan basalt, holds moisture well and is ideal for cotton – hence 'black cotton soil'.",
+  "exp_ta": "தக்காண பசால்ட் பாறையிலிருந்து உருவான கரிசல் மண் ஈரத்தைத் தக்கவைக்கும்; பருத்திக்கு ஏற்றது – 'கருப்புப் பருத்தி மண்'."
+ },
+ {
+  "n": 11,
+  "subject": "Chemistry",
+  "topic": "Natural sources of acids",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக (இயற்கை மூலம் – அமிலம்):\na. புளி\nb. தக்காளி\nc. தயிர்\nd. வினிகர்\n1. லாக்டிக் அமிலம்\n2. அசிட்டிக் அமிலம்\n3. டார்டாரிக் அமிலம்\n4. ஆக்சாலிக் அமிலம்",
+  "q_en": "Match the natural source with the acid it contains:\na. Tamarind\nb. Tomato\nc. Curd\nd. Vinegar\n1. Lactic acid\n2. Acetic acid\n3. Tartaric acid\n4. Oxalic acid",
+  "o_ta": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Tamarind – tartaric; tomato – oxalic; curd – lactic; vinegar – acetic acid.",
+  "exp_ta": "புளி – டார்டாரிக்; தக்காளி – ஆக்சாலிக்; தயிர் – லாக்டிக்; வினிகர் – அசிட்டிக் அமிலம்."
+ },
+ {
+  "n": 12,
+  "subject": "History",
+  "topic": "Vijayanagar – foundation",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "கி.பி. 1336-இல் ஹரிஹரர், புக்கர் ஆகியோரால் நிறுவப்பட்ட விஜயநகரப் பேரரசின் முதல் அரச மரபு எது?",
+  "q_en": "Vijayanagar was founded in 1336 CE by Harihara and Bukka. Which was its first ruling dynasty?",
+  "o_ta": [
+   "சாளுவ மரபு",
+   "துளுவ மரபு",
+   "சங்கம மரபு",
+   "அரவீடு மரபு"
+  ],
+  "o_en": [
+   "Saluva",
+   "Tuluva",
+   "Sangama",
+   "Aravidu"
+  ],
+  "ans": "C",
+  "exp_en": "Harihara and Bukka were sons of Sangama, so the first dynasty is the Sangama dynasty. Krishnadevaraya belonged to the later Tuluva dynasty.",
+  "exp_ta": "ஹரிஹரர், புக்கர் சங்கமரின் மகன்கள்; எனவே முதல் மரபு சங்கம மரபு. கிருஷ்ணதேவராயர் பிற்கால துளுவ மரபைச் சேர்ந்தவர்."
+ },
+ {
+  "n": 13,
+  "subject": "Physics",
+  "topic": "Total internal reflection",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் முழு அக எதிரொளிப்பை (Total internal reflection) அடிப்படையாகக் கொள்ளாதது எது?",
+  "q_en": "Which of the following is NOT based on total internal reflection?",
+  "o_ta": [
+   "ஒளி இழை (Optical fibre) தொடர்பு",
+   "வைரத்தின் மின்னுதல்",
+   "கானல் நீர்",
+   "சமதள ஆடியில் பிம்பம் தோன்றுதல்"
+  ],
+  "o_en": [
+   "Optical fibre communication",
+   "Sparkling of a diamond",
+   "Mirage",
+   "Image formation in a plane mirror"
+  ],
+  "ans": "D",
+  "exp_en": "A plane mirror works by ordinary reflection from a silvered surface. Optical fibres, diamond sparkle and mirages all involve total internal reflection.",
+  "exp_ta": "சமதள ஆடி சாதாரண எதிரொளிப்பால் பிம்பம் தருகிறது. ஒளி இழை, வைர மின்னல், கானல் நீர் மூன்றும் முழு அக எதிரொளிப்பால் நிகழ்கின்றன."
+ },
+ {
+  "n": 14,
+  "subject": "Geography",
+  "topic": "Natural vegetation of India",
+  "diff": "H",
+  "type": "wrong-pair",
+  "q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது? (காடு வகை – பகுதி)",
+  "q_en": "Which pair is wrongly matched? (Forest type – Region)",
+  "o_ta": [
+   "அயனமண்டலப் பசுமைமாறாக் காடுகள் – மேற்குத் தொடர்ச்சி மலை",
+   "ஆல்பைன் காடுகள் – அந்தமான் நிக்கோபார் தீவுகள்",
+   "சதுப்புநிலக் காடுகள் – சுந்தரவனம்",
+   "முட்புதர்க் காடுகள் – மேற்கு ராஜஸ்தான்"
+  ],
+  "o_en": [
+   "Tropical evergreen – Western Ghats",
+   "Alpine – Andaman & Nicobar Islands",
+   "Mangrove – Sundarbans",
+   "Thorn and scrub – Western Rajasthan"
+  ],
+  "ans": "B",
+  "exp_en": "Alpine vegetation grows at high altitudes in the Himalayas (above about 3,600 m), not on the tropical Andaman & Nicobar Islands, which have evergreen and mangrove forests.",
+  "exp_ta": "ஆல்பைன் தாவரங்கள் இமயமலையின் உயரமான பகுதிகளில் (சுமார் 3,600 மீ-க்கு மேல்) வளர்பவை; அந்தமான் நிக்கோபாரில் பசுமைமாறா, சதுப்புநிலக் காடுகளே உள்ளன."
+ },
+ {
+  "n": 15,
+  "subject": "Polity",
+  "topic": "Article 32",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "உறுப்பு 32-ஐ (அரசியலமைப்புத் தீர்வுகளுக்கான உரிமை) அரசியலமைப்பின் 'இதயமும் ஆன்மாவும்' என்று வர்ணித்தவர் யார்?",
+  "q_en": "Who described Article 32 (Right to Constitutional Remedies) as the 'heart and soul' of the Constitution?",
+  "o_ta": [
+   "டாக்டர் ராஜேந்திர பிரசாத்",
+   "ஜவஹர்லால் நேரு",
+   "சர்தார் வல்லபாய் படேல்",
+   "டாக்டர் பி.ஆர். அம்பேத்கர்"
+  ],
+  "o_en": [
+   "Dr Rajendra Prasad",
+   "Jawaharlal Nehru",
+   "Sardar Vallabhbhai Patel",
+   "Dr B.R. Ambedkar"
+  ],
+  "ans": "D",
+  "exp_en": "Dr B.R. Ambedkar called Article 32 the 'very soul' and 'heart' of the Constitution because it makes Fundamental Rights enforceable in the Supreme Court.",
+  "exp_ta": "அடிப்படை உரிமைகளை உச்ச நீதிமன்றத்தில் நேரடியாகச் செயல்படுத்த உதவுவதால் டாக்டர் அம்பேத்கர் உறுப்பு 32-ஐ அரசியலமைப்பின் 'இதயமும் ஆன்மாவும்' என்றார்."
+ },
+ {
+  "n": 16,
+  "subject": "Biology",
+  "topic": "Immunity – vaccines and antibodies",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. தடுப்பூசிகள் செயல்படு பெறப்பட்ட நோய்த்தடைக்காப்பை (active acquired immunity) அளிக்கின்றன.\nII. எதிர்ப்பொருள்கள் (antibodies) B-லிம்போசைட்டுகளிலிருந்து உருவாகும் பிளாஸ்மா செல்களால் உற்பத்தி செய்யப்படுகின்றன.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. Vaccines give active acquired immunity.\nII. Antibodies are produced by plasma cells derived from B-lymphocytes.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "A vaccine makes the body produce its own antibodies (active immunity). Antibodies are secreted by plasma cells, which develop from B-cells. Both correct.",
+  "exp_ta": "தடுப்பூசி உடலே எதிர்ப்பொருள் உருவாக்கத் தூண்டுகிறது (செயல்படு நோய்த்தடைக்காப்பு). B-செல்களிலிருந்து உருவாகும் பிளாஸ்மா செல்கள் எதிர்ப்பொருளைச் சுரக்கின்றன. இரண்டும் சரி."
+ },
+ {
+  "n": 17,
+  "subject": "Misc",
+  "topic": "Important days",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இந்தியத் தேர்தல் ஆணையம் நிறுவப்பட்ட நாளை நினைவுகூரும் 'தேசிய வாக்காளர் தினம்' எப்போது கொண்டாடப்படுகிறது?",
+  "q_en": "National Voters' Day, marking the foundation of the Election Commission of India, is observed on:",
+  "o_ta": [
+   "ஜனவரி 25",
+   "ஜனவரி 26",
+   "நவம்பர் 26",
+   "அக்டோபர் 2"
+  ],
+  "o_en": [
+   "25 January",
+   "26 January",
+   "26 November",
+   "2 October"
+  ],
+  "ans": "A",
+  "exp_en": "The Election Commission was set up on 25 January 1950, a day before the Republic; National Voters' Day has been observed on 25 January since 2011. 26 November is Constitution Day.",
+  "exp_ta": "தேர்தல் ஆணையம் 25 ஜனவரி 1950-இல் அமைக்கப்பட்டது; 2011 முதல் அந்நாள் தேசிய வாக்காளர் தினம். நவம்பர் 26 – அரசியலமைப்பு தினம்."
+ },
+ {
+  "n": 18,
+  "subject": "Physics",
+  "topic": "Dispersion of light",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "முப்பட்டகம் வழியே வெள்ளொளி செல்லும்போது மிகக் குறைவாக விலகும் நிறம் எது?",
+  "q_en": "When white light passes through a prism, which colour deviates the least?",
+  "o_ta": [
+   "ஊதா",
+   "நீலம்",
+   "பச்சை",
+   "சிவப்பு"
+  ],
+  "o_en": [
+   "Violet",
+   "Blue",
+   "Green",
+   "Red"
+  ],
+  "ans": "D",
+  "exp_en": "Red has the longest wavelength and the lowest refractive index in glass, so it deviates least; violet deviates most.",
+  "exp_ta": "சிவப்பு நிறத்தின் அலைநீளம் அதிகம், கண்ணாடியில் ஒளிவிலகல் எண் குறைவு; எனவே மிகக் குறைவாக விலகும். ஊதா அதிகம் விலகும்."
+ },
+ {
+  "n": 19,
+  "subject": "Diet & Nutrition",
+  "topic": "Vitamin B3 deficiency",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பெல்லாக்ரா (Pellagra) எந்த வைட்டமின் குறைபாட்டால் ஏற்படுகிறது?",
+  "q_en": "Pellagra is caused by the deficiency of which vitamin?",
+  "o_ta": [
+   "தயமின் (B1)",
+   "ரைபோஃபிளேவின் (B2)",
+   "நியாசின் (B3)",
+   "கோபாலமின் (B12)"
+  ],
+  "o_en": [
+   "Thiamine (B1)",
+   "Riboflavin (B2)",
+   "Niacin (B3)",
+   "Cobalamin (B12)"
+  ],
+  "ans": "C",
+  "exp_en": "Niacin (B3) deficiency causes pellagra (dermatitis, diarrhoea, dementia). B1 deficiency causes beriberi; B12 deficiency causes pernicious anaemia.",
+  "exp_ta": "நியாசின் (B3) குறைபாடு பெல்லாக்ராவை (தோல் அழற்சி, வயிற்றுப்போக்கு, மறதி) ஏற்படுத்தும். B1 – பெரிபெரி; B12 – பெர்னிசியஸ் இரத்தசோகை."
+ },
+ {
+  "n": 20,
+  "subject": "Environment",
+  "topic": "Ozone layer",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. மாண்ட்ரியல் உடன்படிக்கை (1987) ஓசோன் படலத்தைச் சிதைக்கும் பொருட்களைக் கட்டுப்படுத்துவது தொடர்பானது.\nII. ஓசோன் படலம் பெரும்பாலும் அடிவளிமண்டலத்தில் (troposphere) உள்ளது.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. The Montreal Protocol (1987) deals with controlling ozone-depleting substances.\nII. The ozone layer lies mainly in the troposphere.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "The Montreal Protocol phases out CFCs and other ozone-depleting substances. The ozone layer lies in the stratosphere, not the troposphere.",
+  "exp_ta": "மாண்ட்ரியல் உடன்படிக்கை CFC போன்றவற்றைப் படிப்படியாக நீக்குகிறது. ஓசோன் படலம் மேல்வளிமண்டலத்தில் (stratosphere) உள்ளது; அடிவளிமண்டலத்தில் அல்ல."
+ }
+]

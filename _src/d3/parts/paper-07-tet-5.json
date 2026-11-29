@@ -1,0 +1,482 @@
+[
+ {
+  "n": 81,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ்த் தொண்டு – வீரமாமுனிவர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'தேம்பாவணி' என்னும் காப்பியத்தை இயற்றியவர் யார்?",
+  "q_en": "Who wrote the epic 'Thembavani'?",
+  "o_ta": [
+   "வீரமாமுனிவர்",
+   "ஜி.யு. போப்",
+   "கால்டுவெல்",
+   "எச்.ஏ. கிருஷ்ணப்பிள்ளை"
+  ],
+  "o_en": [
+   "Veeramamunivar",
+   "G.U. Pope",
+   "Caldwell",
+   "H.A. Krishna Pillai"
+  ],
+  "ans": "A",
+  "exp_en": "Thembavani, on St. Joseph's life, is by Veeramamunivar (C.J. Beschi). H.A. Krishna Pillai wrote Ratchaniya Yaathirigam.",
+  "exp_ta": "இயேசுவின் வளர்ப்புத் தந்தை சூசையப்பரின் வரலாற்றைக் கூறும் தேம்பாவணியை இயற்றியவர் வீரமாமுனிவர் (கான்ஸ்டண்டைன் ஜோசப் பெஸ்கி). இரட்சணிய யாத்திரிகம் – எச்.ஏ. கிருஷ்ணப்பிள்ளை."
+ },
+ {
+  "n": 82,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ்த் தொண்டு – ஜி.யு. போப்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தம் கல்லறையில் 'ஒரு தமிழ் மாணவன்' என்று பொறிக்கச் சொன்னவர் யார்?",
+  "q_en": "Who wished his tombstone to read 'a student of Tamil'?",
+  "o_ta": [
+   "சீகன்பால்கு",
+   "ஜி.யு. போப்",
+   "வீரமாமுனிவர்",
+   "கால்டுவெல்"
+  ],
+  "o_en": [
+   "Ziegenbalg",
+   "G.U. Pope",
+   "Veeramamunivar",
+   "Robert Caldwell"
+  ],
+  "ans": "B",
+  "exp_en": "G.U. Pope, translator of Thirukkural, Naladiyar and Thiruvasagam, asked to be remembered as 'a student of Tamil'.",
+  "exp_ta": "திருக்குறள், நாலடியார், திருவாசகம் ஆகியவற்றை ஆங்கிலத்தில் மொழிபெயர்த்த ஜி.யு. போப் தம் கல்லறையில் 'ஒரு தமிழ் மாணவன்' என்று பொறிக்கச் சொன்னார்."
+ },
+ {
+  "n": 83,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – திரு.வி.க.",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'தமிழ்த் தென்றல்' என்று அழைக்கப்படுபவர் யார்?",
+  "q_en": "Who is called 'Tamil Thendral'?",
+  "o_ta": [
+   "மு. வரதராசன்",
+   "திரு.வி. கலியாணசுந்தரனார்",
+   "கி.ஆ.பெ. விசுவநாதம்",
+   "ரா.பி. சேதுப்பிள்ளை"
+  ],
+  "o_en": [
+   "Mu. Varadarasan",
+   "Thiru.Vi. Kalyanasundaranar",
+   "Ki.Aa.Pe. Viswanatham",
+   "Ra.Pi. Sethu Pillai"
+  ],
+  "ans": "B",
+  "exp_en": "Thiru.Vi.Ka. is called Tamil Thendral for his gentle, lucid prose. Ra.Pi. Sethu Pillai is 'Sollin Selvar'.",
+  "exp_ta": "இனிய எளிய தமிழ் நடைக்காகத் திரு.வி.க. 'தமிழ்த் தென்றல்' எனப்படுகிறார். ரா.பி. சேதுப்பிள்ளை 'சொல்லின் செல்வர்' எனப்படுகிறார்."
+ },
+ {
+  "n": 84,
+  "subject": "Tamil Grammar",
+  "topic": "இலக்கண நூல்கள் – தொல்காப்பியம், நன்னூல்",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: நன்னூல் எழுத்து, சொல், பொருள் என மூன்று அதிகாரங்களைக் கொண்டது.\nகூற்று 2: தொல்காப்பியம் மூன்று அதிகாரங்களையும் 27 இயல்களையும் கொண்டது.",
+  "q_en": "Statement 1: Nannool has three adhikarams – Ezhuthu, Sol, Porul.\nStatement 2: Tholkappiyam has three adhikarams and 27 iyals.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is true",
+   "Only statement 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "B",
+  "exp_en": "Nannool has only two adhikarams (Ezhuthu and Sol) – false. Tholkappiyam has three adhikarams of nine iyals each, 27 in all – true.",
+  "exp_ta": "நன்னூலில் எழுத்ததிகாரம், சொல்லதிகாரம் என இரண்டு அதிகாரங்களே உள்ளன – கூற்று 1 தவறு. தொல்காப்பியம் மூன்று அதிகாரங்களும், அதிகாரத்துக்கு ஒன்பது இயல்களாக 27 இயல்களும் கொண்டது – கூற்று 2 சரி."
+ },
+ {
+  "n": 85,
+  "subject": "Tamil Grammar",
+  "topic": "இலக்கண நூல்கள் – இலக்கண விளக்கம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'குட்டித் தொல்காப்பியம்' எனப்படும் 'இலக்கண விளக்கம்' நூலின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote 'Ilakkana Vilakkam', known as the 'Kutti Tholkappiyam'?",
+  "o_ta": [
+   "பவணந்தி முனிவர்",
+   "அமிதசாகரர்",
+   "வைத்தியநாத தேசிகர்",
+   "ஐயனாரிதனார்"
+  ],
+  "o_en": [
+   "Pavananthi Munivar",
+   "Amithasagarar",
+   "Vaidyanatha Desikar",
+   "Aiyanarithanar"
+  ],
+  "ans": "C",
+  "exp_en": "Vaidyanatha Desikar of Tiruvarur wrote Ilakkana Vilakkam, which covers all five divisions of grammar and is therefore called the 'little Tholkappiyam'. Nannool is by Pavananthi.",
+  "exp_ta": "திருவாரூர் வைத்தியநாத தேசிகர் ஐந்திலக்கணத்தையும் கூறும் 'இலக்கண விளக்கம்' நூலை இயற்றினார்; அதனால் அது 'குட்டித் தொல்காப்பியம்' எனப்படுகிறது. நன்னூல் பவணந்தியுடையது."
+ },
+ {
+  "n": 86,
+  "subject": "Tamil Scholars",
+  "topic": "மொழி வரலாறு – திராவிட மொழிகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'முதல் தாய்மொழி' என்னும் நூலை எழுதித் தமிழே திராவிட மொழிகளின் மூலம் என நிறுவ முயன்றவர் யார்?",
+  "q_en": "Who wrote 'Mudhal Thaaimozhi', arguing that Tamil is the source of the Dravidian languages?",
+  "o_ta": [
+   "இராபர்ட் கால்டுவெல்",
+   "மறைமலை அடிகள்",
+   "தேவநேயப் பாவாணர்",
+   "பரிதிமாற் கலைஞர்"
+  ],
+  "o_en": [
+   "Robert Caldwell",
+   "Maraimalai Adigal",
+   "Devaneya Pavanar",
+   "Parithimaar Kalaignar"
+  ],
+  "ans": "C",
+  "exp_en": "Devaneya Pavanar wrote Mudhal Thaaimozhi (1953). Caldwell wrote the Comparative Grammar, which is a different work, so do not confuse the two.",
+  "exp_ta": "'முதல் தாய்மொழி' (1953) தேவநேயப் பாவாணரின் நூல். கால்டுவெல் எழுதியது 'ஒப்பிலக்கணம்'; இரண்டையும் குழப்பக் கூடாது."
+ },
+ {
+  "n": 87,
+  "subject": "Tamil Grammar",
+  "topic": "இலக்கண நூல்கள் – நிகண்டு",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தமிழில் தோன்றிய முதல் நிகண்டு எது?",
+  "q_en": "Which is the earliest Tamil nigandu (thesaurus)?",
+  "o_ta": [
+   "சூடாமணி நிகண்டு",
+   "சதுரகராதி",
+   "பிங்கல நிகண்டு",
+   "திவாகர நிகண்டு (சேந்தன் திவாகரம்)"
+  ],
+  "o_en": [
+   "Choodamani Nigandu",
+   "Sathuragarathi",
+   "Pingala Nigandu",
+   "Divakara Nigandu"
+  ],
+  "ans": "D",
+  "exp_en": "Sendan Divakaram by Divakarar is the first nigandu. Choodamani is by Mandala Purudar; Sathuragarathi is Veeramamunivar's dictionary, not a nigandu.",
+  "exp_ta": "திவாகரர் இயற்றிய சேந்தன் திவாகரமே முதல் நிகண்டு. சூடாமணி நிகண்டு மண்டல புருடருடையது; சதுரகராதி வீரமாமுனிவரின் அகராதி – நிகண்டு அன்று."
+ },
+ {
+  "n": 88,
+  "subject": "Tamil Prose GK",
+  "topic": "நாட்டுப்புறக் கலைகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "விளக்கொளியின் உதவியால் திரையில் பாவைகளின் நிழலை விழச் செய்து கதை சொல்லும் கலை எது?",
+  "q_en": "Which art tells stories by casting shadows of puppets on a screen with lamplight?",
+  "o_ta": [
+   "தோல்பாவைக் கூத்து",
+   "ஒயிலாட்டம்",
+   "தெருக்கூத்து",
+   "கரகாட்டம்"
+  ],
+  "o_en": [
+   "Leather puppet show",
+   "Oyilattam",
+   "Street theatre",
+   "Karagattam"
+  ],
+  "ans": "A",
+  "exp_en": "Leather puppets moved behind a lit screen tell the story through shadows – தோல்பாவைக் கூத்து.",
+  "exp_ta": "தோலால் செய்த பாவைகளைத் திரைக்குப் பின் விளக்கொளியில் ஆட்டி நிழல் மூலம் கதை சொல்வது தோல்பாவைக் கூத்து."
+ },
+ {
+  "n": 89,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழர் பெருமை – கல்லணை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "காவிரியின் குறுக்கே கல்லணையைக் கட்டிய மன்னன் யார்?",
+  "q_en": "Which king built the Kallanai across the Kaveri?",
+  "o_ta": [
+   "நெடுஞ்செழியன்",
+   "இராசேந்திர சோழன்",
+   "இராசராச சோழன்",
+   "கரிகால் சோழன்"
+  ],
+  "o_en": [
+   "Nedunchezhiyan",
+   "Rajendra Chola",
+   "Rajaraja Chola",
+   "Karikala Chola"
+  ],
+  "ans": "D",
+  "exp_en": "The Sangam Chola king Karikalan built the Kallanai, one of the oldest dams still in use.",
+  "exp_ta": "சங்ககாலச் சோழ மன்னன் கரிகாலன் காவிரியின் குறுக்கே கல்லணையைக் கட்டினான்; இது இன்றும் பயன்பாட்டில் உள்ள பழமையான அணைகளுள் ஒன்று."
+ },
+ {
+  "n": 90,
+  "subject": "Tamil Prose GK",
+  "topic": "விடுதலைப் போராட்டம் – தமிழர்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தென்னாப்பிரிக்காவில் காந்தியடிகளுடன் அறப்போரில் ஈடுபட்டுச் சிறை சென்று இளம் வயதிலேயே உயிர் நீத்த தமிழ்ப் பெண் யார்?",
+  "q_en": "Which young Tamil woman joined Gandhi's satyagraha in South Africa, was jailed and died young?",
+  "o_ta": [
+   "அஞ்சலை அம்மாள்",
+   "ருக்மணி லட்சுமிபதி",
+   "வேலு நாச்சியார்",
+   "தில்லையாடி வள்ளியம்மை"
+  ],
+  "o_en": [
+   "Anjalai Ammal",
+   "Rukmini Lakshmipathi",
+   "Velu Nachiyar",
+   "Thillaiyadi Valliammai"
+  ],
+  "ans": "D",
+  "exp_en": "Thillaiyadi Valliammai took part in Gandhi's South African satyagraha, fell ill in prison and died young. Velu Nachiyar was an 18th-century queen of Sivagangai.",
+  "exp_ta": "தில்லையாடி வள்ளியம்மை தென்னாப்பிரிக்காவில் காந்தியடிகளின் அறப்போரில் பங்கேற்றுச் சிறையில் நோயுற்று இளமையிலேயே இறந்தார். வேலு நாச்சியார் 18ஆம் நூற்றாண்டுச் சிவகங்கை அரசி."
+ },
+ {
+  "n": 91,
+  "subject": "Tamil Prose GK",
+  "topic": "சமூகச் சீர்திருத்தம் – பெண்கள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினர் யார்?",
+  "q_en": "Who was India's first woman legislator?",
+  "o_ta": [
+   "டாக்டர் முத்துலட்சுமி ரெட்டி",
+   "அஞ்சலை அம்மாள்",
+   "தில்லையாடி வள்ளியம்மை",
+   "மூவலூர் இராமாமிர்தம் அம்மையார்"
+  ],
+  "o_en": [
+   "Dr. Muthulakshmi Reddy",
+   "Anjalai Ammal",
+   "Thillaiyadi Valliammai",
+   "Moovalur Ramamirtham"
+  ],
+  "ans": "A",
+  "exp_en": "Dr. Muthulakshmi Reddy was nominated to the Madras Legislative Council in 1927, becoming India's first woman legislator and its deputy president.",
+  "exp_ta": "டாக்டர் முத்துலட்சுமி ரெட்டி 1927இல் சென்னை சட்டமன்ற மேலவைக்கு நியமிக்கப்பட்டு இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினர் ஆனார்; அதன் துணைத் தலைவராகவும் இருந்தார்."
+ },
+ {
+  "n": 92,
+  "subject": "Tamil Prose GK",
+  "topic": "விடுதலைப் போராட்டம் – வ.உ.சி.",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஆங்கிலேயக் கப்பல் நிறுவனத்துக்குப் போட்டியாகச் சுதேசி நீராவிக் கப்பல் நிறுவனத்தைத் தொடங்கியவர் யார்?",
+  "q_en": "Who founded the Swadeshi Steam Navigation Company against British shipping?",
+  "o_ta": [
+   "வ.உ. சிதம்பரனார்",
+   "சுப்பிரமணிய சிவா",
+   "திருப்பூர் குமரன்",
+   "வாஞ்சிநாதன்"
+  ],
+  "o_en": [
+   "V.O. Chidambaranar",
+   "Subramania Siva",
+   "Tiruppur Kumaran",
+   "Vanchinathan"
+  ],
+  "ans": "A",
+  "exp_en": "V.O.C. started the Swadeshi Steam Navigation Company at Thoothukudi in 1906, earning the title 'Kappalottiya Thamizhan'.",
+  "exp_ta": "வ.உ.சி. 1906இல் தூத்துக்குடியில் சுதேசி நீராவிக் கப்பல் நிறுவனத்தைத் தொடங்கினார்; அதனால் 'கப்பலோட்டிய தமிழன்' எனப் போற்றப்படுகிறார்."
+ },
+ {
+  "n": 93,
+  "subject": "Tamil Prose GK",
+  "topic": "அறிவியல் – அறிஞர்கள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஏ.பி.ஜே. அப்துல் கலாமின் 'Wings of Fire' நூலின் தமிழாக்கத் தலைப்பு எது?",
+  "q_en": "What is the Tamil title of A.P.J. Abdul Kalam's 'Wings of Fire'?",
+  "o_ta": [
+   "அக்னிச் சிறகுகள்",
+   "எழுச்சி தீபங்கள்",
+   "வானமே எல்லை",
+   "இந்தியா 2020"
+  ],
+  "o_en": [
+   "Agni Siragugal",
+   "Ezhuchi Deepangal",
+   "Vaaname Ellai",
+   "India 2020"
+  ],
+  "ans": "A",
+  "exp_en": "Wings of Fire, Kalam's autobiography, appeared in Tamil as அக்னிச் சிறகுகள். எழுச்சி தீபங்கள் is the Tamil Ignited Minds.",
+  "exp_ta": "கலாமின் தன்வரலாறான Wings of Fire தமிழில் 'அக்னிச் சிறகுகள்' என வெளிவந்தது. 'எழுச்சி தீபங்கள்' Ignited Minds நூலின் தமிழாக்கம்."
+ },
+ {
+  "n": 94,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ் – செம்மொழி",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தமிழுக்கு அடுத்து (2005) இந்திய அரசால் செம்மொழியாக அறிவிக்கப்பட்ட மொழி எது?",
+  "q_en": "After Tamil, which language was declared a classical language by the Government of India in 2005?",
+  "o_ta": [
+   "தெலுங்கு",
+   "கன்னடம்",
+   "மலையாளம்",
+   "சமஸ்கிருதம்"
+  ],
+  "o_en": [
+   "Telugu",
+   "Kannada",
+   "Malayalam",
+   "Sanskrit"
+  ],
+  "ans": "D",
+  "exp_en": "Sanskrit became the second classical language in 2005. Telugu and Kannada followed in 2008, Malayalam in 2013 and Odia in 2014.",
+  "exp_ta": "2005இல் சமஸ்கிருதம் இரண்டாவது செம்மொழியானது. தெலுங்கு, கன்னடம் – 2008; மலையாளம் – 2013; ஒடியா – 2014."
+ },
+ {
+  "n": 95,
+  "subject": "Tamil Prose GK",
+  "topic": "சமூகச் சீர்திருத்தம் – பெரியார்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கேரளத்தில் நடைபெற்ற போராட்டத்தில் பங்கேற்றதால் 'வைக்கம் வீரர்' என்று போற்றப்படுபவர் யார்?",
+  "q_en": "Who is hailed as the 'Hero of Vaikom'?",
+  "o_ta": [
+   "தந்தை பெரியார்",
+   "காமராசர்",
+   "அண்ணா",
+   "இராஜாஜி"
+  ],
+  "o_en": [
+   "Periyar",
+   "Kamarajar",
+   "Anna",
+   "Rajaji"
+  ],
+  "ans": "A",
+  "exp_en": "Periyar joined the 1924 Vaikom satyagraha against untouchability and was jailed, earning the title 'Vaikom Veerar'.",
+  "exp_ta": "தீண்டாமைக்கு எதிரான வைக்கம் போராட்டத்தில் (1924) பங்கேற்றுச் சிறை சென்றதால் பெரியார் 'வைக்கம் வீரர்' எனப்படுகிறார்."
+ },
+ {
+  "n": 96,
+  "subject": "Tamil Prose GK",
+  "topic": "சமூகச் சீர்திருத்தம் – சிங்காரவேலர்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "இந்தியாவில் முதன்முதலில் மே தினத்தைச் சென்னையில் கொண்டாடியவர் யார்?",
+  "q_en": "Who first celebrated May Day in India, at Chennai?",
+  "o_ta": [
+   "திரு.வி.க.",
+   "ம. சிங்காரவேலர்",
+   "வ.உ.சி.",
+   "ஜீவானந்தம்"
+  ],
+  "o_en": [
+   "Thiru.Vi.Ka.",
+   "M. Singaravelar",
+   "V.O.C.",
+   "Jeevanandham"
+  ],
+  "ans": "B",
+  "exp_en": "M. Singaravelar organised India's first May Day at Chennai on 1 May 1923. Thiru.Vi.Ka. was a trade-union pioneer but did not hold this event.",
+  "exp_ta": "ம. சிங்காரவேலர் 1923 மே 1 அன்று சென்னையில் இந்தியாவின் முதல் மே தினக் கொண்டாட்டத்தை நடத்தினார். திரு.வி.க. தொழிற்சங்க முன்னோடியாக இருந்தாலும் இந்நிகழ்வை நடத்தியவர் அல்லர்."
+ },
+ {
+  "n": 97,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழகத் தலைவர்கள் – காமராசர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பள்ளிகளில் மதிய உணவுத் திட்டத்தை விரிவுபடுத்தி 'கல்விக் கண் திறந்தவர்' எனப் போற்றப்படுபவர் யார்?",
+  "q_en": "Who expanded the school mid-day meal scheme and is praised as the one who 'opened the eyes of education'?",
+  "o_ta": [
+   "பக்தவத்சலம்",
+   "இராஜாஜி",
+   "காமராசர்",
+   "அண்ணா"
+  ],
+  "o_en": [
+   "Bhakthavatsalam",
+   "Rajaji",
+   "Kamarajar",
+   "Anna"
+  ],
+  "ans": "C",
+  "exp_en": "As Chief Minister Kamarajar opened schools across villages and extended the mid-day meal scheme, hence the title.",
+  "exp_ta": "முதலமைச்சராக இருந்தபோது ஊர்தோறும் பள்ளிகளைத் திறந்து மதிய உணவுத் திட்டத்தை விரிவுபடுத்தியதால் காமராசர் 'கல்விக் கண் திறந்தவர்' எனப்படுகிறார்."
+ },
+ {
+  "n": 98,
+  "subject": "Tamil Prose GK",
+  "topic": "கலை – மாமல்லபுரம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "மாமல்லபுரச் சின்னங்கள் யுனெஸ்கோ உலகப் பாரம்பரியச் சின்னமாக அறிவிக்கப்பட்ட ஆண்டு எது?",
+  "q_en": "In which year was the Group of Monuments at Mamallapuram declared a UNESCO World Heritage Site?",
+  "o_ta": [
+   "1984",
+   "1987",
+   "1979",
+   "1992"
+  ],
+  "o_en": [
+   "1984",
+   "1987",
+   "1979",
+   "1992"
+  ],
+  "ans": "A",
+  "exp_en": "The Mamallapuram monuments were inscribed in 1984. 1987 is the year the Brihadeeswara temple at Thanjavur was listed (Great Living Chola Temples), a common confusion.",
+  "exp_ta": "மாமல்லபுரச் சின்னங்கள் 1984இல் உலகப் பாரம்பரியச் சின்னமாக அறிவிக்கப்பட்டன. 1987இல் தஞ்சை பெரிய கோயில் சேர்க்கப்பட்டது."
+ },
+ {
+  "n": 99,
+  "subject": "Tamil Prose GK",
+  "topic": "தொல்லியல் – கீழடி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கீழடி அகழாய்வு நடைபெறும் இடம் எந்த மாவட்டத்தில் உள்ளது?",
+  "q_en": "In which district is the Keezhadi excavation site?",
+  "o_ta": [
+   "மதுரை",
+   "சிவகங்கை",
+   "இராமநாதபுரம்",
+   "தூத்துக்குடி"
+  ],
+  "o_en": [
+   "Madurai",
+   "Sivaganga",
+   "Ramanathapuram",
+   "Thoothukudi"
+  ],
+  "ans": "B",
+  "exp_en": "Keezhadi, on the Vaigai, lies in Sivaganga district (close to Madurai, hence the trap). Adichanallur is in Thoothukudi.",
+  "exp_ta": "வைகை ஆற்றங்கரையில் உள்ள கீழடி சிவகங்கை மாவட்டத்தில் உள்ளது; மதுரைக்கு அருகில் இருப்பதால் மதுரை என்று தவறாகக் கருதுவர். ஆதிச்சநல்லூர் தூத்துக்குடி மாவட்டம்."
+ },
+ {
+  "n": 100,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழகத் தலைவர்கள் – சிறப்புப் பெயர்கள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) பெருந்தலைவர் – 1. இராஜாஜி\nb) பேரறிஞர் – 2. ஈ.வெ.இராமசாமி\nc) மூதறிஞர் – 3. காமராசர்\nd) தந்தை – 4. அண்ணா",
+  "q_en": "Match the titles with leaders:\na) Perunthalaivar – 1. Rajaji\nb) Perarignar – 2. E.V. Ramasamy\nc) Mootharignar – 3. Kamarajar\nd) Thanthai – 4. Anna",
+  "o_ta": [
+   "a-1, b-2, c-3, d-4",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "o_en": [
+   "a-1, b-2, c-3, d-4",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "ans": "C",
+  "exp_en": "Perunthalaivar – Kamarajar; Perarignar – Anna; Mootharignar – Rajaji; Thanthai – Periyar.",
+  "exp_ta": "பெருந்தலைவர் – காமராசர்; பேரறிஞர் – அண்ணா; மூதறிஞர் – இராஜாஜி; தந்தை – பெரியார் (ஈ.வெ.இரா.)."
+ }
+]

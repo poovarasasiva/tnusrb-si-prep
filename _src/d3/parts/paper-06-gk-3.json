@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Physics",
+  "topic": "Atmospheric refraction",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "விண்மீன்கள் மின்னுவதற்கு (twinkling) காரணமான நிகழ்வு எது?",
+  "q_en": "Which phenomenon causes the twinkling of stars?",
+  "o_ta": [
+   "எதிரொளிப்பு",
+   "நிறப்பிரிகை",
+   "வளிமண்டல ஒளிவிலகல்",
+   "விளிம்பு விளைவு"
+  ],
+  "o_en": [
+   "Reflection",
+   "Dispersion",
+   "Atmospheric refraction",
+   "Diffraction"
+  ],
+  "ans": "C",
+  "exp_en": "Starlight passes through air layers of changing density; continuous atmospheric refraction shifts its apparent position and brightness, so stars twinkle. Planets, being nearer extended sources, do not.",
+  "exp_ta": "அடர்த்தி மாறும் காற்றடுக்குகள் வழியே வரும் விண்மீன் ஒளி தொடர்ந்து விலகுவதால் அதன் தோற்ற இடமும் ஒளிர்வும் மாறி மின்னுகிறது. அருகிலுள்ள கோள்கள் மின்னுவதில்லை."
+ },
+ {
+  "n": 42,
+  "subject": "Chemistry",
+  "topic": "pH of common substances",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "பின்வருவனவற்றை pH மதிப்பின் ஏறுவரிசையில் அமைக்க:\nஇரைப்பை நீர், எலுமிச்சைச் சாறு, தூய நீர், மெக்னீசியா பால்மம்",
+  "q_en": "Arrange in increasing order of pH:\ngastric juice, lemon juice, pure water, milk of magnesia",
+  "o_ta": [
+   "இரைப்பை நீர் < எலுமிச்சைச் சாறு < தூய நீர் < மெக்னீசியா பால்மம்",
+   "எலுமிச்சைச் சாறு < இரைப்பை நீர் < மெக்னீசியா பால்மம் < தூய நீர்",
+   "தூய நீர் < எலுமிச்சைச் சாறு < இரைப்பை நீர் < மெக்னீசியா பால்மம்",
+   "இரைப்பை நீர் < தூய நீர் < எலுமிச்சைச் சாறு < மெக்னீசியா பால்மம்"
+  ],
+  "o_en": [
+   "gastric juice < lemon juice < pure water < milk of magnesia",
+   "lemon juice < gastric juice < milk of magnesia < pure water",
+   "pure water < lemon juice < gastric juice < milk of magnesia",
+   "gastric juice < pure water < lemon juice < milk of magnesia"
+  ],
+  "ans": "A",
+  "exp_en": "Typical textbook values: gastric juice ≈ 1.2, lemon juice ≈ 2.2, pure water = 7, milk of magnesia ≈ 10. Lower pH = more acidic.",
+  "exp_ta": "பாடநூல் மதிப்புகள்: இரைப்பை நீர் ≈ 1.2, எலுமிச்சைச் சாறு ≈ 2.2, தூய நீர் = 7, மெக்னீசியா பால்மம் ≈ 10. pH குறைந்தால் அமிலத்தன்மை அதிகம்."
+ },
+ {
+  "n": 43,
+  "subject": "Geography",
+  "topic": "Mangrove forests",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'சுந்தரி' மரம் எந்த வகைக் காடுகளின் சிறப்பு மரம்?",
+  "q_en": "The 'Sundari' tree is characteristic of which type of forest?",
+  "o_ta": [
+   "சதுப்புநில (ஓதக்) காடுகள்",
+   "அயனமண்டல இலையுதிர் காடுகள்",
+   "மலைக் காடுகள்",
+   "முட்புதர்க் காடுகள்"
+  ],
+  "o_en": [
+   "Mangrove (tidal) forests",
+   "Tropical deciduous forests",
+   "Montane forests",
+   "Thorn forests"
+  ],
+  "ans": "A",
+  "exp_en": "Sundari (Heritiera fomes) grows in the tidal mangrove forests of the Ganga–Brahmaputra delta; the Sundarbans is named after it.",
+  "exp_ta": "சுந்தரி மரம் கங்கை–பிரம்மபுத்திரா டெல்டாவின் ஓதச் சதுப்புநிலக் காடுகளில் வளர்கிறது; 'சுந்தரவனம்' என்ற பெயர் இதிலிருந்தே வந்தது."
+ },
+ {
+  "n": 44,
+  "subject": "History",
+  "topic": "Vijayanagar – foreign travellers",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. பாரசீகப் பயணி அப்துர் ரசாக் இரண்டாம் தேவராயர் ஆட்சியில் விஜயநகருக்கு வந்தார்.\nII. போர்த்துகீசியப் பயணி டொமிங்கோ பயஸ் கிருஷ்ணதேவராயர் ஆட்சியில் விஜயநகருக்கு வந்தார்.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. The Persian traveller Abdur Razzaq visited Vijayanagar during the reign of Deva Raya II.\nII. The Portuguese traveller Domingo Paes visited Vijayanagar during the reign of Krishnadevaraya.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Abdur Razzaq came as an envoy in the 1440s under Deva Raya II; Domingo Paes described Vijayanagar under Krishnadevaraya (c. 1520). Both correct.",
+  "exp_ta": "அப்துர் ரசாக் 1440-களில் இரண்டாம் தேவராயர் காலத்தில் தூதராக வந்தார்; டொமிங்கோ பயஸ் கிருஷ்ணதேவராயர் காலத்தில் (சுமார் 1520) விஜயநகரை விவரித்தார். இரண்டும் சரி."
+ },
+ {
+  "n": 45,
+  "subject": "Biology",
+  "topic": "Vaccines",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "BCG தடுப்பூசி எந்த நோய்க்கு எதிராக வழங்கப்படுகிறது?",
+  "q_en": "The BCG vaccine is given against which disease?",
+  "o_ta": [
+   "போலியோ",
+   "தட்டம்மை",
+   "இரணஜன்னி (டெட்டனஸ்)",
+   "காசநோய்"
+  ],
+  "o_en": [
+   "Polio",
+   "Measles",
+   "Tetanus",
+   "Tuberculosis"
+  ],
+  "ans": "D",
+  "exp_en": "BCG (Bacillus Calmette–Guérin) protects against tuberculosis and is given at birth under India's immunisation programme.",
+  "exp_ta": "BCG (பேசிலஸ் கால்மெட்–குவெரின்) காசநோய்க்கு எதிரானது; இந்தியாவின் நோய்த்தடுப்புத் திட்டத்தில் பிறந்தவுடன் வழங்கப்படுகிறது."
+ },
+ {
+  "n": 46,
+  "subject": "Polity",
+  "topic": "Supreme Court – court of record",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "உச்ச நீதிமன்றத்தை 'பதிவுரு நீதிமன்றம்' (Court of Record) என அறிவிக்கும் உறுப்பு எது?",
+  "q_en": "Which Article declares the Supreme Court to be a 'Court of Record'?",
+  "o_ta": [
+   "உறுப்பு 124",
+   "உறுப்பு 129",
+   "உறுப்பு 136",
+   "உறுப்பு 143"
+  ],
+  "o_en": [
+   "Article 124",
+   "Article 129",
+   "Article 136",
+   "Article 143"
+  ],
+  "ans": "B",
+  "exp_en": "Art. 129 makes the Supreme Court a court of record with power to punish for its contempt (Art. 215 does the same for High Courts). Art. 124 – establishment; 136 – special leave; 143 – advisory opinion.",
+  "exp_ta": "உறுப்பு 129 உச்ச நீதிமன்றத்தைப் பதிவுரு நீதிமன்றமாக்கி, அவமதிப்புக்குத் தண்டிக்கும் அதிகாரம் தருகிறது (உயர் நீதிமன்றத்திற்கு உறுப்பு 215). 124 – அமைப்பு; 136 – சிறப்பு அனுமதி; 143 – ஆலோசனை."
+ },
+ {
+  "n": 47,
+  "subject": "Physics",
+  "topic": "Uses of mirrors and lenses",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na. வாகனங்களின் பின்காட்சி ஆடி\nb. பல் மருத்துவர் ஆடி\nc. உருப்பெருக்கும் கண்ணாடி\nd. பெரிஸ்கோப்\n1. சமதள ஆடிகள்\n2. குவி ஆடி\n3. குழி ஆடி\n4. குவி லென்ஸ்",
+  "q_en": "Match:\na. Rear-view mirror of vehicles\nb. Dentist's mirror\nc. Magnifying glass\nd. Periscope\n1. Plane mirrors\n2. Convex mirror\n3. Concave mirror\n4. Convex lens",
+  "o_ta": [
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-3, c-1, d-4",
+   "a-2, b-3, c-4, d-1",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "o_en": [
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-3, c-1, d-4",
+   "a-2, b-3, c-4, d-1",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "ans": "C",
+  "exp_en": "Convex mirror – wide field of view for rear-view; concave mirror – enlarged image of teeth; convex lens – magnifier; simple periscope – two plane mirrors at 45°.",
+  "exp_ta": "குவி ஆடி – பரந்த பார்வைப் புலம் (பின்காட்சி); குழி ஆடி – பல்லின் பெரிதான பிம்பம்; குவி லென்ஸ் – உருப்பெருக்கி; பெரிஸ்கோப் – 45°-இல் இரு சமதள ஆடிகள்."
+ },
+ {
+  "n": 48,
+  "subject": "Economy",
+  "topic": "PMEGP – self-employment",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பிரதமரின் வேலைவாய்ப்பு உருவாக்கத் திட்டத்தின் (PMEGP) தேசிய அளவிலான முகமை (nodal agency) எது?",
+  "q_en": "Which is the national-level nodal agency for the Prime Minister's Employment Generation Programme (PMEGP)?",
+  "o_ta": [
+   "காதி மற்றும் கிராமத் தொழில்கள் ஆணையம் (KVIC)",
+   "NABARD",
+   "SIDBI",
+   "இந்திய ரிசர்வ் வங்கி"
+  ],
+  "o_en": [
+   "Khadi and Village Industries Commission (KVIC)",
+   "NABARD",
+   "SIDBI",
+   "Reserve Bank of India"
+  ],
+  "ans": "A",
+  "exp_en": "PMEGP (2008), a credit-linked subsidy scheme for micro-enterprises under the MSME Ministry, is implemented with KVIC as the national nodal agency.",
+  "exp_ta": "சிறு தொழில் அமைச்சகத்தின் கடனுடன் இணைந்த மானியத் திட்டமான PMEGP (2008) KVIC-ஐ தேசிய முகமையாகக் கொண்டு செயல்படுத்தப்படுகிறது."
+ },
+ {
+  "n": 49,
+  "subject": "Geography",
+  "topic": "Winter rainfall – Western disturbances",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "பஞ்சாப், ஹரியானா பகுதிகளில் ரபி பயிர்களுக்கு உதவும் குளிர்கால மழைக்கு முக்கியக் காரணம் எது?",
+  "q_en": "Winter rainfall in Punjab and Haryana, which helps rabi crops, is mainly due to:",
+  "o_ta": [
+   "பின்னடையும் பருவக்காற்று",
+   "மேற்கத்திய இடையூறுகள்",
+   "அயனமண்டலச் சூறாவளிகள்",
+   "'லூ' காற்று"
+  ],
+  "o_en": [
+   "Retreating monsoon",
+   "Western disturbances",
+   "Tropical cyclones",
+   "The 'Loo'"
+  ],
+  "ans": "B",
+  "exp_en": "Western disturbances are low-pressure systems from the Mediterranean region that bring winter rain/snow to north-west India. The Loo is a hot, dry summer wind.",
+  "exp_ta": "மத்தியதரைக் கடல் பகுதியிலிருந்து வரும் தாழ்வழுத்த அமைப்புகளான மேற்கத்திய இடையூறுகள் வடமேற்கு இந்தியாவுக்குக் குளிர்கால மழை/பனி தருகின்றன. 'லூ' – கோடைகால வெப்ப வறண்ட காற்று."
+ },
+ {
+  "n": 50,
+  "subject": "Current Affairs",
+  "topic": "VB-G RAM G Act 2025",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "'விக்சித் பாரத் – வேலைவாய்ப்பு மற்றும் வாழ்வாதார உத்தரவாத இயக்கம் (கிராமின்)' (VB-G RAM G) சட்டம், 2025 குறித்த கூற்றுகளைக் கவனி:\nI. இது ஒவ்வொரு ஊரகக் குடும்பத்திற்கும் ஒரு நிதியாண்டில் குறைந்தது 125 நாட்கள் ஊதிய வேலைக்கு உத்தரவாதம் அளிக்கிறது.\nII. இச்சட்டத்துடன் 2005 MGNREGA சட்டமும் தொடர்ந்து நடைமுறையில் உள்ளது.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements on the Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G) Act, 2025:\nI. It guarantees at least 125 days of wage employment per rural household in a financial year.\nII. The MGNREGA of 2005 continues in force alongside it.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "The Act (assented to in December 2025) raises the guarantee from 100 to 125 days. It expressly repeals MGNREGA, so II is wrong. (Source: newsonair.gov.in; PIB, Dec 2025 – Section 37 of the Act repeals MGNREGA)",
+  "exp_ta": "டிசம்பர் 2025-இல் ஒப்புதல் பெற்ற இச்சட்டம் உத்தரவாத நாட்களை 100-இலிருந்து 125 ஆக உயர்த்தியது. இது MGNREGA-வை நீக்கியது (repeal); எனவே II தவறு. (ஆதாரம்: newsonair.gov.in; PIB, டிச. 2025 – சட்டத்தின் பிரிவு 37 MGNREGA-வை நீக்குகிறது)"
+ },
+ {
+  "n": 51,
+  "subject": "Diet & Nutrition",
+  "topic": "Dietary fibre",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மலச்சிக்கலைத் தடுக்க உதவும் உணவுக் கூறு எது?",
+  "q_en": "Which food component helps prevent constipation?",
+  "o_ta": [
+   "நார்ச்சத்து (Roughage)",
+   "புரதம்",
+   "கொழுப்பு",
+   "வைட்டமின்கள்"
+  ],
+  "o_en": [
+   "Roughage (dietary fibre)",
+   "Proteins",
+   "Fats",
+   "Vitamins"
+  ],
+  "ans": "A",
+  "exp_en": "Dietary fibre is not digested but adds bulk and retains water, helping bowel movement. Whole grains, vegetables and fruits are good sources.",
+  "exp_ta": "நார்ச்சத்து செரிக்கப்படாவிட்டாலும் உணவுக்குப் பருமன் தந்து நீரைத் தக்கவைத்து மலம் கழிக்க உதவுகிறது. முழு தானியங்கள், காய்கறி, பழங்கள் நல்ல மூலங்கள்."
+ },
+ {
+  "n": 52,
+  "subject": "Misc",
+  "topic": "Tamil Nadu – monuments",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கன்னியாகுமரியில் உள்ள திருவள்ளுவர் சிலையின் மொத்த உயரம் எவ்வளவு?",
+  "q_en": "What is the total height of the Thiruvalluvar statue at Kanniyakumari?",
+  "o_ta": [
+   "95 அடி",
+   "108 அடி",
+   "150 அடி",
+   "133 அடி"
+  ],
+  "o_en": [
+   "95 feet",
+   "108 feet",
+   "150 feet",
+   "133 feet"
+  ],
+  "ans": "D",
+  "exp_en": "The statue (unveiled 1 January 2000) is 133 ft tall – 95 ft statue on a 38 ft pedestal – matching the 133 chapters (athikarams) of the Thirukkural.",
+  "exp_ta": "1 ஜனவரி 2000-இல் திறக்கப்பட்ட சிலையின் மொத்த உயரம் 133 அடி (38 அடி பீடம் + 95 அடி சிலை) – திருக்குறளின் 133 அதிகாரங்களைக் குறிக்கிறது."
+ },
+ {
+  "n": 53,
+  "subject": "Chemistry",
+  "topic": "Properties of acids and bases",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. அமிலங்கள் நீல லிட்மஸைச் சிவப்பாக மாற்றும்.\nII. நீரில் கரையும் காரங்கள் 'அல்கலிகள்' (alkalis) எனப்படும்.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. Acids turn blue litmus red.\nII. Bases that dissolve in water are called alkalis.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Acids turn blue litmus red; water-soluble bases (e.g. NaOH, KOH) are alkalis – all alkalis are bases, but not all bases are alkalis. Both correct.",
+  "exp_ta": "அமிலங்கள் நீல லிட்மஸைச் சிவப்பாக்கும்; நீரில் கரையும் காரங்கள் (NaOH, KOH) அல்கலிகள் – எல்லா அல்கலிகளும் காரங்கள், ஆனால் எல்லாக் காரங்களும் அல்கலிகள் அல்ல. இரண்டும் சரி."
+ },
+ {
+  "n": 54,
+  "subject": "Physics",
+  "topic": "Speed of light",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "வெற்றிடத்தில் ஒளியின் வேகம் தோராயமாக எவ்வளவு?",
+  "q_en": "What is the approximate speed of light in vacuum?",
+  "o_ta": [
+   "3 × 10⁶ m/s",
+   "3 × 10⁸ m/s",
+   "3 × 10¹⁰ m/s",
+   "3 × 10⁵ m/s"
+  ],
+  "o_en": [
+   "3 × 10⁶ m/s",
+   "3 × 10⁸ m/s",
+   "3 × 10¹⁰ m/s",
+   "3 × 10⁵ m/s"
+  ],
+  "ans": "B",
+  "exp_en": "c ≈ 3 × 10⁸ m/s (= 3 × 10⁵ km/s). The trap option 3 × 10⁵ is correct only in km/s.",
+  "exp_ta": "c ≈ 3 × 10⁸ m/s (= 3 × 10⁵ km/s). 3 × 10⁵ என்பது km/s அலகில் மட்டுமே சரி."
+ },
+ {
+  "n": 55,
+  "subject": "History",
+  "topic": "Muhammad bin Tughlaq",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. முகமது பின் துக்ளக் செம்பு/பித்தளையில் அடையாள நாணயத்தை (token currency) அறிமுகப்படுத்தினார்.\nII. மொராக்கோ பயணி இபின் பதூதா அவரது ஆட்சிக் காலத்தில் இந்தியா வந்தார்.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. Muhammad bin Tughlaq introduced token currency in copper/brass.\nII. The Moroccan traveller Ibn Battuta came to India during his reign.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Token currency was one of Muhammad bin Tughlaq's experiments (it failed because of forgery). Ibn Battuta arrived in 1333 and served him as Qazi of Delhi; he wrote the 'Rihla'. Both correct.",
+  "exp_ta": "அடையாள நாணயம் முகமது பின் துக்ளக்கின் சோதனைகளில் ஒன்று (போலி நாணயங்களால் தோல்வி). இபின் பதூதா 1333-இல் வந்து டெல்லி காஜியாகப் பணியாற்றி 'ரிஹ்லா' எழுதினார். இரண்டும் சரி."
+ },
+ {
+  "n": 56,
+  "subject": "Biology",
+  "topic": "Bacterial diseases",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் பாக்டீரியாவால் ஏற்படும் நோய் எது?",
+  "q_en": "Which of the following is a bacterial disease?",
+  "o_ta": [
+   "சின்னம்மை",
+   "டெங்கு",
+   "வெறிநாய்க்கடி நோய் (ரேபிஸ்)",
+   "டைபாய்டு"
+  ],
+  "o_en": [
+   "Chickenpox",
+   "Dengue",
+   "Rabies",
+   "Typhoid"
+  ],
+  "ans": "D",
+  "exp_en": "Typhoid is caused by the bacterium Salmonella typhi. Chickenpox, dengue and rabies are viral diseases.",
+  "exp_ta": "டைபாய்டு சால்மோனெல்லா டைஃபி பாக்டீரியாவால் ஏற்படுகிறது. சின்னம்மை, டெங்கு, ரேபிஸ் – வைரஸ் நோய்கள்."
+ },
+ {
+  "n": 57,
+  "subject": "Geography",
+  "topic": "Indian soils – features",
+  "diff": "M",
+  "type": "wrong-pair",
+  "q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது? (மண் – பண்பு)",
+  "q_en": "Which pair is wrongly matched? (Soil – Feature)",
+  "o_ta": [
+   "பாலைவன மண் – மட்கு (humus) மிகுந்தது",
+   "வண்டல் மண் – இந்தியாவில் மிகப் பரவலானது",
+   "கரிசல் மண் – ஈரத்தை நன்கு தக்கவைக்கும்",
+   "செம்மண் – இரும்பு ஆக்சைடால் சிவப்பு நிறம்"
+  ],
+  "o_en": [
+   "Desert soil – rich in humus",
+   "Alluvial soil – most widespread in India",
+   "Black soil – high moisture retention",
+   "Red soil – red colour due to iron oxide"
+  ],
+  "ans": "A",
+  "exp_en": "Desert (arid) soil is sandy, saline and very poor in humus and organic matter because of scanty vegetation. The other pairs are correct.",
+  "exp_ta": "தாவரங்கள் குறைவு என்பதால் பாலைவன மண் மணல் மிகுந்து, உப்புத்தன்மையுடன், மட்கு மிகக் குறைவாக இருக்கும். மற்ற இணைகள் சரி."
+ },
+ {
+  "n": 58,
+  "subject": "Polity",
+  "topic": "Appointment of the Chief Justice",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இந்தியத் தலைமை நீதிபதியை நியமிப்பவர் யார்?",
+  "q_en": "Who appoints the Chief Justice of India?",
+  "o_ta": [
+   "பிரதமர்",
+   "குடியரசுத் தலைவர்",
+   "நாடாளுமன்றம்",
+   "சட்ட அமைச்சர்"
+  ],
+  "o_en": [
+   "The Prime Minister",
+   "The President",
+   "Parliament",
+   "The Law Minister"
+  ],
+  "ans": "B",
+  "exp_en": "Under Art. 124(2) the President appoints the Chief Justice and other Supreme Court judges (by convention the senior-most judge becomes CJI).",
+  "exp_ta": "உறுப்பு 124(2)-இன்படி குடியரசுத் தலைவர் தலைமை நீதிபதியையும் பிற நீதிபதிகளையும் நியமிக்கிறார் (மரபுப்படி மூத்த நீதிபதியே தலைமை நீதிபதி ஆவார்)."
+ },
+ {
+  "n": 59,
+  "subject": "Environment",
+  "topic": "Biodegradable waste",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் மக்கும் கழிவு எது?",
+  "q_en": "Which of the following is biodegradable waste?",
+  "o_ta": [
+   "நெகிழிப் புட்டி",
+   "கண்ணாடி",
+   "அலுமினியக் குவளை",
+   "காய்கறித் தோல்"
+  ],
+  "o_en": [
+   "Plastic bottle",
+   "Glass",
+   "Aluminium can",
+   "Vegetable peels"
+  ],
+  "ans": "D",
+  "exp_en": "Vegetable peels are broken down by microbes and can be composted. Plastic, glass and aluminium are non-biodegradable (they can be recycled).",
+  "exp_ta": "காய்கறித் தோல் நுண்ணுயிர்களால் சிதைக்கப்பட்டு உரமாகும். நெகிழி, கண்ணாடி, அலுமினியம் மக்காதவை (மறுசுழற்சி செய்யலாம்)."
+ },
+ {
+  "n": 60,
+  "subject": "Current Affairs",
+  "topic": "Asian Games 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியா 85 பதக்கங்களுடன் (21 தங்கம்) 4-ஆம் இடம் பெற்ற 2026 ஆசிய விளையாட்டுப் போட்டிகள் எங்கு நடைபெற்றன?",
+  "q_en": "Where were the 2026 Asian Games held, at which India finished fourth with 85 medals (21 gold)?",
+  "o_ta": [
+   "ஹாங்சோ (சீனா)",
+   "ஐச்சி–நகோயா (ஜப்பான்)",
+   "ஜகார்த்தா–பாலெம்பாங் (இந்தோனேசியா)",
+   "தோஹா (கத்தார்)"
+  ],
+  "o_en": [
+   "Hangzhou (China)",
+   "Aichi–Nagoya (Japan)",
+   "Jakarta–Palembang (Indonesia)",
+   "Doha (Qatar)"
+  ],
+  "ans": "B",
+  "exp_en": "The 20th Asian Games were held in Aichi–Nagoya, Japan (19 Sept – 4 Oct 2026); China topped the table. Hangzhou hosted the 2022 edition (held in 2023), where India won 106 medals. (Source: Outlook India; Khel Now final medal table, 4 Oct 2026 – India 21 gold, 27 silver, 37 bronze)",
+  "exp_ta": "20-ஆவது ஆசிய விளையாட்டுகள் ஜப்பானின் ஐச்சி–நகோயாவில் (19 செப். – 4 அக். 2026) நடைபெற்றன; சீனா முதலிடம். 2022 போட்டிகள் (2023-இல் நடந்தவை) ஹாங்சோவில்; அங்கு இந்தியா 106 பதக்கங்கள் வென்றது. (ஆதாரம்: அவுட்லுக் இந்தியா; கேல் நவ் இறுதிப் பதக்கப் பட்டியல், 4 அக். 2026 – இந்தியா 21 தங்கம், 27 வெள்ளி, 37 வெண்கலம்)"
+ }
+]

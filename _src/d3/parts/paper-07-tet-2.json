@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – வெண்பா",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "வெண்பாவின் ஈற்றுச் சீராக அமையும் வாய்பாடு அல்லாதது எது?",
+  "q_en": "Which is NOT a permitted pattern (வாய்பாடு) for the last foot of a வெண்பா?",
+  "o_ta": [
+   "பிறப்பு",
+   "மலர்",
+   "நாள்",
+   "புளிமா"
+  ],
+  "o_en": [
+   "பிறப்பு",
+   "மலர்",
+   "நாள்",
+   "புளிமா"
+  ],
+  "ans": "D",
+  "exp_en": "A வெண்பா must end in நாள், மலர், காசு or பிறப்பு. புளிமா is a two-syllable foot pattern and cannot be the last foot.",
+  "exp_ta": "வெண்பா நாள், மலர், காசு, பிறப்பு என்னும் வாய்பாடுகளுள் ஒன்றில் முடியும். புளிமா என்பது ஈரசைச் சீர் வாய்பாடு; ஈற்றுச் சீராக வராது."
+ },
+ {
+  "n": 22,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – பின்வருநிலை",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "செய்யுளில் ஒரே சொல் ஒரே பொருளில் மீண்டும் மீண்டும் வருவது எவ்வணி?",
+  "q_en": "When the same word recurs in the same meaning, the அணி is:",
+  "o_ta": [
+   "பொருள் பின்வருநிலையணி",
+   "சொற்பொருள் பின்வருநிலையணி",
+   "நிரல்நிறையணி",
+   "சொல் பின்வருநிலையணி"
+  ],
+  "o_en": [
+   "பொருள் பின்வருநிலை",
+   "சொற்பொருள் பின்வருநிலை",
+   "நிரல்நிறை",
+   "சொல் பின்வருநிலை"
+  ],
+  "ans": "B",
+  "exp_en": "Same word, same meaning = சொற்பொருள் பின்வருநிலை. Same word, different meaning = சொல் பின்வருநிலை; different words, same meaning = பொருள் பின்வருநிலை.",
+  "exp_ta": "சொல்லும் பொருளும் ஒன்றாகவே மீண்டும் வருவது சொற்பொருள் பின்வருநிலை. சொல் ஒன்று, பொருள் வேறு எனில் சொல் பின்வருநிலை; சொல் வேறு, பொருள் ஒன்று எனில் பொருள் பின்வருநிலை."
+ },
+ {
+  "n": 23,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – தற்குறிப்பேற்றம்",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "கோட்டை மதில் மேல் காற்றில் அசையும் கொடிகள், கோவலனை 'மதுரைக்குள் வர வேண்டாம்' எனக் கைகாட்டித் தடுப்பது போல் இருந்தன என்று இளங்கோவடிகள் பாடுகிறார். இதில் அமைந்த அணி எது?",
+  "q_en": "Ilango says flags waving on the fort wall seemed to signal Kovalan 'do not come'. Which அணி is this?",
+  "o_ta": [
+   "இரட்டுறமொழிதல் அணி",
+   "தற்குறிப்பேற்ற அணி",
+   "உவமை அணி",
+   "வஞ்சப்புகழ்ச்சி அணி"
+  ],
+  "o_en": [
+   "Pun",
+   "தற்குறிப்பேற்றம்",
+   "Simile",
+   "Ironic praise"
+  ],
+  "ans": "B",
+  "exp_en": "The poet imposes his own intention on the natural waving of flags – தற்குறிப்பேற்றம். Despite 'போல', no comparison between two things is made, so it is not உவமை.",
+  "exp_ta": "கொடிகள் இயல்பாகக் காற்றில் அசைவதன் மேல் கவிஞர் தம் கருத்தை ஏற்றிக் கூறுவதால் தற்குறிப்பேற்ற அணி. 'போல' இருந்தாலும் இங்கு ஒப்புமை கூறப்படவில்லை."
+ },
+ {
+  "n": 24,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – இரட்டுறமொழிதல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சிலேடை அணி என்று அழைக்கப்படுவது எது?",
+  "q_en": "Which அணி is also called சிலேடை?",
+  "o_ta": [
+   "உருவக அணி",
+   "நிரல்நிறை அணி",
+   "இரட்டுறமொழிதல் அணி",
+   "எடுத்துக்காட்டு உவமை அணி"
+  ],
+  "o_en": [
+   "Metaphor",
+   "நிரல்நிறை",
+   "இரட்டுறமொழிதல்",
+   "Exemplary simile"
+  ],
+  "ans": "C",
+  "exp_en": "A word or phrase yielding two meanings is இரட்டுறமொழிதல், popularly called சிலேடை (pun).",
+  "exp_ta": "ஒரு சொல்லோ தொடரோ இரு பொருள் தருமாறு அமைவது இரட்டுறமொழிதல் அணி; இதுவே சிலேடை எனப்படும்."
+ },
+ {
+  "n": 25,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – திணை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மருத நிலத்துக்குரிய தெய்வம் எது?",
+  "q_en": "Who is the deity of the மருதம் (agricultural) land?",
+  "o_ta": [
+   "வருணன்",
+   "சேயோன்",
+   "மாயோன்",
+   "வேந்தன்"
+  ],
+  "o_en": [
+   "Varunan",
+   "Seyon (Murugan)",
+   "Mayon (Thirumal)",
+   "Vendhan (Indra)"
+  ],
+  "ans": "D",
+  "exp_en": "Marutham's deity is Vendhan (Indra). Seyon belongs to Kurinji, Mayon to Mullai, Varunan to Neithal.",
+  "exp_ta": "குறிஞ்சி – சேயோன், முல்லை – மாயோன், மருதம் – வேந்தன் (இந்திரன்), நெய்தல் – வருணன், பாலை – கொற்றவை."
+ },
+ {
+  "n": 26,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – சிறுபொழுது",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நெய்தல் திணைக்குரிய சிறுபொழுது எது?",
+  "q_en": "What is the சிறுபொழுது (time of day) of நெய்தல் திணை?",
+  "o_ta": [
+   "யாமம்",
+   "எற்பாடு",
+   "வைகறை",
+   "மாலை"
+  ],
+  "o_en": [
+   "Midnight",
+   "Late afternoon (எற்பாடு)",
+   "Dawn",
+   "Evening"
+  ],
+  "ans": "B",
+  "exp_en": "Neithal's time is எற்பாடு (afternoon after sun's decline). Yamam is Kurinji, evening Mullai, dawn Marutham.",
+  "exp_ta": "குறிஞ்சி – யாமம், முல்லை – மாலை, மருதம் – வைகறை, நெய்தல் – எற்பாடு, பாலை – நண்பகல்."
+ },
+ {
+  "n": 27,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – புறத்திணை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பகைவர் கவர்ந்து சென்ற ஆநிரைகளை மீட்கச் செல்வதைக் கூறும் புறத்திணை எது?",
+  "q_en": "Which புறத்திணை describes recovering cattle seized by enemies?",
+  "o_ta": [
+   "வெட்சி",
+   "கரந்தை",
+   "வஞ்சி",
+   "உழிஞை"
+  ],
+  "o_en": [
+   "வெட்சி",
+   "கரந்தை",
+   "வஞ்சி",
+   "உழிஞை"
+  ],
+  "ans": "B",
+  "exp_en": "Seizing cattle is வெட்சி; recovering them is கரந்தை. வஞ்சி = invasion, உழிஞை = besieging a fort.",
+  "exp_ta": "ஆநிரை கவர்தல் வெட்சி; அவற்றை மீட்டல் கரந்தை. வஞ்சி – மண்ணாசை கருதிப் படையெடுத்தல்; உழிஞை – மதிலை முற்றுகையிடல்."
+ },
+ {
+  "n": 28,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அண்மை' என்பதன் எதிர்ச்சொல் எது?",
+  "q_en": "Antonym of 'அண்மை' (nearness):",
+  "o_ta": [
+   "வன்மை",
+   "சேய்மை",
+   "இளமை",
+   "நன்மை"
+  ],
+  "o_en": [
+   "Hardness",
+   "Distance",
+   "Youth",
+   "Goodness"
+  ],
+  "ans": "B",
+  "exp_en": "அண்மை means nearness; its opposite is சேய்மை (farness). The others merely rhyme.",
+  "exp_ta": "அண்மை = அருகில் இருத்தல்; சேய்மை = தொலைவில் இருத்தல்."
+ },
+ {
+  "n": 29,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'ஈதல்' என்பதன் எதிர்ச்சொல் எது?",
+  "q_en": "Antonym of 'ஈதல்' (giving):",
+  "o_ta": [
+   "வழங்குதல்",
+   "அளித்தல்",
+   "கொடுத்தல்",
+   "ஏற்றல்"
+  ],
+  "o_en": [
+   "Offering",
+   "Granting",
+   "Giving",
+   "Receiving"
+  ],
+  "ans": "D",
+  "exp_en": "ஈதல் means giving; its opposite is ஏற்றல் (receiving). The other three are synonyms of ஈதல்.",
+  "exp_ta": "ஈதல் = கொடுத்தல்; அதன் எதிர் ஏற்றல் (பெறுதல்). மற்ற மூன்றும் ஈதலின் ஒருபொருட் சொற்கள்."
+ },
+ {
+  "n": 30,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக.",
+  "q_en": "Find the odd one out.",
+  "o_ta": [
+   "யாழ்",
+   "வீணை",
+   "குழல்",
+   "தம்பூரா"
+  ],
+  "o_en": [
+   "Yazh",
+   "Veena",
+   "Flute",
+   "Tambura"
+  ],
+  "ans": "C",
+  "exp_en": "Yazh, veena and tambura are string instruments; the flute is a wind instrument.",
+  "exp_ta": "யாழ், வீணை, தம்பூரா ஆகியவை நரம்புக் கருவிகள்; குழல் காற்றுக் கருவி."
+ },
+ {
+  "n": 31,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'ஞாலம்' என்னும் சொல்லின் பொருள் யாது?",
+  "q_en": "Meaning of 'ஞாலம்':",
+  "o_ta": [
+   "மலை",
+   "உலகம்",
+   "கடல்",
+   "வானம்"
+  ],
+  "o_en": [
+   "Mountain",
+   "World",
+   "Sea",
+   "Sky"
+  ],
+  "ans": "B",
+  "exp_en": "ஞாலம் means the world / earth.",
+  "exp_ta": "ஞாலம் = உலகம் (பூமி)."
+ },
+ {
+  "n": 32,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள் – பொருத்துக",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) நுதல் – 1. யானை\nb) புரவி – 2. நட்பு\nc) வேழம் – 3. நெற்றி\nd) கேண்மை – 4. குதிரை",
+  "q_en": "Match the words with meanings:\na) நுதல் – 1. elephant\nb) புரவி – 2. friendship\nc) வேழம் – 3. forehead\nd) கேண்மை – 4. horse",
+  "o_ta": [
+   "a-4, b-3, c-1, d-2",
+   "a-2, b-4, c-1, d-3",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-2, b-4, c-1, d-3",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "ans": "C",
+  "exp_en": "நுதல் = forehead, புரவி = horse, வேழம் = elephant, கேண்மை = friendship.",
+  "exp_ta": "நுதல் – நெற்றி, புரவி – குதிரை, வேழம் – யானை, கேண்மை – நட்பு."
+ },
+ {
+  "n": 33,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள் – ஒருபொருட் சொற்கள்",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கீழ்க்காண்பவற்றுள் 'கடல்' என்னும் பொருள் தராத சொல் எது?",
+  "q_en": "Which word does NOT mean 'sea'?",
+  "o_ta": [
+   "கானகம்",
+   "முந்நீர்",
+   "ஆழி",
+   "பரவை"
+  ],
+  "o_en": [
+   "Forest",
+   "Sea (முந்நீர்)",
+   "Sea (ஆழி)",
+   "Sea (பரவை)"
+  ],
+  "ans": "A",
+  "exp_en": "ஆழி, முந்நீர் and பரவை all mean sea; கானகம் means forest.",
+  "exp_ta": "ஆழி, முந்நீர், பரவை ஆகியவை கடலைக் குறிக்கும்; கானகம் என்பது காடு."
+ },
+ {
+  "n": 34,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம்",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "பிழையில்லாத தொடர் எது?",
+  "q_en": "Choose the error-free sentence.",
+  "o_ta": [
+   "மாணவர்கள் பள்ளிக்கு சென்றான்.",
+   "மாணவன் பள்ளிக்குச் சென்றனர்.",
+   "மாணவர்கள் பள்ளிக்குச் சென்றனர்.",
+   "மாணவர்கள் பள்ளிகுச் சென்றனர்."
+  ],
+  "o_en": [
+   "Number mismatch + missing ச்",
+   "Subject–verb number mismatch",
+   "Correct sentence",
+   "Spelling error பள்ளிகு"
+  ],
+  "ans": "C",
+  "exp_en": "After the dative 'கு', the hard consonant doubles (பள்ளிக்குச்), and a plural subject needs a plural verb (சென்றனர்).",
+  "exp_ta": "நான்காம் வேற்றுமை 'கு' உருபுக்குப் பின் வல்லினம் மிகும் (பள்ளிக்குச்); பன்மை எழுவாய்க்குப் பன்மை வினைமுற்று (சென்றனர்) வரவேண்டும்."
+ },
+ {
+  "n": 35,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – வல்லினம் மிகா இடம்",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "வல்லினம் சரியாக எழுதப்பட்டுள்ள தொடர் எது?",
+  "q_en": "Which phrase is written correctly with respect to doubling of hard consonants?",
+  "o_ta": [
+   "அந்த பையன்",
+   "அது பெரிது",
+   "பாடத்தை படித்தான்",
+   "இந்த செடி"
+  ],
+  "o_en": [
+   "அந்த பையன்",
+   "அது பெரிது",
+   "பாடத்தை படித்தான்",
+   "இந்த செடி"
+  ],
+  "ans": "B",
+  "exp_en": "No doubling after அது / இது, so 'அது பெரிது' is right. The others need doubling: அந்தப் பையன், பாடத்தைப் படித்தான், இந்தச் செடி.",
+  "exp_ta": "அது, இது என்னும் சுட்டுப்பெயர்களுக்குப் பின் வல்லினம் மிகாது; எனவே 'அது பெரிது' சரி. அந்தப் பையன், பாடத்தைப் படித்தான், இந்தச் செடி என மிகுந்து வரவேண்டும்."
+ },
+ {
+  "n": 36,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – மரபுப் பிழை",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "மரபுப் பிழையற்ற தொடர் எது?",
+  "q_en": "Which sentence uses the correct traditional (மரபு) verb for the animal's sound?",
+  "o_ta": [
+   "சிங்கம் கூவும்",
+   "யானை கனைக்கும்",
+   "யானை பிளிறும்",
+   "குதிரை பிளிறும்"
+  ],
+  "o_en": [
+   "Lion crows",
+   "Elephant neighs",
+   "Elephant trumpets",
+   "Horse trumpets"
+  ],
+  "ans": "C",
+  "exp_en": "Traditionally an elephant பிளிறும், a horse கனைக்கும், a lion முழங்கும், a rooster கூவும்.",
+  "exp_ta": "யானை பிளிறும், குதிரை கனைக்கும், சிங்கம் முழங்கும், சேவல் கூவும் என்பவை மரபு."
+ },
+ {
+  "n": 37,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'Affidavit' என்பதற்கு நிகரான தமிழ்ச் சொல் எது?",
+  "q_en": "Tamil equivalent of 'Affidavit':",
+  "o_ta": [
+   "குற்றப்பத்திரிகை",
+   "பிணை",
+   "உறுதிமொழிப் பத்திரம்",
+   "தீர்ப்பு"
+  ],
+  "o_en": [
+   "Charge sheet",
+   "Bail",
+   "Sworn statement",
+   "Judgement"
+  ],
+  "ans": "C",
+  "exp_en": "Affidavit = உறுதிமொழிப் பத்திரம். பிணை is bail, குற்றப்பத்திரிகை charge sheet, தீர்ப்பு judgement.",
+  "exp_ta": "Affidavit – உறுதிமொழிப் பத்திரம்; Bail – பிணை; Charge sheet – குற்றப்பத்திரிகை; Judgement – தீர்ப்பு."
+ },
+ {
+  "n": 38,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'Telescope' என்பதற்கு நிகரான தமிழ்ச் சொல் எது?",
+  "q_en": "Tamil equivalent of 'Telescope':",
+  "o_ta": [
+   "தொலைக்காட்சி",
+   "நுண்ணோக்கி",
+   "தொலைபேசி",
+   "தொலைநோக்கி"
+  ],
+  "o_en": [
+   "Television",
+   "Microscope",
+   "Telephone",
+   "Telescope"
+  ],
+  "ans": "D",
+  "exp_en": "Telescope = தொலைநோக்கி; நுண்ணோக்கி is microscope, தொலைக்காட்சி television.",
+  "exp_ta": "Telescope – தொலைநோக்கி; Microscope – நுண்ணோக்கி; Television – தொலைக்காட்சி."
+ },
+ {
+  "n": 39,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'Autobiography' என்பதற்கு நிகரான தமிழ்ச் சொல் எது?",
+  "q_en": "Tamil equivalent of 'Autobiography':",
+  "o_ta": [
+   "கட்டுரை",
+   "தன்வரலாறு",
+   "புதினம்",
+   "வாழ்க்கை வரலாறு"
+  ],
+  "o_en": [
+   "Essay",
+   "Autobiography",
+   "Novel",
+   "Biography"
+  ],
+  "ans": "B",
+  "exp_en": "Autobiography = தன்வரலாறு; வாழ்க்கை வரலாறு is biography (written by another person).",
+  "exp_ta": "Autobiography – தன்வரலாறு; Biography – வாழ்க்கை வரலாறு; Novel – புதினம்."
+ },
+ {
+  "n": 40,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பத்துப்பாட்டு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'குறிஞ்சிப்பாட்டு' நூலின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote 'Kurinjippattu'?",
+  "o_ta": [
+   "ஔவையார்",
+   "பரணர்",
+   "கபிலர்",
+   "நக்கீரர்"
+  ],
+  "o_en": [
+   "Avvaiyar",
+   "Paranar",
+   "Kapilar",
+   "Nakkeerar"
+  ],
+  "ans": "C",
+  "exp_en": "Kurinjippattu (one of the Pathuppattu) is by Kapilar, composed to teach Tamil akam tradition to the Aryan king Pirakathan. Nakkeerar wrote Thirumurugaatruppadai and Nedunalvaadai.",
+  "exp_ta": "பத்துப்பாட்டு நூல்களுள் ஒன்றான குறிஞ்சிப்பாட்டைப் பாடியவர் கபிலர்; ஆரிய அரசன் பிரகத்தனுக்குத் தமிழ் அகப்பொருள் மரபை உணர்த்தப் பாடப்பட்டது. நக்கீரர் திருமுருகாற்றுப்படை, நெடுநல்வாடை ஆகியவற்றைப் பாடினார்."
+ }
+]

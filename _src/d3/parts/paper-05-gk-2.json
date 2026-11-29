@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Biology",
+  "topic": "Blood groups",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அனைவருக்கும் வழங்குநர்' (universal donor) எனக் கருதப்படும் இரத்த வகை",
+  "q_en": "The blood group regarded as the 'universal donor' is",
+  "o_ta": [
+   "AB பாசிட்டிவ்",
+   "O நெகட்டிவ்",
+   "A பாசிட்டிவ்",
+   "B நெகட்டிவ்"
+  ],
+  "o_en": [
+   "AB positive",
+   "O negative",
+   "A positive",
+   "B negative"
+  ],
+  "ans": "B",
+  "exp_en": "O-negative red cells carry no A, B or Rh(D) antigen, so they can be given to any recipient in an emergency. AB positive is the universal recipient.",
+  "exp_ta": "O நெகட்டிவ் சிவப்பணுக்களில் A, B, Rh(D) எதிர்ப்புத்தூண்டிகள் இல்லை; எனவே அனைவருக்கும் வழங்கலாம். AB பாசிட்டிவ் – அனைவரிடமிருந்தும் பெறுநர்."
+ },
+ {
+  "n": 22,
+  "subject": "Biology",
+  "topic": "Components of blood",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na. இரத்தச் சிவப்பணுக்கள் – 1. இரத்தம் உறைதல்\nb. இரத்த வெள்ளையணுக்கள் – 2. ஆக்சிஜனைக் கடத்துதல்\nc. இரத்தத் தட்டுகள் – 3. நோய்த்தொற்றை எதிர்த்தல்\nd. பிளாஸ்மா – 4. ஊட்டப்பொருள், ஹார்மோன்களைக் கடத்தும் திரவப் பகுதி",
+  "q_en": "Match the following:\na. Red blood cells – 1. Clotting of blood\nb. White blood cells – 2. Transport of oxygen\nc. Platelets – 3. Fighting infection\nd. Plasma – 4. Fluid part carrying nutrients and hormones",
+  "o_ta": [
+   "a-2, b-3, c-1, d-4",
+   "a-2, b-1, c-3, d-4",
+   "a-3, b-2, c-1, d-4",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "o_en": [
+   "a-2, b-3, c-1, d-4",
+   "a-2, b-1, c-3, d-4",
+   "a-3, b-2, c-1, d-4",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "RBCs carry O₂ through haemoglobin; WBCs defend against infection; platelets (thrombocytes) start clotting; plasma (about 55% of blood) carries dissolved nutrients, hormones and wastes.",
+  "exp_ta": "சிவப்பணு – ஹீமோகுளோபின் மூலம் O₂ கடத்தல்; வெள்ளையணு – நோய் எதிர்ப்பு; தட்டுகள் – உறைதல்; பிளாஸ்மா (சுமார் 55%) – ஊட்டப்பொருள், ஹார்மோன் கடத்தல்."
+ },
+ {
+  "n": 23,
+  "subject": "Biology",
+  "topic": "Red blood cells",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மனித இரத்தச் சிவப்பணுவின் சராசரி வாழ்நாள்",
+  "q_en": "The average lifespan of a human red blood cell is about",
+  "o_ta": [
+   "12 நாள்கள்",
+   "30 நாள்கள்",
+   "60 நாள்கள்",
+   "120 நாள்கள்"
+  ],
+  "o_en": [
+   "12 days",
+   "30 days",
+   "60 days",
+   "120 days"
+  ],
+  "ans": "D",
+  "exp_en": "Human RBCs live about 120 days and are then destroyed mainly in the spleen (the 'graveyard of RBCs').",
+  "exp_ta": "மனிதச் சிவப்பணுக்கள் சுமார் 120 நாள்கள் வாழ்ந்து, பின் பெரும்பாலும் மண்ணீரலில் அழிக்கப்படுகின்றன."
+ },
+ {
+  "n": 24,
+  "subject": "Biology",
+  "topic": "Blood pressure",
+  "diff": "E",
+  "type": "statement",
+  "q_ta": "கூற்று I: இயல்பான இரத்த அழுத்தம் 120/80 mm Hg-இல் 120 என்பது சுருக்க அழுத்தம் (systolic) ஆகும்.\nகூற்று II: இரத்த அழுத்தம் ஸ்பிக்மோமானோமீட்டரால் அளக்கப்படுகிறது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Statement I: In the normal blood pressure of 120/80 mm Hg, 120 is the systolic pressure.\nStatement II: Blood pressure is measured with a sphygmomanometer.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Both I and II are wrong"
+  ],
+  "ans": "C",
+  "exp_en": "The upper value (120) is systolic pressure during ventricular contraction; the lower (80) is diastolic. A sphygmomanometer measures it. Both statements are correct.",
+  "exp_ta": "மேல் மதிப்பு 120 – வென்ட்ரிக்கிள் சுருங்கும்போதுள்ள சுருக்க அழுத்தம்; 80 – விரிவு அழுத்தம். ஸ்பிக்மோமானோமீட்டரால் அளக்கப்படுகிறது. இரண்டும் சரி."
+ },
+ {
+  "n": 25,
+  "subject": "Biology",
+  "topic": "Rh factor",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "எரித்ரோபிளாஸ்டோசிஸ் ஃபீட்டாலிஸ் (Rh பொருந்தாமை) நோய் பொதுவாக எந்தச் சூழலில் இரண்டாவது கருவைப் பாதிக்கும்?",
+  "q_en": "Erythroblastosis foetalis (Rh incompatibility) usually affects the second child when",
+  "o_ta": [
+   "தாய் Rh நெகட்டிவ், கரு Rh பாசிட்டிவ்",
+   "தாய் Rh பாசிட்டிவ், கரு Rh நெகட்டிவ்",
+   "தாய், கரு இருவரும் Rh நெகட்டிவ்",
+   "தாய், கரு இருவரும் Rh பாசிட்டிவ்"
+  ],
+  "o_en": [
+   "the mother is Rh negative and the foetus is Rh positive",
+   "the mother is Rh positive and the foetus is Rh negative",
+   "both mother and foetus are Rh negative",
+   "both mother and foetus are Rh positive"
+  ],
+  "ans": "A",
+  "exp_en": "An Rh-negative mother becomes sensitised to Rh-positive foetal blood at the first delivery; in the next Rh-positive pregnancy her anti-Rh antibodies cross the placenta and destroy foetal RBCs. An Rh-positive mother makes no anti-Rh antibodies.",
+  "exp_ta": "Rh நெகட்டிவ் தாய் முதல் பிரசவத்தில் Rh பாசிட்டிவ் கரு இரத்தத்தால் உணர்வூட்டப்படுகிறார்; அடுத்த Rh பாசிட்டிவ் கர்ப்பத்தில் அவரது எதிர்ப்பொருள்கள் கருவின் சிவப்பணுக்களை அழிக்கின்றன."
+ },
+ {
+  "n": 26,
+  "subject": "Diet & Nutrition",
+  "topic": "Vitamin deficiency diseases",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "வைட்டமின் – குறைபாட்டு நோய் இணைகளில் தவறானது எது?",
+  "q_en": "Which vitamin – deficiency disease pair is wrong?",
+  "o_ta": [
+   "வைட்டமின் B3 (நியாசின்) – பெல்லாக்ரா",
+   "வைட்டமின் C – ஸ்கர்வி",
+   "வைட்டமின் D – ரிக்கெட்ஸ்",
+   "வைட்டமின் B12 – மாலைக்கண் நோய்"
+  ],
+  "o_en": [
+   "Vitamin B3 (niacin) – Pellagra",
+   "Vitamin C – Scurvy",
+   "Vitamin D – Rickets",
+   "Vitamin B12 – Night blindness"
+  ],
+  "ans": "D",
+  "exp_en": "Vitamin B12 deficiency causes pernicious anaemia; night blindness is due to vitamin A deficiency. The other three pairs are correct.",
+  "exp_ta": "B12 குறைபாடு – பெர்னிஷியஸ் இரத்தசோகை; மாலைக்கண் நோய் வைட்டமின் A குறைபாட்டால் வருகிறது."
+ },
+ {
+  "n": 27,
+  "subject": "Diet & Nutrition",
+  "topic": "Energy value of nutrients",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "ஒரு கிராமுக்கு அதிக ஆற்றல் (சுமார் 9 கிலோ கலோரி) தரும் ஊட்டச்சத்து",
+  "q_en": "The nutrient that gives the most energy per gram (about 9 kcal) is",
+  "o_ta": [
+   "கார்போஹைட்ரேட்",
+   "கொழுப்பு",
+   "புரதம்",
+   "வைட்டமின்"
+  ],
+  "o_en": [
+   "Carbohydrate",
+   "Fat",
+   "Protein",
+   "Vitamin"
+  ],
+  "ans": "B",
+  "exp_en": "Fat yields about 9 kcal/g, while carbohydrates and proteins give about 4 kcal/g each. Vitamins give no energy.",
+  "exp_ta": "கொழுப்பு சுமார் 9 kcal/g; கார்போஹைட்ரேட், புரதம் ஒவ்வொன்றும் சுமார் 4 kcal/g. வைட்டமின்கள் ஆற்றல் தருவதில்லை."
+ },
+ {
+  "n": 28,
+  "subject": "Diet & Nutrition",
+  "topic": "Body Mass Index",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "72 kg எடையும் 1.5 m உயரமும் உடைய ஒருவரின் உடல் நிறை குறியீட்டெண் (BMI)",
+  "q_en": "The Body Mass Index (BMI) of a person weighing 72 kg with a height of 1.5 m is",
+  "o_ta": [
+   "48",
+   "24",
+   "32",
+   "36"
+  ],
+  "o_en": [
+   "48",
+   "24",
+   "32",
+   "36"
+  ],
+  "ans": "C",
+  "exp_en": "BMI = weight (kg) ÷ height² (m²) = 72 ÷ (1.5 × 1.5) = 72 ÷ 2.25 = 32, which falls in the obese range (≥ 30). 48 comes from wrongly dividing by 1.5 only.",
+  "exp_ta": "BMI = எடை ÷ உயரம்² = 72 ÷ 2.25 = 32 (30-க்கு மேல் – உடல் பருமன்). 1.5-ஆல் மட்டும் வகுத்தால் 48 என்ற தவறான விடை வரும்."
+ },
+ {
+  "n": 29,
+  "subject": "Environment",
+  "topic": "Ozone layer and protocols",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று I: ஓசோன் படலத்தைக் காப்பதற்கான மாண்ட்ரீல் நெறிமுறை 1997-இல் ஜப்பானின் கியோட்டோ நகரில் கையெழுத்தானது.\nகூற்று II: ஓசோன் படலம் பெரும்பாலும் வளிமண்டலத்தின் அடிவளிமண்டலத்தில் (troposphere) உள்ளது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Statement I: The Montreal Protocol for protecting the ozone layer was signed at Kyoto, Japan, in 1997.\nStatement II: The ozone layer lies mainly in the troposphere.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Both I and II are wrong"
+  ],
+  "ans": "D",
+  "exp_en": "The Montreal Protocol was adopted in 1987 at Montreal to phase out ozone-depleting substances such as CFCs; Kyoto (1997) is the greenhouse-gas protocol (I is wrong). The ozone layer is in the stratosphere (II is wrong).",
+  "exp_ta": "மாண்ட்ரீல் நெறிமுறை 1987-இல் மாண்ட்ரீலில் CFC போன்ற ஓசோன் சிதைக்கும் பொருள்களைக் கட்டுப்படுத்த ஏற்கப்பட்டது; 1997 கியோட்டோ நெறிமுறை பசுமை இல்ல வாயுக்கள் பற்றியது (I தவறு). ஓசோன் படலம் மீவளிமண்டலத்தில் உள்ளது (II தவறு)."
+ },
+ {
+  "n": 30,
+  "subject": "Environment",
+  "topic": "Water pollution – BOD",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "ஒரு நீர் மாதிரியில் உயிர்வேதி ஆக்சிஜன் தேவை (BOD) மிக அதிகமாக இருப்பது எதைக் காட்டுகிறது?",
+  "q_en": "A very high Biochemical Oxygen Demand (BOD) of a water sample indicates",
+  "o_ta": [
+   "கரிமப் பொருள் மாசு அதிகம்",
+   "நீர் மிகத் தூய்மையானது",
+   "கரைந்த ஆக்சிஜன் மிக அதிகம்",
+   "நுண்ணுயிரிகள் முற்றிலும் இல்லை"
+  ],
+  "o_en": [
+   "heavy organic pollution",
+   "the water is very pure",
+   "dissolved oxygen is very high",
+   "microbes are completely absent"
+  ],
+  "ans": "A",
+  "exp_en": "BOD is the oxygen microbes need to decompose organic matter; more organic waste (e.g. sewage) means higher BOD and lower dissolved oxygen. Clean water has a low BOD.",
+  "exp_ta": "BOD என்பது கரிமப் பொருள்களைச் சிதைக்க நுண்ணுயிரிகளுக்குத் தேவைப்படும் ஆக்சிஜன்; கழிவுநீர் அதிகம் எனில் BOD அதிகம், கரைந்த ஆக்சிஜன் குறைவு."
+ },
+ {
+  "n": 31,
+  "subject": "Environment",
+  "topic": "Biodiversity hotspots",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் இந்தியாவில் உள்ள உயிர்ப்பன்மைச் செறிவிடம் (biodiversity hotspot) அல்லாதது எது?",
+  "q_en": "Which of the following is NOT a biodiversity hotspot found in India?",
+  "o_ta": [
+   "மேற்குத் தொடர்ச்சி மலை",
+   "இந்தோ-பர்மா",
+   "தார் பாலைவனம்",
+   "இமயமலை"
+  ],
+  "o_en": [
+   "Western Ghats",
+   "Indo-Burma",
+   "Thar Desert",
+   "Himalaya"
+  ],
+  "ans": "C",
+  "exp_en": "India shares four hotspots: Western Ghats–Sri Lanka, Himalaya, Indo-Burma and Sundaland (Nicobar Islands). The Thar Desert is not one.",
+  "exp_ta": "இந்தியாவின் நான்கு செறிவிடங்கள்: மேற்குத் தொடர்ச்சி மலை–இலங்கை, இமயமலை, இந்தோ-பர்மா, சுந்தாலாந்து (நிகோபார்). தார் பாலைவனம் அதில் இல்லை."
+ },
+ {
+  "n": 32,
+  "subject": "Environment",
+  "topic": "Eutrophication",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "குளங்கள், ஏரிகளில் பாசிப் பெருக்கம் (eutrophication) ஏற்பட முக்கியக் காரணம்",
+  "q_en": "The main cause of eutrophication (algal bloom) in ponds and lakes is",
+  "o_ta": [
+   "கன உலோகங்கள்",
+   "நைட்ரேட், பாஸ்பேட் ஊட்டப்பொருள்கள்",
+   "குளோரோஃப்ளூரோ கார்பன்கள்",
+   "கார்பன் மோனாக்சைடு"
+  ],
+  "o_en": [
+   "Heavy metals",
+   "Nitrate and phosphate nutrients",
+   "Chlorofluorocarbons",
+   "Carbon monoxide"
+  ],
+  "ans": "B",
+  "exp_en": "Run-off of fertilisers and detergents adds nitrates and phosphates, which make algae grow explosively; their decay uses up dissolved oxygen and kills fish.",
+  "exp_ta": "உரம், சலவைத்தூள் கழிவுகளால் நைட்ரேட், பாஸ்பேட் சேர்ந்து பாசி பெருகுகிறது; அவை அழுகும்போது கரைந்த ஆக்சிஜன் குறைந்து மீன்கள் இறக்கின்றன."
+ },
+ {
+  "n": 33,
+  "subject": "Geography",
+  "topic": "West-flowing rivers",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பிளவுப் பள்ளத்தாக்கு (rift valley) வழியே மேற்கு நோக்கிப் பாய்ந்து அரபிக் கடலில் கலக்கும் ஆறு",
+  "q_en": "Which river flows westward through a rift valley and drains into the Arabian Sea?",
+  "o_ta": [
+   "கோதாவரி",
+   "கிருஷ்ணா",
+   "மகாநதி",
+   "நர்மதை"
+  ],
+  "o_en": [
+   "Godavari",
+   "Krishna",
+   "Mahanadi",
+   "Narmada"
+  ],
+  "ans": "D",
+  "exp_en": "The Narmada flows west between the Vindhya and Satpura ranges in a rift valley and forms an estuary at the Gulf of Khambhat. Godavari, Krishna and Mahanadi flow east to the Bay of Bengal and form deltas.",
+  "exp_ta": "நர்மதை விந்திய–சாத்பூரா மலைகளுக்கு இடையிலான பிளவுப் பள்ளத்தாக்கில் மேற்கே பாய்ந்து காம்பே வளைகுடாவில் கழிமுகம் அமைக்கிறது. மற்றவை கிழக்கே வங்கக் கடலில் கலந்து டெல்டா அமைக்கின்றன."
+ },
+ {
+  "n": 34,
+  "subject": "Geography",
+  "topic": "Western and Eastern Ghats",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: மேற்குத் தொடர்ச்சி மலைகள் கிழக்குத் தொடர்ச்சி மலைகளைவிட உயரமானவை, தொடர்ச்சியானவை.\nகூற்று II: தீபகற்ப இந்தியாவின் மிக உயர்ந்த சிகரம் தொட்டபெட்டா ஆகும்.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Statement I: The Western Ghats are higher and more continuous than the Eastern Ghats.\nStatement II: Doddabetta is the highest peak of Peninsular India.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Both I and II are wrong"
+  ],
+  "ans": "A",
+  "exp_en": "The Western Ghats are continuous, while the Eastern Ghats are broken by rivers (I is correct). The highest peak of Peninsular India is Anamudi (2,695 m) in Kerala; Doddabetta (2,637 m) is the highest in the Nilgiris (II is wrong).",
+  "exp_ta": "மேற்குத் தொடர்ச்சி மலைகள் தொடர்ச்சியானவை; கிழக்குத் தொடர்ச்சி மலைகள் ஆறுகளால் இடையிடையே பிரிக்கப்பட்டவை (I சரி). தீபகற்ப இந்தியாவின் உயர்ந்த சிகரம் ஆனைமுடி (2,695 மீ, கேரளா); தொட்டபெட்டா நீலகிரியின் உயர்ந்த சிகரம் (II தவறு)."
+ },
+ {
+  "n": 35,
+  "subject": "Geography",
+  "topic": "Peninsular rivers – sources",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "ஆறு – தோற்றுவாய் பொருத்துக:\na. கோதாவரி – 1. மகாபலேஷ்வர்\nb. கிருஷ்ணா – 2. சிஹாவா (சத்தீஸ்கர்)\nc. காவிரி – 3. திரியம்பகேஷ்வர் (நாசிக்)\nd. மகாநதி – 4. தலைக்காவிரி (குடகு)",
+  "q_en": "Match the river with its source:\na. Godavari – 1. Mahabaleshwar\nb. Krishna – 2. Sihawa (Chhattisgarh)\nc. Kaveri – 3. Trimbakeshwar (Nashik)\nd. Mahanadi – 4. Talakaveri (Kodagu)",
+  "o_ta": [
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-1, c-4, d-2",
+   "a-4, b-1, c-3, d-2"
+  ],
+  "o_en": [
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-1, c-4, d-2",
+   "a-4, b-1, c-3, d-2"
+  ],
+  "ans": "C",
+  "exp_en": "Godavari rises at Trimbakeshwar near Nashik; Krishna near Mahabaleshwar; Kaveri at Talakaveri in the Brahmagiri hills of Kodagu; Mahanadi near Sihawa in Chhattisgarh. So a-3, b-1, c-4, d-2.",
+  "exp_ta": "கோதாவரி – திரியம்பகேஷ்வர்; கிருஷ்ணா – மகாபலேஷ்வர்; காவிரி – குடகு பிரம்மகிரியில் தலைக்காவிரி; மகாநதி – சிஹாவா. எனவே a-3, b-1, c-4, d-2."
+ },
+ {
+  "n": 36,
+  "subject": "Geography",
+  "topic": "Himalayan ranges",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "இமயமலைத் தொடர்கள் – மாற்றுப் பெயர் இணைகளில் தவறானது எது?",
+  "q_en": "Which Himalayan range – alternative name pair is wrong?",
+  "o_ta": [
+   "பெரிய இமயமலை – ஹிமாத்ரி",
+   "சிறிய இமயமலை – சிவாலிக்",
+   "வெளி இமயமலை – சிவாலிக்",
+   "பூர்வாஞ்சல் – பட்காய், நாகா, மிசோ குன்றுகள்"
+  ],
+  "o_en": [
+   "Greater Himalaya – Himadri",
+   "Lesser Himalaya – Shiwalik",
+   "Outer Himalaya – Shiwalik",
+   "Purvanchal – Patkai, Naga and Mizo hills"
+  ],
+  "ans": "B",
+  "exp_en": "The Lesser (Middle) Himalaya is called Himachal; the Shiwalik is the Outer Himalaya. So the Lesser Himalaya – Shiwalik pair is wrong.",
+  "exp_ta": "சிறிய (நடு) இமயமலை 'ஹிமாச்சல்' என அழைக்கப்படுகிறது; சிவாலிக் என்பது வெளி இமயமலை. எனவே அந்த இணை தவறு."
+ },
+ {
+  "n": 37,
+  "subject": "Geography",
+  "topic": "Peninsular rivers",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'தட்சிண கங்கை' என அழைக்கப்படும், தீபகற்ப இந்தியாவின் மிக நீளமான ஆறு",
+  "q_en": "The longest river of Peninsular India, called the 'Dakshin Ganga', is the",
+  "o_ta": [
+   "கோதாவரி",
+   "கிருஷ்ணா",
+   "காவிரி",
+   "நர்மதை"
+  ],
+  "o_en": [
+   "Godavari",
+   "Krishna",
+   "Kaveri",
+   "Narmada"
+  ],
+  "ans": "A",
+  "exp_en": "The Godavari (about 1,465 km) is the longest peninsular river and is called the Dakshin Ganga. Krishna is the second longest east-flowing peninsular river.",
+  "exp_ta": "கோதாவரி (சுமார் 1,465 கி.மீ) தீபகற்பத்தின் மிக நீளமான ஆறு; 'தட்சிண கங்கை' எனப்படுகிறது."
+ },
+ {
+  "n": 38,
+  "subject": "Geography",
+  "topic": "Indus river system",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் சிந்து நதியின் துணையாறு அல்லாதது எது?",
+  "q_en": "Which of the following is NOT a tributary of the Indus?",
+  "o_ta": [
+   "ஜீலம்",
+   "செனாப்",
+   "சட்லஜ்",
+   "கோமதி"
+  ],
+  "o_en": [
+   "Jhelum",
+   "Chenab",
+   "Sutlej",
+   "Gomti"
+  ],
+  "ans": "D",
+  "exp_en": "Jhelum, Chenab, Ravi, Beas and Sutlej are the five Punjab tributaries of the Indus. The Gomti joins the Ganga.",
+  "exp_ta": "ஜீலம், செனாப், ராவி, பியாஸ், சட்லஜ் – சிந்துவின் ஐந்து பஞ்சாப் துணையாறுகள். கோமதி கங்கையுடன் கலக்கிறது."
+ },
+ {
+  "n": 39,
+  "subject": "Geography",
+  "topic": "Brahmaputra",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பிரம்மபுத்திரா நதி அருணாச்சலப் பிரதேசத்தில் நுழையும்போது எப்பெயரால் அழைக்கப்படுகிறது?",
+  "q_en": "By what name is the Brahmaputra known where it enters Arunachal Pradesh?",
+  "o_ta": [
+   "சாங்போ",
+   "ஜமுனா",
+   "திஹாங் (சியாங்)",
+   "பத்மா"
+  ],
+  "o_en": [
+   "Tsangpo",
+   "Jamuna",
+   "Dihang (Siang)",
+   "Padma"
+  ],
+  "ans": "C",
+  "exp_en": "It is the Tsangpo in Tibet, the Dihang or Siang in Arunachal Pradesh, the Brahmaputra in Assam and the Jamuna in Bangladesh. Padma is the Ganga in Bangladesh.",
+  "exp_ta": "திபெத்தில் சாங்போ, அருணாச்சலில் திஹாங்/சியாங், அசாமில் பிரம்மபுத்திரா, வங்கதேசத்தில் ஜமுனா. பத்மா என்பது வங்கதேசத்தில் கங்கை."
+ },
+ {
+  "n": 40,
+  "subject": "Geography",
+  "topic": "Plateaus of India",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஆரவல்லி மலைக்கும் விந்திய மலைக்கும் இடையே அமைந்துள்ள பீடபூமி",
+  "q_en": "Which plateau lies between the Aravalli range and the Vindhya range?",
+  "o_ta": [
+   "சோட்டா நாக்பூர் பீடபூமி",
+   "மால்வா பீடபூமி",
+   "மேகாலயா பீடபூமி",
+   "தக்காணப் பீடபூமி"
+  ],
+  "o_en": [
+   "Chota Nagpur plateau",
+   "Malwa plateau",
+   "Meghalaya plateau",
+   "Deccan plateau"
+  ],
+  "ans": "B",
+  "exp_en": "The Malwa plateau is bounded by the Aravallis on the north-west and the Vindhyas on the south. The Deccan plateau lies south of the Satpuras; Chota Nagpur is in the north-east of the peninsula.",
+  "exp_ta": "மால்வா பீடபூமி வடமேற்கில் ஆரவல்லி, தெற்கில் விந்திய மலைகளால் சூழப்பட்டுள்ளது. தக்காணப் பீடபூமி சாத்பூராவுக்குத் தெற்கே உள்ளது."
+ }
+]

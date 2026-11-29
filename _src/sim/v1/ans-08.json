@@ -1,0 +1,734 @@
+[
+ {
+  "id": "04-245",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-246",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-247",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-248",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-249",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-250",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Order ambiguous: English company (1600) predates Dutch (1602) but textbooks often list Portuguese, Dutch, English, French; options A and B both defensible."
+ },
+ {
+  "id": "04-251",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-252",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-253",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-254",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-255",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-256",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-257",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-258",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-259",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-260",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-261",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-262",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-263",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-264",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-265",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-266",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-267",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-268",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-269",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-270",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-271",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-272",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-273",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-274",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-275",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-276",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-277",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-278",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-279",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-280",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-281",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-282",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-283",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-284",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-285",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-286",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-287",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-288",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-289",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-290",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-291",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-292",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-293",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-294",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-295",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-296",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-297",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-298",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-299",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-300",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-301",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-302",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-303",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-304",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-305",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-306",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-307",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-308",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-309",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-310",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-311",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-312",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Annie Besant (1917) was first woman president; Sarojini Naidu first Indian woman; Nellie Sengupta also listed; ambiguous."
+ },
+ {
+  "id": "04-313",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-314",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-315",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-316",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-317",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-318",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-319",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-320",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-321",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-322",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-323",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-324",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-325",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-326",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-327",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-328",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-329",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-330",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-331",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-332",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-333",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-334",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-335",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-336",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-337",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-338",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-339",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-340",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-341",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-342",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-343",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-344",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-345",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-346",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-347",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-348",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-349",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-350",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-351",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-352",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-353",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-354",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-355",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-356",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-357",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-358",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-359",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-360",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-361",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-362",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-363",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-364",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-365",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "04-366",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ }
+]

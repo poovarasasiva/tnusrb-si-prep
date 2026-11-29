@@ -1,0 +1,482 @@
+[
+ {
+  "n": 81,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – சீவகசிந்தாமணி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சீவகசிந்தாமணி எத்தனை இலம்பகங்களைக் கொண்டது?",
+  "q_en": "How many ilambakams does Seevaka Sinthamani have?",
+  "o_ta": [
+   "10",
+   "13",
+   "30",
+   "33"
+  ],
+  "o_en": [
+   "10",
+   "13",
+   "30",
+   "33"
+  ],
+  "ans": "B",
+  "exp_ta": "சீவகசிந்தாமணி 13 இலம்பகங்களைக் கொண்டது; முதல் இலம்பகம் நாமகள் இலம்பகம், இறுதியானது முத்தி இலம்பகம்.",
+  "exp_en": "Seevaka Sinthamani is divided into 13 ilambakams, from Namagal Ilambakam to Mukthi Ilambakam."
+ },
+ {
+  "n": 82,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – சுட்டு",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "\"அவ்வீடு\" – இதில் உள்ள சுட்டு _______.",
+  "q_en": "The demonstrative in 'avveedu' is ___.",
+  "o_ta": [
+   "புறச்சுட்டு",
+   "அகச்சுட்டு",
+   "அகவினா",
+   "புறவினா"
+  ],
+  "o_en": [
+   "Purachchuttu",
+   "Agachchuttu",
+   "Agavinaa",
+   "Puravinaa"
+  ],
+  "ans": "A",
+  "exp_ta": "சுட்டெழுத்து சொல்லுக்கு உள்ளேயே பிரிக்க முடியாமல் இருப்பது அகச்சுட்டு (அவன்); சொல்லுக்கு வெளியே நின்று சுட்டுவது புறச்சுட்டு (அவ்வீடு = அ + வீடு).",
+  "exp_en": "In 'avan' the 'a' is inseparable (agachchuttu); in 'avveedu' it stands outside 'veedu' (purachchuttu)."
+ },
+ {
+  "n": 83,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – சிறப்புப் பெயர்",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "பொருத்தமான இணையைத் தேர்ந்தெடு.",
+  "q_en": "Choose the correctly matched pair.",
+  "o_ta": [
+   "சொல்லின் செல்வர் – பாரதிதாசன்",
+   "சிலம்புச் செல்வர் – கண்ணதாசன்",
+   "தமிழ்த் தென்றல் – திரு.வி.க.",
+   "கவிக்குயில் – ஔவையார்"
+  ],
+  "o_en": [
+   "Sollin Selvar – Bharathidasan",
+   "Silambu Selvar – Kannadasan",
+   "Tamil Thendral – Thiru.Vi.Ka.",
+   "Kavikkuyil – Avvaiyar"
+  ],
+  "ans": "C",
+  "exp_ta": "திரு.வி.க. 'தமிழ்த் தென்றல்'. சொல்லின் செல்வர் – ரா.பி. சேதுப்பிள்ளை; சிலம்புச் செல்வர் – ம.பொ.சி.; கவிக்குயில் – சரோஜினி நாயுடு.",
+  "exp_en": "Tamil Thendral = Thiru.Vi.Ka.; Sollin Selvar = Ra.Pi. Sethu Pillai; Silambu Selvar = Ma.Po.Si.; Kavikkuyil = Sarojini Naidu."
+ },
+ {
+  "n": 84,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதியார்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "\"யாமறிந்த மொழிகளிலே தமிழ்மொழி போல்\nஇனிதாவது எங்கும் காணோம்\" – எனப் பாடியவர்?",
+  "q_en": "Who wrote 'Yaamarindha mozhigalile…'?",
+  "o_ta": [
+   "பாரதிதாசன்",
+   "கவிமணி",
+   "பாரதியார்",
+   "வாணிதாசன்"
+  ],
+  "o_en": [
+   "Bharathidasan",
+   "Kavimani",
+   "Bharathiyar",
+   "Vanidasan"
+  ],
+  "ans": "C",
+  "exp_ta": "தமிழின் இனிமையைப் போற்றும் இவ்வடிகள் மகாகவி பாரதியார் பாடியவை.",
+  "exp_en": "These lines praising Tamil are by Mahakavi Bharathiyar."
+ },
+ {
+  "n": 85,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – பிறப்பு",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று 1: வல்லின எழுத்துகள் மார்பை இடமாகக் கொண்டு பிறக்கும்.\nகூற்று 2: மெல்லின எழுத்துகள் கழுத்தை இடமாகக் கொண்டு பிறக்கும்.",
+  "q_en": "S1: Vallinam letters arise from the chest. S2: Mellinam letters arise from the neck.",
+  "o_ta": [
+   "1 மட்டும் சரி",
+   "2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only 1 is true",
+   "Only 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "A",
+  "exp_ta": "வல்லினம் – மார்பு; மெல்லினம் – மூக்கு; இடையினம் – கழுத்து. எனவே கூற்று 1 மட்டும் சரி.",
+  "exp_en": "Vallinam–chest, mellinam–nose, idaiyinam–neck; only S1 is true."
+ },
+ {
+  "n": 86,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாடு – பொது",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சென்னை மாநிலம் 'தமிழ்நாடு' எனப் பெயர் மாற்றம் பெற்று நடைமுறைக்கு வந்த ஆண்டு _______.",
+  "q_en": "Year the 'Tamil Nadu' renaming came into effect?",
+  "o_ta": [
+   "1956",
+   "1967",
+   "1972",
+   "1969"
+  ],
+  "o_en": [
+   "1956",
+   "1967",
+   "1972",
+   "1969"
+  ],
+  "ans": "D",
+  "exp_ta": "அண்ணா முதல்வராக இருந்தபோது 1967-இல் தீர்மானம் நிறைவேறியது; பெயர் மாற்றம் 14 ஜனவரி 1969 முதல் நடைமுறைக்கு வந்தது.",
+  "exp_en": "The resolution passed in 1967 under Anna; the name took effect on 14 January 1969."
+ },
+ {
+  "n": 87,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – கம்பராமாயணம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "கம்பர் தம் நூலுக்கு இட்ட பெயர் _______.",
+  "q_en": "The name Kambar gave his Ramayana?",
+  "o_ta": [
+   "இராமகாதை",
+   "இராமசரிதம்",
+   "இராமகீர்த்தனை",
+   "இராமாவதாரம்"
+  ],
+  "o_en": [
+   "Ramakathai",
+   "Ramacharitham",
+   "Ramakeerthanai",
+   "Ramavatharam"
+  ],
+  "ans": "D",
+  "exp_ta": "கம்பர் தம் நூலுக்கு 'இராமாவதாரம்' எனப் பெயரிட்டார்; பின்னர் அது கம்பராமாயணம் என வழங்கப்பட்டது.",
+  "exp_en": "Kambar titled it 'Ramavatharam'; it later came to be called Kambaramayanam."
+ },
+ {
+  "n": 88,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – வழுவமைதி",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "பசுவை \"என் அம்மை வந்தாள்\" என்று கூறுவது _______.",
+  "q_en": "Calling a cow 'my mother has come' is ___.",
+  "o_ta": [
+   "திணை வழுவமைதி",
+   "பால் வழுவமைதி",
+   "கால வழுவமைதி",
+   "மரபு வழுவமைதி"
+  ],
+  "o_en": [
+   "Thinai vazhuvamaidhi",
+   "Paal vazhuvamaidhi",
+   "Kaala vazhuvamaidhi",
+   "Marabu vazhuvamaidhi"
+  ],
+  "ans": "A",
+  "exp_ta": "அஃறிணையான பசுவை உவப்பின் காரணமாக உயர்திணையாகக் கூறியதால் இது திணை வழுவமைதி.",
+  "exp_en": "A non-human (cow) is spoken of as human out of affection: thinai vazhuvamaidhi."
+ },
+ {
+  "n": 89,
+  "subject": "Tamil Literature",
+  "topic": "அற இலக்கியம் – நாலடியார்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'வேளாண் வேதம்' என அழைக்கப்படும் நூல் _______.",
+  "q_en": "Which work is called 'Velaan Vedham'?",
+  "o_ta": [
+   "திரிகடுகம்",
+   "நாலடியார்",
+   "ஏலாதி",
+   "பழமொழி நானூறு"
+  ],
+  "o_en": [
+   "Thirikadugam",
+   "Naladiyar",
+   "Elathi",
+   "Pazhamozhi Nanooru"
+  ],
+  "ans": "B",
+  "exp_ta": "சமண முனிவர்கள் இயற்றிய நாலடியார் 'வேளாண் வேதம்' எனப் போற்றப்படுகிறது.",
+  "exp_en": "Naladiyar, by Jain monks, is called Velaan Vedham."
+ },
+ {
+  "n": 90,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – நிரல்நிறை",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "சொற்களை முதலில் வரிசையாக அமைத்து, அவற்றோடு தொடர்புடைய சொற்களைப் பின்னர் அதே வரிசையில் அமைப்பது _______ அணி.",
+  "q_en": "Listing words first and their related words later in the same order is ___ ani.",
+  "o_ta": [
+   "நிரல்நிறை",
+   "பின்வருநிலை",
+   "எடுத்துக்காட்டு உவமை",
+   "தீவக"
+  ],
+  "o_en": [
+   "Niralnirai",
+   "Pinvarunilai",
+   "Eduthukkaattu uvamai",
+   "Theevagam"
+  ],
+  "ans": "A",
+  "exp_ta": "நிரல் = வரிசை; வரிசையாக நிறுத்திய சொற்களுக்கு அதே வரிசையில் பொருள் அமைப்பது நிரல்நிறை அணி. ஒரே சொல் பலமுறை வருவது பின்வருநிலை.",
+  "exp_en": "Niral = order: items and their matches in the same order. Pinvarunilai is repetition of a word."
+ },
+ {
+  "n": 91,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாட்டுச் சான்றோர் – ஜி.டி. நாயுடு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'இந்தியாவின் எடிசன்' எனப் போற்றப்படும் கோவையைச் சேர்ந்தவர் _______.",
+  "q_en": "Who from Coimbatore is called the 'Edison of India'?",
+  "o_ta": [
+   "சி.வி. இராமன்",
+   "இராமானுஜன்",
+   "சுப்பிரமணியன் சந்திரசேகர்",
+   "ஜி.டி. நாயுடு"
+  ],
+  "o_en": [
+   "C.V. Raman",
+   "Ramanujan",
+   "S. Chandrasekhar",
+   "G.D. Naidu"
+  ],
+  "ans": "D",
+  "exp_ta": "பல கருவிகளைக் கண்டுபிடித்த கோவையைச் சேர்ந்த ஜி.டி. நாயுடு 'இந்தியாவின் எடிசன்' எனப்படுகிறார்.",
+  "exp_en": "Inventor G.D. Naidu of Coimbatore is called the Edison of India."
+ },
+ {
+  "n": 92,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சுரதா",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'உவமைக் கவிஞர்' என அழைக்கப்படுபவர் _______.",
+  "q_en": "Who is called 'Uvamai Kavignar'?",
+  "o_ta": [
+   "சுரதா",
+   "கண்ணதாசன்",
+   "வாணிதாசன்",
+   "முடியரசன்"
+  ],
+  "o_en": [
+   "Suratha",
+   "Kannadasan",
+   "Vanidasan",
+   "Mudiyarasan"
+  ],
+  "ans": "A",
+  "exp_ta": "உவமைகளைச் சிறப்பாகக் கையாண்ட சுரதா (இராசகோபாலன்) 'உவமைக் கவிஞர்' எனப்படுகிறார்.",
+  "exp_en": "Suratha (Rajagopalan) is famed for similes, hence 'Uvamai Kavignar'."
+ },
+ {
+  "n": 93,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – விகாரம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "\"மரம் + வேர் = மரவேர்\" – இப்புணர்ச்சியில் நிகழ்ந்த விகாரம் _______.",
+  "q_en": "Change in maram + ver = maraver?",
+  "o_ta": [
+   "தோன்றல்",
+   "திரிதல்",
+   "கெடுதல்",
+   "இயல்பு"
+  ],
+  "o_en": [
+   "Thondral (insertion)",
+   "Thirithal (change)",
+   "Keduthal (deletion)",
+   "Iyalbu (no change)"
+  ],
+  "ans": "C",
+  "exp_ta": "நிலைமொழி ஈற்று 'ம்' கெட்டு 'மரவேர்' ஆனதால் கெடுதல் விகாரம்.",
+  "exp_en": "The final 'm' of maram is dropped, so it is keduthal vikaram."
+ },
+ {
+  "n": 94,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – எட்டுத்தொகை",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: கலித்தொகை கலிப்பாவால் இயற்றப்பட்டது.\nகூற்று 2: ஐங்குறுநூற்றைத் தொகுத்தவர் புலத்துறை முற்றிய கூடலூர் கிழார்.",
+  "q_en": "S1: Kalithogai is composed in kalippa. S2: Ainkurunuru was compiled by Kudalur Kizhar.",
+  "o_ta": [
+   "1 மட்டும் சரி",
+   "2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only 1 is true",
+   "Only 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "C",
+  "exp_ta": "கலித்தொகை கலிப்பாவால் ஆனது; ஐங்குறுநூற்றைத் தொகுத்தவர் கூடலூர் கிழார். இரண்டும் சரி.",
+  "exp_en": "Both true: Kalithogai is in kalippa; Kudalur Kizhar compiled Ainkurunuru."
+ },
+ {
+  "n": 95,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – இலக்கண நூல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'நம்பி அகப்பொருள்' என்னும் இலக்கண நூலின் ஆசிரியர் _______.",
+  "q_en": "Author of the grammar 'Nambi Agapporul'?",
+  "o_ta": [
+   "தொல்காப்பியர்",
+   "நாற்கவிராச நம்பி",
+   "ஐயனாரிதனார்",
+   "புத்தமித்திரர்"
+  ],
+  "o_en": [
+   "Tholkappiyar",
+   "Narkaviraja Nambi",
+   "Aiyanarithanar",
+   "Buddhamithrar"
+  ],
+  "ans": "B",
+  "exp_ta": "நம்பி அகப்பொருள் (அகப்பொருள் விளக்கம்) – நாற்கவிராச நம்பி; புறப்பொருள் வெண்பாமாலை – ஐயனாரிதனார்; வீரசோழியம் – புத்தமித்திரர்.",
+  "exp_en": "Nambi Agapporul – Narkaviraja Nambi; Purapporul Venbamalai – Aiyanarithanar; Veerasozhiyam – Buddhamithrar."
+ },
+ {
+  "n": 96,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதினம்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "நூலை ஆசிரியருடன் பொருத்துக.\nஅ) கோபல்ல கிராமம் – 1) தி. ஜானகிராமன்\nஆ) அகல் விளக்கு – 2) இந்திரா பார்த்தசாரதி\nஇ) மோகமுள் – 3) கி. ராஜநாராயணன்\nஈ) குருதிப்புனல் – 4) மு. வரதராசனார்",
+  "q_en": "Match the novel with its author:\na) Gopalla Gramam b) Agal Vilakku c) Mogamul d) Kuruthippunal\n1) Thi. Janakiraman 2) Indira Parthasarathy 3) Ki. Rajanarayanan 4) Mu. Varadarasanar",
+  "o_ta": [
+   "அ-4, ஆ-3, இ-1, ஈ-2",
+   "அ-3, ஆ-4, இ-2, ஈ-1",
+   "அ-3, ஆ-4, இ-1, ஈ-2",
+   "அ-1, ஆ-4, இ-3, ஈ-2"
+  ],
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-1, b-4, c-3, d-2"
+  ],
+  "ans": "C",
+  "exp_ta": "கோபல்ல கிராமம் – கி.ரா.; அகல் விளக்கு – மு.வ.; மோகமுள் – தி. ஜானகிராமன்; குருதிப்புனல் – இந்திரா பார்த்தசாரதி.",
+  "exp_en": "Gopalla Gramam–Ki.Ra.; Agal Vilakku–Mu.Va.; Mogamul–Thi.Ja.; Kuruthippunal–Indira Parthasarathy."
+ },
+ {
+  "n": 97,
+  "subject": "Tamil Grammar",
+  "topic": "சேர்த்து எழுதுதல்",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "\"தமிழ் + இனிது\" – சேர்த்து எழுதுக.",
+  "q_en": "Join: thamizh + inithu.",
+  "o_ta": [
+   "தமிழ்இனிது",
+   "தமிழினிது",
+   "தமிழனிது",
+   "தமிழ்ழினிது"
+  ],
+  "o_en": [
+   "Thamizh inithu",
+   "Thamizhinithu",
+   "Thamizhanithu",
+   "Thamizhzhinithu"
+  ],
+  "ans": "B",
+  "exp_ta": "மெய்யீற்றின் முன் உயிர் வந்தால் உடல்மேல் உயிர் வந்து ஒன்றும்: ழ் + இ = ழி → தமிழினிது.",
+  "exp_en": "Consonant + vowel merge: zh + i = zhi, giving thamizhinithu."
+ },
+ {
+  "n": 98,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – வைணவம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நாலாயிரத் திவ்வியப் பிரபந்தத்தைத் தொகுத்தவர் _______.",
+  "q_en": "Who compiled the Nalayira Divya Prabandham?",
+  "o_ta": [
+   "நம்பியாண்டார் நம்பி",
+   "நாதமுனிகள்",
+   "இராமானுசர்",
+   "சேக்கிழார்"
+  ],
+  "o_en": [
+   "Nambiyandar Nambi",
+   "Nathamunigal",
+   "Ramanujar",
+   "Sekkizhar"
+  ],
+  "ans": "B",
+  "exp_ta": "ஆழ்வார்களின் பாடல்களை நாதமுனிகள் தொகுத்தார். சைவத் திருமுறைகளைத் தொகுத்தவர் நம்பியாண்டார் நம்பி.",
+  "exp_en": "Nathamunigal compiled the Azhvars' hymns; Nambiyandar Nambi compiled the Saiva Thirumurai."
+ },
+ {
+  "n": 99,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – ஞானபீடம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'சித்திரப்பாவை' புதினத்திற்காக ஞானபீட விருது பெற்றவர் _______.",
+  "q_en": "Who won the Jnanpith for 'Chithirappavai'?",
+  "o_ta": [
+   "ஜெயகாந்தன்",
+   "நா. பார்த்தசாரதி",
+   "கல்கி",
+   "அகிலன்"
+  ],
+  "o_en": [
+   "Jayakanthan",
+   "Na. Parthasarathy",
+   "Kalki",
+   "Akilan"
+  ],
+  "ans": "D",
+  "exp_ta": "அகிலன் 1975-இல் 'சித்திரப்பாவை'க்காக ஞானபீட விருது பெற்றார்; ஜெயகாந்தன் 2002-இல் ஞானபீடம் பெற்றார்.",
+  "exp_en": "Akilan won the Jnanpith (1975) for Chithirappavai; Jayakanthan won it later (2002)."
+ },
+ {
+  "n": 100,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாடு – பொது",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கன்னியாகுமரியில் உள்ள திருவள்ளுவர் சிலையின் மொத்த உயரம் _______.",
+  "q_en": "Total height of the Thiruvalluvar statue at Kanyakumari?",
+  "o_ta": [
+   "95 அடி",
+   "108 அடி",
+   "38 அடி",
+   "133 அடி"
+  ],
+  "o_en": [
+   "95 ft",
+   "108 ft",
+   "38 ft",
+   "133 ft"
+  ],
+  "ans": "D",
+  "exp_ta": "திருக்குறளின் 133 அதிகாரங்களைக் குறிக்கும் வகையில் சிலை 133 அடி உயரம் (38 அடி பீடம் + 95 அடி சிலை).",
+  "exp_en": "133 ft (38-ft pedestal + 95-ft statue), matching the Kural's 133 chapters."
+ }
+]

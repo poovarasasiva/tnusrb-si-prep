@@ -1,0 +1,1802 @@
+[
+{
+"id": "P03-TET-1",
+"subject": "Tamil Grammar",
+"q_ta": "மொழிக்கு முதலில் மட்டுமே வரும் குறுக்கம் எது?",
+"q_en": "Which shortened letter (kurukkam) occurs only at the beginning of a word?",
+"o_ta": [
+"ஐகாரக் குறுக்கம்",
+"ஆய்தக் குறுக்கம்",
+"ஔகாரக் குறுக்கம்",
+"மகரக் குறுக்கம்"
+],
+"o_en": [
+"Aikara kurukkam",
+"Aaytha kurukkam",
+"Aukara kurukkam",
+"Makara kurukkam"
+]
+},
+{
+"id": "P03-TET-2",
+"subject": "Tamil Grammar",
+"q_ta": "சார்பெழுத்துகள் எத்தனை வகைப்படும்?",
+"q_en": "How many kinds of dependent letters (saarbezhuthu) are there?",
+"o_ta": [
+"பதினெட்டு",
+"பத்து",
+"எட்டு",
+"பன்னிரண்டு"
+],
+"o_en": [
+"Eighteen",
+"Ten",
+"Eight",
+"Twelve"
+]
+},
+{
+"id": "P03-TET-3",
+"subject": "Tamil Grammar",
+"q_ta": "குற்றியலுகரத்தின் மாத்திரை அளவு யாது?",
+"q_en": "What is the duration (maathirai) of kutriyalukaram?",
+"o_ta": [
+"அரை மாத்திரை",
+"ஒரு மாத்திரை",
+"ஒன்றரை மாத்திரை",
+"கால் மாத்திரை"
+],
+"o_en": [
+"Half",
+"One",
+"One and a half",
+"Quarter"
+]
+},
+{
+"id": "P03-TET-4",
+"subject": "Tamil Grammar",
+"q_ta": "'கொக்கு' – இச்சொல்லில் அமைந்துள்ள குற்றியலுகர வகை யாது?",
+"q_en": "'Kokku' contains which type of kutriyalukaram?",
+"o_ta": [
+"இடைத்தொடர்க் குற்றியலுகரம்",
+"வன்தொடர்க் குற்றியலுகரம்",
+"உயிர்த்தொடர்க் குற்றியலுகரம்",
+"மென்தொடர்க் குற்றியலுகரம்"
+],
+"o_en": [
+"Idaithodar",
+"Vanthodar",
+"Uyirthodar",
+"Menthodar"
+]
+},
+{
+"id": "P03-TET-5",
+"subject": "Tamil Grammar",
+"q_ta": "'ஞ' என்னும் மெல்லின எழுத்தின் இன எழுத்து எது?",
+"q_en": "Which hard letter is the 'ina ezhuthu' (pair) of the soft letter ஞ?",
+"o_ta": [
+"த",
+"ட",
+"க",
+"ச"
+],
+"o_en": [
+"த (tha)",
+"ட (ta)",
+"க (ka)",
+"ச (cha)"
+]
+},
+{
+"id": "P03-TET-6",
+"subject": "Tamil Grammar",
+"q_ta": "'கெடுப்பதூஉம் கெட்டார்க்குச் சார்வாய்' – இதில் 'கெடுப்பதூஉம்' எவ்வகை அளபெடை?",
+"q_en": "In the Kural line, 'keduppathoo-um' is which type of alapedai?",
+"o_ta": [
+"இன்னிசை அளபெடை",
+"ஒற்றளபெடை",
+"செய்யுளிசை அளபெடை",
+"சொல்லிசை அளபெடை"
+],
+"o_en": [
+"Innisai alapedai",
+"Otralapedai",
+"Seyyulisai alapedai",
+"Sollisai alapedai"
+]
+},
+{
+"id": "P03-TET-7",
+"subject": "Tamil Grammar",
+"q_ta": "'நடந்தான்' – இச்சொல்லில் இறந்தகால இடைநிலை எது?",
+"q_en": "In 'nadanthaan', which part is the past-tense middle marker (idainilai)?",
+"o_ta": [
+"நட",
+"ந்",
+"த்",
+"ஆன்"
+],
+"o_en": [
+"nada",
+"n (ந்)",
+"th (த்)",
+"aan"
+]
+},
+{
+"id": "P03-TET-8",
+"subject": "Tamil Grammar",
+"q_ta": "மூன்றாம் வேற்றுமை உருபு எது?",
+"q_en": "Which is the third case marker?",
+"o_ta": [
+"இன்",
+"கு",
+"கண்",
+"ஆல்"
+],
+"o_en": [
+"in",
+"ku",
+"kan",
+"aal"
+]
+},
+{
+"id": "P03-TET-9",
+"subject": "Tamil Grammar",
+"q_ta": "'ஊறுகாய்' – இது எவ்வகைத் தொகை?",
+"q_en": "'Oorukaai' is which type of compound (thogai)?",
+"o_ta": [
+"பண்புத்தொகை",
+"உவமைத்தொகை",
+"வினைத்தொகை",
+"உம்மைத்தொகை"
+],
+"o_en": [
+"Panbuthogai",
+"Uvamaithogai",
+"Vinaithogai",
+"Ummaithogai"
+]
+},
+{
+"id": "P03-TET-10",
+"subject": "Tamil Grammar",
+"q_ta": "இருபெயரொட்டுப் பண்புத்தொகைக்கு எடுத்துக்காட்டு எது?",
+"q_en": "Which is an example of irupeyarottu panbuthogai?",
+"o_ta": [
+"சாரைப்பாம்பு",
+"மலர்க்கை",
+"வீசுதென்றல்",
+"செந்தாமரை"
+],
+"o_en": [
+"Saaraippaambu",
+"Malarkkai",
+"Veesuthendral",
+"Senthaamarai"
+]
+},
+{
+"id": "P03-TET-11",
+"subject": "Tamil Grammar",
+"q_ta": "பெயரெச்சத்துக்கு எடுத்துக்காட்டு எது?",
+"q_en": "Which is a peyarecham (adjectival participle)?",
+"o_ta": [
+"எழுதுதல்",
+"எழுதி",
+"எழுதினான்",
+"எழுதிய"
+],
+"o_en": [
+"ezhuthuthal",
+"ezhuthi",
+"ezhuthinaan",
+"ezhuthiya"
+]
+},
+{
+"id": "P03-TET-12",
+"subject": "Tamil Grammar",
+"q_ta": "'படித்தவன் பரிசு பெற்றான்' – இத்தொடரில் 'படித்தவன்' என்பது",
+"q_en": "In 'padiththavan won a prize', 'padiththavan' is a …",
+"o_ta": [
+"வினைமுற்று",
+"வினையாலணையும் பெயர்",
+"தொழிற்பெயர்",
+"பெயரெச்சம்"
+],
+"o_en": [
+"Vinaimutru",
+"Vinaiyaalanaiyum peyar",
+"Thozhil peyar",
+"Peyarecham"
+]
+},
+{
+"id": "P03-TET-13",
+"subject": "Tamil Grammar",
+"q_ta": "'திருந்தினான்' என்பதன் பிறவினை வடிவம் எது?",
+"q_en": "What is the causative (piravinai) form of 'thirunthinaan'?",
+"o_ta": [
+"திருத்தினான்",
+"திருந்தியவன்",
+"திருந்துவான்",
+"திருந்தினான்"
+],
+"o_en": [
+"thiruththinaan",
+"thirunthiyavan",
+"thirunthuvaan",
+"thirunthinaan"
+]
+},
+{
+"id": "P03-TET-14",
+"subject": "Tamil Grammar",
+"q_ta": "'வெண்டாமரை' – பிரித்து எழுதுக.",
+"q_en": "Split 'vendaamarai'.",
+"o_ta": [
+"வெண் + டாமரை",
+"வெண்மை + தாமரை",
+"வெண்டா + மரை",
+"வெண்மை + டாமரை"
+],
+"o_en": [
+"ven + daamarai",
+"venmai + thaamarai",
+"vendaa + marai",
+"venmai + daamarai"
+]
+},
+{
+"id": "P03-TET-15",
+"subject": "Tamil Grammar",
+"q_ta": "'மணி + அடித்தான்' – சேர்த்து எழுதுக.",
+"q_en": "Join 'mani + adiththaan'.",
+"o_ta": [
+"மண்ணடித்தான்",
+"மணிவடித்தான்",
+"மணியடித்தான்",
+"மணிஅடித்தான்"
+],
+"o_en": [
+"mannadiththaan",
+"manivadiththaan",
+"maniyadiththaan",
+"mani-adiththaan"
+]
+},
+{
+"id": "P03-TET-16",
+"subject": "Tamil Grammar",
+"q_ta": "நிலைமொழி இ, ஈ, ஐ என்னும் உயிர்களில் முடிந்து வருமொழி உயிரில் தொடங்கினால் தோன்றும் உடம்படுமெய் எது?",
+"q_en": "Which glide consonant appears when the first word ends in இ, ஈ or ஐ and the next begins with a vowel?",
+"o_ta": [
+"ம்",
+"வ்",
+"ன்",
+"ய்"
+],
+"o_en": [
+"m",
+"v",
+"n",
+"y"
+]
+},
+{
+"id": "P03-TET-17",
+"subject": "Tamil Grammar",
+"q_ta": "'மரம் + வேர் = மரவேர்' – இப்புணர்ச்சியில் நிகழ்ந்த விகாரம் எது?",
+"q_en": "'maram + ver = maraver' shows which change (vikaaram)?",
+"o_ta": [
+"திரிதல் விகாரம்",
+"தோன்றல் விகாரம்",
+"கெடுதல் விகாரம்",
+"இயல்புப் புணர்ச்சி"
+],
+"o_en": [
+"Change (thirithal)",
+"Insertion (thondral)",
+"Loss (keduthal)",
+"No change (iyalbu)"
+]
+},
+{
+"id": "P03-TET-18",
+"subject": "Tamil Grammar",
+"q_ta": "'பூ + கொடி = பூங்கொடி' – இப்புணர்ச்சியில் நிகழ்ந்த விகாரம் எது?",
+"q_en": "'poo + kodi = poongodi' shows which change?",
+"o_ta": [
+"கெடுதல் விகாரம்",
+"தோன்றல் விகாரம்",
+"இயல்புப் புணர்ச்சி",
+"திரிதல் விகாரம்"
+],
+"o_en": [
+"Loss (keduthal)",
+"Insertion (thondral)",
+"No change (iyalbu)",
+"Change (thirithal)"
+]
+},
+{
+"id": "P03-TET-19",
+"subject": "Tamil Grammar",
+"q_ta": "வஞ்சிப்பாவுக்கு உரிய ஓசை எது?",
+"q_en": "Which rhythm (osai) belongs to vanjippaa?",
+"o_ta": [
+"செப்பல் ஓசை",
+"துள்ளல் ஓசை",
+"அகவல் ஓசை",
+"தூங்கல் ஓசை"
+],
+"o_en": [
+"Seppal",
+"Thullal",
+"Agaval",
+"Thoongal"
+]
+},
+{
+"id": "P03-TET-20",
+"subject": "Tamil Grammar",
+"q_ta": "நிரையசைக்கு எடுத்துக்காட்டாக அமையும் சொல் எது?",
+"q_en": "Which word forms a nirai asai?",
+"o_ta": [
+"மலர்",
+"வா",
+"கல்",
+"தேன்"
+],
+"o_en": [
+"malar",
+"vaa",
+"kal",
+"then"
+]
+},
+{
+"id": "P03-TET-21",
+"subject": "Tamil Grammar",
+"q_ta": "வெண்பாவின் ஈற்றடி எத்தனை சீர்களைக் கொண்டிருக்கும்?",
+"q_en": "How many feet (seer) does the last line of a venpaa have?",
+"o_ta": [
+"இரண்டு",
+"மூன்று",
+"நான்கு",
+"ஐந்து"
+],
+"o_en": [
+"Two",
+"Three",
+"Four",
+"Five"
+]
+},
+{
+"id": "P03-TET-22",
+"subject": "Tamil Grammar",
+"q_ta": "உவமையையும் உவமேயத்தையும் வேறுபாடின்றி ஒன்றாகக் கூறுவது எவ்வணி?",
+"q_en": "Which figure of speech identifies the compared object and the comparison as one?",
+"o_ta": [
+"வஞ்சப்புகழ்ச்சி அணி",
+"உருவக அணி",
+"உவமை அணி",
+"பின்வருநிலை அணி"
+],
+"o_en": [
+"Vanjappugazhchi ani",
+"Uruvaga ani (metaphor)",
+"Uvamai ani (simile)",
+"Pinvarunilai ani"
+]
+},
+{
+"id": "P03-TET-23",
+"subject": "Tamil Grammar",
+"q_ta": "மதுரை மதில்மேல் காற்றில் அசைந்த கொடிகள், 'வர வேண்டாம்' எனக் கோவலனைக் கைகாட்டித் தடுப்பதுபோல் இருந்தன என இளங்கோவடிகள் பாடுவதில் அமைந்துள்ள அணி எது?",
+"q_en": "Flags fluttering on Madurai's fort seemed to wave Kovalan away – which figure of speech?",
+"o_ta": [
+"இரட்டுறமொழிதல் அணி",
+"உவமை அணி",
+"தீவக அணி",
+"தற்குறிப்பேற்ற அணி"
+],
+"o_en": [
+"Irattura mozhithal ani",
+"Uvamai ani",
+"Theevaga ani",
+"Tharkurippetra ani"
+]
+},
+{
+"id": "P03-TET-24",
+"subject": "Tamil Grammar",
+"q_ta": "ஒரே சொல் ஒரே பொருளில் மீண்டும் மீண்டும் வருமாறு பாடுவது எவ்வணி?",
+"q_en": "When the same word recurs with the same meaning, which ani is it?",
+"o_ta": [
+"சொற்பொருள் பின்வருநிலை அணி",
+"சொல் பின்வருநிலை அணி",
+"நிரல்நிறை அணி",
+"பொருள் பின்வருநிலை அணி"
+],
+"o_en": [
+"Sorporul pinvarunilai",
+"Sol pinvarunilai",
+"Niralnirai",
+"Porul pinvarunilai"
+]
+},
+{
+"id": "P03-TET-25",
+"subject": "Tamil Grammar",
+"q_ta": "திணையையும் அதற்குரிய சிறுபொழுதையும் பொருத்துக.\na) குறிஞ்சி – 1) எற்பாடு\nb) முல்லை – 2) வைகறை\nc) மருதம் – 3) யாமம்\nd) நெய்தல் – 4) மாலை",
+"q_en": "Match the landscape with its time of day (sirupozhuthu).\na) Kurinji – 1) Erpaadu (afternoon)\nb) Mullai – 2) Vaikarai (dawn)\nc) Marutham – 3) Yaamam (midnight)\nd) Neithal – 4) Maalai (evening)",
+"o_ta": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-2, b-1, c-4, d-3",
+"a-3, b-4, c-1, d-2"
+],
+"o_en": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-2, b-1, c-4, d-3",
+"a-3, b-4, c-1, d-2"
+]
+},
+{
+"id": "P03-TET-26",
+"subject": "Tamil Grammar",
+"q_ta": "முல்லை நிலத்துக்குரிய மக்கள் யார்?",
+"q_en": "Who are the people of the Mullai (forest-pasture) land?",
+"o_ta": [
+"பரதவர்",
+"ஆயர்",
+"உழவர்",
+"குறவர்"
+],
+"o_en": [
+"Paradhavar (fisherfolk)",
+"Aayar (herders)",
+"Uzhavar (farmers)",
+"Kuravar (hill people)"
+]
+},
+{
+"id": "P03-TET-27",
+"subject": "Tamil Grammar",
+"q_ta": "பகைவர் நாட்டு ஆநிரைகளைக் கவர்ந்து வருவதைக் கூறும் புறத்திணை எது?",
+"q_en": "Which puraththinai describes seizing the enemy's cattle?",
+"o_ta": [
+"கரந்தைத் திணை",
+"உழிஞைத் திணை",
+"வெட்சித் திணை",
+"வஞ்சித் திணை"
+],
+"o_en": [
+"Karanthai",
+"Uzhinai",
+"Vetchi",
+"Vanji"
+]
+},
+{
+"id": "P03-TET-28",
+"subject": "Tamil Grammar",
+"q_ta": "'ஈதல்' என்பதன் எதிர்ச்சொல் எது?",
+"q_en": "Antonym of 'eethal' (giving)?",
+"o_ta": [
+"வழங்குதல்",
+"கொடுத்தல்",
+"ஏற்றல்",
+"அளித்தல்"
+],
+"o_en": [
+"Vazhanguthal (granting)",
+"Koduththal (giving)",
+"Etral (receiving)",
+"Aliththal (offering)"
+]
+},
+{
+"id": "P03-TET-29",
+"subject": "Tamil Grammar",
+"q_ta": "'புகழ்' என்பதன் எதிர்ச்சொல் எது?",
+"q_en": "Antonym of 'pugazh' (praise/fame)?",
+"o_ta": [
+"இகழ்",
+"சிறப்பு",
+"மாண்பு",
+"பெருமை"
+],
+"o_en": [
+"Igazh (contempt)",
+"Sirappu (excellence)",
+"Maanbu (dignity)",
+"Perumai (greatness)"
+]
+},
+{
+"id": "P03-TET-30",
+"subject": "Tamil Grammar",
+"q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக.",
+"q_en": "Find the odd word.",
+"o_ta": [
+"மலை",
+"வரை",
+"ஆழி",
+"குன்று"
+],
+"o_en": [
+"Malai (mountain)",
+"Varai (mountain)",
+"Aazhi (sea)",
+"Kundru (hill)"
+]
+},
+{
+"id": "P03-TET-31",
+"subject": "Tamil Grammar",
+"q_ta": "'ஞாலம்' என்னும் சொல்லின் பொருள் யாது?",
+"q_en": "Meaning of 'njaalam'?",
+"o_ta": [
+"கடல்",
+"மலை",
+"வானம்",
+"உலகம்"
+],
+"o_en": [
+"Sea",
+"Mountain",
+"Sky",
+"World"
+]
+},
+{
+"id": "P03-TET-32",
+"subject": "Tamil Grammar",
+"q_ta": "'கேண்மை' என்னும் சொல்லின் பொருள் யாது?",
+"q_en": "Meaning of 'kenmai'?",
+"o_ta": [
+"செல்வம்",
+"கல்வி",
+"நட்பு",
+"பகை"
+],
+"o_en": [
+"Wealth",
+"Learning",
+"Friendship",
+"Enmity"
+]
+},
+{
+"id": "P03-TET-33",
+"subject": "Tamil Grammar",
+"q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக.",
+"q_en": "Find the odd word (by word class).",
+"o_ta": [
+"பாடகன்",
+"ஓடினான்",
+"பாடினான்",
+"ஆடினான்"
+],
+"o_en": [
+"paadagan (singer – noun)",
+"odinaan (ran)",
+"paadinaan (sang)",
+"aadinaan (danced)"
+]
+},
+{
+"id": "P03-TET-34",
+"subject": "Tamil Grammar",
+"q_ta": "பிழையான தொடரைக் கண்டறிக.",
+"q_en": "Find the incorrect phrase (hard-consonant doubling).",
+"o_ta": [
+"தம்பிப் படித்தான்",
+"பாடத்தைப் படித்தான்",
+"அந்தக் கோயில்",
+"வீட்டுக்குச் சென்றான்"
+],
+"o_en": [
+"thambip padiththaan",
+"paadaththaip padiththaan",
+"anthak koyil",
+"veettukkuch sendraan"
+]
+},
+{
+"id": "P03-TET-35",
+"subject": "Tamil Grammar",
+"q_ta": "பிழையற்ற தொடர் எது?",
+"q_en": "Which sentence is correct (number agreement)?",
+"o_ta": [
+"மாடு புல் மேய்ந்தன",
+"மாடுகள் புல் மேய்ந்தான்",
+"மாடுகள் புல் மேய்ந்தது",
+"மாடுகள் புல் மேய்ந்தன"
+],
+"o_en": [
+"Singular subject, plural verb",
+"Plural subject, masculine verb",
+"Plural subject, singular verb",
+"The cows grazed (plural–plural)"
+]
+},
+{
+"id": "P03-TET-36",
+"subject": "Tamil Grammar",
+"q_ta": "சரியான சொல் எது?",
+"q_en": "Which spelling is correct (plantain fruit)?",
+"o_ta": [
+"வாழைப்பலம்",
+"வாலைப்பழம்",
+"வாளைப்பழம்",
+"வாழைப்பழம்"
+],
+"o_en": [
+"vaazhaippalam",
+"vaalaippazham (ல)",
+"vaalaippazham",
+"vaazhaippazham"
+]
+},
+{
+"id": "P03-TET-37",
+"subject": "Tamil Grammar",
+"q_ta": "'Satellite' – இதற்கு நிகரான தமிழ்ச் சொல் எது?",
+"q_en": "Tamil equivalent of 'Satellite'?",
+"o_ta": [
+"ஏவுகணை",
+"செயற்கைக்கோள்",
+"தொலைநோக்கி",
+"விண்கலம்"
+],
+"o_en": [
+"Evugani (missile)",
+"Seyarkaikkol",
+"Tholainokki (telescope)",
+"Vinkalam (spacecraft)"
+]
+},
+{
+"id": "P03-TET-38",
+"subject": "Tamil Grammar",
+"q_ta": "'Volcano' – இதற்கு நிகரான தமிழ்ச் சொல் எது?",
+"q_en": "Tamil equivalent of 'Volcano'?",
+"o_ta": [
+"நிலநடுக்கம்",
+"ஆழிப்பேரலை",
+"எரிமலை",
+"நிலச்சரிவு"
+],
+"o_en": [
+"Nilanadukkam (earthquake)",
+"Aazhipperalai (tsunami)",
+"Erimalai",
+"Nilacharivu (landslide)"
+]
+},
+{
+"id": "P03-TET-39",
+"subject": "Tamil Grammar",
+"q_ta": "'Irrigation' – இதற்கு நிகரான தமிழ்ச் சொல் எது?",
+"q_en": "Tamil equivalent of 'Irrigation'?",
+"o_ta": [
+"வடிகால்",
+"அணைக்கட்டு",
+"நீர்த்தேக்கம்",
+"நீர்ப்பாசனம்"
+],
+"o_en": [
+"Vadikaal (drainage)",
+"Anaikkattu (dam)",
+"Neerththekkam (reservoir)",
+"Neerppaasanam"
+]
+},
+{
+"id": "P03-TET-40",
+"subject": "Tamil Literature",
+"q_ta": "பின்வருவனவற்றுள் பத்துப்பாட்டு நூல் எது?",
+"q_en": "Which of these belongs to Pathuppaattu?",
+"o_ta": [
+"பரிபாடல்",
+"முல்லைப்பாட்டு",
+"அகநானூறு",
+"கலித்தொகை"
+],
+"o_en": [
+"Paripaadal",
+"Mullaippaattu",
+"Agananooru",
+"Kalithogai"
+]
+},
+{
+"id": "P03-TET-41",
+"subject": "Tamil Literature",
+"q_ta": "'யாதும் ஊரே யாவரும் கேளிர்' என்று பாடியவர் யார்?",
+"q_en": "Who sang 'Yaathum oore yaavarum kelir'?",
+"o_ta": [
+"நக்கீரர்",
+"ஔவையார்",
+"கணியன் பூங்குன்றனார்",
+"கபிலர்"
+],
+"o_en": [
+"Nakkeerar",
+"Avvaiyaar",
+"Kaniyan Poongundranaar",
+"Kapilar"
+]
+},
+{
+"id": "P03-TET-42",
+"subject": "Tamil Literature",
+"q_ta": "திருமுருகாற்றுப்படை, நெடுநல்வாடை ஆகிய இரண்டு நூல்களையும் இயற்றியவர் யார்?",
+"q_en": "Who wrote both Thirumurugaatruppadai and Nedunalvaadai?",
+"o_ta": [
+"கடியலூர் உருத்திரங்கண்ணனார்",
+"கபிலர்",
+"நக்கீரர்",
+"மாங்குடி மருதனார்"
+],
+"o_en": [
+"Kadiyalur Uruthirangannanaar",
+"Kapilar",
+"Nakkeerar",
+"Maangudi Maruthanaar"
+]
+},
+{
+"id": "P03-TET-43",
+"subject": "Tamil Literature",
+"q_ta": "தொண்ணூற்றொன்பது வகை மலர்களின் பெயர்களைக் குறிப்பிடும் பத்துப்பாட்டு நூல் எது?",
+"q_en": "Which idyll lists the names of 99 kinds of flowers?",
+"o_ta": [
+"பட்டினப்பாலை",
+"மதுரைக்காஞ்சி",
+"முல்லைப்பாட்டு",
+"குறிஞ்சிப்பாட்டு"
+],
+"o_en": [
+"Pattinappaalai",
+"Maduraikkaanji",
+"Mullaippaattu",
+"Kurinjippaattu"
+]
+},
+{
+"id": "P03-TET-44",
+"subject": "Tamil Literature",
+"q_ta": "கரிகால் பெருவளத்தான் காலத்துக் காவிரிப்பூம்பட்டினத்தின் சிறப்பைக் கூறும் நூல் எது?",
+"q_en": "Which work describes the port city Kaveripoompattinam under Karikaalan?",
+"o_ta": [
+"மலைபடுகடாம்",
+"மதுரைக்காஞ்சி",
+"பெரும்பாணாற்றுப்படை",
+"பட்டினப்பாலை"
+],
+"o_en": [
+"Malaipadukadaam",
+"Maduraikkaanji",
+"Perumpaanaatruppadai",
+"Pattinappaalai"
+]
+},
+{
+"id": "P03-TET-45",
+"subject": "Tamil Literature",
+"q_ta": "கூற்று 1: ஐங்குறுநூறு ஓர் அகத்திணை நூல்.\nகூற்று 2: பதிற்றுப்பத்து பாண்டிய மன்னர்களின் சிறப்பைக் கூறுகிறது.",
+"q_en": "Statement 1: Ainkurunooru is an akam work. Statement 2: Pathitruppaththu praises the Pandya kings.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only 1 is true",
+"Only 2 is true",
+"Both are true",
+"Both are false"
+]
+},
+{
+"id": "P03-TET-46",
+"subject": "Tamil Literature",
+"q_ta": "சிலப்பதிகாரத்தின் மூன்றாவது (இறுதிக்) காண்டம் எது?",
+"q_en": "Which is the third (last) kaandam of Silappathikaaram?",
+"o_ta": [
+"கிட்கிந்தா காண்டம்",
+"புகார்க் காண்டம்",
+"வஞ்சிக் காண்டம்",
+"மதுரைக் காண்டம்"
+],
+"o_en": [
+"Kitkindhaa kaandam",
+"Pugaar kaandam",
+"Vanji kaandam",
+"Madurai kaandam"
+]
+},
+{
+"id": "P03-TET-47",
+"subject": "Tamil Literature",
+"q_ta": "மணிமேகலையின் ஆசிரியர் யார்?",
+"q_en": "Who wrote Manimekalai?",
+"o_ta": [
+"நாதகுத்தனார்",
+"திருத்தக்கதேவர்",
+"சீத்தலைச் சாத்தனார்",
+"இளங்கோவடிகள்"
+],
+"o_en": [
+"Naathakuthanaar",
+"Thiruthakka Thevar",
+"Seethalai Saathanaar",
+"Ilango Adigal"
+]
+},
+{
+"id": "P03-TET-48",
+"subject": "Tamil Literature",
+"q_ta": "'மணநூல்' என அழைக்கப்படும் காப்பியம் எது?",
+"q_en": "Which epic is called 'Mananool' (book of marriages)?",
+"o_ta": [
+"குண்டலகேசி",
+"வளையாபதி",
+"மணிமேகலை",
+"சீவகசிந்தாமணி"
+],
+"o_en": [
+"Kundalakesi",
+"Valaiyaapathi",
+"Manimekalai",
+"Seevaga Sinthaamani"
+]
+},
+{
+"id": "P03-TET-49",
+"subject": "Tamil Literature",
+"q_ta": "கம்பர் தம் நூலுக்கு இட்ட பெயர் யாது?",
+"q_en": "What name did Kambar give to his Ramayana?",
+"o_ta": [
+"இராமசரிதம்",
+"இராமநாடகம்",
+"இராமகாதை",
+"இராமாவதாரம்"
+],
+"o_en": [
+"Raamasaritham",
+"Raamanaadagam",
+"Raamakaathai",
+"Raamaavathaaram"
+]
+},
+{
+"id": "P03-TET-50",
+"subject": "Tamil Literature",
+"q_ta": "ஐஞ்சிறுங்காப்பியங்களுள் இடம்பெறாதது எது?",
+"q_en": "Which is NOT one of the five minor epics?",
+"o_ta": [
+"நீலகேசி",
+"உதயணகுமார காவியம்",
+"வளையாபதி",
+"நாககுமார காவியம்"
+],
+"o_en": [
+"Neelakesi",
+"Udhayanakumaara Kaaviyam",
+"Valaiyaapathi",
+"Naagakumaara Kaaviyam"
+]
+},
+{
+"id": "P03-TET-51",
+"subject": "Tamil Literature",
+"q_ta": "சிற்றிலக்கிய வகைகள் எத்தனை என்பது மரபு?",
+"q_en": "Traditionally, how many types of minor literature (sitrilakkiyam) are there?",
+"o_ta": [
+"64",
+"96",
+"108",
+"18"
+],
+"o_en": [
+"64",
+"96",
+"108",
+"18"
+]
+},
+{
+"id": "P03-TET-52",
+"subject": "Tamil Literature",
+"q_ta": "பல்வேறு உறுப்புகளும் பலவகைப் பாக்களும் கலந்து பாடப்படும் சிற்றிலக்கியம் எது?",
+"q_en": "Which minor genre mixes many components and many metres?",
+"o_ta": [
+"தூது",
+"கலம்பகம்",
+"உலா",
+"பரணி"
+],
+"o_en": [
+"Thoothu",
+"Kalambagam",
+"Ulaa",
+"Parani"
+]
+},
+{
+"id": "P03-TET-53",
+"subject": "Tamil Literature",
+"q_ta": "உலா இலக்கியத்தில் பாடப்படும் ஏழு பருவப் பெண்களுள் முதல் பருவம் எது?",
+"q_en": "In Ulaa literature, which is the first of the seven stages of women?",
+"o_ta": [
+"பேதை",
+"தெரிவை",
+"அரிவை",
+"மங்கை"
+],
+"o_en": [
+"Pethai",
+"Therivai",
+"Arivai",
+"Mangai"
+]
+},
+{
+"id": "P03-TET-54",
+"subject": "Tamil Literature",
+"q_ta": "தூது இலக்கியம் எவ்வகைப் பாவால் பாடப்படும்?",
+"q_en": "In which metre is Thoothu literature composed?",
+"o_ta": [
+"வஞ்சிப்பா",
+"கலிவெண்பா",
+"கலிப்பா",
+"ஆசிரியப்பா"
+],
+"o_en": [
+"Vanjippaa",
+"Kalivenpaa",
+"Kalippaa",
+"Aasiriyappaa"
+]
+},
+{
+"id": "P03-TET-55",
+"subject": "Tamil Literature",
+"q_ta": "ஒரு பாடலின் இறுதிச் சொல் அடுத்த பாடலின் முதற்சொல்லாக அமையுமாறு பாடப்படும் சிற்றிலக்கியம் எது?",
+"q_en": "In which genre does the last word of a verse begin the next verse?",
+"o_ta": [
+"மாலை",
+"கோவை",
+"சதகம்",
+"அந்தாதி"
+],
+"o_en": [
+"Maalai",
+"Kovai",
+"Sathagam",
+"Anthaathi"
+]
+},
+{
+"id": "P03-TET-56",
+"subject": "Tamil Literature",
+"q_ta": "'எண்ணென்ப ஏனை எழுத்தென்ப இவ்விரண்டும்\n________ வாழும் உயிர்க்கு' – விடுபட்ட சொல் எது?",
+"q_en": "Fill in the missing word of the Kural on numbers and letters.",
+"o_ta": [
+"கண்ணென்ப",
+"மண்ணென்ப",
+"பொன்னென்ப",
+"உயிரென்ப"
+],
+"o_en": [
+"kannenba (eyes)",
+"mannenba (earth)",
+"ponnenba (gold)",
+"uyirenba (life)"
+]
+},
+{
+"id": "P03-TET-57",
+"subject": "Tamil Literature",
+"q_ta": "திருக்குறளின் பொருட்பாலில் உள்ள அதிகாரங்கள் எத்தனை?",
+"q_en": "How many chapters are in the Porutpaal of Thirukkural?",
+"o_ta": [
+"133",
+"70",
+"25",
+"38"
+],
+"o_en": [
+"133",
+"70",
+"25",
+"38"
+]
+},
+{
+"id": "P03-TET-58",
+"subject": "Tamil Literature",
+"q_ta": "'உடுக்கை இழந்தவன் கைபோல' விரைந்து வந்து இடுக்கண் களைவது எது என்கிறார் வள்ளுவர்?",
+"q_en": "Like the hand that grabs a slipping garment, what removes distress at once?",
+"o_ta": [
+"செல்வம்",
+"நட்பு",
+"ஊக்கம்",
+"கல்வி"
+],
+"o_en": [
+"Wealth",
+"Friendship",
+"Zeal",
+"Learning"
+]
+},
+{
+"id": "P03-TET-59",
+"subject": "Tamil Literature",
+"q_ta": "'தொட்டனைத் தூறும் மணற்கேணி மாந்தர்க்குக்\nகற்றனைத் தூறும் அறிவு' – இக்குறள் இடம்பெறும் அதிகாரம் எது?",
+"q_en": "The 'sand-well' Kural belongs to which chapter?",
+"o_ta": [
+"கல்வி",
+"கேள்வி",
+"அறிவுடைமை",
+"கல்லாமை"
+],
+"o_en": [
+"Kalvi (learning)",
+"Kelvi (listening)",
+"Arivudaimai (wisdom)",
+"Kallaamai (ignorance)"
+]
+},
+{
+"id": "P03-TET-60",
+"subject": "Tamil Literature",
+"q_ta": "திருக்குறளுக்கு உரை எழுதிய பதின்மருள் இடம்பெற்றவர் யார்?",
+"q_en": "Who among these is one of the ten classical commentators of Thirukkural?",
+"o_ta": [
+"பரிமேலழகர்",
+"நச்சினார்க்கினியர்",
+"இளம்பூரணர்",
+"அடியார்க்குநல்லார்"
+],
+"o_en": [
+"Parimelazhagar",
+"Nachinaarkkiniyar",
+"Ilampooranar",
+"Adiyaarkku Nallaar"
+]
+},
+{
+"id": "P03-TET-61",
+"subject": "Tamil Literature",
+"q_ta": "தேவாரம் பாடிய மூவருள் இடம்பெறாதவர் யார்?",
+"q_en": "Who is NOT one of the three Thevaram poets?",
+"o_ta": [
+"மாணிக்கவாசகர்",
+"திருநாவுக்கரசர்",
+"சுந்தரர்",
+"திருஞானசம்பந்தர்"
+],
+"o_en": [
+"Maanikkavaasagar",
+"Thirunaavukkarasar",
+"Sundharar",
+"Thirugnaanasambandhar"
+]
+},
+{
+"id": "P03-TET-62",
+"subject": "Tamil Literature",
+"q_ta": "நாலாயிரத் திவ்வியப் பிரபந்தத்தைத் தொகுத்தவர் யார்?",
+"q_en": "Who compiled the Naalaayira Divya Prabandham?",
+"o_ta": [
+"நம்பியாண்டார் நம்பி",
+"சேக்கிழார்",
+"இராமானுசர்",
+"நாதமுனிகள்"
+],
+"o_en": [
+"Nambiyaandaar Nambi",
+"Sekkizhaar",
+"Raamaanujar",
+"Naathamunigal"
+]
+},
+{
+"id": "P03-TET-63",
+"subject": "Tamil Literature",
+"q_ta": "திருப்பாவையை இயற்றியவர் யார்?",
+"q_en": "Who composed Thiruppaavai?",
+"o_ta": [
+"காரைக்கால் அம்மையார்",
+"ஆண்டாள்",
+"பெரியாழ்வார்",
+"நம்மாழ்வார்"
+],
+"o_en": [
+"Kaaraikkaal Ammaiyaar",
+"Aandaal",
+"Periyaazhvaar",
+"Nammaazhvaar"
+]
+},
+{
+"id": "P03-TET-64",
+"subject": "Tamil Literature",
+"q_ta": "'இரட்சணிய யாத்திரிகம்' இயற்றியவரும் 'கிறித்துவக் கம்பர்' எனப் போற்றப்படுபவரும் யார்?",
+"q_en": "Who wrote Iratchaniya Yaathirigam and is called the 'Christian Kambar'?",
+"o_ta": [
+"உமறுப்புலவர்",
+"வீரமாமுனிவர்",
+"எச்.ஏ. கிருஷ்ணப்பிள்ளை",
+"வேதநாயகம் பிள்ளை"
+],
+"o_en": [
+"Umaruppulavar",
+"Veeramaamunivar",
+"H.A. Krishna Pillai",
+"Vedhanaayagam Pillai"
+]
+},
+{
+"id": "P03-TET-65",
+"subject": "Tamil Literature",
+"q_ta": "பாரதியார் இயற்றாத நூல் எது?",
+"q_en": "Which work was NOT written by Bharathiyaar?",
+"o_ta": [
+"குயில் பாட்டு",
+"அழகின் சிரிப்பு",
+"கண்ணன் பாட்டு",
+"பாஞ்சாலி சபதம்"
+],
+"o_en": [
+"Kuyil Paattu",
+"Azhagin Sirippu",
+"Kannan Paattu",
+"Paanchaali Sabatham"
+]
+},
+{
+"id": "P03-TET-66",
+"subject": "Tamil Literature",
+"q_ta": "'குடும்ப விளக்கு' நூலின் ஆசிரியர் யார்?",
+"q_en": "Who wrote 'Kudumba Vilakku'?",
+"o_ta": [
+"முடியரசன்",
+"கவிமணி",
+"பாரதிதாசன்",
+"நாமக்கல் கவிஞர்"
+],
+"o_en": [
+"Mudiyarasan",
+"Kavimani",
+"Bharathidaasan",
+"Naamakkal Kavignar"
+]
+},
+{
+"id": "P03-TET-67",
+"subject": "Tamil Literature",
+"q_ta": "எட்வின் ஆர்னால்டின் 'The Light of Asia' நூலைத் தழுவி 'ஆசிய ஜோதி' படைத்தவர் யார்?",
+"q_en": "Who adapted Edwin Arnold's 'The Light of Asia' as 'Aasiya Jothi'?",
+"o_ta": [
+"கண்ணதாசன்",
+"சுரதா",
+"பாரதியார்",
+"கவிமணி தேசிக விநாயகம் பிள்ளை"
+],
+"o_en": [
+"Kannadhaasan",
+"Suradhaa",
+"Bharathiyaar",
+"Kavimani Desiga Vinaayagam Pillai"
+]
+},
+{
+"id": "P03-TET-68",
+"subject": "Tamil Literature",
+"q_ta": "'உவமைக் கவிஞர்' என அழைக்கப்படுபவர் யார்?",
+"q_en": "Who is called 'Uvamaik Kavignar' (poet of similes)?",
+"o_ta": [
+"முடியரசன்",
+"வாணிதாசன்",
+"கண்ணதாசன்",
+"சுரதா"
+],
+"o_en": [
+"Mudiyarasan",
+"Vaanidaasan",
+"Kannadhaasan",
+"Suradhaa"
+]
+},
+{
+"id": "P03-TET-69",
+"subject": "Tamil Literature",
+"q_ta": "கவிஞர் கண்ணதாசனின் இயற்பெயர் யாது?",
+"q_en": "What was poet Kannadhaasan's original name?",
+"o_ta": [
+"இராசகோபாலன்",
+"முத்தையா",
+"கனகசுப்புரத்தினம்",
+"துரைராசு"
+],
+"o_en": [
+"Raajagopaalan",
+"Muthaiyaa",
+"Kanagasupburathinam",
+"Durairaasu"
+]
+},
+{
+"id": "P03-TET-70",
+"subject": "Tamil Literature",
+"q_ta": "தமிழில் முதன்முதலில் ஞானபீட விருது பெற்றவர் யார்?",
+"q_en": "Who was the first Tamil writer to receive the Jnanpith Award?",
+"o_ta": [
+"ஜெயகாந்தன்",
+"அகிலன்",
+"கல்கி",
+"மு. வரதராசனார்"
+],
+"o_en": [
+"Jayakanthan",
+"Akilan",
+"Kalki",
+"Mu. Varadharaasanaar"
+]
+},
+{
+"id": "P03-TET-71",
+"subject": "Tamil Literature",
+"q_ta": "'சிவகாமியின் சபதம்' புதினத்தின் ஆசிரியர் யார்?",
+"q_en": "Who wrote the novel 'Sivagaamiyin Sabatham'?",
+"o_ta": [
+"சாண்டில்யன்",
+"அகிலன்",
+"நா. பார்த்தசாரதி",
+"கல்கி"
+],
+"o_en": [
+"Saandilyan",
+"Akilan",
+"Naa. Paarthasaarathi",
+"Kalki"
+]
+},
+{
+"id": "P03-TET-72",
+"subject": "Tamil Literature",
+"q_ta": "'வேருக்கு நீர்' புதினத்துக்காகச் சாகித்திய அகாதெமி விருது பெற்ற எழுத்தாளர் யார்?",
+"q_en": "Which writer won the Sahitya Akademi award for the novel 'Verukku Neer'?",
+"o_ta": [
+"ஆர். சூடாமணி",
+"அம்பை",
+"இராஜம் கிருஷ்ணன்",
+"சிவசங்கரி"
+],
+"o_en": [
+"R. Choodaamani",
+"Ambai",
+"Rajam Krishnan",
+"Sivasankari"
+]
+},
+{
+"id": "P03-TET-73",
+"subject": "Tamil Literature",
+"q_ta": "'கரிசல் இலக்கியத்தின் தந்தை' எனப் போற்றப்படுபவர் யார்?",
+"q_en": "Who is hailed as the 'father of Karisal literature'?",
+"o_ta": [
+"கி. ராஜநாராயணன்",
+"நாஞ்சில் நாடன்",
+"கு. அழகிரிசாமி",
+"தோப்பில் முகமது மீரான்"
+],
+"o_en": [
+"Ki. Rajanarayanan",
+"Naanjil Naadan",
+"Ku. Azhagirisaami",
+"Thoppil Mohamed Meeran"
+]
+},
+{
+"id": "P03-TET-74",
+"subject": "Tamil Literature",
+"q_ta": "'கத்தியின்றி ரத்தமின்றி யுத்தமொன்று வருகுது' என்று பாடியவர் யார்?",
+"q_en": "Who wrote 'A war is coming without sword, without blood'?",
+"o_ta": [
+"பாரதியார்",
+"கவிமணி",
+"பாரதிதாசன்",
+"நாமக்கல் கவிஞர் வெ. இராமலிங்கம்"
+],
+"o_en": [
+"Bharathiyaar",
+"Kavimani",
+"Bharathidaasan",
+"Naamakkal Kavignar V. Ramalingam"
+]
+},
+{
+"id": "P03-TET-75",
+"subject": "Tamil Literature",
+"q_ta": "'மக்கள் கவிஞர்' எனப் போற்றப்படுபவர் யார்?",
+"q_en": "Who is called 'Makkal Kavignar' (the people's poet)?",
+"o_ta": [
+"பட்டுக்கோட்டை கல்யாணசுந்தரம்",
+"சுரதா",
+"வாணிதாசன்",
+"கண்ணதாசன்"
+],
+"o_en": [
+"Pattukkottai Kalyaanasundaram",
+"Suradhaa",
+"Vaanidaasan",
+"Kannadhaasan"
+]
+},
+{
+"id": "P03-TET-76",
+"subject": "Tamil Literature",
+"q_ta": "'கண்ணீர்ப் பூக்கள்' என்னும் புதுக்கவிதை நூலின் ஆசிரியர் யார்?",
+"q_en": "Who wrote the new-poetry collection 'Kanneer Pookkal'?",
+"o_ta": [
+"ஈரோடு தமிழன்பன்",
+"அப்துல் ரகுமான்",
+"மு. மேத்தா",
+"வைரமுத்து"
+],
+"o_en": [
+"Erode Thamizhanban",
+"Abdul Rahman",
+"Mu. Metha",
+"Vairamuthu"
+]
+},
+{
+"id": "P03-TET-77",
+"subject": "Tamil Literature",
+"q_ta": "கவிஞரையும் சிறப்புப் பெயரையும் பொருத்துக.\na) பாரதியார் – 1) புரட்சிக்கவி\nb) பாரதிதாசன் – 2) மகாகவி\nc) நாமக்கல் கவிஞர் – 3) கவியரசு\nd) கண்ணதாசன் – 4) காந்தியக் கவிஞர்",
+"q_en": "Match poet with title.\na) Bharathiyaar – 1) Puratchikkavi\nb) Bharathidaasan – 2) Mahaakavi\nc) Naamakkal Kavignar – 3) Kaviyarasu\nd) Kannadhaasan – 4) Gandhian poet",
+"o_ta": [
+"a-2, b-1, c-4, d-3",
+"a-4, b-3, c-2, d-1",
+"a-1, b-2, c-4, d-3",
+"a-2, b-1, c-3, d-4"
+],
+"o_en": [
+"a-2, b-1, c-4, d-3",
+"a-4, b-3, c-2, d-1",
+"a-1, b-2, c-4, d-3",
+"a-2, b-1, c-3, d-4"
+]
+},
+{
+"id": "P03-TET-78",
+"subject": "Tamil Prose GK",
+"q_ta": "முல்லை நில மக்களின் ஏறுதழுவுதல் பற்றி விரிவாகக் கூறும் சங்க நூல் எது?",
+"q_en": "Which Sangam work describes the bull-embracing sport (eruthazhuvuthal) in detail?",
+"o_ta": [
+"குறுந்தொகை",
+"கலித்தொகை",
+"ஐங்குறுநூறு",
+"பதிற்றுப்பத்து"
+],
+"o_en": [
+"Kurunthogai",
+"Kalithogai",
+"Ainkurunooru",
+"Pathitruppaththu"
+]
+},
+{
+"id": "P03-TET-79",
+"subject": "Tamil Prose GK",
+"q_ta": "விளக்கொளியில் தோலால் செய்த பாவைகளை இயக்கித் திரையில் நிழலாகக் காட்டும் கலை எது?",
+"q_en": "Which art moves leather puppets before a lamp to cast shadows on a screen?",
+"o_ta": [
+"ஒயிலாட்டம்",
+"பொம்மலாட்டம்",
+"தோற்பாவைக் கூத்து",
+"தெருக்கூத்து"
+],
+"o_en": [
+"Oyilaattam (folk dance)",
+"Bommalaattam (string puppetry)",
+"Thorpaavai kooththu (shadow puppetry)",
+"Therukkooththu (street theatre)"
+]
+},
+{
+"id": "P03-TET-80",
+"subject": "Tamil Prose GK",
+"q_ta": "தமிழ்நாட்டின் மாநில மரம் எது?",
+"q_en": "What is the state tree of Tamil Nadu?",
+"o_ta": [
+"பனை மரம்",
+"ஆலமரம்",
+"வேப்ப மரம்",
+"தென்னை மரம்"
+],
+"o_en": [
+"Palmyra palm",
+"Banyan",
+"Neem",
+"Coconut"
+]
+},
+{
+"id": "P03-TET-81",
+"subject": "Tamil Prose GK",
+"q_ta": "தமிழ்நாட்டின் மாநிலச் சின்னங்களைப் பொருத்துக.\na) மாநில விலங்கு – 1) பலா\nb) மாநிலப் பறவை – 2) செங்காந்தள்\nc) மாநில மலர் – 3) மரகதப் புறா\nd) மாநிலப் பழம் – 4) நீலகிரி வரையாடு",
+"q_en": "Match Tamil Nadu's state symbols.\na) Animal – 1) Jackfruit\nb) Bird – 2) Gloriosa lily\nc) Flower – 3) Emerald dove\nd) Fruit – 4) Nilgiri tahr",
+"o_ta": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-4, c-1, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1"
+],
+"o_en": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-4, c-1, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1"
+]
+},
+{
+"id": "P03-TET-82",
+"subject": "Tamil Prose GK",
+"q_ta": "அப்துல் கலாமின் 'Wings of Fire' நூலின் தமிழ் வடிவம் எது?",
+"q_en": "What is the Tamil version of Abdul Kalam's 'Wings of Fire'?",
+"o_ta": [
+"திருப்புமுனைகள்",
+"அக்னிச் சிறகுகள்",
+"இந்தியா 2020",
+"எழுச்சி தீபங்கள்"
+],
+"o_en": [
+"Thiruppumunaigal",
+"Akni Siragugal",
+"India 2020",
+"Ezhuchi Theebangal"
+]
+},
+{
+"id": "P03-TET-83",
+"subject": "Tamil Prose GK",
+"q_ta": "சந்திரயான்-1 திட்டத்தின் இயக்குநராகப் பணியாற்றிய தமிழ்நாட்டு அறிவியலாளர் யார்?",
+"q_en": "Which Tamil Nadu scientist was project director of Chandrayaan-1?",
+"o_ta": [
+"ஏ.பி.ஜே. அப்துல் கலாம்",
+"கே. சிவன்",
+"மயில்சாமி அண்ணாதுரை",
+"சி.வி. இராமன்"
+],
+"o_en": [
+"A.P.J. Abdul Kalam",
+"K. Sivan",
+"Mylswamy Annadurai",
+"C.V. Raman"
+]
+},
+{
+"id": "P03-TET-84",
+"subject": "Tamil Prose GK",
+"q_ta": "தஞ்சைப் பெரிய கோயிலைக் கட்டியவர் யார்?",
+"q_en": "Who built the Big Temple at Thanjavur?",
+"o_ta": [
+"முதலாம் இராசராச சோழன்",
+"முதலாம் நரசிம்மவர்மன்",
+"முதலாம் இராசேந்திர சோழன்",
+"கரிகாலன்"
+],
+"o_en": [
+"Rajaraja Chola I",
+"Narasimhavarman I",
+"Rajendra Chola I",
+"Karikaalan"
+]
+},
+{
+"id": "P03-TET-85",
+"subject": "Tamil Prose GK",
+"q_ta": "மாமல்லபுரக் கடற்கரைக் கோயிலைக் கட்டிய பல்லவ மன்னன் யார்?",
+"q_en": "Which Pallava king built the Shore Temple at Mamallapuram?",
+"o_ta": [
+"முதலாம் நரசிம்மவர்மன்",
+"மூன்றாம் நந்திவர்மன்",
+"முதலாம் மகேந்திரவர்மன்",
+"இராசசிம்மன் (இரண்டாம் நரசிம்மவர்மன்)"
+],
+"o_en": [
+"Narasimhavarman I",
+"Nandivarman III",
+"Mahendravarman I",
+"Rajasimha (Narasimhavarman II)"
+]
+},
+{
+"id": "P03-TET-86",
+"subject": "Tamil Prose GK",
+"q_ta": "வேடந்தாங்கல் எதற்குப் புகழ் பெற்றது?",
+"q_en": "Vedanthaangal is famous as a …",
+"o_ta": [
+"புலிகள் காப்பகம்",
+"பறவைகள் சரணாலயம்",
+"யானைகள் காப்பகம்",
+"கடல்சார் தேசியப் பூங்கா"
+],
+"o_en": [
+"Tiger reserve",
+"Bird sanctuary",
+"Elephant reserve",
+"Marine national park"
+]
+},
+{
+"id": "P03-TET-87",
+"subject": "Tamil Prose GK",
+"q_ta": "மூங்கில் கம்பைக் கொண்டு விளையாடும் தமிழரின் தற்காப்புக் கலை எது?",
+"q_en": "Which Tamil martial art uses a bamboo staff?",
+"o_ta": [
+"சிலம்பம்",
+"களரிப்பயட்டு",
+"மல்யுத்தம்",
+"வர்மக்கலை"
+],
+"o_en": [
+"Silambam",
+"Kalarippayattu",
+"Wrestling",
+"Varmakkalai"
+]
+},
+{
+"id": "P03-TET-88",
+"subject": "Tamil Prose GK",
+"q_ta": "'கப்பலோட்டிய தமிழர்' என அழைக்கப்படுபவர் யார்?",
+"q_en": "Who is called 'Kappalottiya Thamizhar' (the Tamil who sailed ships)?",
+"o_ta": [
+"திருப்பூர் குமரன்",
+"வ.உ. சிதம்பரனார்",
+"சுப்பிரமணிய சிவா",
+"வாஞ்சிநாதன்"
+],
+"o_en": [
+"Tiruppur Kumaran",
+"V.O. Chidambaranar",
+"Subramania Siva",
+"Vanchinathan"
+]
+},
+{
+"id": "P03-TET-89",
+"subject": "Tamil Prose GK",
+"q_ta": "'இராமன் விளைவு' கண்டுபிடிப்புக்காக 1930இல் நோபல் பரிசு பெற்ற தமிழர் யார்?",
+"q_en": "Which Tamil scientist won the 1930 Nobel Prize for the Raman Effect?",
+"o_ta": [
+"சி.வி. இராமன்",
+"சுப்பிரமணியன் சந்திரசேகர்",
+"வெங்கட்ராமன் இராமகிருஷ்ணன்",
+"சீனிவாச இராமானுஜன்"
+],
+"o_en": [
+"C.V. Raman",
+"S. Chandrasekhar",
+"Venkatraman Ramakrishnan",
+"Srinivasa Ramanujan"
+]
+},
+{
+"id": "P03-TET-90",
+"subject": "Tamil Prose GK",
+"q_ta": "வைகை ஆற்றங்கரையில் சங்ககால நகர நாகரிகத்தை வெளிப்படுத்திய கீழடி அகழாய்வுத் தளம் அமைந்துள்ள மாவட்டம் எது?",
+"q_en": "In which district is the Keezhadi excavation site on the Vaigai?",
+"o_ta": [
+"இராமநாதபுரம்",
+"தூத்துக்குடி",
+"மதுரை",
+"சிவகங்கை"
+],
+"o_en": [
+"Ramanathapuram",
+"Thoothukudi",
+"Madurai",
+"Sivaganga"
+]
+},
+{
+"id": "P03-TET-91",
+"subject": "Tamil Prose GK",
+"q_ta": "தொல்காப்பியத்தின் அதிகாரங்களுள் இடம்பெறாதது எது?",
+"q_en": "Which is NOT one of the adhikaarams of Tholkaappiyam?",
+"o_ta": [
+"சொல்லதிகாரம்",
+"எழுத்ததிகாரம்",
+"பொருளதிகாரம்",
+"யாப்பதிகாரம்"
+],
+"o_en": [
+"Sollathikaaram",
+"Ezhuththathikaaram",
+"Porulathikaaram",
+"Yaappathikaaram"
+]
+},
+{
+"id": "P03-TET-92",
+"subject": "Tamil Prose GK",
+"q_ta": "எழுத்து, சொல் அதிகாரங்களை வெண்பாவில் கூறும் 'நேமிநாதம்' என்னும் இலக்கண நூலை இயற்றியவர் யார்?",
+"q_en": "Who wrote the grammar 'Neminaatham', which treats Ezhuthu and Sol in venpaa form?",
+"o_ta": [
+"அமிதசாகரர்",
+"குணவீரபண்டிதர்",
+"பவணந்தி முனிவர்",
+"தண்டி"
+],
+"o_en": [
+"Amithasaagarar",
+"Gunaveerapandithar",
+"Pavananthi Munivar",
+"Thandi"
+]
+},
+{
+"id": "P03-TET-93",
+"subject": "Tamil Prose GK",
+"q_ta": "'திராவிட மொழிகளின் ஒப்பிலக்கணம்' (1856) என்னும் நூலை எழுதியவர் யார்?",
+"q_en": "Who wrote 'A Comparative Grammar of the Dravidian Languages' (1856)?",
+"o_ta": [
+"ஜி.யு. போப்",
+"எல்லீஸ்",
+"வீரமாமுனிவர்",
+"கால்டுவெல்"
+],
+"o_en": [
+"G.U. Pope",
+"F.W. Ellis",
+"Veeramaamunivar",
+"Robert Caldwell"
+]
+},
+{
+"id": "P03-TET-94",
+"subject": "Tamil Prose GK",
+"q_ta": "மத்திய அரசின் 'செம்மொழித் தமிழாய்வு மத்திய நிறுவனம்' (CICT) எந்நகரில் அமைந்துள்ளது?",
+"q_en": "In which city is the Central Institute of Classical Tamil (CICT) of the Union Government located?",
+"o_ta": [
+"மதுரை",
+"தஞ்சாவூர்",
+"சென்னை",
+"கோயம்புத்தூர்"
+],
+"o_en": [
+"Madurai",
+"Thanjavur",
+"Chennai",
+"Coimbatore"
+]
+},
+{
+"id": "P03-TET-95",
+"subject": "Tamil Scholars",
+"q_ta": "'என் சரித்திரம்' என்னும் தன்வரலாற்று நூலின் ஆசிரியர் யார்?",
+"q_en": "Who wrote the autobiography 'En Sariththiram'?",
+"o_ta": [
+"உ.வே. சாமிநாதையர்",
+"மறைமலை அடிகள்",
+"திரு.வி. கலியாணசுந்தரனார்",
+"மு. வரதராசனார்"
+],
+"o_en": [
+"U.Ve. Swaminatha Iyer",
+"Maraimalai Adigal",
+"Thiru.Vi. Kalyanasundaranar",
+"Mu. Varadharaasanaar"
+]
+},
+{
+"id": "P03-TET-96",
+"subject": "Tamil Scholars",
+"q_ta": "தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்தவர் யார்?",
+"q_en": "Who founded the Pure Tamil (Thanith Thamizh) Movement?",
+"o_ta": [
+"தேவநேயப் பாவாணர்",
+"பாவலரேறு பெருஞ்சித்திரனார்",
+"பரிதிமாற் கலைஞர்",
+"மறைமலை அடிகள்"
+],
+"o_en": [
+"Devaneya Paavaanar",
+"Paavalareru Perunchiththiranaar",
+"Parithimaar Kalaignar",
+"Maraimalai Adigal"
+]
+},
+{
+"id": "P03-TET-97",
+"subject": "Tamil Scholars",
+"q_ta": "தமிழை 'உயர்தனிச் செம்மொழி' என முதன்முதலில் நிறுவியவரும், இயற்பெயர் சூரியநாராயண சாஸ்திரி கொண்டவருமான அறிஞர் யார்?",
+"q_en": "Which scholar, born Suryanarayana Sastri, first argued that Tamil is a classical language?",
+"o_ta": [
+"உ.வே. சாமிநாதையர்",
+"தேவநேயப் பாவாணர்",
+"பரிதிமாற் கலைஞர்",
+"மறைமலை அடிகள்"
+],
+"o_en": [
+"U.Ve. Swaminatha Iyer",
+"Devaneya Paavaanar",
+"Parithimaar Kalaignar",
+"Maraimalai Adigal"
+]
+},
+{
+"id": "P03-TET-98",
+"subject": "Tamil Scholars",
+"q_ta": "'மொழிஞாயிறு' எனப் போற்றப்படுபவர் யார்?",
+"q_en": "Who is hailed as 'Mozhignaayiru' (sun of linguistics)?",
+"o_ta": [
+"மறைமலை அடிகள்",
+"தேவநேயப் பாவாணர்",
+"கால்டுவெல்",
+"மு. வரதராசனார்"
+],
+"o_en": [
+"Maraimalai Adigal",
+"Devaneya Paavaanar",
+"Robert Caldwell",
+"Mu. Varadharaasanaar"
+]
+},
+{
+"id": "P03-TET-99",
+"subject": "Tamil Scholars",
+"q_ta": "கூற்று 1: வீரமாமுனிவர் 'தேம்பாவணி' என்னும் காப்பியத்தை இயற்றினார்.\nகூற்று 2: வீரமாமுனிவரின் இயற்பெயர் கான்ஸ்டன்டைன் ஜோசப் பெஸ்கி.",
+"q_en": "Statement 1: Veeramaamunivar wrote the epic Thembaavani. Statement 2: His original name was Constantine Joseph Beschi.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only 1 is true",
+"Only 2 is true",
+"Both are true",
+"Both are false"
+]
+},
+{
+"id": "P03-TET-100",
+"subject": "Tamil Scholars",
+"q_ta": "தம் கல்லறையில் 'ஒரு தமிழ் மாணவன்' என எழுதுமாறு விரும்பியவர் யார்?",
+"q_en": "Who wished 'A Tamil student' to be written on his tomb?",
+"o_ta": [
+"வீரமாமுனிவர்",
+"கால்டுவெல்",
+"ஜி.யு. போப்",
+"எல்லீஸ்"
+],
+"o_en": [
+"Veeramaamunivar",
+"Robert Caldwell",
+"G.U. Pope",
+"F.W. Ellis"
+]
+}
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "TET-1",
+  "pick": "B",
+  "basis": "R",
+  "src": "rivers vs mountain, elimination"
+ },
+ {
+  "id": "TET-2",
+  "pick": "D",
+  "basis": "R",
+  "src": "uruvaka rule: upamai vs metaphor"
+ },
+ {
+  "id": "TET-3",
+  "pick": "B",
+  "basis": "C",
+  "src": "Keezhadi=Sivagangai"
+ },
+ {
+  "id": "TET-4",
+  "pick": "C",
+  "basis": "C",
+  "src": "Classical status 2004"
+ },
+ {
+  "id": "TET-5",
+  "pick": "D",
+  "basis": "C",
+  "src": "Tamil Thenral=Thiru.Vi.Ka"
+ },
+ {
+  "id": "TET-6",
+  "pick": "B",
+  "basis": "C",
+  "src": "Maraimalai adigal pure-Tamil father"
+ },
+ {
+  "id": "TET-7",
+  "pick": "B",
+  "basis": "C",
+  "src": "venba seppalosai"
+ },
+ {
+  "id": "TET-8",
+  "pick": "A",
+  "basis": "C",
+  "src": "state symbols senkandhal"
+ },
+ {
+  "id": "TET-9",
+  "pick": "B",
+  "basis": "C",
+  "src": "Silambu Selvar=Ma.Po.Si"
+ },
+ {
+  "id": "TET-10",
+  "pick": "D",
+  "basis": "C",
+  "src": "Nannul 10 saarbezhuthu"
+ },
+ {
+  "id": "TET-11",
+  "pick": "D",
+  "basis": "C",
+  "src": "asiriyappa agavalosai"
+ },
+ {
+  "id": "TET-12",
+  "pick": "B",
+  "basis": "C",
+  "src": "uyirmei 216"
+ },
+ {
+  "id": "TET-13",
+  "pick": "A",
+  "basis": "C",
+  "src": "Andal Nachiyar Thirumozhi"
+ },
+ {
+  "id": "TET-14",
+  "pick": "C",
+  "basis": "C",
+  "src": "VVS Iyer story"
+ },
+ {
+  "id": "TET-15",
+  "pick": "C",
+  "basis": "R",
+  "src": "pola/pondra = simile rule"
+ },
+ {
+  "id": "TET-16",
+  "pick": "B",
+  "basis": "C",
+  "src": "kural 423 Arivudaimai"
+ },
+ {
+  "id": "TET-17",
+  "pick": "B",
+  "basis": "C",
+  "src": "thinai urippporul"
+ },
+ {
+  "id": "TET-18",
+  "pick": "D",
+  "basis": "C",
+  "src": "Kurinjippattu Kapilar"
+ },
+ {
+  "id": "TET-19",
+  "pick": "B",
+  "basis": "C",
+  "src": "Pathitruppathu Chera; Paripadal isai"
+ },
+ {
+  "id": "TET-20",
+  "pick": "D",
+  "basis": "C",
+  "src": "Thamizh thatha=UVS"
+ },
+ {
+  "id": "TET-21",
+  "pick": "D",
+  "basis": "C",
+  "src": "Kural 133 chapters"
+ },
+ {
+  "id": "TET-22",
+  "pick": "A",
+  "basis": "C",
+  "src": "aikaara kurukkam 1 (1.5 initial)"
+ },
+ {
+  "id": "TET-23",
+  "pick": "D",
+  "basis": "C",
+  "src": "Nanmanikkadigai Vilambinaganar"
+ },
+ {
+  "id": "TET-24",
+  "pick": "A",
+  "basis": "C",
+  "src": "aram vs aram word list"
+ },
+ {
+  "id": "TET-25",
+  "pick": "A",
+  "basis": "C",
+  "src": "kedudhal maravaer"
+ },
+ {
+  "id": "TET-26",
+  "pick": "C",
+  "basis": "R",
+  "src": "sevichelvam -> keLvi; cited as figure example only"
+ },
+ {
+  "id": "TET-27",
+  "pick": "C",
+  "basis": "R",
+  "src": "pannbuthogai rule (karumai+palagai)"
+ },
+ {
+  "id": "TET-28",
+  "pick": "C",
+  "basis": "G",
+  "src": "mukkani not found; elimination"
+ },
+ {
+  "id": "TET-29",
+  "pick": "D",
+  "basis": "C",
+  "src": "senthamizh=semmai+thamizh"
+ },
+ {
+  "id": "TET-30",
+  "pick": "C",
+  "basis": "C",
+  "src": "Bharathi journal India"
+ },
+ {
+  "id": "TET-31",
+  "pick": "C",
+  "basis": "C",
+  "src": "Kalingathuparani Kulothungan"
+ },
+ {
+  "id": "TET-32",
+  "pick": "C",
+  "basis": "C",
+  "src": "Kavimani Malarum Malaiyum"
+ },
+ {
+  "id": "TET-33",
+  "pick": "C",
+  "basis": "C",
+  "src": "Mullaipattu Nappoothanar"
+ },
+ {
+  "id": "TET-34",
+  "pick": "B",
+  "basis": "G",
+  "src": "not found; elimination"
+ },
+ {
+  "id": "TET-35",
+  "pick": "B",
+  "basis": "C",
+  "src": "Caldwell comparative grammar"
+ },
+ {
+  "id": "TET-36",
+  "pick": "D",
+  "basis": "C",
+  "src": "Tamil Univ Thanjavur"
+ },
+ {
+  "id": "TET-37",
+  "pick": "A",
+  "basis": "C",
+  "src": "Kutralak Kuravanji Thirikuda"
+ },
+ {
+  "id": "TET-38",
+  "pick": "D",
+  "basis": "C",
+  "src": "Ilampooranar first commentator"
+ },
+ {
+  "id": "TET-39",
+  "pick": "D",
+  "basis": "C",
+  "src": "Kambar Ramavatharam"
+ },
+ {
+  "id": "TET-40",
+  "pick": "D",
+  "basis": "C",
+  "src": "vaagai victory"
+ },
+ {
+  "id": "TET-41",
+  "pick": "A",
+  "basis": "R",
+  "src": "asai vaipadu rule"
+ },
+ {
+  "id": "TET-42",
+  "pick": "A",
+  "basis": "C",
+  "src": "Chathuragarathi first dictionary"
+ },
+ {
+  "id": "TET-43",
+  "pick": "B",
+  "basis": "C",
+  "src": "Archaeology=tholliyal"
+ },
+ {
+  "id": "TET-44",
+  "pick": "C",
+  "basis": "G",
+  "src": "not found; elimination (Thirumoolar)"
+ },
+ {
+  "id": "TET-45",
+  "pick": "D",
+  "basis": "C",
+  "src": "antonyms yetram-irakkam"
+ },
+ {
+  "id": "TET-46",
+  "pick": "B",
+  "basis": "R",
+  "src": "munnilai pronoun nee/neengal"
+ },
+ {
+  "id": "TET-47",
+  "pick": "A",
+  "basis": "C",
+  "src": "12 Alvars"
+ },
+ {
+  "id": "TET-48",
+  "pick": "B",
+  "basis": "R",
+  "src": "ina ezhuthu da-na"
+ },
+ {
+  "id": "TET-49",
+  "pick": "C",
+  "basis": "C",
+  "src": "Sivaka Chinthamani manoolu"
+ },
+ {
+  "id": "TET-50",
+  "pick": "D",
+  "basis": "C",
+  "src": "Veeramamunivar Thonnool vilakkam"
+ },
+ {
+  "id": "TET-51",
+  "pick": "D",
+  "basis": "C",
+  "src": "Kaniyan Poongundranar"
+ },
+ {
+  "id": "TET-52",
+  "pick": "A",
+  "basis": "C",
+  "src": "63 Nayanmar"
+ },
+ {
+  "id": "TET-53",
+  "pick": "B",
+  "basis": "C",
+  "src": "epics authors"
+ },
+ {
+  "id": "TET-54",
+  "pick": "B",
+  "basis": "R",
+  "src": "upamai is figure not pa"
+ },
+ {
+  "id": "TET-55",
+  "pick": "B",
+  "basis": "C",
+  "src": "state animal varaiyadu"
+ },
+ {
+  "id": "TET-56",
+  "pick": "C",
+  "basis": "C",
+  "src": "Agananuru Nedunthogai"
+ },
+ {
+  "id": "TET-57",
+  "pick": "C",
+  "basis": "C",
+  "src": "Governor=aalunar"
+ },
+ {
+  "id": "TET-58",
+  "pick": "D",
+  "basis": "C",
+  "src": "religious epics authors"
+ },
+ {
+  "id": "TET-59",
+  "pick": "B",
+  "basis": "C",
+  "src": "Prathapa Mudaliar Charithiram"
+ },
+ {
+  "id": "TET-60",
+  "pick": "A",
+  "basis": "C",
+  "src": "Mozhignayiru=Pavanar"
+ },
+ {
+  "id": "TET-61",
+  "pick": "A",
+  "basis": "C",
+  "src": "Pattinappalai Karikalan"
+ },
+ {
+  "id": "TET-62",
+  "pick": "B",
+  "basis": "C",
+  "src": "Silappathikaram 3 kandam"
+ },
+ {
+  "id": "TET-63",
+  "pick": "C",
+  "basis": "C",
+  "src": "Constitution=arasiyalamaippu"
+ },
+ {
+  "id": "TET-64",
+  "pick": "D",
+  "basis": "C",
+  "src": "yaanai pilirum"
+ },
+ {
+  "id": "TET-65",
+  "pick": "C",
+  "basis": "C",
+  "src": "Kurunthogai 4-8; Purananuru puram"
+ },
+ {
+  "id": "TET-66",
+  "pick": "D",
+  "basis": "R",
+  "src": "vallinam migum rule"
+ },
+ {
+  "id": "TET-67",
+  "pick": "A",
+  "basis": "R",
+  "src": "foreign scholars listed in content"
+ },
+ {
+  "id": "TET-68",
+  "pick": "A",
+  "basis": "C",
+  "src": "nyalam=ulagam"
+ },
+ {
+  "id": "TET-69",
+  "pick": "C",
+  "basis": "R",
+  "src": "vallinam migum after a-ntha"
+ },
+ {
+  "id": "TET-70",
+  "pick": "A",
+  "basis": "C",
+  "src": "suttu ezhuthu"
+ },
+ {
+  "id": "TET-71",
+  "pick": "A",
+  "basis": "C",
+  "src": "Tholkappiyam 27 iyal"
+ },
+ {
+  "id": "TET-72",
+  "pick": "D",
+  "basis": "C",
+  "src": "Anna Southern Bernard Shaw"
+ },
+ {
+  "id": "TET-73",
+  "pick": "B",
+  "basis": "C",
+  "src": "Valluvar year +31"
+ },
+ {
+  "id": "TET-74",
+  "pick": "A",
+  "basis": "C",
+  "src": "Silappathikaram kudimakkal; Manimekalai 30 kaathai"
+ },
+ {
+  "id": "TET-75",
+  "pick": "B",
+  "basis": "C",
+  "src": "puram thinai"
+ },
+ {
+  "id": "TET-76",
+  "pick": "D",
+  "basis": "R",
+  "src": "udambadumei/kedudhal rule"
+ },
+ {
+  "id": "TET-77",
+  "pick": "C",
+  "basis": "C",
+  "src": "Chithirappavai Akilan"
+ },
+ {
+  "id": "TET-78",
+  "pick": "C",
+  "basis": "C",
+  "src": "GU Pope Thiruvasagam translation"
+ },
+ {
+  "id": "TET-79",
+  "pick": "A",
+  "basis": "C",
+  "src": "Manimekalai Buddhism"
+ },
+ {
+  "id": "TET-80",
+  "pick": "A",
+  "basis": "C",
+  "src": "author match"
+ },
+ {
+  "id": "TET-81",
+  "pick": "A",
+  "basis": "G",
+  "src": "not found; guess"
+ },
+ {
+  "id": "TET-82",
+  "pick": "B",
+  "basis": "C",
+  "src": "antonym pugazh-ikazh"
+ },
+ {
+  "id": "TET-83",
+  "pick": "B",
+  "basis": "R",
+  "src": "2nd case ai"
+ },
+ {
+  "id": "TET-84",
+  "pick": "A",
+  "basis": "C",
+  "src": "Silappathikaram quote"
+ },
+ {
+  "id": "TET-85",
+  "pick": "D",
+  "basis": "C",
+  "src": "Neelakesi minor epic"
+ },
+ {
+  "id": "TET-86",
+  "pick": "A",
+  "basis": "C",
+  "src": "vinaithogai sudu soru"
+ },
+ {
+  "id": "TET-87",
+  "pick": "B",
+  "basis": "C",
+  "src": "idaiyinam includes zh"
+ },
+ {
+  "id": "TET-88",
+  "pick": "A",
+  "basis": "C",
+  "src": "Marutham sirupozhuthu vaigarai"
+ },
+ {
+  "id": "TET-89",
+  "pick": "C",
+  "basis": "C",
+  "src": "Pillaithamizh kaappu first"
+ },
+ {
+  "id": "TET-90",
+  "pick": "D",
+  "basis": "C",
+  "src": "idavaaguperu oor sirithathu"
+ },
+ {
+  "id": "TET-91",
+  "pick": "A",
+  "basis": "C",
+  "src": "Tholkappiyam oldest; Nannul 2 adhikaram"
+ },
+ {
+  "id": "TET-92",
+  "pick": "C",
+  "basis": "G",
+  "src": "not found; elimination"
+ },
+ {
+  "id": "TET-93",
+  "pick": "C",
+  "basis": "R",
+  "src": "peyarechcham rule"
+ },
+ {
+  "id": "TET-94",
+  "pick": "A",
+  "basis": "C",
+  "src": "Namakkal Kavignar"
+ },
+ {
+  "id": "TET-95",
+  "pick": "C",
+  "basis": "C",
+  "src": "3rd case aal"
+ },
+ {
+  "id": "TET-96",
+  "pick": "C",
+  "basis": "C",
+  "src": "past tense idainilai (thaththan)"
+ },
+ {
+  "id": "TET-97",
+  "pick": "C",
+  "basis": "G",
+  "src": "not found; elimination"
+ },
+ {
+  "id": "TET-98",
+  "pick": "D",
+  "basis": "C",
+  "src": "Naladiyar Velaan Vedham"
+ },
+ {
+  "id": "TET-99",
+  "pick": "D",
+  "basis": "C",
+  "src": "kural venba 2 adi"
+ },
+ {
+  "id": "TET-100",
+  "pick": "B",
+  "basis": "C",
+  "src": "5 aatrupadai"
+ }
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – அசை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "கீழ்க்காணும் சொற்களுள் ஒரே நிரையசையாக அமைவது எது?",
+  "q_en": "Which of these words forms a single 'nirai' asai?",
+  "o_ta": [
+   "படம்",
+   "கண்",
+   "வா",
+   "நாள்"
+  ],
+  "o_en": [
+   "padam",
+   "kan",
+   "vaa",
+   "naal"
+  ],
+  "ans": "A",
+  "exp_en": "Nirai = two short letters (with or without a final consonant): ப-ட-ம் is kurilinai + otru. கண் (kuril+otru), வா (nedil), நாள் (nedil+otru) are all ner.",
+  "exp_ta": "குறிலிணை, குறில்நெடில் (ஒற்றுடனோ இன்றியோ) நிரையசை. படம் – குறிலிணை ஒற்று = நிரை. கண், வா, நாள் – நேரசை."
+ },
+ {
+  "n": 22,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – இரட்டுறமொழிதல்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "ஒரு சொல்லோ தொடரோ இரண்டு பொருள்கள் தரும்படி அமைவது எந்த அணி?",
+  "q_en": "Which figure of speech has a word or phrase giving two meanings?",
+  "o_ta": [
+   "பின்வருநிலை அணி",
+   "தீவக அணி",
+   "நிரல்நிறை அணி",
+   "இரட்டுறமொழிதல் அணி"
+  ],
+  "o_en": [
+   "Pinvarunilai",
+   "Theevagam",
+   "Niralnirai",
+   "Irattura mozhithal (pun / siledai)"
+  ],
+  "ans": "D",
+  "exp_en": "Irattura mozhithal (also called siledai) uses one expression with two meanings. Pinvarunilai repeats a word or meaning; niralnirai lists items in order.",
+  "exp_ta": "ஒரு சொல்/தொடர் இருபொருள் தருவது இரட்டுறமொழிதல் (சிலேடை). பின்வருநிலை – சொல்/பொருள் மீண்டும் வருவது; நிரல்நிறை – சொற்களை வரிசையாக நிறுத்துவது."
+ },
+ {
+  "n": 23,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – தற்குறிப்பேற்றம்",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "'கோட்டை மதில்மேல் காற்றில் அசையும் கொடிகள், கோவலனையும் கண்ணகியையும் \"இங்கு வர வேண்டாம்\" என்று கைகாட்டி மறிப்பது போல் இருந்தன' – இவ்வருணனையில் அமைந்த அணி எது?",
+  "q_en": "'The flags fluttering on the fort wall seemed to wave Kovalan and Kannagi away, saying \"do not come\".' Which figure of speech is this?",
+  "o_ta": [
+   "உவமை அணி",
+   "உருவக அணி",
+   "தற்குறிப்பேற்ற அணி",
+   "வஞ்சப்புகழ்ச்சி அணி"
+  ],
+  "o_en": [
+   "Uvamai",
+   "Uruvagam",
+   "Tharkurippetram",
+   "Vanjappugazhchi"
+  ],
+  "ans": "C",
+  "exp_en": "Flags naturally flutter in the wind; the poet imposes his own intention ('do not come') on that natural event – this is tharkurippetra ani (Silappathikaram scene taught in Samacheer).",
+  "exp_ta": "காற்றில் கொடி அசைவது இயல்பு; அதன் மீது 'வர வேண்டாம்' என்ற கவிஞரின் குறிப்பை ஏற்றிக் கூறுவதால் தற்குறிப்பேற்ற அணி (சிலப்பதிகாரம்)."
+ },
+ {
+  "n": 24,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – பின்வருநிலை / எடுத்துக்காட்டு உவமை",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று 1: முன்வந்த சொல்லோ பொருளோ பின்னரும் வருவது பின்வருநிலை அணி.\nகூற்று 2: உவமையும் பொருளும் தனித்தனி வாக்கியங்களாக அமைந்து உவம உருபு மறைந்து வருவது எடுத்துக்காட்டு உவமை அணி.",
+  "q_en": "Statement 1: When a word or meaning used earlier recurs, it is pinvarunilai ani. Statement 2: When the comparison and the subject are in separate sentences and the comparison marker is hidden, it is eduththukkaattu uvamai ani.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "C",
+  "exp_en": "Both definitions are correct as given in the Samacheer grammar sections.",
+  "exp_ta": "இரண்டு வரையறைகளும் சரியானவை."
+ },
+ {
+  "n": 25,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – சிறுபொழுது",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "திணைக்குரிய சிறுபொழுதைப் பொருத்துக:\na) குறிஞ்சி\nb) முல்லை\nc) மருதம்\nd) நெய்தல்\n1) மாலை\n2) எற்பாடு\n3) யாமம்\n4) வைகறை",
+  "q_en": "Match each thinai with its sirupozhudhu (time of day):\na) Kurinji b) Mullai c) Marutham d) Neithal\n1) maalai (evening) 2) erpaadu (afternoon) 3) yaamam (midnight) 4) vaigarai (dawn)",
+  "o_ta": [
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "Kurinji – yaamam; Mullai – maalai; Marutham – vaigarai; Neithal – erpaadu; (Paalai – nanpagal).",
+  "exp_ta": "குறிஞ்சி – யாமம்; முல்லை – மாலை; மருதம் – வைகறை; நெய்தல் – எற்பாடு; பாலை – நண்பகல்."
+ },
+ {
+  "n": 26,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – கருப்பொருள் (மரம்)",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நெய்தல் நிலத்துக்குரிய மரம் எது?",
+  "q_en": "Which tree belongs to the Neithal (coastal) landscape?",
+  "o_ta": [
+   "வேங்கை",
+   "காஞ்சி",
+   "கொன்றை",
+   "புன்னை"
+  ],
+  "o_en": [
+   "Vengai",
+   "Kaanji",
+   "Kondrai",
+   "Punnai"
+  ],
+  "ans": "D",
+  "exp_en": "Punnai (and gnaazhal) are Neithal trees. Vengai – Kurinji, Kaanji – Marutham, Kondrai – Mullai.",
+  "exp_ta": "நெய்தல் – புன்னை, ஞாழல். வேங்கை – குறிஞ்சி; காஞ்சி – மருதம்; கொன்றை – முல்லை."
+ },
+ {
+  "n": 27,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – புறத்திணை",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: பகைவர் முற்றுகையிலிருந்து மதிலைக் காப்பது உழிஞைத் திணை.\nகூற்று 2: பகைவர் கவர்ந்த ஆநிரைகளை மீட்பது கரந்தைத் திணை.",
+  "q_en": "Statement 1: Defending one's fort wall against a siege is uzhignai thinai. Statement 2: Recovering cattle seized by enemies is karanthai thinai.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "B",
+  "exp_en": "Statement 1 is wrong: defending the wall is nochi; uzhignai is besieging the enemy's fort. Statement 2 is right (vetchi = seizing cattle, karanthai = recovering them).",
+  "exp_ta": "மதில் காத்தல் நொச்சி; மதில் வளைத்தல் உழிஞை. எனவே கூற்று 1 தவறு. ஆநிரை கவர்தல் வெட்சி, மீட்டல் கரந்தை – கூற்று 2 சரி."
+ },
+ {
+  "n": 28,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'ஐயம்' என்பதன் எதிர்ச்சொல்",
+  "q_en": "Antonym of 'aiyam' (doubt):",
+  "o_ta": [
+   "அச்சம்",
+   "தெளிவு",
+   "மயக்கம்",
+   "கலக்கம்"
+  ],
+  "o_en": [
+   "achcham (fear)",
+   "thelivu (clarity)",
+   "mayakkam (confusion)",
+   "kalakkam (agitation)"
+  ],
+  "ans": "B",
+  "exp_en": "ஐயம் = doubt; its opposite is தெளிவு (certainty). மயக்கம் and கலக்கம் are near-synonyms of doubt, not antonyms.",
+  "exp_ta": "ஐயம் – சந்தேகம்; எதிர்ச்சொல் தெளிவு. மயக்கம், கலக்கம் ஐயத்துக்கு நெருங்கிய பொருளுடையவை."
+ },
+ {
+  "n": 29,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'வன்சொல்' என்பதன் எதிர்ச்சொல்",
+  "q_en": "Antonym of 'vanchol' (harsh word):",
+  "o_ta": [
+   "இன்சொல்",
+   "கடுஞ்சொல்",
+   "பழிச்சொல்",
+   "புன்சொல்"
+  ],
+  "o_en": [
+   "inchol (sweet word)",
+   "kadunchol",
+   "pazhichol",
+   "punchol"
+  ],
+  "ans": "A",
+  "exp_en": "வன்சொல் (harsh speech) ↔ இன்சொல் (pleasant speech). கடுஞ்சொல் has the same meaning as வன்சொல்.",
+  "exp_ta": "வன்சொல் × இன்சொல். கடுஞ்சொல் வன்சொல்லின் ஒருபொருட் சொல்."
+ },
+ {
+  "n": 30,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மலையைக் குறிக்காத சொல் எது?",
+  "q_en": "Which word does NOT mean 'hill/mountain'?",
+  "o_ta": [
+   "வெற்பு",
+   "சிலம்பு",
+   "குன்று",
+   "புனல்"
+  ],
+  "o_en": [
+   "verpu",
+   "silambu",
+   "kundru",
+   "punal"
+  ],
+  "ans": "D",
+  "exp_en": "Verpu, silambu and kundru all mean hill; punal means water.",
+  "exp_ta": "வெற்பு, சிலம்பு, குன்று – மலை. புனல் – நீர்."
+ },
+ {
+  "n": 31,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கேண்மை' என்பதன் பொருள்",
+  "q_en": "Meaning of 'kenmai':",
+  "o_ta": [
+   "கேள்வி",
+   "பகைமை",
+   "நட்பு",
+   "பெருமை"
+  ],
+  "o_en": [
+   "listening",
+   "enmity",
+   "friendship",
+   "greatness"
+  ],
+  "ans": "C",
+  "exp_en": "Kenmai means friendship (used in Thirukkural). It is not related to 'kel' (to listen) in this sense.",
+  "exp_ta": "கேண்மை – நட்பு (திருக்குறளில் பயின்று வரும் சொல்). கேள்வி என்ற பொருள் அன்று."
+ },
+ {
+  "n": 32,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள் – பொருத்துக",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) ஞாலம்\nb) மாரி\nc) வேழம்\nd) புரவி\n1) யானை\n2) மழை\n3) குதிரை\n4) உலகம்",
+  "q_en": "Match the words with their meanings:\na) gnaalam b) maari c) vezham d) puravi\n1) elephant 2) rain 3) horse 4) world",
+  "o_ta": [
+   "a-2, b-4, c-1, d-3",
+   "a-4, b-2, c-1, d-3",
+   "a-4, b-2, c-3, d-1",
+   "a-4, b-1, c-2, d-3"
+  ],
+  "o_en": [
+   "a-2, b-4, c-1, d-3",
+   "a-4, b-2, c-1, d-3",
+   "a-4, b-2, c-3, d-1",
+   "a-4, b-1, c-2, d-3"
+  ],
+  "ans": "B",
+  "exp_en": "Gnaalam – world; maari – rain; vezham – elephant; puravi – horse.",
+  "exp_ta": "ஞாலம் – உலகம்; மாரி – மழை; வேழம் – யானை; புரவி – குதிரை."
+ },
+ {
+  "n": 33,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "காற்றைக் குறிக்காத சொல் எது?",
+  "q_en": "Which word does NOT mean 'wind'?",
+  "o_ta": [
+   "அனல்",
+   "வளி",
+   "கால்",
+   "தென்றல்"
+  ],
+  "o_en": [
+   "anal",
+   "vali",
+   "kaal",
+   "thendral"
+  ],
+  "ans": "A",
+  "exp_en": "Vali, kaal and thendral (southern breeze) denote wind; anal means fire.",
+  "exp_ta": "வளி, கால், தென்றல் – காற்று. அனல் – நெருப்பு."
+ },
+ {
+  "n": 34,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – வல்லினம் மிகா இடம்",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "சந்திப் பிழை உள்ள தொடரைக் கண்டறிக.",
+  "q_en": "Find the sentence with a sandhi (doubling) error.",
+  "o_ta": [
+   "அந்தப் பையன் பாடம் படித்தான்",
+   "தோழி மலர்க்கையால் மாலை தொடுத்தாள்",
+   "அவன் கனியைத் தின்றான்",
+   "தம்பி படித்தப் பாடம் எளிது"
+  ],
+  "o_en": [
+   "anthap paiyan paadam padiththaan",
+   "thozhi malarkkaiyaal maalai thoduththaal",
+   "avan kaniyaith thindraan",
+   "thambi padiththap paadam elithu"
+  ],
+  "ans": "D",
+  "exp_en": "A hard consonant does not double after a peyarecham: it should be 'படித்த பாடம்'. It doubles after அந்த, in uvamaiththogai (மலர்க்கை) and after the 2nd-case marker ஐ.",
+  "exp_ta": "பெயரெச்சத்தின் பின் வல்லினம் மிகாது – 'படித்த பாடம்' என்பதே சரி. அந்த, உவமைத்தொகை, இரண்டாம் வேற்றுமை விரி ஆகியவற்றின் பின் மிகும்."
+ },
+ {
+  "n": 35,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – எழுத்துப் பிழை",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "பிழையற்ற தொடரைத் தேர்ந்தெடுக்க.",
+  "q_en": "Choose the sentence without spelling errors.",
+  "o_ta": [
+   "மளைக்காலத்தில் வெள்ளம் பெருக்கெடுத்து ஓடியது",
+   "மழைக்காலத்தில் வெல்லம் பெருக்கெடுத்து ஓடியது",
+   "மழைக்காலத்தில் வெள்ளம் பெருக்கெடுத்து ஓடியது",
+   "மழைக்காலத்தில் வெள்ளம் பெருக்கெடுத்து ஒடியது"
+  ],
+  "o_en": [
+   "ழ/ள error",
+   "ள/ல error",
+   "Correct spelling",
+   "ஓ/ஒ error"
+  ],
+  "ans": "C",
+  "exp_en": "மழை (rain, ழ), வெள்ளம் (flood, ள) and ஓடியது (long ஓ) are correct. வெல்லம் means jaggery.",
+  "exp_ta": "மழை, வெள்ளம், ஓடியது – சரியான வடிவங்கள். வெல்லம் என்பது இனிப்புப் பொருள்; மளை, ஒடியது பிழை."
+ },
+ {
+  "n": 36,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – மரபுப் பிழை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "மரபுப் பிழையுள்ள தொடர் எது?",
+  "q_en": "Which sentence has an error in traditional usage (marabu) for animal sounds?",
+  "o_ta": [
+   "யானை பிளிறியது",
+   "சிங்கம் கனைத்தது",
+   "மயில் அகவியது",
+   "குயில் கூவியது"
+  ],
+  "o_en": [
+   "The elephant trumpeted",
+   "The lion 'neighed' (kanaiththathu)",
+   "The peacock called (agaviyathu)",
+   "The cuckoo cooed"
+  ],
+  "ans": "B",
+  "exp_en": "Kanaiththal is the sound of a horse. A lion 'roars' (muzhangum / garjikkum).",
+  "exp_ta": "கனைத்தல் குதிரைக்குரிய மரபு. சிங்கம் முழங்கும் என்பதே மரபு."
+ },
+ {
+  "n": 37,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "Lighthouse – என்பதற்கு நிகரான தமிழ்ச் சொல்",
+  "q_en": "Tamil equivalent of 'Lighthouse':",
+  "o_ta": [
+   "கலங்கரை விளக்கம்",
+   "குத்துவிளக்கு",
+   "அகல்விளக்கு",
+   "மின்விளக்கு"
+  ],
+  "o_en": [
+   "kalangarai vilakkam",
+   "kuththuvilakku",
+   "agalvilakku",
+   "minvilakku"
+  ],
+  "ans": "A",
+  "exp_en": "Kalangarai vilakkam – the light that guides ships (kalam) to the shore (karai).",
+  "exp_ta": "கலம் (கப்பல்) கரை சேர வழிகாட்டும் விளக்கு – கலங்கரை விளக்கம்."
+ },
+ {
+  "n": 38,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல் – பொருத்துக",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) Constitution\nb) Microscope\nc) Satellite\nd) Documentary\n1) செயற்கைக்கோள்\n2) ஆவணப்படம்\n3) அரசமைப்புச் சட்டம்\n4) நுண்ணோக்கி",
+  "q_en": "Match the English words with Tamil equivalents:\na) Constitution b) Microscope c) Satellite d) Documentary\n1) seyarkaikkol 2) aavanappadam 3) arasamaippu sattam 4) nunnokki",
+  "o_ta": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-4, d-2",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-4, d-2",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Constitution – அரசமைப்புச் சட்டம்; Microscope – நுண்ணோக்கி; Satellite – செயற்கைக்கோள்; Documentary – ஆவணப்படம்.",
+  "exp_ta": "Constitution – அரசமைப்புச் சட்டம்; Microscope – நுண்ணோக்கி; Satellite – செயற்கைக்கோள்; Documentary – ஆவணப்படம்."
+ },
+ {
+  "n": 39,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "Autobiography – என்பதற்கு நிகரான தமிழ்ச் சொல்",
+  "q_en": "Tamil equivalent of 'Autobiography':",
+  "o_ta": [
+   "வாழ்க்கை வரலாறு",
+   "நாட்குறிப்பு",
+   "தன்வரலாறு",
+   "புனைகதை"
+  ],
+  "o_en": [
+   "vaazhkkai varalaaru (biography)",
+   "naatkurippu (diary)",
+   "thanvaralaaru",
+   "punaikathai (fiction)"
+  ],
+  "ans": "C",
+  "exp_en": "Autobiography = one's own life story (தன்வரலாறு). வாழ்க்கை வரலாறு is a biography written by another person.",
+  "exp_ta": "தன் வாழ்க்கையைத் தானே எழுதுவது தன்வரலாறு. பிறர் எழுதுவது வாழ்க்கை வரலாறு (Biography)."
+ },
+ {
+  "n": 40,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதிதாசன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பாரதிதாசனின் இயற்பெயர் என்ன?",
+  "q_en": "What was Bharathidasan's real name?",
+  "o_ta": [
+   "சுப்பிரமணியம்",
+   "கனகசுப்புரத்தினம்",
+   "முத்தையா",
+   "இராமலிங்கம்"
+  ],
+  "o_en": [
+   "Subramaniam",
+   "Kanakasubburathinam",
+   "Muthaiah",
+   "Ramalingam"
+  ],
+  "ans": "B",
+  "exp_en": "Bharathidasan (born 1891, Puducherry) was Kanakasubburathinam; he took his pen name out of devotion to Bharathiyar. Subramaniam was Bharathiyar's own name, Muthaiah was Kannadasan's and Ramalingam was the Namakkal poet's.",
+  "exp_ta": "புதுவையில் பிறந்த (1891) பாரதிதாசனின் இயற்பெயர் கனகசுப்புரத்தினம்; பாரதியார் மீதான பற்றால் இப்புனைபெயர் கொண்டார். சுப்பிரமணியம் – பாரதியார்; முத்தையா – கண்ணதாசன்; இராமலிங்கம் – நாமக்கல் கவிஞர்."
+ }
+]

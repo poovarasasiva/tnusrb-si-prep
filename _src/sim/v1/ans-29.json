@@ -1,0 +1,764 @@
+[
+ {
+  "id": "15-001",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-002",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-003",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-004",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-005",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-006",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-007",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-008",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-009",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-010",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-011",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-012",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-013",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-014",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-015",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-016",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-017",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-018",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-019",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-020",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-021",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-022",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-023",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-024",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-025",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-026",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-027",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-028",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-029",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-030",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-031",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-032",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-033",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-034",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-035",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-036",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-037",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-038",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-039",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-040",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-041",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-042",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-043",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-044",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-045",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-046",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-047",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-048",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-049",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-050",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-051",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-052",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-053",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-054",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-055",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-056",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-057",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-058",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-059",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-060",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-061",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-062",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-063",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-064",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-065",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-066",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-067",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-068",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-069",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-070",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-071",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-072",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-073",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-074",
+  "pick": "C",
+  "flag": "flaw",
+  "note": "Bernoulli-only explanation of lift is contested (equal-transit fallacy); answer unaffected"
+ },
+ {
+  "id": "15-075",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-076",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-077",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-078",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-079",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-080",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-081",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-082",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-083",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-084",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-085",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-086",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-087",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-088",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-089",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-090",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-091",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-092",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-093",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-094",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-095",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-096",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-097",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-098",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-099",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-100",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-101",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-102",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-103",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-104",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-105",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-106",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-107",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-108",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-109",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-110",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-111",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-112",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-113",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-114",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-115",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-116",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-117",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-118",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-119",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-120",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-121",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-122",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-123",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-124",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-125",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-126",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "15-127",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Henry's law p=K_H*x can also relate pressure to mole fraction; pair is only loosely wrong"
+ }
+]

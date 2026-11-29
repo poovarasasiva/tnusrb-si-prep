@@ -1,0 +1,482 @@
+[
+ {
+  "n": 121,
+  "subject": "Information Handling",
+  "topic": "Data interpretation – table",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "திருட்டு, சைபர் குற்ற வழக்குகளைச் சேர்த்துப் பார்த்தால், முந்தைய ஆண்டை விட அதிக உயர்வு எந்த ஆண்டில்?\nஅட்டவணையைப் படித்து விடையளிக்கவும்.\nஒரு மாவட்டத்தில் பதிவான வழக்குகள் (2021–2025):\nஆண்டு: 2021, 2022, 2023, 2024, 2025\nதிருட்டு: 120, 150, 135, 180, 165\nசைபர் குற்றம்: 40, 60, 90, 110, 150",
+  "q_en": "Taking theft and cyber-crime cases together, in which year was the increase over the previous year the greatest?\nStudy the table and answer.\nCases registered in a district (2021–2025):\nYear: 2021, 2022, 2023, 2024, 2025\nTheft: 120, 150, 135, 180, 165\nCyber crime: 40, 60, 90, 110, 150",
+  "o_en": [
+   "2023",
+   "2022",
+   "2025",
+   "2024"
+  ],
+  "o_ta": [
+   "2023",
+   "2022",
+   "2025",
+   "2024"
+  ],
+  "ans": "D",
+  "exp_en": "Totals: 160, 210, 225, 290, 315. Increases: 2022 +50, 2023 +15, 2024 +65, 2025 +25. Greatest in 2024. (2025 has the highest total, not the highest increase.)",
+  "exp_ta": "மொத்தம்: 160, 210, 225, 290, 315. உயர்வு: 2022 +50, 2023 +15, 2024 +65, 2025 +25. அதிகம் 2024. (2025-ல் மொத்தம்தான் அதிகம், உயர்வு அல்ல.)"
+ },
+ {
+  "n": 122,
+  "subject": "Information Handling",
+  "topic": "Venn diagram – two sets",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "100 காவலர்களில் 60 பேர் நீச்சல் தெரிந்தவர்கள், 45 பேர் வாகனம் ஓட்டத் தெரிந்தவர்கள், 20 பேருக்கு இரண்டும் தெரியும். இரண்டும் தெரியாதவர்கள் எத்தனை பேர்?",
+  "q_en": "Of 100 constables, 60 can swim, 45 can drive and 20 can do both. How many can do neither?",
+  "o_en": [
+   "35",
+   "15",
+   "5",
+   "25"
+  ],
+  "o_ta": [
+   "35",
+   "15",
+   "5",
+   "25"
+  ],
+  "ans": "B",
+  "exp_en": "At least one skill = 60 + 45 − 20 = 85, so neither = 100 − 85 = 15.",
+  "exp_ta": "ஏதேனும் ஒன்று தெரிந்தவர்கள் = 60 + 45 − 20 = 85; இரண்டும் தெரியாதவர் = 15."
+ },
+ {
+  "n": 123,
+  "subject": "Information Handling",
+  "topic": "Venn diagram – only one set",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "50 மாணவர்கள் உள்ள வகுப்பில் 30 பேர் கிரிக்கெட், 25 பேர் கால்பந்து, 10 பேர் இரண்டும் விளையாடுகின்றனர். கால்பந்து மட்டும் விளையாடுபவர்கள் எத்தனை பேர்?",
+  "q_en": "In a class of 50 students, 30 play cricket, 25 play football and 10 play both. How many students play ONLY football?",
+  "o_en": [
+   "20",
+   "25",
+   "15",
+   "5"
+  ],
+  "o_ta": [
+   "20",
+   "25",
+   "15",
+   "5"
+  ],
+  "ans": "C",
+  "exp_en": "Only football = 25 − 10 = 15. (Only cricket = 20; neither = 50 − 45 = 5 – both are distractors.)",
+  "exp_ta": "கால்பந்து மட்டும் = 25 − 10 = 15. (கிரிக்கெட் மட்டும் = 20; இரண்டும் இல்லை = 5.)"
+ },
+ {
+  "n": 124,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "P-யின் வயது என்ன?\nI. P, Q-வை விட 5 வயது மூத்தவர்.\nII. Q-வின் வயது R-ன் வயதில் பாதி; R-க்கு 30 வயது.",
+  "q_en": "What is P's age?\nI. P is 5 years older than Q.\nII. Q's age is half of R's age, and R is 30 years old.",
+  "o_en": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both I and II together are needed",
+   "Either I or II alone is sufficient"
+  ],
+  "o_ta": [
+   "கூற்று I மட்டும் போதுமானது",
+   "கூற்று II மட்டும் போதுமானது",
+   "I, II இரண்டும் சேர்ந்தே தேவை",
+   "I அல்லது II ஏதேனும் ஒன்றே போதுமானது"
+  ],
+  "ans": "C",
+  "exp_en": "I alone links P to an unknown Q; II alone gives Q = 15 but says nothing about P. Together: P = 15 + 5 = 20. Both are needed.",
+  "exp_ta": "I மட்டும் – Q தெரியாது; II மட்டும் – Q = 15, ஆனால் P பற்றி இல்லை. இரண்டும் சேர்ந்தால் P = 20. இரண்டும் தேவை."
+ },
+ {
+  "n": 125,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "x ஒரு முழு எண். x இரட்டைப்படை எண்ணா?\nI. 3x இரட்டைப்படை.\nII. x + 1 ஒற்றைப்படை.",
+  "q_en": "x is an integer. Is x even?\nI. 3x is even.\nII. x + 1 is odd.",
+  "o_en": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both I and II together are needed",
+   "Either I or II alone is sufficient"
+  ],
+  "o_ta": [
+   "கூற்று I மட்டும் போதுமானது",
+   "கூற்று II மட்டும் போதுமானது",
+   "I, II இரண்டும் சேர்ந்தே தேவை",
+   "I அல்லது II ஏதேனும் ஒன்றே போதுமானது"
+  ],
+  "ans": "D",
+  "exp_en": "I: 3 is odd, so 3x is even only if x is even – sufficient. II: x + 1 odd means x is even – sufficient. Either statement alone answers the question.",
+  "exp_ta": "I: 3 ஒற்றை; 3x இரட்டை என்றால் x இரட்டை – போதும். II: x + 1 ஒற்றை என்றால் x இரட்டை – போதும். ஏதேனும் ஒன்றே போதுமானது."
+ },
+ {
+  "n": 126,
+  "subject": "Mental Ability",
+  "topic": "Mirror image – clock",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "சுவர்க் கடிகாரம் 3:40 காட்டுகிறது. செங்குத்தாக வைத்த சமதள ஆடியில் அதன் பிம்பம் காட்டும் நேரம் என்ன?",
+  "q_en": "A wall clock shows 3:40. What time does its image in a plane mirror (placed vertically) appear to show?",
+  "o_en": [
+   "8:20",
+   "9:40",
+   "8:40",
+   "9:20"
+  ],
+  "o_ta": [
+   "8:20",
+   "9:40",
+   "8:40",
+   "9:20"
+  ],
+  "ans": "A",
+  "exp_en": "Mirror time = 11:60 − 3:40 = 8:20 (for times between 1:00 and 11:00).",
+  "exp_ta": "ஆடி நேரம் = 11:60 − 3:40 = 8:20."
+ },
+ {
+  "n": 127,
+  "subject": "Mental Ability",
+  "topic": "Mirror image – words",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "அருகில் செங்குத்தாக வைத்த சமதள ஆடியில் எந்த ஆங்கிலச் சொல் (பெரிய எழுத்துகளில்) அப்படியே தோன்றும்?",
+  "q_en": "Which word looks EXACTLY the same in a plane mirror placed vertically beside it (capital letters)?",
+  "o_en": [
+   "DAD",
+   "WOW",
+   "BOB",
+   "NOON"
+  ],
+  "o_ta": [
+   "DAD",
+   "WOW",
+   "BOB",
+   "NOON"
+  ],
+  "ans": "B",
+  "exp_en": "A word stays the same in a vertical mirror only if it reads the same backwards AND every letter is left–right symmetric (A, H, I, M, O, T, U, V, W, X, Y). N, B and D are not symmetric, so only WOW works.",
+  "exp_ta": "செங்குத்து ஆடியில் சொல் மாறாமல் இருக்க அது திருப்பிப் படித்தாலும் ஒன்றாக இருக்க வேண்டும்; ஒவ்வோர் எழுத்தும் இடம்–வலம் சமச்சீராக இருக்க வேண்டும் (A, H, I, M, O, T, U, V, W, X, Y). N, B, D சமச்சீரல்ல; எனவே WOW மட்டும்."
+ },
+ {
+  "n": 128,
+  "subject": "Mental Ability",
+  "topic": "Dice – standard die",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "ஒரு சாதாரணப் பகடையில் எதிர் முகங்களின் எண்களின் கூடுதல் 7. மேலே 2, உங்களை நோக்கி 3 இருந்தால் அடியில் உள்ள எண் எது?",
+  "q_en": "On a standard die, the numbers on opposite faces add up to 7. If 2 is on top and 3 is facing you, which number is at the bottom?",
+  "o_en": [
+   "4",
+   "1",
+   "6",
+   "5"
+  ],
+  "o_ta": [
+   "4",
+   "1",
+   "6",
+   "5"
+  ],
+  "ans": "D",
+  "exp_en": "Bottom is opposite the top: 7 − 2 = 5. The front face (3) does not change this.",
+  "exp_ta": "அடிப்பகுதி மேல்முகத்திற்கு எதிர்: 7 − 2 = 5."
+ },
+ {
+  "n": 129,
+  "subject": "Mental Ability",
+  "topic": "Dice – opposite faces",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "1 முதல் 6 எண்கள் கொண்ட பகடை இரு நிலைகளில் காணப்படுகிறது. நிலை 1: 1, 2, 3 முகங்கள் தெரிகின்றன. நிலை 2: 1, 4, 5 தெரிகின்றன. 1-க்கு எதிர் முகத்தில் உள்ள எண் எது?",
+  "q_en": "A die numbered 1 to 6 is seen in two positions. Position 1: faces 1, 2 and 3 are visible. Position 2: faces 1, 4 and 5 are visible. Which number is opposite 1?",
+  "o_en": [
+   "2",
+   "6",
+   "4",
+   "3"
+  ],
+  "o_ta": [
+   "2",
+   "6",
+   "4",
+   "3"
+  ],
+  "ans": "B",
+  "exp_en": "Faces seen together with 1 are adjacent to it: 2, 3, 4 and 5. A face has only four neighbours, so the remaining number, 6, is opposite 1.",
+  "exp_ta": "1-உடன் சேர்ந்து தெரியும் 2, 3, 4, 5 அதன் அருகு முகங்கள். ஒரு முகத்திற்கு நான்கு அருகு முகங்களே; எனவே எஞ்சிய 6 எதிர் முகம்."
+ },
+ {
+  "n": 130,
+  "subject": "Mental Ability",
+  "topic": "Cube cutting",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "எல்லா முகங்களிலும் சிவப்பு வண்ணம் பூசப்பட்ட மரக் கனசதுரம் 27 சம சிறு கனசதுரங்களாக வெட்டப்படுகிறது. சரியாக இரண்டு முகங்களில் வண்ணம் உள்ள சிறு கனசதுரங்கள் எத்தனை?",
+  "q_en": "A wooden cube painted red on all faces is cut into 27 identical small cubes. How many small cubes have exactly two faces painted?",
+  "o_en": [
+   "6",
+   "1",
+   "12",
+   "8"
+  ],
+  "o_ta": [
+   "6",
+   "1",
+   "12",
+   "8"
+  ],
+  "ans": "C",
+  "exp_en": "n = 3. Two faces painted = edge cubes = 12(n − 2) = 12. (8 = corners with three faces; 6 = face-centres with one face; 1 = unpainted centre.)",
+  "exp_ta": "n = 3. இரு முகங்கள் = விளிம்புக் கனசதுரங்கள் = 12(n − 2) = 12. (8 – மூலைகள்; 6 – ஒரு முகம்; 1 – வண்ணமில்லை.)"
+ },
+ {
+  "n": 131,
+  "subject": "Mental Ability",
+  "topic": "Cube cutting",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "எல்லா முகங்களிலும் வண்ணம் பூசப்பட்ட கனசதுரம் 64 சம சிறு கனசதுரங்களாக வெட்டப்படுகிறது. சரியாக ஒரே ஒரு முகத்தில் வண்ணம் உள்ளவை எத்தனை?",
+  "q_en": "A cube painted on all faces is cut into 64 identical small cubes. How many small cubes have exactly ONE face painted?",
+  "o_en": [
+   "24",
+   "32",
+   "16",
+   "8"
+  ],
+  "o_ta": [
+   "24",
+   "32",
+   "16",
+   "8"
+  ],
+  "ans": "A",
+  "exp_en": "n = 4. One face painted = 6(n − 2)² = 6 × 4 = 24. Unpainted = (n − 2)³ = 8, a tempting distractor; two faces = 12(n − 2) = 24 too, but the question asks for one face.",
+  "exp_ta": "n = 4. ஒரு முகம் = 6(n − 2)² = 24. வண்ணமில்லாதவை = (n − 2)³ = 8 (கவர்ச்சியான தவறு)."
+ },
+ {
+  "n": 132,
+  "subject": "Mental Ability",
+  "topic": "Counting triangles",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ABC முக்கோணத்தில் உச்சி A-யிலிருந்து BC மீதுள்ள D, E புள்ளிகளுக்கு (வரிசை B, D, E, C) நேர்கோடுகள் வரையப்படுகின்றன. A-க்கும் BC-க்கும் இடையே BC-க்கு இணையாக வரையப்படும் ஒரு நேர்கோடு AB-ஐ P-லும், AD-ஐ R-லும், AE-ஐ S-லும், AC-ஐ Q-லும் சந்திக்கிறது. வரையப்பட்ட கோடுகளின் மீது பக்கங்களைக் கொண்ட முக்கோணங்கள் மட்டும் எண்ணினால் மொத்தம் எத்தனை?",
+  "q_en": "In triangle ABC, straight lines are drawn from vertex A to points D and E on side BC (in the order B, D, E, C). A straight line parallel to BC, lying between A and BC, meets AB at P, AD at R, AE at S and AC at Q. Counting only triangles whose sides lie on these drawn lines, how many triangles are there?",
+  "o_en": [
+   "18",
+   "6",
+   "10",
+   "12"
+  ],
+  "o_ta": [
+   "18",
+   "6",
+   "10",
+   "12"
+  ],
+  "ans": "D",
+  "exp_en": "Every triangle has vertex A, with its base either on BC (points B, D, E, C) or on PQ (points P, R, S, Q). Each line gives C(4,2) = 6 triangles, so 6 + 6 = 12. The regions between PQ and BC are trapeziums, not triangles.",
+  "exp_ta": "ஒவ்வொரு முக்கோணத்திற்கும் உச்சி A; அடிப்பக்கம் BC மீது (B, D, E, C) அல்லது PQ மீது (P, R, S, Q). ஒவ்வொரு கோட்டிலும் C(4,2) = 6; 6 + 6 = 12. PQ–BC இடையிலான பகுதிகள் சரிவகங்கள்."
+ },
+ {
+  "n": 133,
+  "subject": "Mental Ability",
+  "topic": "Counting squares",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "சம அளவு சிறு சதுரங்களால் ஆன 3 × 3 கட்டத்தில் எல்லா அளவுகளிலும் மொத்தம் எத்தனை சதுரங்கள் உள்ளன?",
+  "q_en": "How many squares of all sizes are there in a 3 × 3 grid of equal small squares?",
+  "o_en": [
+   "9",
+   "16",
+   "14",
+   "13"
+  ],
+  "o_ta": [
+   "9",
+   "16",
+   "14",
+   "13"
+  ],
+  "ans": "C",
+  "exp_en": "1 × 1: 9, 2 × 2: 4, 3 × 3: 1 → 14 (formula 1² + 2² + 3²).",
+  "exp_ta": "1 × 1: 9, 2 × 2: 4, 3 × 3: 1 → மொத்தம் 14."
+ },
+ {
+  "n": 134,
+  "subject": "Mental Ability",
+  "topic": "Counting rectangles",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "2 வரிசை, 3 நிரல் சம சிறு சதுரங்களால் ஆன கட்டத்தில் (சதுரங்கள் உட்பட) மொத்தம் எத்தனை செவ்வகங்கள் உள்ளன?",
+  "q_en": "How many rectangles (including squares) are there in a grid of 2 rows and 3 columns of equal small squares?",
+  "o_en": [
+   "6",
+   "24",
+   "12",
+   "18"
+  ],
+  "o_ta": [
+   "6",
+   "24",
+   "12",
+   "18"
+  ],
+  "ans": "D",
+  "exp_en": "Choose 2 of the 3 horizontal lines and 2 of the 4 vertical lines: C(3,2) × C(4,2) = 3 × 6 = 18.",
+  "exp_ta": "3 கிடைக்கோடுகளில் 2, 4 செங்குத்துக் கோடுகளில் 2 தேர்வு: C(3,2) × C(4,2) = 3 × 6 = 18."
+ },
+ {
+  "n": 135,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டு மொழியில் POLICE என்பது QPMJDF எனில், அதே மொழியில் CRIME எவ்வாறு குறிக்கப்படும்?",
+  "q_en": "If POLICE is coded as QPMJDF, how is CRIME coded in the same language?",
+  "o_en": [
+   "DSJNF",
+   "DTJNF",
+   "DSJMF",
+   "BQHLD"
+  ],
+  "o_ta": [
+   "DSJNF",
+   "DTJNF",
+   "DSJMF",
+   "BQHLD"
+  ],
+  "ans": "A",
+  "exp_en": "Each letter moves one place forward: C→D, R→S, I→J, M→N, E→F = DSJNF. BQHLD shifts backwards.",
+  "exp_ta": "ஒவ்வோர் எழுத்தும் ஒரு இடம் முன்னோக்கி: C→D, R→S, I→J, M→N, E→F = DSJNF."
+ },
+ {
+  "n": 136,
+  "subject": "Mental Ability",
+  "topic": "Letter series",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "அடுத்த எழுத்தைக் காண்க: B, E, J, Q, ?",
+  "q_en": "Find the next letter: B, E, J, Q, ?",
+  "o_en": [
+   "Y",
+   "Z",
+   "X",
+   "W"
+  ],
+  "o_ta": [
+   "Y",
+   "Z",
+   "X",
+   "W"
+  ],
+  "ans": "B",
+  "exp_en": "Positions 2, 5, 10, 17 = n² + 1 (gaps 3, 5, 7); next is 25 + 1 = 26 = Z.",
+  "exp_ta": "இட எண்கள் 2, 5, 10, 17 = n² + 1 (இடைவெளி 3, 5, 7); அடுத்தது 26 = Z."
+ },
+ {
+  "n": 137,
+  "subject": "Mental Ability",
+  "topic": "Blood relations",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒருவரைச் சுட்டிக்காட்டி கவிதா, \"இவரது தாய் என் தந்தையின் ஒரே மகள்\" என்றார். அவர் கவிதாவுக்கு என்ன உறவு?",
+  "q_en": "Pointing to a man, Kavitha said, \"His mother is the only daughter of my father.\" How is the man related to Kavitha?",
+  "o_en": [
+   "Son",
+   "Brother",
+   "Cousin",
+   "Nephew"
+  ],
+  "o_ta": [
+   "மகன்",
+   "சகோதரன்",
+   "உறவினர் மகன் (cousin)",
+   "சகோதரியின்/சகோதரனின் மகன்"
+  ],
+  "ans": "A",
+  "exp_en": "The only daughter of Kavitha's father is Kavitha herself, so the man's mother is Kavitha – he is her son.",
+  "exp_ta": "கவிதாவின் தந்தையின் ஒரே மகள் கவிதாவே; எனவே அவரது தாய் கவிதா – அவர் கவிதாவின் மகன்."
+ },
+ {
+  "n": 138,
+  "subject": "Mental Ability",
+  "topic": "Direction sense",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒருவர் 10 கி.மீ வடக்கே நடந்து, வலப்புறம் திரும்பி 6 கி.மீ, மீண்டும் வலப்புறம் திரும்பி 10 கி.மீ நடக்கிறார். புறப்பட்ட இடத்திலிருந்து அவர் எவ்வளவு தொலைவில், எந்தத் திசையில் உள்ளார்?",
+  "q_en": "A man walks 10 km north, turns right and walks 6 km, then turns right again and walks 10 km. How far and in which direction is he from his starting point?",
+  "o_en": [
+   "6 km West",
+   "6 km East",
+   "26 km North",
+   "16 km East"
+  ],
+  "o_ta": [
+   "6 கி.மீ மேற்கு",
+   "6 கி.மீ கிழக்கு",
+   "26 கி.மீ வடக்கு",
+   "16 கி.மீ கிழக்கு"
+  ],
+  "ans": "B",
+  "exp_en": "North 10, right (east) 6, right (south) 10: the north and south legs cancel, leaving him 6 km east of the start.",
+  "exp_ta": "வடக்கு 10, வலம் (கிழக்கு) 6, வலம் (தெற்கு) 10: வடக்கு–தெற்கு சமன்; புறப்பட்ட இடத்திலிருந்து 6 கி.மீ கிழக்கு."
+ },
+ {
+  "n": 139,
+  "subject": "Mental Ability",
+  "topic": "Ranking",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "மாணவர் வரிசையில் ரவி முன்னிருந்து 14ஆவது, பின்னிருந்து 23ஆவது. வரிசையில் மொத்தம் எத்தனை மாணவர்கள்?",
+  "q_en": "In a row of students, Ravi is 14th from the front and 23rd from the back. How many students are in the row?",
+  "o_en": [
+   "35",
+   "37",
+   "36",
+   "38"
+  ],
+  "o_ta": [
+   "35",
+   "37",
+   "36",
+   "38"
+  ],
+  "ans": "C",
+  "exp_en": "Total = 14 + 23 − 1 = 36 (Ravi is counted twice).",
+  "exp_ta": "மொத்தம் = 14 + 23 − 1 = 36 (ரவி இருமுறை எண்ணப்படுகிறார்)."
+ },
+ {
+  "n": 140,
+  "subject": "Mental Ability",
+  "topic": "Clock – angle between hands",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "8:24 மணிக்குக் கடிகாரத்தின் மணி முள்ளுக்கும் நிமிட முள்ளுக்கும் இடையிலான கோணம் என்ன?",
+  "q_en": "What is the angle between the hour hand and the minute hand of a clock at 8:24?",
+  "o_en": [
+   "96°",
+   "120°",
+   "112°",
+   "108°"
+  ],
+  "o_ta": [
+   "96°",
+   "120°",
+   "112°",
+   "108°"
+  ],
+  "ans": "D",
+  "exp_en": "θ = |30H − 5.5M| = |240 − 132| = 108°. 96° ignores the 12° the hour hand moves in 24 minutes (it moves 0.5° per minute).",
+  "exp_ta": "θ = |30H − 5.5M| = |240 − 132| = 108°. 24 நிமிடங்களில் மணி முள் நகரும் 12°-ஐ (நிமிடத்திற்கு 0.5°) மறந்தால் 96° என்ற தவறு வரும்."
+ }
+]

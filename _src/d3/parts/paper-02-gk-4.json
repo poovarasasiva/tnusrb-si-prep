@@ -1,0 +1,482 @@
+[
+{
+"n": 61,
+"subject": "History",
+"topic": "Gandhian movements",
+"diff": "M",
+"type": "statement",
+"q_ta": "கூற்று I: சம்பாரண் சத்தியாகிரகம் (1917) அவுரி (இண்டிகோ) தோட்ட முதலாளிகளுக்கு எதிராக நடத்தப்பட்டது.\nகூற்று II: சௌரி சௌரா நிகழ்வுக்குப் (1922) பின் ஒத்துழையாமை இயக்கம் திரும்பப் பெறப்பட்டது.",
+"q_en": "Statement I: The Champaran Satyagraha (1917) was against the indigo planters.\nStatement II: The Non-Cooperation Movement was withdrawn after the Chauri Chaura incident (1922).",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+],
+"ans": "C",
+"exp_en": "Both are correct. Champaran (Bihar) was Gandhi's first satyagraha in India, against the tinkathia system of indigo cultivation; the violence at Chauri Chaura (Feb 1922) led him to call off Non-Cooperation.",
+"exp_ta": "இரண்டும் சரி. சம்பாரண் (பீகார்) – இந்தியாவில் காந்தியின் முதல் சத்தியாகிரகம் (தீன்கதியா முறைக்கு எதிராக); சௌரி சௌரா வன்முறையால் (பிப்ரவரி 1922) ஒத்துழையாமை இயக்கம் நிறுத்தப்பட்டது."
+},
+{
+"n": 62,
+"subject": "Chemistry",
+"topic": "Atomic structure – Bohr, Heisenberg",
+"diff": "H",
+"type": "statement",
+"q_ta": "கூற்று I: போர் அணு மாதிரி ஹைட்ரஜன் அணுவின் வரி நிறமாலையை விளக்குகிறது.\nகூற்று II: ஹைசன்பர்க் நிச்சயமின்மைக் கொள்கைப்படி ஒரு எலக்ட்ரானின் நிலையையும் உந்தத்தையும் ஒரே நேரத்தில் துல்லியமாக அளவிட முடியும்.",
+"q_en": "Statement I: Bohr's atomic model explains the line spectrum of the hydrogen atom.\nStatement II: According to Heisenberg's uncertainty principle, the position and momentum of an electron can be measured exactly at the same time.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+],
+"ans": "A",
+"exp_en": "I is correct. The uncertainty principle says exactly the opposite of II: position and momentum cannot both be known precisely at the same time (Δx·Δp ≥ h/4π).",
+"exp_ta": "I சரி. நிச்சயமின்மைக் கொள்கை II-க்கு நேர் எதிரானது: நிலையையும் உந்தத்தையும் ஒரே நேரத்தில் துல்லியமாக அறிய முடியாது (Δx·Δp ≥ h/4π)."
+},
+{
+"n": 63,
+"subject": "Economy",
+"topic": "Five Year Plans – focus",
+"diff": "H",
+"type": "match",
+"q_ta": "பொருத்துக (ஐந்தாண்டுத் திட்டம் – முக்கிய நோக்கம்):\na) முதல் திட்டம் – 1) விரைவான, நிலைத்த, அனைவரையும் உள்ளடக்கிய வளர்ச்சி\nb) இரண்டாம் திட்டம் – 2) வறுமை ஒழிப்பு (கரிபி ஹடாவோ)\nc) ஐந்தாம் திட்டம் – 3) கனரகத் தொழில்கள்\nd) பன்னிரண்டாம் திட்டம் – 4) வேளாண்மைக்கு முன்னுரிமை",
+"q_en": "Match the Five Year Plan with its main focus:\na) First Plan – 1) Faster, more sustainable and more inclusive growth\nb) Second Plan – 2) Removal of poverty (Garibi Hatao)\nc) Fifth Plan – 3) Heavy industries\nd) Twelfth Plan – 4) Priority to agriculture",
+"o_ta": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-4, b-2, c-3, d-1"
+],
+"o_en": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-4, b-2, c-3, d-1"
+],
+"ans": "B",
+"exp_en": "First Plan (1951–56) – agriculture and irrigation; Second (1956–61) – heavy industries (Mahalanobis); Fifth (1974–79) – removal of poverty; Twelfth (2012–17) – 'faster, more sustainable and more inclusive growth'.",
+"exp_ta": "முதல் திட்டம் – வேளாண்மை, பாசனம்; இரண்டாம் – கனரகத் தொழில் (மகலனோபிஸ்); ஐந்தாம் – வறுமை ஒழிப்பு; பன்னிரண்டாம் – விரைவான, நிலைத்த, உள்ளடக்கிய வளர்ச்சி."
+},
+{
+"n": 64,
+"subject": "Geography",
+"topic": "Tamil Nadu – dams",
+"diff": "E",
+"type": "factual",
+"q_ta": "மேட்டூர் அணை (ஸ்டான்லி நீர்த்தேக்கம்) எந்த ஆற்றின் குறுக்கே கட்டப்பட்டுள்ளது?",
+"q_en": "The Mettur Dam (Stanley Reservoir) is built across which river?",
+"o_ta": [
+"வைகை",
+"தாமிரபரணி",
+"பவானி",
+"காவிரி"
+],
+"o_en": [
+"Vaigai",
+"Thamirabarani",
+"Bhavani",
+"Cauvery"
+],
+"ans": "D",
+"exp_en": "Mettur Dam in Salem district is across the Cauvery (completed 1934). The Bhavani Sagar dam is across the Bhavani; the Vaigai dam is near Andipatti in Theni district.",
+"exp_ta": "சேலம் மாவட்டத்தில் உள்ள மேட்டூர் அணை காவிரியின் குறுக்கே (1934) கட்டப்பட்டது. பவானிசாகர் அணை பவானி ஆற்றிலும், வைகை அணை தேனி மாவட்டம் ஆண்டிபட்டி அருகிலும் உள்ளன."
+},
+{
+"n": 65,
+"subject": "History",
+"topic": "Quit India Movement",
+"diff": "E",
+"type": "factual",
+"q_ta": "ஆகஸ்ட் 1942-இல் அகில இந்திய காங்கிரஸ் குழு 'வெள்ளையனே வெளியேறு' தீர்மானத்தை நிறைவேற்றிய இடம்",
+"q_en": "Where did the All India Congress Committee adopt the Quit India Resolution in August 1942?",
+"o_ta": [
+"வார்தா",
+"பம்பாய்",
+"லாகூர்",
+"கல்கத்தா"
+],
+"o_en": [
+"Wardha",
+"Bombay",
+"Lahore",
+"Calcutta"
+],
+"ans": "B",
+"exp_en": "The AICC adopted it at Gowalia Tank Maidan, Bombay on 8 August 1942, where Gandhi gave the call 'Do or Die'. The Working Committee had drafted the idea at Wardha in July 1942 – the usual trap.",
+"exp_ta": "8 ஆகஸ்ட் 1942 அன்று பம்பாய் கோவாலியா டேங்க் மைதானத்தில் AICC தீர்மானத்தை நிறைவேற்றியது; காந்தி 'செய் அல்லது செத்து மடி' என முழங்கினார். ஜூலை 1942-இல் வார்தாவில் காரியக் குழு வரைவு செய்தது – இதுவே பொறி."
+},
+{
+"n": 66,
+"subject": "Polity",
+"topic": "Important amendments",
+"diff": "H",
+"type": "match",
+"q_ta": "பொருத்துக (அரசியலமைப்புத் திருத்தம் – பொருள்):\na) 52-ஆவது திருத்தம் – 1) சரக்கு மற்றும் சேவை வரி (GST)\nb) 61-ஆவது திருத்தம் – 2) பஞ்சாயத்து ராஜ்\nc) 73-ஆவது திருத்தம் – 3) வாக்களிக்கும் வயது 21-இலிருந்து 18 ஆகக் குறைப்பு\nd) 101-ஆவது திருத்தம் – 4) கட்சித்தாவல் தடை",
+"q_en": "Match the Constitutional Amendment with its subject:\na) 52nd Amendment – 1) Goods and Services Tax\nb) 61st Amendment – 2) Panchayati Raj\nc) 73rd Amendment – 3) Voting age lowered from 21 to 18\nd) 101st Amendment – 4) Anti-defection",
+"o_ta": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-2, c-3, d-1",
+"a-4, b-3, c-1, d-2"
+],
+"o_en": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-2, c-3, d-1",
+"a-4, b-3, c-1, d-2"
+],
+"ans": "A",
+"exp_en": "52nd (1985) – anti-defection (Tenth Schedule); 61st (1988/89) – voting age 18; 73rd (1992) – Panchayati Raj (Eleventh Schedule); 101st (2016) – GST.",
+"exp_ta": "52-ஆவது (1985) – கட்சித்தாவல் தடை (10-ஆவது அட்டவணை); 61-ஆவது – வாக்களிக்கும் வயது 18; 73-ஆவது (1992) – பஞ்சாயத்து ராஜ் (11-ஆவது அட்டவணை); 101-ஆவது (2016) – GST."
+},
+{
+"n": 67,
+"subject": "Physics",
+"topic": "Pressure – Pascal's law",
+"diff": "E",
+"type": "factual",
+"q_ta": "வாகனங்களின் நீரியல் தடை (Hydraulic brake) எந்தத் தத்துவத்தின் அடிப்படையில் செயல்படுகிறது?",
+"q_en": "Hydraulic brakes in vehicles work on",
+"o_ta": [
+"ஆர்க்கிமிடிஸ் தத்துவம்",
+"பெர்னௌலி தத்துவம்",
+"பாஸ்கல் விதி",
+"நியூட்டனின் ஈர்ப்பு விதி"
+],
+"o_en": [
+"Archimedes' principle",
+"Bernoulli's principle",
+"Pascal's law",
+"Newton's law of gravitation"
+],
+"ans": "C",
+"exp_en": "Pascal's law: pressure applied to an enclosed fluid is transmitted equally in all directions – used in hydraulic brakes, lifts and presses. Archimedes' principle explains buoyancy.",
+"exp_ta": "பாஸ்கல் விதி: மூடிய திரவத்தில் செலுத்தப்படும் அழுத்தம் எல்லாத் திசைகளிலும் சமமாகப் பரவும் – நீரியல் தடை, தூக்கி, அழுத்தி ஆகியவற்றில் பயன்படுகிறது. ஆர்க்கிமிடிஸ் தத்துவம் மிதத்தலை விளக்குகிறது."
+},
+{
+"n": 68,
+"subject": "Current Affairs",
+"topic": "Sports – Winter Olympics 2026",
+"diff": "M",
+"type": "factual",
+"q_ta": "பிப்ரவரி 2026-இல் நடைபெற்ற XXV குளிர்கால ஒலிம்பிக் போட்டிகளை நடத்திய இடம்",
+"q_en": "The XXV Olympic Winter Games held in February 2026 were hosted by",
+"o_ta": [
+"பிரெஞ்சு ஆல்ப்ஸ், பிரான்ஸ்",
+"சப்போரோ, ஜப்பான்",
+"சால்ட் லேக் சிட்டி, அமெரிக்கா",
+"மிலன்–கோர்டினா, இத்தாலி"
+],
+"o_en": [
+"French Alps, France",
+"Sapporo, Japan",
+"Salt Lake City, USA",
+"Milan–Cortina, Italy"
+],
+"ans": "D",
+"exp_en": "Milano Cortina 2026 (Italy) closed on 22 February 2026 at the Verona Arena; Norway topped the medal table. The Olympic flag was handed to France, host of the 2030 Winter Games (French Alps).",
+"exp_ta": "மிலானோ கோர்டினா 2026 (இத்தாலி) 22 பிப்ரவரி 2026 அன்று வெரோனா அரங்கில் நிறைவடைந்தது; பதக்கப் பட்டியலில் நார்வே முதலிடம். 2030 குளிர்கால ஒலிம்பிக்கை நடத்தும் பிரான்ஸிடம் ஒலிம்பிக் கொடி ஒப்படைக்கப்பட்டது."
+},
+{
+"n": 69,
+"subject": "Biology",
+"topic": "Endocrine – pancreas",
+"diff": "E",
+"type": "factual",
+"q_ta": "இன்சுலினைச் சுரப்பவை",
+"q_en": "Insulin is secreted by the",
+"o_ta": [
+"கணையத்தின் ஆல்ஃபா செல்கள்",
+"லாங்கர்ஹான் திட்டுகளின் பீட்டா செல்கள்",
+"அட்ரீனல் புறணி",
+"தைராய்டு சுரப்பி"
+],
+"o_en": [
+"alpha cells of the pancreas",
+"beta cells of the islets of Langerhans",
+"adrenal cortex",
+"thyroid gland"
+],
+"ans": "B",
+"exp_en": "Beta cells of the islets of Langerhans secrete insulin, which lowers blood glucose. Alpha cells secrete glucagon, which raises it.",
+"exp_ta": "லாங்கர்ஹான் திட்டுகளின் பீட்டா செல்கள் இன்சுலினைச் சுரந்து இரத்தக் குளுக்கோஸைக் குறைக்கின்றன. ஆல்ஃபா செல்கள் குளுக்கோகானைச் சுரந்து அதை உயர்த்துகின்றன."
+},
+{
+"n": 70,
+"subject": "History",
+"topic": "TN freedom struggle – Vedaranyam",
+"diff": "M",
+"type": "factual",
+"q_ta": "1930-இல் திருச்சியிலிருந்து வேதாரண்யத்துக்கு உப்புச் சத்தியாகிரகப் பயணத்தை வழிநடத்தியவர்",
+"q_en": "Who led the 1930 salt satyagraha march from Tiruchirappalli to Vedaranyam?",
+"o_ta": [
+"சி. இராஜகோபாலாச்சாரி",
+"வ.உ. சிதம்பரனார்",
+"சுப்பிரமணிய பாரதி",
+"கு. காமராசர்"
+],
+"o_en": [
+"C. Rajagopalachari",
+"V.O. Chidambaram",
+"Subramania Bharati",
+"K. Kamaraj"
+],
+"ans": "A",
+"exp_en": "Rajaji led volunteers from Tiruchirappalli to Vedaranyam in April 1930, parallel to Gandhi's Dandi March. V.O.C. founded the Swadeshi Steam Navigation Company (1906); Bharati died in 1921.",
+"exp_ta": "ஏப்ரல் 1930-இல் காந்தியின் தண்டி யாத்திரைக்கு இணையாக, இராஜாஜி திருச்சியிலிருந்து வேதாரண்யத்துக்குத் தொண்டர்களை வழிநடத்தினார். வ.உ.சி. சுதேசி நீராவிக் கப்பல் நிறுவனத்தை (1906) நிறுவினார்; பாரதி 1921-இல் மறைந்தார்."
+},
+{
+"n": 71,
+"subject": "Environment",
+"topic": "Wetlands – Ramsar Convention",
+"diff": "M",
+"type": "factual",
+"q_ta": "சதுப்பு நிலங்கள் பற்றிய ராம்சர் உடன்படிக்கை (1971) கையெழுத்தான ராம்சர் நகரம் எந்த நாட்டில் உள்ளது?",
+"q_en": "The Ramsar Convention on wetlands (1971) was signed at Ramsar, a city in",
+"o_ta": [
+"பிரேசில்",
+"ஜப்பான்",
+"ஈரான்",
+"சுவிட்சர்லாந்து"
+],
+"o_en": [
+"Brazil",
+"Japan",
+"Iran",
+"Switzerland"
+],
+"ans": "C",
+"exp_en": "Ramsar is on the Caspian Sea coast of Iran. Japan (Kyoto) is linked to the Kyoto Protocol; Brazil (Rio) to the 1992 Earth Summit.",
+"exp_ta": "ராம்சர் ஈரானின் காஸ்பியன் கடற்கரையில் உள்ளது. ஜப்பான் (கியோட்டோ) – கியோட்டோ நெறிமுறை; பிரேசில் (ரியோ) – 1992 புவி உச்சிமாநாடு."
+},
+{
+"n": 72,
+"subject": "Geography",
+"topic": "India – Tropic of Cancer",
+"diff": "H",
+"type": "factual",
+"q_ta": "கடகரேகை (Tropic of Cancer) இந்தியாவின் எத்தனை மாநிலங்கள் வழியாகச் செல்கிறது?",
+"q_en": "The Tropic of Cancer passes through how many Indian states?",
+"o_ta": [
+"7",
+"8",
+"9",
+"6"
+],
+"o_en": [
+"7",
+"8",
+"9",
+"6"
+],
+"ans": "B",
+"exp_en": "Eight: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+"exp_ta": "எட்டு: குஜராத், ராஜஸ்தான், மத்தியப் பிரதேசம், சத்தீஸ்கர், ஜார்க்கண்ட், மேற்கு வங்கம், திரிபுரா, மிசோரம்."
+},
+{
+"n": 73,
+"subject": "Physics",
+"topic": "Conservation of momentum – recoil",
+"diff": "H",
+"type": "numerical",
+"q_ta": "5 கி.கி நிறையுள்ள துப்பாக்கியிலிருந்து 50 கி நிறையுள்ள குண்டு 200 மீ/வி திசைவேகத்தில் சுடப்படுகிறது. துப்பாக்கியின் பின்னுதைப்புத் திசைவேகம்",
+"q_en": "A gun of mass 5 kg fires a bullet of mass 50 g with a velocity of 200 m/s. The recoil velocity of the gun is",
+"o_ta": [
+"20 மீ/வி",
+"0.2 மீ/வி",
+"200 மீ/வி",
+"2 மீ/வி"
+],
+"o_en": [
+"20 m/s",
+"0.2 m/s",
+"200 m/s",
+"2 m/s"
+],
+"ans": "D",
+"exp_en": "Total momentum before firing is zero, so m₁v₁ = m₂v₂ → 0.05 × 200 = 5 × v → v = 10/5 = 2 m/s (opposite to the bullet). 20 m/s results from not converting 50 g to 0.05 kg correctly.",
+"exp_ta": "சுடுவதற்கு முன் மொத்த உந்தம் சுழி; m₁v₁ = m₂v₂ → 0.05 × 200 = 5 × v → v = 2 மீ/வி (குண்டுக்கு எதிர்த் திசையில்). 50 கி-ஐ 0.05 கி.கி ஆகச் சரியாக மாற்றாவிட்டால் தவறான விடை வரும்."
+},
+{
+"n": 74,
+"subject": "Misc",
+"topic": "Books and authors",
+"diff": "M",
+"type": "match",
+"q_ta": "பொருத்துக (நூல் – ஆசிரியர்):\na) அக்னிச் சிறகுகள் (Wings of Fire) – 1) கல்கி\nb) இந்தியாவின் கண்டுபிடிப்பு (The Discovery of India) – 2) மௌலானா அபுல் கலாம் ஆசாத்\nc) India Wins Freedom – 3) ஜவஹர்லால் நேரு\nd) பொன்னியின் செல்வன் – 4) ஏ.பி.ஜே. அப்துல் கலாம்",
+"q_en": "Match the book with its author:\na) Wings of Fire – 1) Kalki\nb) The Discovery of India – 2) Maulana Abul Kalam Azad\nc) India Wins Freedom – 3) Jawaharlal Nehru\nd) Ponniyin Selvan – 4) A.P.J. Abdul Kalam",
+"o_ta": [
+"a-4, b-2, c-3, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2"
+],
+"o_en": [
+"a-4, b-2, c-3, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2"
+],
+"ans": "C",
+"exp_en": "Wings of Fire – A.P.J. Abdul Kalam (with Arun Tiwari); The Discovery of India – Nehru (written in Ahmednagar Fort prison); India Wins Freedom – Maulana Azad; Ponniyin Selvan – Kalki R. Krishnamurthy.",
+"exp_ta": "அக்னிச் சிறகுகள் – அப்துல் கலாம் (அருண் திவாரியுடன்); இந்தியாவின் கண்டுபிடிப்பு – நேரு (அகமதுநகர் கோட்டைச் சிறையில்); India Wins Freedom – மௌலானா ஆசாத்; பொன்னியின் செல்வன் – கல்கி ரா. கிருஷ்ணமூர்த்தி."
+},
+{
+"n": 75,
+"subject": "History",
+"topic": "TN – Vellore Mutiny 1806",
+"diff": "H",
+"type": "statement",
+"q_ta": "கூற்று I: வேலூர்ப் புரட்சி 1806-இல் டல்ஹௌசி பிரபு தலைமை ஆளுநராக இருந்தபோது நடந்தது.\nகூற்று II: புதிய தலைப்பாகை, சமயக் குறிகளுக்குத் தடை போன்ற புதிய உடை விதிமுறைகள் அதன் காரணங்களில் அடங்கும்.",
+"q_en": "Statement I: The Vellore Mutiny took place in 1806, when Lord Dalhousie was Governor-General.\nStatement II: New dress regulations, including a new turban and a ban on caste/religious marks, were among its causes.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+],
+"ans": "B",
+"exp_en": "The mutiny (10 July 1806) is correctly dated, but Dalhousie was Governor-General only in 1848–56, so I is wrong; in July 1806 Sir George Barlow was the (acting) Governor-General and Lord William Bentinck was Governor of Madras. II is correct.",
+"exp_ta": "புரட்சி 10 ஜூலை 1806-இல் நடந்தது; டல்ஹௌசி 1848–56-இல்தான் தலைமை ஆளுநர் – எனவே I தவறு. அப்போது ஜார்ஜ் பார்லோ (பொறுப்பு) தலைமை ஆளுநர்; சென்னை ஆளுநர் வில்லியம் பெண்டிங்க். II சரி."
+},
+{
+"n": 76,
+"subject": "Chemistry",
+"topic": "Periodic table – modern periodic law",
+"diff": "M",
+"type": "factual",
+"q_ta": "தனிமங்களின் பண்புகள் அவற்றின் அணு எண்ணின் ஆவர்த்தனச் சார்பு எனக் கூறும் நவீன ஆவர்த்தன விதியை முன்வைத்தவர்",
+"q_en": "The modern periodic law, which states that the properties of elements are a periodic function of their atomic numbers, was given by",
+"o_ta": [
+"ஹென்றி மோஸ்லே",
+"மெண்டலீஃப்",
+"நியூலாண்ட்ஸ்",
+"டாபர்னீர்"
+],
+"o_en": [
+"Henry Moseley",
+"Mendeleev",
+"Newlands",
+"Döbereiner"
+],
+"ans": "A",
+"exp_en": "Moseley (1913) showed that atomic number, not atomic mass, is the basis. Mendeleev's law used atomic mass; Newlands gave the law of octaves; Döbereiner gave triads.",
+"exp_ta": "மோஸ்லே (1913) அணு நிறை அல்ல, அணு எண்ணே அடிப்படை எனக் காட்டினார். மெண்டலீஃப் – அணு நிறை; நியூலாண்ட்ஸ் – எண்ம விதி; டாபர்னீர் – மும்மை விதி."
+},
+{
+"n": 77,
+"subject": "Economy",
+"topic": "Taxation – GST",
+"diff": "M",
+"type": "factual",
+"q_ta": "இந்தியாவில் சரக்கு மற்றும் சேவை வரி (GST) நடைமுறைக்கு வந்த நாள்",
+"q_en": "The Goods and Services Tax (GST) came into force in India on",
+"o_ta": [
+"1 ஏப்ரல் 2017",
+"1 ஜூலை 2016",
+"1 ஏப்ரல் 2018",
+"1 ஜூலை 2017"
+],
+"o_en": [
+"1 April 2017",
+"1 July 2016",
+"1 April 2018",
+"1 July 2017"
+],
+"ans": "D",
+"exp_en": "GST was rolled out on 1 July 2017 under the 101st Constitutional Amendment (2016). The amendment year 2016 is the common trap.",
+"exp_ta": "101-ஆவது அரசியலமைப்புத் திருத்தத்தின் (2016) கீழ் GST 1 ஜூலை 2017 அன்று நடைமுறைக்கு வந்தது. திருத்த ஆண்டு 2016 என்பதால் குழப்பம் ஏற்படும்."
+},
+{
+"n": 78,
+"subject": "Current Affairs",
+"topic": "Awards – Nobel Peace Prize 2026",
+"diff": "M",
+"type": "factual",
+"q_ta": "9 அக்டோபர் 2026 அன்று அறிவிக்கப்பட்ட 2026 அமைதிக்கான நோபல் பரிசைப் பெற்றவர் – தமிழ் வம்சாவளியைச் சேர்ந்த தென்னாப்பிரிக்க நீதியாளரும், ஐ.நா. மனித உரிமைகள் முன்னாள் உயர் ஆணையருமானவர்",
+"q_en": "Who received the Nobel Peace Prize 2026 (announced on 9 October 2026) – a South African jurist of Tamil origin and former UN High Commissioner for Human Rights?",
+"o_ta": [
+"நர்கீஸ் முகம்மதி",
+"மரியா கொரினா மச்சாடோ",
+"நிஹான் ஹிடான்கியோ",
+"நவி பிள்ளை"
+],
+"o_en": [
+"Narges Mohammadi",
+"María Corina Machado",
+"Nihon Hidankyo",
+"Navi Pillay"
+],
+"ans": "D",
+"exp_en": "Navanethem (Navi) Pillay won the 2026 Peace Prize for her work on international justice and human rights. The distractors are earlier laureates: Mohammadi (2023), Nihon Hidankyo (2024), Machado (2025).",
+"exp_ta": "சர்வதேச நீதி, மனித உரிமைகளுக்கான பணிக்காக நவநீதம் (நவி) பிள்ளை 2026 அமைதி நோபல் பெற்றார். மற்றவர்கள் முந்தைய பரிசாளர்கள்: முகம்மதி (2023), நிஹான் ஹிடான்கியோ (2024), மச்சாடோ (2025)."
+},
+{
+"n": 79,
+"subject": "Biology",
+"topic": "Blood groups",
+"diff": "E",
+"type": "factual",
+"q_ta": "'அனைவரிடமிருந்தும் இரத்தம் பெறக்கூடியவர்' (Universal recipient) எந்த இரத்த வகையினர்?",
+"q_en": "Which blood group is known as the universal recipient?",
+"o_ta": [
+"AB",
+"O",
+"A",
+"B"
+],
+"o_en": [
+"AB",
+"O",
+"A",
+"B"
+],
+"ans": "A",
+"exp_en": "Group AB has no anti-A or anti-B antibodies in plasma, so it can receive any ABO group. Group O is the universal donor.",
+"exp_ta": "AB வகை இரத்தப் பிளாஸ்மாவில் anti-A, anti-B எதிர்ப்பொருள்கள் இல்லாததால் எந்த ABO வகையையும் பெறலாம். O வகை – அனைவருக்கும் கொடுப்பவர்."
+},
+{
+"n": 80,
+"subject": "Misc",
+"topic": "Important days",
+"diff": "M",
+"type": "statement",
+"q_ta": "கூற்று I: காவலர் வீரவணக்க நாள் (Police Commemoration Day) அக்டோபர் 21 அன்று கடைப்பிடிக்கப்படுகிறது.\nகூற்று II: சர்தார் வல்லபாய் படேலின் பிறந்தநாளான அக்டோபர் 31 தேசிய ஒற்றுமை நாளாக (ராஷ்ட்ரிய ஏக்தா திவஸ்) கடைப்பிடிக்கப்படுகிறது.",
+"q_en": "Statement I: Police Commemoration Day is observed on 21 October.\nStatement II: 31 October, the birth anniversary of Sardar Vallabhbhai Patel, is observed as National Unity Day (Rashtriya Ekta Diwas).",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+],
+"ans": "C",
+"exp_en": "Both are correct. 21 October honours the policemen killed at Hot Springs, Ladakh in 1959; National Unity Day has been observed on 31 October since 2014.",
+"exp_ta": "இரண்டும் சரி. 1959-இல் லடாக் ஹாட் ஸ்பிரிங்ஸில் உயிர்நீத்த காவலர்களின் நினைவாக அக்டோபர் 21; 2014 முதல் அக்டோபர் 31 தேசிய ஒற்றுமை நாள்."
+}
+]

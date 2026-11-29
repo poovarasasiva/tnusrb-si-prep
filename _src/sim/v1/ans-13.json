@@ -1,0 +1,842 @@
+[
+ {
+  "id": "06-141",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-142",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-143",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-144",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-145",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Gulf of Mannar Marine NP (1982) also defensible; Gulf of Kutch usually cited as first"
+ },
+ {
+  "id": "06-146",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-147",
+  "pick": "C",
+  "flag": "flaw",
+  "note": "DVC vs Hirakud/Bhakra both cited as first multipurpose project; ambiguous"
+ },
+ {
+  "id": "06-148",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-149",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-150",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-151",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-152",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-153",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-154",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-155",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-156",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-157",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-158",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-159",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-160",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-161",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-162",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-163",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-164",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-165",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-166",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-167",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-168",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-169",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-170",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-171",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-172",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-173",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-174",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Mundra (private) now handles more containers than JNPT; JNPT is largest among major ports"
+ },
+ {
+  "id": "06-175",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-176",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-177",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-178",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-179",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-180",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-181",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-182",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-183",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-184",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-185",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-186",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-187",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-188",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-189",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-190",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-191",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-192",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-193",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-194",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-195",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-196",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-197",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-198",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-199",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-200",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-201",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-202",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-203",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-204",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-205",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-206",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-207",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-208",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-209",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-210",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-211",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-212",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-213",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-214",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-215",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-216",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-217",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-218",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-219",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-220",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-221",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-222",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-223",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-224",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-225",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-226",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-227",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-228",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-229",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-230",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-231",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-232",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-233",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-234",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-235",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-236",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-237",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-238",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-239",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-240",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-241",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-242",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-243",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-244",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-245",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-246",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-247",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-248",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-249",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-250",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-251",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-252",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-253",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-254",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-255",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-256",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-257",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-258",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-259",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-260",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-261",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-262",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-263",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-264",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-265",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-266",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-267",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-268",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-269",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-270",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-271",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-272",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-273",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-274",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-275",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-276",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Sikkim has no railway; Meghalaya has one station since 2022 and 'exam context' wording is vague"
+ },
+ {
+  "id": "06-277",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-278",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-279",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "06-280",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ }
+]

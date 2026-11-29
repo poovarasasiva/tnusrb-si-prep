@@ -1,0 +1,10 @@
+Paper 9: replace these questions (each repeats another paper's question). Keep section, n, subject, difficulty, type, per-subject counts, answer-letter balance; write a DIFFERENT original question on a different fact of the same subject/topic (grep `_src/d3/parts` first). Edit the chunk file shown.
+- GK Q55 in paper-09-gk-3.json [Geography / India – Tropic of Cancer / H]: Through how many Indian states does the Tropic of Cancer pass?   (repeats Paper 4)
+- GK Q73 in paper-09-gk-4.json [Current Affairs / Nobel Peace Prize 2026 / M]: Who was awarded the Nobel Peace Prize 2026?   (repeats Paper 6)
+- PSY Q101 in paper-09-psy-2.json [Numerical Analysis / Percentage – price and consumption / H]: The price of sugar rises by 25%. By what percentage must a family reduce its consumption s   (repeats Paper 4)
+- PSY Q105 in paper-09-psy-2.json [Logical Analysis / Syllogism / M]: Statements: All pens are books. Some books are bags. Conclusions: I. Some pens are bags. I   (repeats Paper 2)
+- PSY Q140 in paper-09-psy-3.json [Mental Ability / Clock – angle between hands / H]: What is the angle between the hour hand and the minute hand of a clock at 4:20?   (repeats Paper 5)
+- TET Q65 in paper-09-tet-4.json [Tamil Literature / நவீன இலக்கியம் – சுரதா / E]: Who is called 'Uvamaik Kavignar' (poet of similes)?   (repeats Paper 2)
+- TET Q78 in paper-09-tet-4.json [Tamil Prose GK / தொல்லியல் – கீழடி / M]: In which district is the Keezhadi excavation site?   (repeats Paper 7)
+- TET Q93 in paper-09-tet-5.json [Tamil Prose GK / மொழி வரலாறு – திராவிட மொழிகள் / M]: Which of these is a North Dravidian language?   (repeats Paper 8)
+- TET Q100 in paper-09-tet-5.json [Tamil Scholars / தமிழ்த் தொண்டு – ஜி.யு. போப் / M]: Who wished 'a Tamil student' to be inscribed on his tomb?   (repeats Paper 5)

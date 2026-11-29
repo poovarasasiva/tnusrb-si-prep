@@ -1,0 +1,28 @@
+{
+  "sections": [
+    {"key": "TET", "start": 1, "expected_count": 100, "short": "Part I · Tamil (TET)",
+     "name_en": "Part I – Tamil Language Eligibility Test", "name_ta": "பகுதி I – தமிழ் மொழித் தகுதித் தேர்வு",
+     "marks": 100, "minutes": 100, "qualify": 40,
+     "rule": "1 mark each · qualifying – minimum 40 marks"},
+    {"key": "GK", "start": 1, "expected_count": 80, "short": "Part II-A · General Knowledge",
+     "name_en": "Part II (Main) – A: General Knowledge", "name_ta": "பகுதி II (முதன்மை) – அ: பொது அறிவு",
+     "marks": 40, "minutes": 80,
+     "rule": "½ mark each · Parts A+B share 150 min"},
+    {"key": "PSY", "start": 81, "expected_count": 60, "short": "Part II-B · Psychology",
+     "name_en": "Part II (Main) – B: Psychology Test", "name_ta": "பகுதி II (முதன்மை) – ஆ: உளவியல் தேர்வு",
+     "marks": 30, "minutes": 70,
+     "rule": "½ mark each · Parts A+B share 150 min"}
+  ],
+  "papers": [
+    {"id": 1, "icon": "🩺", "title_en": "Mock Paper 1 – Basic Diagnostic", "title_ta": "மாதிரி வினாத்தாள் 1 – அடிப்படை மதிப்பீடு", "purpose": "Diagnostic: find your weak areas", "difficulty": "Easy–Moderate"},
+    {"id": 2, "icon": "🏛️", "title_en": "Mock Paper 2 – History & Polity Emphasis", "title_ta": "மாதிரி வினாத்தாள் 2 – வரலாறு & அரசியலமைப்பு முக்கியத்துவம்", "purpose": "History & Polity emphasis", "difficulty": "Moderate"},
+    {"id": 3, "icon": "🌏", "title_en": "Mock Paper 3 – Geography & General Science Emphasis", "title_ta": "மாதிரி வினாத்தாள் 3 – புவியியல் & பொது அறிவியல் முக்கியத்துவம்", "purpose": "Geography & Science emphasis", "difficulty": "Moderate"},
+    {"id": 4, "icon": "🧮", "title_en": "Mock Paper 4 – Mathematics & Numerical Analysis Emphasis", "title_ta": "மாதிரி வினாத்தாள் 4 – கணிதம் & எண் பகுப்பாய்வு முக்கியத்துவம்", "purpose": "Numerical Analysis emphasis", "difficulty": "Moderate"},
+    {"id": 5, "icon": "🧩", "title_en": "Mock Paper 5 – Psychology & Logical Reasoning Emphasis", "title_ta": "மாதிரி வினாத்தாள் 5 – உளவியல் & தர்க்கப் பகுப்பாய்வு முக்கியத்துவம்", "purpose": "Reasoning & mental ability emphasis", "difficulty": "Moderate"},
+    {"id": 6, "icon": "✍️", "title_en": "Mock Paper 6 – Tamil & Communication Emphasis", "title_ta": "மாதிரி வினாத்தாள் 6 – தமிழ் & தொடர்புத் திறன் முக்கியத்துவம்", "purpose": "Tamil & communication emphasis", "difficulty": "Moderate"},
+    {"id": 7, "icon": "⚖️", "title_en": "Mock Paper 7 – Full-Syllabus Balanced", "title_ta": "மாதிரி வினாத்தாள் 7 – முழுப் பாடத்திட்டச் சமநிலை", "purpose": "Balanced full syllabus", "difficulty": "Moderate"},
+    {"id": 8, "icon": "🧠", "title_en": "Mock Paper 8 – Higher Difficulty & Analytical", "title_ta": "மாதிரி வினாத்தாள் 8 – உயர் கடினம் & பகுப்பாய்வு", "purpose": "Higher difficulty, analytical", "difficulty": "Moderate–Hard"},
+    {"id": 9, "icon": "🔥", "title_en": "Mock Paper 9 – Challenging Exam-Level", "title_ta": "மாதிரி வினாத்தாள் 9 – சவாலான தேர்வு நிலை", "purpose": "Challenging exam-level", "difficulty": "Hard"},
+    {"id": 10, "icon": "🏁", "title_en": "Mock Paper 10 – Final Exam Simulation", "title_ta": "மாதிரி வினாத்தாள் 10 – இறுதித் தேர்வு ஒத்திகை", "purpose": "Final full simulation", "difficulty": "Exam-realistic mix"}
+  ]
+}

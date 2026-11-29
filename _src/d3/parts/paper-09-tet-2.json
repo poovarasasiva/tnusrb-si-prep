@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – வெண்பா ஈற்றுச்சீர்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "வெண்பாவின் ஈற்றுச் சீராக வராத வாய்பாடு எது?",
+  "q_en": "Which pattern can NOT be the last foot of a veṇpā?",
+  "o_ta": [
+   "மலர்",
+   "பிறப்பு",
+   "தேமா",
+   "நாள்"
+  ],
+  "o_en": [
+   "malar",
+   "piṟappu",
+   "tēmā",
+   "nāḷ"
+  ],
+  "ans": "C",
+  "exp_en": "A veṇpā ends in nāḷ, malar, kācu or piṟappu. tēmā (a two-syllable foot) cannot be the final foot.",
+  "exp_ta": "வெண்பா நாள், மலர், காசு, பிறப்பு என்னும் வாய்பாடுகளுள் ஒன்றில் முடியும். தேமா ஈரசைச் சீர்; அது ஈற்றுச் சீராக வராது."
+ },
+ {
+  "n": 22,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – தீவக அணி",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "செய்யுளின் ஓரிடத்தில் நின்ற ஒரு சொல், விளக்குப் போலப் பல இடங்களுக்கும் சென்று பொருள் தருவது –",
+  "q_en": "A word standing in one place of a verse that, like a lamp, lends its meaning to several places, is –",
+  "o_ta": [
+   "தீவக அணி",
+   "நிரல்நிறை அணி",
+   "பின்வருநிலை அணி",
+   "தற்குறிப்பேற்ற அணி"
+  ],
+  "o_en": [
+   "Tīvaka aṇi",
+   "Niralniṟai aṇi",
+   "Piṉvarunilai aṇi",
+   "Taṟkuṟippēṟṟa aṇi"
+  ],
+  "ans": "A",
+  "exp_en": "Tīvakam means lamp: one word placed at one point illuminates the meaning of several parts – tīvaka aṇi.",
+  "exp_ta": "தீவகம் = விளக்கு. ஒரே சொல் முதல், இடை, கடை என ஓரிடத்தில் நின்று பல இடங்களிலும் பொருள் தருவது தீவக அணி."
+ },
+ {
+  "n": 23,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – நிரல்நிறை",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "\"அன்பும் அறனும் உடைத்தாயின் இல்வாழ்க்கை\nபண்பும் பயனும் அது\" – இக்குறளில் அமைந்துள்ள அணி –",
+  "q_en": "Which figure of speech is in the kural 'aṉpum aṟaṉum uṭaittāyiṉ…'?",
+  "o_ta": [
+   "உவமை அணி",
+   "ஏகதேச உருவக அணி",
+   "நிரல்நிறை அணி",
+   "பின்வருநிலை அணி"
+  ],
+  "o_en": [
+   "Uvamai (simile)",
+   "Ēkatēca uruvakam",
+   "Niralniṟai (ordered correspondence)",
+   "Piṉvarunilai"
+  ],
+  "ans": "C",
+  "exp_en": "Love ↔ quality and virtue ↔ fruit are paired in the same order – niralniṟai aṇi.",
+  "exp_ta": "அன்பு – பண்பு, அறன் – பயன் என முதலில் கூறியவற்றுக்கு முறையே பின் பொருள்கள் நிரல்பட அமைவதால் நிரல்நிறை அணி."
+ },
+ {
+  "n": 24,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – பிறிதுமொழிதல், எடுத்துக்காட்டு உவமை",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: உவமேயத்தைக் கூறாமல் உவமையை மட்டும் கூறிக் கருத்தை உணர்த்துவது பிறிதுமொழிதல் அணி.\nகூற்று 2: உலகில் இல்லாத ஒரு பொருளை உவமையாகக் கூறுவது எடுத்துக்காட்டு உவமை அணி.",
+  "q_en": "Statement 1: Stating only the comparison (not the thing compared) to convey the idea is piṟitumoḻital aṇi. Statement 2: Using a thing that does not exist in the world as the comparison is eṭuttukkāṭṭu uvamai aṇi.",
+  "o_ta": [
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு",
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி"
+  ],
+  "o_en": [
+   "Both statements are true",
+   "Both statements are false",
+   "Only statement 1 is true",
+   "Only statement 2 is true"
+  ],
+  "ans": "C",
+  "exp_en": "Statement 1 is true. Statement 2 is false: using a non-existent thing as the comparison is ilporuḷ uvamai aṇi; eṭuttukkāṭṭu uvamai states the comparison and the compared in separate sentences without a simile marker.",
+  "exp_ta": "கூற்று 1 சரி. கூற்று 2 தவறு: உலகில் இல்லாத பொருளை உவமையாகக் கூறுவது இல்பொருள் உவமை அணி; உவமையையும் உவமேயத்தையும் தனித்தனி வாக்கியங்களாக உவம உருபின்றிக் கூறுவது எடுத்துக்காட்டு உவமை அணி."
+ },
+ {
+  "n": 25,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – சிறுபொழுது",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக (திணை – சிறுபொழுது):\nஅ) குறிஞ்சி – 1. யாமம்\nஆ) முல்லை – 2. எற்பாடு\nஇ) மருதம் – 3. வைகறை\nஈ) நெய்தல் – 4. மாலை",
+  "q_en": "Match the landscape with its time of day: a) kuṟiñci b) mullai c) marutam d) neytal – 1. midnight 2. sunset hours (eṟpāṭu) 3. dawn 4. evening",
+  "o_ta": [
+   "அ-4, ஆ-1, இ-3, ஈ-2",
+   "அ-1, ஆ-4, இ-2, ஈ-3",
+   "அ-3, ஆ-4, இ-1, ஈ-2",
+   "அ-1, ஆ-4, இ-3, ஈ-2"
+  ],
+  "o_en": [
+   "a-4, b-1, c-3, d-2",
+   "a-1, b-4, c-2, d-3",
+   "a-3, b-4, c-1, d-2",
+   "a-1, b-4, c-3, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "kuṟiñci – midnight; mullai – evening; marutam – dawn; neytal – eṟpāṭu; pālai – midday.",
+  "exp_ta": "குறிஞ்சி – யாமம்; முல்லை – மாலை; மருதம் – வைகறை; நெய்தல் – எற்பாடு; பாலை – நண்பகல்."
+ },
+ {
+  "n": 26,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – உரிப்பொருள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'இரங்கலும் இரங்கல் நிமித்தமும்' எத்திணைக்குரிய உரிப்பொருள்?",
+  "q_en": "'Lamenting and its causes' is the uripporuḷ of which tiṇai?",
+  "o_ta": [
+   "மருதம்",
+   "நெய்தல்",
+   "பாலை",
+   "முல்லை"
+  ],
+  "o_en": [
+   "Marutam",
+   "Neytal",
+   "Pālai",
+   "Mullai"
+  ],
+  "ans": "B",
+  "exp_en": "Neytal – lamenting; pālai – separation; mullai – waiting; marutam – sulking; kuṟiñci – union.",
+  "exp_ta": "நெய்தல் – இரங்கல்; பாலை – பிரிதல்; முல்லை – இருத்தல்; மருதம் – ஊடல்; குறிஞ்சி – புணர்தல்."
+ },
+ {
+  "n": 27,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – புறத்திணை",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "பகைவரின் மதிலை வளைத்துப் போரிடுவதைக் கூறும் புறத்திணை –",
+  "q_en": "Which puṟattiṇai describes besieging the enemy's fort wall?",
+  "o_ta": [
+   "வஞ்சி",
+   "கரந்தை",
+   "உழிஞை",
+   "நொச்சி"
+  ],
+  "o_en": [
+   "Vañci",
+   "Karantai",
+   "Uḻiñai",
+   "Nocci"
+  ],
+  "ans": "C",
+  "exp_en": "Besieging a fort = uḻiñai; defending it = nocci (the closest trap); invading for land = vañci; recovering cattle = karantai.",
+  "exp_ta": "மதிலை வளைத்தல் – உழிஞை; மதிலைக் காத்தல் – நொச்சி; மண்ணாசை கருதிப் படையெடுத்தல் – வஞ்சி; ஆநிரை மீட்டல் – கரந்தை."
+ },
+ {
+  "n": 28,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அண்மை' – எதிர்ச்சொல் தருக.",
+  "q_en": "Antonym of 'aṇmai' (nearness).",
+  "o_ta": [
+   "இளமை",
+   "நுண்மை",
+   "சேய்மை",
+   "வன்மை"
+  ],
+  "o_en": [
+   "iḷamai (youth)",
+   "nuṇmai (fineness)",
+   "cēymai (distance)",
+   "vaṉmai (hardness)"
+  ],
+  "ans": "C",
+  "exp_en": "aṇmai = nearness, cēymai = farness. The others merely rhyme.",
+  "exp_ta": "அண்மை = அருகில் இருத்தல்; சேய்மை = தொலைவு. மற்றவை ஓசையொத்த வேறு பொருள் சொற்கள்."
+ },
+ {
+  "n": 29,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'நன்று' – எதிர்ச்சொல் எது?",
+  "q_en": "Antonym of 'naṉṟu' (good).",
+  "o_ta": [
+   "இனிது",
+   "அரிது",
+   "பெரிது",
+   "தீது"
+  ],
+  "o_en": [
+   "iṉitu (sweet)",
+   "aritu (rare)",
+   "peritu (big)",
+   "tītu (bad)"
+  ],
+  "ans": "D",
+  "exp_en": "naṉṟu (good) × tītu (bad); they occur as the pair naṉṟum tītum.",
+  "exp_ta": "நன்று × தீது. 'நன்றும் தீதும்' என இணைந்தே வழங்கும்."
+ },
+ {
+  "n": 30,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக: களிறு, வேழம், கரி, புரவி",
+  "q_en": "Find the odd word: kaḷiṟu, vēḻam, kari, puravi",
+  "o_ta": [
+   "வேழம்",
+   "கரி",
+   "புரவி",
+   "களிறு"
+  ],
+  "o_en": [
+   "vēḻam",
+   "kari",
+   "puravi",
+   "kaḷiṟu"
+  ],
+  "ans": "C",
+  "exp_en": "kaḷiṟu, vēḻam and kari all mean elephant; puravi means horse.",
+  "exp_ta": "களிறு, வேழம், கரி – யானையைக் குறிக்கும். புரவி – குதிரை."
+ },
+ {
+  "n": 31,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக: ஆழி, முந்நீர், பௌவம், அடவி",
+  "q_en": "Find the odd word: āḻi, munnīr, pauvam, aṭavi",
+  "o_ta": [
+   "ஆழி",
+   "முந்நீர்",
+   "பௌவம்",
+   "அடவி"
+  ],
+  "o_en": [
+   "āḻi",
+   "munnīr",
+   "pauvam",
+   "aṭavi"
+  ],
+  "ans": "D",
+  "exp_en": "āḻi, munnīr and pauvam mean sea; aṭavi means forest.",
+  "exp_ta": "ஆழி, முந்நீர், பௌவம் – கடலைக் குறிக்கும். அடவி – காடு."
+ },
+ {
+  "n": 32,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கேண்மை' – பொருள் தருக.",
+  "q_en": "Meaning of 'kēṇmai'.",
+  "o_ta": [
+   "பகை",
+   "கேள்வி",
+   "பெருமை",
+   "நட்பு"
+  ],
+  "o_en": [
+   "enmity",
+   "listening / learning by hearing",
+   "greatness",
+   "friendship"
+  ],
+  "ans": "D",
+  "exp_en": "kēṇmai = friendship. kēḷvi only sounds similar.",
+  "exp_ta": "கேண்மை = நட்பு. 'கேள்வி' ஒலியால் ஒத்திருப்பினும் பொருள் வேறு."
+ },
+ {
+  "n": 33,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'தமர்' என்ற சொல்லின் பொருள் –",
+  "q_en": "Meaning of 'tamar'.",
+  "o_ta": [
+   "புலவர்",
+   "உறவினர்",
+   "பகைவர்",
+   "அரசர்"
+  ],
+  "o_en": [
+   "poets",
+   "relatives / one's own people",
+   "enemies",
+   "kings"
+  ],
+  "ans": "B",
+  "exp_en": "tamar = one's own people, kin; the opposite is piṟar (others).",
+  "exp_ta": "தமர் = தம்மவர், உறவினர். இதன் எதிர் 'பிறர்'."
+ },
+ {
+  "n": 34,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – சந்திப்பிழை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "சந்திப்பிழை இல்லாத தொடரைத் தேர்ந்தெடு.",
+  "q_en": "Choose the sentence without a sandhi error.",
+  "o_ta": [
+   "மாணவன் கடைக்கு சென்றுப் பழம் வாங்கினான்.",
+   "மாணவன் கடைக்குச் சென்று பழம் வாங்கினான்.",
+   "மாணவன் கடைக்கு சென்று பழம் வாங்கினான்.",
+   "மாணவன் கடைக்குச் சென்றுப் பழம் வாங்கினான்."
+  ],
+  "o_en": [
+   "māṇavaṉ kaṭaikku ceṉṟup paḻam vāṅkiṉāṉ.",
+   "māṇavaṉ kaṭaikkuc ceṉṟu paḻam vāṅkiṉāṉ.",
+   "māṇavaṉ kaṭaikku ceṉṟu paḻam vāṅkiṉāṉ.",
+   "māṇavaṉ kaṭaikkuc ceṉṟup paḻam vāṅkiṉāṉ."
+  ],
+  "ans": "B",
+  "exp_en": "After the 4th case 'kaṭaikku' the hard consonant doubles (kaṭaikkuc); after the verbal participle ceṉṟu (mentoṭar u-ending) it does not.",
+  "exp_ta": "நான்காம் வேற்றுமை விரியின் ('கடைக்கு') பின் வல்லினம் மிகும் – 'கடைக்குச்'. மென்தொடர்க் குற்றியலுகர வினையெச்சத்தின் ('சென்று') பின் வல்லினம் மிகாது."
+ },
+ {
+  "n": 35,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – ஒருமை பன்மை",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "பிழையற்ற தொடர் எது?",
+  "q_en": "Which sentence is correct (number agreement)?",
+  "o_ta": [
+   "பறவைகள் பறந்தன.",
+   "பறவைகள் பறந்தது.",
+   "பறவை பறந்தன.",
+   "பறவைகள் பறந்தான்."
+  ],
+  "o_en": [
+   "paṟavaikaḷ paṟantaṉa.",
+   "paṟavaikaḷ paṟantatu.",
+   "paṟavai paṟantaṉa.",
+   "paṟavaikaḷ paṟantāṉ."
+  ],
+  "ans": "A",
+  "exp_en": "A plural non-rational subject (paṟavaikaḷ) needs the plural neuter verb paṟantaṉa.",
+  "exp_ta": "அஃறிணைப் பன்மை எழுவாய் 'பறவைகள்' – பலவின்பால் வினைமுற்று 'பறந்தன' கொண்டு முடிய வேண்டும்."
+ },
+ {
+  "n": 36,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – மரபுப் பிழை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "மரபுப் பிழை இல்லாத தொடர் எது?",
+  "q_en": "Which sentence uses the correct traditional (marapu) verb for the animal's cry?",
+  "o_ta": [
+   "குதிரை பிளிறியது.",
+   "மயில் அகவியது.",
+   "யானை கனைத்தது.",
+   "ஆந்தை கூவியது."
+  ],
+  "o_en": [
+   "The horse 'trumpeted'.",
+   "The peacock 'akavi'-ed.",
+   "The elephant 'neighed'.",
+   "The owl 'cooed'."
+  ],
+  "ans": "B",
+  "exp_en": "Peacock – akavum; elephant – piḷiṟum; horse – kaṉaikkum; owl – alaṟum; cuckoo/cock – kūvum.",
+  "exp_ta": "மயில் அகவும்; யானை பிளிறும்; குதிரை கனைக்கும்; ஆந்தை அலறும்; குயில், சேவல் கூவும்."
+ },
+ {
+  "n": 37,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'Conscience' – நிகரான தமிழ்ச் சொல்.",
+  "q_en": "Tamil equivalent of 'Conscience'.",
+  "o_ta": [
+   "அறிவுரை",
+   "விழிப்புணர்வு",
+   "மனசாட்சி",
+   "உணர்வு"
+  ],
+  "o_en": [
+   "aṟivurai (advice)",
+   "viḻippuṇarvu (awareness)",
+   "manacāṭci",
+   "uṇarvu (feeling)"
+  ],
+  "ans": "C",
+  "exp_en": "Conscience = manacāṭci; awareness = viḻippuṇarvu; advice = aṟivurai.",
+  "exp_ta": "Conscience = மனசாட்சி. Awareness = விழிப்புணர்வு; Advice = அறிவுரை."
+ },
+ {
+  "n": 38,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'Excavation' – நிகரான தமிழ்ச் சொல்.",
+  "q_en": "Tamil equivalent of 'Excavation'.",
+  "o_ta": [
+   "தொல்லியல்",
+   "நாணயவியல்",
+   "அகழாய்வு",
+   "கல்வெட்டு"
+  ],
+  "o_en": [
+   "tolliyal (archaeology)",
+   "nāṇayaviyal (numismatics)",
+   "akaḻāyvu",
+   "kalveṭṭu (inscription)"
+  ],
+  "ans": "C",
+  "exp_en": "Excavation = akaḻāyvu; archaeology (the close trap) = tolliyal.",
+  "exp_ta": "Excavation = அகழாய்வு. Archaeology = தொல்லியல்; Inscription = கல்வெட்டு; Numismatics = நாணயவியல்."
+ },
+ {
+  "n": 39,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'Autobiography' – நிகரான தமிழ்ச் சொல்.",
+  "q_en": "Tamil equivalent of 'Autobiography'.",
+  "o_ta": [
+   "பயணக்கட்டுரை",
+   "தன்வரலாறு",
+   "வாழ்க்கை வரலாறு",
+   "நாட்குறிப்பு"
+  ],
+  "o_en": [
+   "payaṇakkaṭṭurai (travelogue)",
+   "taṉvaralāṟu",
+   "vāḻkkai varalāṟu (biography)",
+   "nāṭkuṟippu (diary)"
+  ],
+  "ans": "B",
+  "exp_en": "Autobiography = taṉvaralāṟu (one's own life written by oneself); biography = vāḻkkai varalāṟu.",
+  "exp_ta": "Autobiography = தன்வரலாறு (தானே எழுதுவது). Biography = வாழ்க்கை வரலாறு."
+ },
+ {
+  "n": 40,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – ஆற்றுப்படை நூல்கள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக (நூல் – பாட்டுடைத் தலைவன்):\nஅ) பொருநராற்றுப்படை – 1. நல்லியக்கோடன்\nஆ) சிறுபாணாற்றுப்படை – 2. முருகன்\nஇ) பெரும்பாணாற்றுப்படை – 3. கரிகாலன்\nஈ) திருமுருகாற்றுப்படை – 4. தொண்டைமான் இளந்திரையன்",
+  "q_en": "Match the āṟṟuppaṭai work with its hero: a) Porunarāṟṟuppaṭai b) Ciṟupāṇāṟṟuppaṭai c) Perumpāṇāṟṟuppaṭai d) Tirumurukāṟṟuppaṭai – 1. Nalliyakkōṭaṉ 2. Murugan 3. Karikālaṉ 4. Toṇṭaimāṉ Iḷantiraiyaṉ",
+  "o_ta": [
+   "அ-3, ஆ-4, இ-1, ஈ-2",
+   "அ-1, ஆ-3, இ-4, ஈ-2",
+   "அ-3, ஆ-1, இ-4, ஈ-2",
+   "அ-4, ஆ-1, இ-3, ஈ-2"
+  ],
+  "o_en": [
+   "a-3, b-4, c-1, d-2",
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-4, d-2",
+   "a-4, b-1, c-3, d-2"
+  ],
+  "ans": "C",
+  "exp_en": "Porunar – Karikālaṉ; Ciṟupāṇ – Nalliyakkōṭaṉ; Perumpāṇ – Toṇṭaimāṉ Iḷantiraiyaṉ; Tirumuruku – Murugan.",
+  "exp_ta": "பொருநராற்றுப்படை – கரிகாலன்; சிறுபாணாற்றுப்படை – நல்லியக்கோடன்; பெரும்பாணாற்றுப்படை – தொண்டைமான் இளந்திரையன்; திருமுருகாற்றுப்படை – முருகன்."
+ }
+]

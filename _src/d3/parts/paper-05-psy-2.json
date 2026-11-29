@@ -1,0 +1,482 @@
+[
+ {
+  "n": 101,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – three conclusions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லா அலுவலர்களும் பட்டதாரிகள். எந்தப் பட்டதாரியும் படிப்பறிவற்றவர் அல்லர்.\nமுடிவுகள்: I. எந்த அலுவலரும் படிப்பறிவற்றவர் அல்லர். II. சில பட்டதாரிகள் அலுவலர்கள். III. சில படிப்பறிவற்றவர்கள் அலுவலர்கள்.\nஎந்த முடிவுகள் பின்பற்றுகின்றன?",
+  "q_en": "Statements: All officers are graduates. No graduate is illiterate.\nConclusions: I. No officer is illiterate. II. Some graduates are officers. III. Some illiterates are officers.\nWhich conclusions follow?",
+  "o_ta": [
+   "I மட்டும்",
+   "I, III மட்டும்",
+   "I, II மட்டும்",
+   "மூன்றும்"
+  ],
+  "o_en": [
+   "Only I",
+   "Only I and III",
+   "Only I and II",
+   "All of them"
+  ],
+  "ans": "C",
+  "exp_en": "'Officers' lies inside 'graduates', and 'graduates' is completely separate from 'illiterates', so no officer is illiterate (I). 'All officers are graduates' converts to 'Some graduates are officers' (II). III directly contradicts I.",
+  "exp_ta": "அலுவலர் வட்டம் பட்டதாரி வட்டத்துக்குள்; பட்டதாரி வட்டம் படிப்பறிவற்றோர் வட்டத்திலிருந்து முற்றிலும் தனி. எனவே I, II பின்பற்றும்; III, I-க்கு முரண்."
+ },
+ {
+  "n": 102,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – three conclusions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: சில காவலர்கள் ஓட்டுநர்கள். எல்லா ஓட்டுநர்களும் மிதிவண்டி ஓட்டிகள்.\nமுடிவுகள்: I. சில காவலர்கள் மிதிவண்டி ஓட்டிகள். II. எல்லா மிதிவண்டி ஓட்டிகளும் காவலர்கள். III. சில மிதிவண்டி ஓட்டிகள் ஓட்டுநர்கள்.\nஎந்த முடிவுகள் பின்பற்றுகின்றன?",
+  "q_en": "Statements: Some policemen are drivers. All drivers are cyclists.\nConclusions: I. Some policemen are cyclists. II. All cyclists are policemen. III. Some cyclists are drivers.\nWhich conclusions follow?",
+  "o_ta": [
+   "I, III மட்டும்",
+   "I மட்டும்",
+   "II, III மட்டும்",
+   "III மட்டும்"
+  ],
+  "o_en": [
+   "Only I and III",
+   "Only I",
+   "Only II and III",
+   "Only III"
+  ],
+  "ans": "A",
+  "exp_en": "Policemen who are drivers are inside 'cyclists', so some policemen are cyclists (I). 'All drivers are cyclists' converts to 'Some cyclists are drivers' (III). Nothing says every cyclist is a policeman (II fails).",
+  "exp_ta": "ஓட்டுநரான காவலர்கள் மிதிவண்டி ஓட்டிகளுக்குள் அடங்குவர் (I). 'எல்லா ஓட்டுநர்களும் மிதிவண்டி ஓட்டிகள்' → 'சில மிதிவண்டி ஓட்டிகள் ஓட்டுநர்கள்' (III). II-க்கு ஆதாரம் இல்லை."
+ },
+ {
+  "n": 103,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – negative statements",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எந்தக் காரும் பேருந்து அல்ல. எல்லாப் பேருந்துகளும் சரக்குந்துகள் (லாரி).\nமுடிவுகள்: I. எந்தக் காரும் சரக்குந்து அல்ல. II. சில சரக்குந்துகள் கார்கள் அல்ல.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது?",
+  "q_en": "Statements: No car is a bus. All buses are trucks.\nConclusions: I. No car is a truck. II. Some trucks are not cars.\nWhich conclusion(s) follow?",
+  "o_ta": [
+   "I மட்டும்",
+   "I, II இரண்டும்",
+   "இரண்டும் இல்லை",
+   "II மட்டும்"
+  ],
+  "o_en": [
+   "Only I",
+   "Both I and II",
+   "Neither I nor II",
+   "Only II"
+  ],
+  "ans": "D",
+  "exp_en": "'Buses' sits inside 'trucks'; 'cars' is outside 'buses' but may still overlap the rest of 'trucks', so I is not certain. The trucks that are buses are definitely not cars, so 'Some trucks are not cars' follows (II).",
+  "exp_ta": "பேருந்து வட்டம் சரக்குந்து வட்டத்துக்குள்; கார் வட்டம் பேருந்துக்கு வெளியே, ஆனால் சரக்குந்தின் மீதிப் பகுதியைத் தொடலாம் – I உறுதியில்லை. பேருந்தான சரக்குந்துகள் கார்கள் அல்ல – II பின்பற்றும்."
+ },
+ {
+  "n": 104,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – four conclusions",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லா ரோஜாக்களும் மலர்கள். சில மலர்கள் சிவப்பு. எந்தச் சிவப்பும் கருப்பு அல்ல.\nமுடிவுகள்: I. சில ரோஜாக்கள் சிவப்பு. II. சில மலர்கள் கருப்பு அல்ல. III. எந்த ரோஜாவும் கருப்பு அல்ல. IV. சில சிவப்புகள் மலர்கள்.\nஎந்த முடிவுகள் பின்பற்றுகின்றன?",
+  "q_en": "Statements: All roses are flowers. Some flowers are red. No red is black.\nConclusions: I. Some roses are red. II. Some flowers are not black. III. No rose is black. IV. Some red are flowers.\nWhich conclusions follow?",
+  "o_ta": [
+   "II மட்டும்",
+   "II, IV மட்டும்",
+   "I, IV மட்டும்",
+   "III, IV மட்டும்"
+  ],
+  "o_en": [
+   "Only II",
+   "Only II and IV",
+   "Only I and IV",
+   "Only III and IV"
+  ],
+  "ans": "B",
+  "exp_en": "The red flowers cannot be black, so some flowers are not black (II). 'Some flowers are red' converts to 'Some red are flowers' (IV). Roses may lie in the non-red part of 'flowers' (I fails), and that part may overlap 'black' (III fails).",
+  "exp_ta": "சிவப்பு மலர்கள் கருப்பாக இருக்க முடியாது – II பின்பற்றும். 'சில மலர்கள் சிவப்பு' → 'சில சிவப்புகள் மலர்கள்' – IV. ரோஜாக்கள் சிவப்பல்லாத மலர்ப் பகுதியில் இருக்கலாம் (I இல்லை); அப்பகுதி கருப்புடன் சேரலாம் (III இல்லை)."
+ },
+ {
+  "n": 105,
+  "subject": "Logical Analysis",
+  "topic": "Statement – conclusion",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: \"இரவு 10 மணிக்குப் பின் நகருக்குள் நுழையும் அனைத்து வாகனங்களும் சோதனை செய்யப்படும்\" என மாநகரக் காவல்துறை அறிவித்துள்ளது.\nமுடிவுகள்: I. இரவு 10 மணிக்குப் பின் நகருக்குள் நுழையும் வாகனங்கள் சோதனைக்காக நிறுத்தப்படலாம். II. இரவு 10 மணிக்குப் பின் வாகனங்கள் நகருக்குள் அனுமதிக்கப்படமாட்டா.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது?",
+  "q_en": "Statement: The city police have announced that all vehicles entering the city after 10 p.m. will be checked.\nConclusions: I. Vehicles entering the city after 10 p.m. may be stopped for checking. II. Vehicles will not be allowed into the city after 10 p.m.\nWhich conclusion(s) follow?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "Only I",
+   "Only II",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "If every vehicle is to be checked, vehicles entering after 10 p.m. will be stopped for checking, so I follows directly. The vehicles are checked, not barred from entering, so II contradicts the statement.",
+  "exp_ta": "எல்லா வாகனங்களும் சோதிக்கப்படும் எனில் அவை சோதனைக்காக நிறுத்தப்படும் – I பின்பற்றும். வாகனங்கள் சோதிக்கப்படும், தடுக்கப்படாது – II முரண்."
+ },
+ {
+  "n": 106,
+  "subject": "Logical Analysis",
+  "topic": "Statement – assumption",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கூற்று (விளம்பரம்): \"முதல் முயற்சியிலேயே SI தேர்வில் வெற்றிபெற எங்கள் பயிற்சி மையத்தில் சேருங்கள்.\"\nஊகங்கள்: I. நகரில் உள்ள ஒரே பயிற்சி மையம் இதுதான். II. மக்கள் முதல் முயற்சியிலேயே SI தேர்வில் வெற்றிபெற விரும்புகின்றனர்.\nஎந்த ஊகம்(கள்) மறைந்துள்ளது?",
+  "q_en": "Statement (an advertisement): \"Join our coaching centre to clear the SI exam in the first attempt.\"\nAssumptions: I. This is the only coaching centre in the city. II. People want to clear the SI exam in the first attempt.\nWhich assumption(s) is/are implicit?",
+  "o_ta": [
+   "I மட்டும்",
+   "இரண்டும் இல்லை",
+   "II மட்டும்",
+   "I, II இரண்டும்"
+  ],
+  "o_en": [
+   "Only I",
+   "Neither I nor II",
+   "Only II",
+   "Both I and II"
+  ],
+  "ans": "C",
+  "exp_en": "An advertisement promising first-attempt success assumes that people desire it (II). Nothing suggests there are no other centres; an advertisement in fact implies competition (I is not implicit).",
+  "exp_ta": "முதல் முயற்சி வெற்றி என விளம்பரம் செய்வதே மக்கள் அதை விரும்புகிறார்கள் என்ற ஊகம் (II). வேறு மையங்கள் இல்லை என்பதற்கு ஆதாரம் இல்லை (I இல்லை)."
+ },
+ {
+  "n": 107,
+  "subject": "Logical Analysis",
+  "topic": "Cause and effect",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "I. மேட்டூர் அணையின் நீர்ப்பிடிப்புப் பகுதிகளில் ஒரு வாரமாகக் கனமழை பெய்தது.\nII. காவிரிக் கரையோர மக்களுக்கு வெள்ள எச்சரிக்கை விடுக்கப்பட்டது.\nஇவ்விரு கூற்றுகளுக்கும் இடையிலான தொடர்பு",
+  "q_en": "I. Heavy rain lashed the catchment areas of the Mettur dam for a week.\nII. A flood alert was issued to people living along the banks of the Kaveri.\nThe relation between the two statements is",
+  "o_ta": [
+   "இரண்டும் தனித்தனிக் காரணங்கள்",
+   "II காரணம், I விளைவு",
+   "இரண்டும் ஒரு பொதுக் காரணத்தின் விளைவுகள்",
+   "I காரணம், II விளைவு"
+  ],
+  "o_en": [
+   "Both are independent causes",
+   "II is the cause and I is its effect",
+   "Both are effects of a common cause",
+   "I is the cause and II is its effect"
+  ],
+  "ans": "D",
+  "exp_en": "Heavy rain in the catchment raises the inflow to the dam, forcing water release and a flood alert downstream. So I is the cause and II the effect; an alert cannot cause rain.",
+  "exp_ta": "நீர்ப்பிடிப்பில் கனமழை → அணைக்கு நீர்வரத்து அதிகரிப்பு → நீர் திறப்பு, வெள்ள எச்சரிக்கை. எனவே I காரணம், II விளைவு."
+ },
+ {
+  "n": 108,
+  "subject": "Logical Analysis",
+  "topic": "Cause and effect",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "I. நகரச் சந்தைகளில் காய்கறி விலைகள் திடீரென உயர்ந்துள்ளன.\nII. மாநிலம் முழுவதும் சரக்குந்து உரிமையாளர்கள் ஒரு வாரமாக வேலைநிறுத்தத்தில் உள்ளனர்.\nஇவ்விரு கூற்றுகளுக்கும் இடையிலான தொடர்பு",
+  "q_en": "I. Vegetable prices have shot up in the city markets.\nII. Truck operators across the State have been on strike for a week.\nThe relation between the two statements is",
+  "o_ta": [
+   "I காரணம், II விளைவு",
+   "II காரணம், I விளைவு",
+   "இரண்டும் தனித்தனிக் காரணங்கள்",
+   "இரண்டும் தனித்தனிக் காரணங்களின் விளைவுகள்"
+  ],
+  "o_en": [
+   "I is the cause and II is its effect",
+   "II is the cause and I is its effect",
+   "Both are independent causes",
+   "Both are effects of independent causes"
+  ],
+  "ans": "B",
+  "exp_en": "A week-long truck strike cuts the supply of vegetables to city markets, so prices rise. II is the cause and I is the effect; rising prices would not make truckers strike.",
+  "exp_ta": "சரக்குந்து வேலைநிறுத்தம் → காய்கறி வரத்து குறைவு → விலை உயர்வு. எனவே II காரணம், I விளைவு."
+ },
+ {
+  "n": 109,
+  "subject": "Logical Analysis",
+  "topic": "Course of action – police judgement",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "ஒரு சாலை விபத்து நடந்த இடத்தில் கூட்டம் கூடிப் போக்குவரத்து தடைபட்டுள்ளது; காயமடைந்தவர் சாலையில் கிடக்கிறார். அங்கு வரும் காவல் அலுவலர் முதலில் செய்ய வேண்டியது",
+  "q_en": "At a road-accident spot a crowd has gathered and blocked traffic, and an injured person is lying on the road. The police officer arriving there should first",
+  "o_ta": [
+   "முதல் தகவல் அறிக்கையைப் பதிவு செய்ய காவல் நிலையம் செல்ல வேண்டும்",
+   "தடியடி நடத்திக் கூட்டத்தைக் கலைக்க வேண்டும்",
+   "காயமடைந்தவருக்கு உடனடி மருத்துவ உதவி ஏற்பாடு செய்து, போக்குவரத்தைச் சீர்செய்ய வேண்டும்",
+   "உயர் அலுவலர் வரும் வரை காத்திருக்க வேண்டும்"
+  ],
+  "o_en": [
+   "go to the station to register the FIR",
+   "disperse the crowd by a lathi charge",
+   "arrange immediate medical help for the injured and clear the traffic",
+   "wait for a superior officer to arrive"
+  ],
+  "ans": "C",
+  "exp_en": "Saving life comes first: call an ambulance (108) or give first aid, then clear the road. The FIR can be registered afterwards; force or waiting would endanger the victim.",
+  "exp_ta": "உயிர் காப்பதே முதல் கடமை: 108 அவசர ஊர்தி/முதலுதவி, பின் போக்குவரத்துச் சீரமைப்பு. FIR பின்னர் பதியலாம்."
+ },
+ {
+  "n": 110,
+  "subject": "Logical Analysis",
+  "topic": "Statement – conclusion (converse error)",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்று: 90-க்கு மேல் மதிப்பெண் பெற்ற ஒவ்வொரு மாணவருக்கும் உதவித்தொகை வழங்கப்பட்டது. இரவிக்கு உதவித்தொகை கிடைத்தது.\nமுடிவுகள்: I. இரவி 90-க்கு மேல் மதிப்பெண் பெற்றார். II. 95 மதிப்பெண் பெற்ற ஒரு மாணவருக்கு உதவித்தொகை கிடைத்தது.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது?",
+  "q_en": "Statement: Every student who scored above 90 was given a scholarship. Ravi got a scholarship.\nConclusions: I. Ravi scored above 90. II. A student who scored 95 got a scholarship.\nWhich conclusion(s) follow?",
+  "o_ta": [
+   "II மட்டும்",
+   "I மட்டும்",
+   "I, II இரண்டும்",
+   "இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "Only II",
+   "Only I",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "'Above 90 → scholarship' does not mean 'scholarship → above 90'; others (e.g. sports quota) may also get it, so I does not follow. A score of 95 is above 90, so that student must have got a scholarship (II follows).",
+  "exp_ta": "'90-க்கு மேல் → உதவித்தொகை' என்பதிலிருந்து 'உதவித்தொகை → 90-க்கு மேல்' என முடிவு செய்ய முடியாது (I இல்லை). 95 > 90 என்பதால் II பின்பற்றும்."
+ },
+ {
+  "n": 111,
+  "subject": "Logical Analysis",
+  "topic": "Statement – assumption (three)",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: போக்குவரத்து விதிமீறல்களைக் குறைக்க எல்லா முக்கியச் சந்திப்புகளிலும் CCTV கேமராக்கள் பொருத்த அரசு முடிவு செய்துள்ளது.\nஊகங்கள்: I. CCTV கேமராக்கள் விதிமீறல்களைக் கண்டறியவும் தடுக்கவும் உதவும். II. முக்கியச் சந்திப்புகளில் போக்குவரத்து விதிமீறல்கள் நடைபெறுகின்றன. III. எல்லாப் போக்குவரத்துக் காவல் நிலைகளும் நீக்கப்படும்.\nஎந்த ஊகங்கள் மறைந்துள்ளன?",
+  "q_en": "Statement: The government has decided to install CCTV cameras at all major junctions to reduce traffic violations.\nAssumptions: I. CCTV cameras help detect and deter violations. II. Traffic violations occur at major junctions. III. All traffic police posts will be removed.\nWhich assumptions are implicit?",
+  "o_ta": [
+   "I மட்டும்",
+   "I, II மட்டும்",
+   "II, III மட்டும்",
+   "மூன்றும்"
+  ],
+  "o_en": [
+   "Only I",
+   "Only I and II",
+   "Only II and III",
+   "All of them"
+  ],
+  "ans": "B",
+  "exp_en": "The plan assumes that violations happen at these junctions (II) and that cameras can detect and deter them (I); otherwise the decision would be pointless. Removing police posts is a new, unstated step (III is not implicit).",
+  "exp_ta": "சந்திப்புகளில் விதிமீறல் நடக்கிறது (II), கேமராக்கள் அவற்றைக் கண்டறிந்து தடுக்கும் (I) என்ற ஊகங்களிலேயே முடிவு அமைகிறது. III கூற்றில் இல்லாத புதிய செய்தி."
+ },
+ {
+  "n": 112,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – possibility",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: சில பேனாக்கள் பென்சில்கள். சில பென்சில்கள் அழிப்பான்கள்.\nமுடிவுகள்: I. சில பேனாக்கள் அழிப்பான்கள். II. எல்லா அழிப்பான்களும் பேனாக்களாக இருப்பது சாத்தியம்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது?",
+  "q_en": "Statements: Some pens are pencils. Some pencils are erasers.\nConclusions: I. Some pens are erasers. II. All erasers being pens is a possibility.\nWhich conclusion(s) follow?",
+  "o_ta": [
+   "I மட்டும்",
+   "I, II இரண்டும்",
+   "இரண்டும் இல்லை",
+   "II மட்டும்"
+  ],
+  "o_en": [
+   "Only I",
+   "Both I and II",
+   "Neither I nor II",
+   "Only II"
+  ],
+  "ans": "D",
+  "exp_en": "Two 'some' statements give no definite link between pens and erasers, so I does not follow. A diagram with the 'erasers' circle drawn inside 'pens' (still overlapping 'pencils') violates neither statement, so II is possible and follows.",
+  "exp_ta": "இரண்டு 'சில' கூற்றுகளால் பேனா–அழிப்பான் இடையே உறுதியான தொடர்பு இல்லை (I இல்லை). அழிப்பான் வட்டத்தைப் பேனா வட்டத்துக்குள் (பென்சிலையும் தொடும்படி) வரைந்தாலும் கூற்றுகள் மீறப்படுவதில்லை; எனவே II சாத்தியம்."
+ },
+ {
+  "n": 113,
+  "subject": "Information Handling",
+  "topic": "Inference from facts",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "மாவட்டக் கிரிக்கெட் அணியின் உறுப்பினர்கள் அனைவரும் சேலம் அல்லது ஈரோட்டைச் சேர்ந்தவர்கள். குமார் அந்த அணியில் உள்ளார்; அவர் சேலத்தைச் சேர்ந்தவர் அல்லர். இதிலிருந்து உறுதியாகக் கூறக்கூடியது",
+  "q_en": "All members of the district cricket team are from Salem or Erode. Kumar is in the team and is not from Salem. Which of the following is definitely true?",
+  "o_ta": [
+   "குமார் ஈரோட்டைச் சேர்ந்தவர்",
+   "குமார் அணித் தலைவர்",
+   "அணியில் சேலத்தைச் சேர்ந்தவர் யாரும் இல்லை",
+   "ஈரோட்டைச் சேர்ந்த அனைவரும் அணியில் உள்ளனர்"
+  ],
+  "o_en": [
+   "Kumar is from Erode",
+   "Kumar is the captain",
+   "No one in the team is from Salem",
+   "Everyone from Erode is in the team"
+  ],
+  "ans": "A",
+  "exp_en": "Every member is from one of only two places; Kumar is a member and not from Salem, so he must be from Erode. The other options are not supported by the facts.",
+  "exp_ta": "உறுப்பினர்கள் இரண்டு ஊர்களில் ஒன்றைச் சேர்ந்தவர்கள்; குமார் சேலம் அல்ல – எனவே ஈரோடு. மற்றவை தரவில் இல்லை."
+ },
+ {
+  "n": 114,
+  "subject": "Information Handling",
+  "topic": "Venn diagram – numbers",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "50 காவலர்களில் 28 பேருக்கு வாகனம் ஓட்டத் தெரியும்; 20 பேருக்கு நீச்சல் தெரியும்; 8 பேருக்கு இரண்டும் தெரியும். இரண்டும் தெரியாதவர் எத்தனை பேர்?",
+  "q_en": "Of 50 constables, 28 can drive, 20 can swim and 8 can do both. How many can do neither?",
+  "o_ta": [
+   "8",
+   "12",
+   "10",
+   "2"
+  ],
+  "o_en": [
+   "8",
+   "12",
+   "10",
+   "2"
+  ],
+  "ans": "C",
+  "exp_en": "n(D ∪ S) = 28 + 20 − 8 = 40. Neither = 50 − 40 = 10. Forgetting to subtract the overlap gives 2.",
+  "exp_ta": "n(D ∪ S) = 28 + 20 − 8 = 40; இரண்டும் தெரியாதவர் = 50 − 40 = 10."
+ },
+ {
+  "n": 115,
+  "subject": "Information Handling",
+  "topic": "Inference from facts",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "ஒரு வங்கி வார வேலை நாள்களில் மட்டுமே திறந்திருக்கும். இன்று அந்த வங்கி திறந்துள்ளது. உறுதியாக உண்மையானது எது?",
+  "q_en": "A bank is open only on weekdays. Today the bank is open. Which of the following is definitely true?",
+  "o_ta": [
+   "இன்று திங்கள்கிழமை",
+   "இன்று ஒரு வேலை நாள்",
+   "நாளையும் வங்கி திறந்திருக்கும்",
+   "நேற்று விடுமுறை நாள்"
+  ],
+  "o_en": [
+   "Today is Monday",
+   "Today is a weekday",
+   "The bank will be open tomorrow",
+   "Yesterday was a holiday"
+  ],
+  "ans": "B",
+  "exp_en": "'Open only on weekdays' means if it is open, today must be a weekday. Which weekday it is, or what happens tomorrow, cannot be fixed.",
+  "exp_ta": "'வேலை நாள்களில் மட்டும்' திறக்கும் வங்கி திறந்திருந்தால் இன்று வேலை நாள் என்பது உறுதி; எந்த நாள் என்பதோ நாளை பற்றியோ கூற இயலாது."
+ },
+ {
+  "n": 116,
+  "subject": "Information Handling",
+  "topic": "Table set – police station cases",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "(வினாக்கள் 116–120 பின்வரும் அட்டவணையை அடிப்படையாகக் கொண்டவை.)\nஐந்து காவல் நிலையங்களில் பதிவான வழக்குகள்:\nநிலையம் | 2023 | 2024 | 2025\nP | 120 | 150 | 180\nQ | 200 | 180 | 160\nR | 90 | 120 | 150\nS | 160 | 160 | 200\nT | 130 | 110 | 140\n2025-இல் ஐந்து நிலையங்களிலும் பதிவான மொத்த வழக்குகள் எத்தனை?",
+  "q_en": "(Questions 116–120 are based on the table below.)\nCases registered in five police stations:\nStation | 2023 | 2024 | 2025\nP | 120 | 150 | 180\nQ | 200 | 180 | 160\nR | 90 | 120 | 150\nS | 160 | 160 | 200\nT | 130 | 110 | 140\nWhat is the total number of cases registered in all five stations in 2025?",
+  "o_ta": [
+   "800",
+   "810",
+   "820",
+   "830"
+  ],
+  "o_en": [
+   "800",
+   "810",
+   "820",
+   "830"
+  ],
+  "ans": "D",
+  "exp_en": "2025 column: 180 + 160 + 150 + 200 + 140 = 830.",
+  "exp_ta": "2025 நிரல்: 180 + 160 + 150 + 200 + 140 = 830."
+ },
+ {
+  "n": 117,
+  "subject": "Information Handling",
+  "topic": "Table set – percentage increase",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "(வினா 116-இல் உள்ள அட்டவணையைப் பயன்படுத்துக.) 2023 முதல் 2025 வரை வழக்குகளில் அதிக சதவீத உயர்வைக் காட்டிய நிலையம் எது?",
+  "q_en": "(Use the table in Q116.) Which station showed the highest percentage increase in cases from 2023 to 2025?",
+  "o_ta": [
+   "P",
+   "S",
+   "R",
+   "T"
+  ],
+  "o_en": [
+   "P",
+   "S",
+   "R",
+   "T"
+  ],
+  "ans": "C",
+  "exp_en": "P: 60/120 = 50%; R: 60/90 ≈ 66.7%; S: 40/160 = 25%; T: 10/130 ≈ 7.7%; Q fell. P and R both rose by 60 cases, but R started from a smaller base, so R has the highest percentage rise.",
+  "exp_ta": "P: 60/120 = 50%; R: 60/90 ≈ 66.7%; S: 25%; T: ≈ 7.7%; Q குறைவு. P, R இரண்டும் 60 உயர்ந்தாலும் R-இன் அடிப்படை சிறியதால் அதன் சதவீதம் அதிகம்."
+ },
+ {
+  "n": 118,
+  "subject": "Information Handling",
+  "topic": "Table set – average",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "(வினா 116-இல் உள்ள அட்டவணையைப் பயன்படுத்துக.) மூன்று ஆண்டுகளில் நிலையம் P-இல் பதிவான ஆண்டுச் சராசரி வழக்குகள்",
+  "q_en": "(Use the table in Q116.) The average number of cases per year in station P over the three years is",
+  "o_ta": [
+   "150",
+   "145",
+   "160",
+   "155"
+  ],
+  "o_en": [
+   "150",
+   "145",
+   "160",
+   "155"
+  ],
+  "ans": "A",
+  "exp_en": "(120 + 150 + 180) / 3 = 450 / 3 = 150. (For a series rising by equal steps, the average is the middle value.)",
+  "exp_ta": "(120 + 150 + 180) / 3 = 150. சம இடைவெளியில் உயரும் தொடரில் சராசரி நடு மதிப்பே."
+ },
+ {
+  "n": 119,
+  "subject": "Information Handling",
+  "topic": "Table set – year totals",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "(வினா 116-இல் உள்ள அட்டவணையைப் பயன்படுத்துக.) ஐந்து நிலையங்களின் மொத்த வழக்குகள் எந்த ஆண்டில் குறைவாக இருந்தன?",
+  "q_en": "(Use the table in Q116.) In which year was the total number of cases of all five stations the lowest?",
+  "o_ta": [
+   "2024",
+   "2025",
+   "மூன்று ஆண்டுகளிலும் சமம்",
+   "2023"
+  ],
+  "o_en": [
+   "2024",
+   "2025",
+   "Equal in all three years",
+   "2023"
+  ],
+  "ans": "D",
+  "exp_en": "2023: 120 + 200 + 90 + 160 + 130 = 700; 2024: 150 + 180 + 120 + 160 + 110 = 720; 2025: 830. The lowest is 2023.",
+  "exp_ta": "2023 = 700; 2024 = 720; 2025 = 830. குறைவு 2023."
+ },
+ {
+  "n": 120,
+  "subject": "Information Handling",
+  "topic": "Table set – percentage of",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "(வினா 116-இல் உள்ள அட்டவணையைப் பயன்படுத்துக.) நிலையம் Q-இன் 2025 வழக்குகள், அதன் 2023 வழக்குகளில் எத்தனை சதவீதம்?",
+  "q_en": "(Use the table in Q116.) Station Q's cases in 2025 are what percent of its cases in 2023?",
+  "o_ta": [
+   "75%",
+   "80%",
+   "85%",
+   "120%"
+  ],
+  "o_en": [
+   "75%",
+   "80%",
+   "85%",
+   "120%"
+  ],
+  "ans": "B",
+  "exp_en": "160 / 200 × 100 = 80% (that is, a 20% fall). Take the 2023 figure as the base (denominator).",
+  "exp_ta": "160 / 200 × 100 = 80% (20% குறைவு)."
+ }
+]

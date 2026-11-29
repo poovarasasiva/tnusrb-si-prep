@@ -1,0 +1,2417 @@
+[
+{
+"id": "P02-GK-1",
+"subject": "Physics",
+"q_ta": "நியூட்டனின் முதல் இயக்க விதி வேறு எந்தப் பெயரால் அழைக்கப்படுகிறது?",
+"q_en": "Newton's first law of motion is also known as the",
+"o_ta": [
+"முடுக்க விதி",
+"நிலைமை விதி",
+"வினை – எதிர்வினை விதி",
+"ஈர்ப்பு விதி"
+],
+"o_en": [
+"law of acceleration",
+"law of inertia",
+"law of action and reaction",
+"law of gravitation"
+]
+},
+{
+"id": "P02-GK-2",
+"subject": "History",
+"q_ta": "24-ஆவது தீர்த்தங்கரரான வர்த்தமான மகாவீரர் பிறந்த இடம்",
+"q_en": "Vardhamana Mahavira, the 24th Tirthankara, was born at",
+"o_ta": [
+"லும்பினி",
+"பாவா",
+"குண்டக்கிராமம்",
+"கபிலவஸ்து"
+],
+"o_en": [
+"Lumbini",
+"Pava",
+"Kundagrama",
+"Kapilavastu"
+]
+},
+{
+"id": "P02-GK-3",
+"subject": "Polity",
+"q_ta": "தீண்டாமையை ஒழிக்கும் இந்திய அரசியலமைப்பு உறுப்பு எது?",
+"q_en": "Which Article of the Indian Constitution abolishes untouchability?",
+"o_ta": [
+"உறுப்பு 14",
+"உறுப்பு 15",
+"உறுப்பு 16",
+"உறுப்பு 17"
+],
+"o_en": [
+"Article 14",
+"Article 15",
+"Article 16",
+"Article 17"
+]
+},
+{
+"id": "P02-GK-4",
+"subject": "Geography",
+"q_ta": "புவியின் கருவம் (Core) முக்கியமாக எவற்றால் ஆனது?",
+"q_en": "The earth's core is mainly composed of",
+"o_ta": [
+"நிக்கல் மற்றும் இரும்பு",
+"சிலிகா மற்றும் அலுமினியம்",
+"சிலிகா மற்றும் மெக்னீசியம்",
+"கார்பன் மற்றும் சிலிகா"
+],
+"o_en": [
+"Nickel and iron",
+"Silica and aluminium",
+"Silica and magnesium",
+"Carbon and silica"
+]
+},
+{
+"id": "P02-GK-5",
+"subject": "Chemistry",
+"q_ta": "ரூதர்ஃபோர்டின் ஆல்ஃபா துகள் சிதறல் (தங்கத் தகடு) சோதனை எதைக் கண்டறிய வழிவகுத்தது?",
+"q_en": "Rutherford's alpha-particle scattering (gold foil) experiment led to the discovery of the",
+"o_ta": [
+"எலக்ட்ரான்",
+"அணுக்கரு",
+"நியூட்ரான்",
+"ஐசோடோப்புகள்"
+],
+"o_en": [
+"electron",
+"atomic nucleus",
+"neutron",
+"isotopes"
+]
+},
+{
+"id": "P02-GK-6",
+"subject": "History",
+"q_ta": "பொருத்துக (பௌத்த மாநாடு – நடைபெற்ற இடம்):\na) முதல் மாநாடு – 1) பாடலிபுத்திரம்\nb) இரண்டாம் மாநாடு – 2) காஷ்மீர்\nc) மூன்றாம் மாநாடு – 3) ராஜகிருகம்\nd) நான்காம் மாநாடு – 4) வைசாலி",
+"q_en": "Match the Buddhist council with its venue:\na) First council – 1) Pataliputra\nb) Second council – 2) Kashmir\nc) Third council – 3) Rajagriha\nd) Fourth council – 4) Vaishali",
+"o_ta": [
+"a-3, b-1, c-4, d-2",
+"a-4, b-3, c-1, d-2",
+"a-1, b-4, c-3, d-2",
+"a-3, b-4, c-1, d-2"
+],
+"o_en": [
+"a-3, b-1, c-4, d-2",
+"a-4, b-3, c-1, d-2",
+"a-1, b-4, c-3, d-2",
+"a-3, b-4, c-1, d-2"
+]
+},
+{
+"id": "P02-GK-7",
+"subject": "Polity",
+"q_ta": "பொருத்துக:\na) உறுப்பு 14 – 1) மனசாட்சி மற்றும் சமயச் சுதந்திரம்\nb) உறுப்பு 19 – 2) மனித வணிகம், கட்டாய உழைப்புத் தடை\nc) உறுப்பு 23 – 3) சட்டத்தின் முன் அனைவரும் சமம்\nd) உறுப்பு 25 – 4) பேச்சுரிமை உள்ளிட்ட சில சுதந்திரங்களின் பாதுகாப்பு",
+"q_en": "Match the following:\na) Article 14 – 1) Freedom of conscience and religion\nb) Article 19 – 2) Prohibition of traffic in human beings and forced labour\nc) Article 23 – 3) Equality before law\nd) Article 25 – 4) Protection of certain freedoms such as speech",
+"o_ta": [
+"a-3, b-4, c-2, d-1",
+"a-3, b-2, c-4, d-1",
+"a-4, b-3, c-2, d-1",
+"a-1, b-4, c-2, d-3"
+],
+"o_en": [
+"a-3, b-4, c-2, d-1",
+"a-3, b-2, c-4, d-1",
+"a-4, b-3, c-2, d-1",
+"a-1, b-4, c-2, d-3"
+]
+},
+{
+"id": "P02-GK-8",
+"subject": "Biology",
+"q_ta": "ஒளிச்சேர்க்கையின்போது வெளியிடப்படும் ஆக்சிஜன் எதிலிருந்து பெறப்படுகிறது?",
+"q_en": "The oxygen released during photosynthesis comes from",
+"o_ta": [
+"கார்பன் டை ஆக்சைடு",
+"குளுக்கோஸ்",
+"நீர்",
+"பச்சையம்"
+],
+"o_en": [
+"carbon dioxide",
+"glucose",
+"water",
+"chlorophyll"
+]
+},
+{
+"id": "P02-GK-9",
+"subject": "History",
+"q_ta": "கூற்று I: சரியான நம்பிக்கை, சரியான அறிவு, சரியான நடத்தை ஆகியவை பௌத்தத்தின் 'திரிரத்தினங்கள்' எனப்படும்.\nகூற்று II: சமணம் பின்னர் சுவேதாம்பரர், திகம்பரர் என இரு பிரிவுகளாகப் பிரிந்தது.",
+"q_en": "Statement I: Right faith, right knowledge and right conduct are called the 'Triratna' of Buddhism.\nStatement II: Jainism later split into two sects – the Svetambaras and the Digambaras.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-10",
+"subject": "Geography",
+"q_ta": "குட்டன்பர்க் தொடர்பின்மை (Gutenberg discontinuity) எவற்றைப் பிரிக்கிறது?",
+"q_en": "The Gutenberg discontinuity separates the",
+"o_ta": [
+"மேலோடு மற்றும் கவசம்",
+"வெளிக்கருவம் மற்றும் உட்கருவம்",
+"மேல் கவசம் மற்றும் கீழ் கவசம்",
+"கவசம் மற்றும் கருவம்"
+],
+"o_en": [
+"crust and mantle",
+"outer core and inner core",
+"upper mantle and lower mantle",
+"mantle and core"
+]
+},
+{
+"id": "P02-GK-11",
+"subject": "Economy",
+"q_ta": "திட்டக் குழுவுக்குப் பதிலாக நிதி ஆயோக் (NITI Aayog) அமைக்கப்பட்ட நாள்",
+"q_en": "NITI Aayog replaced the Planning Commission on",
+"o_ta": [
+"15 ஆகஸ்ட் 2014",
+"26 ஜனவரி 2015",
+"1 ஜனவரி 2015",
+"1 ஏப்ரல் 2016"
+],
+"o_en": [
+"15 August 2014",
+"26 January 2015",
+"1 January 2015",
+"1 April 2016"
+]
+},
+{
+"id": "P02-GK-12",
+"subject": "Polity",
+"q_ta": "கூற்று I: மதம், இனம், சாதி, பாலினம், பிறந்த இடம் ஆகியவற்றின் அடிப்படையில் பாகுபாடு காட்டுவதை உறுப்பு 15 தடை செய்கிறது.\nகூற்று II: உறுப்பு 16 பட்டங்களை ஒழிப்பது பற்றியது.",
+"q_en": "Statement I: Article 15 prohibits discrimination on grounds of religion, race, caste, sex or place of birth.\nStatement II: Article 16 deals with the abolition of titles.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-13",
+"subject": "History",
+"q_ta": "'இண்டிகா' நூலை எழுதிய மெகஸ்தனிஸ், சந்திரகுப்த மௌரியரின் அவையில் யாருடைய தூதராக இருந்தார்?",
+"q_en": "Megasthenes, author of 'Indica', was the ambassador of whom at the court of Chandragupta Maurya?",
+"o_ta": [
+"அலெக்சாண்டர்",
+"செல்யூகஸ் நிகேட்டர்",
+"ஆன்டியோகஸ்",
+"டேரியஸ்"
+],
+"o_en": [
+"Alexander",
+"Seleucus Nicator",
+"Antiochus",
+"Darius"
+]
+},
+{
+"id": "P02-GK-14",
+"subject": "Current Affairs",
+"q_ta": "8 மார்ச் 2026 அன்று அகமதாபாத்தில் நடைபெற்ற இறுதிப் போட்டியில் வென்று ICC ஆடவர் T20 உலகக் கோப்பை 2026-ஐக் கைப்பற்றிய அணி",
+"q_en": "Which team won the ICC Men's T20 World Cup 2026, beating its opponent in the final at Ahmedabad on 8 March 2026?",
+"o_ta": [
+"நியூசிலாந்து",
+"இங்கிலாந்து",
+"ஆஸ்திரேலியா",
+"இந்தியா"
+],
+"o_en": [
+"New Zealand",
+"England",
+"Australia",
+"India"
+]
+},
+{
+"id": "P02-GK-15",
+"subject": "Physics",
+"q_ta": "ஓய்வு நிலையிலிருந்து சீரான முடுக்கத்துடன் புறப்படும் ஒரு கார் 5 வினாடிகளில் 20 மீ/வி திசைவேகத்தை அடைகிறது. அந்நேரத்தில் அது கடந்த தொலைவு",
+"q_en": "A car starts from rest with uniform acceleration and reaches 20 m/s in 5 s. The distance covered in this time is",
+"o_ta": [
+"25 மீ",
+"100 மீ",
+"50 மீ",
+"40 மீ"
+],
+"o_en": [
+"25 m",
+"100 m",
+"50 m",
+"40 m"
+]
+},
+{
+"id": "P02-GK-16",
+"subject": "History",
+"q_ta": "கலிங்கப் போரையும் அதனால் அசோகருக்கு ஏற்பட்ட மனவருத்தத்தையும் விவரிக்கும் பெரும் பாறைக் கல்வெட்டு எது?",
+"q_en": "Which Major Rock Edict of Ashoka describes the Kalinga war and his remorse?",
+"o_ta": [
+"பாறைக் கல்வெட்டு XIII",
+"பாறைக் கல்வெட்டு XII",
+"பாறைக் கல்வெட்டு II",
+"பாறைக் கல்வெட்டு I"
+],
+"o_en": [
+"Rock Edict XIII",
+"Rock Edict XII",
+"Rock Edict II",
+"Rock Edict I"
+]
+},
+{
+"id": "P02-GK-17",
+"subject": "Polity",
+"q_ta": "பின்வருவனவற்றுள் உறுப்பு 20-இன் கீழ் வழங்கப்படாத பாதுகாப்பு எது?",
+"q_en": "Which of the following is NOT a protection given under Article 20?",
+"o_ta": [
+"பின்னோக்கிச் செயல்படும் குற்றவியல் சட்டத்திலிருந்து பாதுகாப்பு",
+"ஒரே குற்றத்துக்கு இருமுறை தண்டனையிலிருந்து பாதுகாப்பு",
+"தனக்கு எதிராகத் தானே சாட்சியமளிக்க வற்புறுத்தப்படுவதிலிருந்து பாதுகாப்பு",
+"தன்னிச்சையான கைது, தடுப்புக்காவலிலிருந்து பாதுகாப்பு"
+],
+"o_en": [
+"Protection against ex post facto criminal law",
+"Protection against double jeopardy",
+"Protection against self-incrimination",
+"Protection against arbitrary arrest and detention"
+]
+},
+{
+"id": "P02-GK-18",
+"subject": "Diet & Nutrition",
+"q_ta": "பெல்லாக்ரா நோய் எந்த வைட்டமின் குறைபாட்டால் ஏற்படுகிறது?",
+"q_en": "Pellagra is caused by the deficiency of",
+"o_ta": [
+"வைட்டமின் B1 (தயமின்)",
+"வைட்டமின் B3 (நியாசின்)",
+"வைட்டமின் B12 (சயனோகோபாலமின்)",
+"வைட்டமின் C (அஸ்கார்பிக் அமிலம்)"
+],
+"o_en": [
+"Vitamin B1 (thiamine)",
+"Vitamin B3 (niacin)",
+"Vitamin B12 (cyanocobalamin)",
+"Vitamin C (ascorbic acid)"
+]
+},
+{
+"id": "P02-GK-19",
+"subject": "Geography",
+"q_ta": "பொருத்துக (மூலப் பாறை – உருமாறிய பாறை):\na) சுண்ணாம்புக்கல் – 1) நைஸ்\nb) களிப்பாறை (Shale) – 2) குவார்ட்சைட்\nc) மணற்கல் – 3) சிலேட்\nd) கருங்கல் (Granite) – 4) சலவைக்கல் (Marble)",
+"q_en": "Match the parent rock with the metamorphic rock formed from it:\na) Limestone – 1) Gneiss\nb) Shale – 2) Quartzite\nc) Sandstone – 3) Slate\nd) Granite – 4) Marble",
+"o_ta": [
+"a-4, b-2, c-3, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-1, b-3, c-2, d-4"
+],
+"o_en": [
+"a-4, b-2, c-3, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-1, b-3, c-2, d-4"
+]
+},
+{
+"id": "P02-GK-20",
+"subject": "Misc",
+"q_ta": "IPS அலுவலர்களுக்குப் பயிற்சி அளிக்கும் சர்தார் வல்லபாய் படேல் தேசியக் காவல் அகாடமி அமைந்துள்ள இடம்",
+"q_en": "The Sardar Vallabhbhai Patel National Police Academy, which trains IPS officers, is located at",
+"o_ta": [
+"ஹைதராபாத்",
+"மவுண்ட் அபு",
+"டேராடூன்",
+"முசோரி"
+],
+"o_en": [
+"Hyderabad",
+"Mount Abu",
+"Dehradun",
+"Mussoorie"
+]
+},
+{
+"id": "P02-GK-21",
+"subject": "History",
+"q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது?",
+"q_en": "Which pair is wrongly matched?",
+"o_ta": [
+"இண்டிகா – மெகஸ்தனிஸ்",
+"அர்த்தசாஸ்திரம் – கௌடில்யர்",
+"புத்தசரிதம் – நாகார்ஜுனர்",
+"முத்ராராட்சசம் – விசாகதத்தர்"
+],
+"o_en": [
+"Indica – Megasthenes",
+"Arthashastra – Kautilya",
+"Buddhacharita – Nagarjuna",
+"Mudrarakshasa – Vishakhadatta"
+]
+},
+{
+"id": "P02-GK-22",
+"subject": "Polity",
+"q_ta": "கல்வி உரிமையை (உறுப்பு 21A) அடிப்படை உரிமையாகச் சேர்த்த அரசியலமைப்புத் திருத்தம் எது?",
+"q_en": "Which Constitutional Amendment inserted the Right to Education (Article 21A) as a Fundamental Right?",
+"o_ta": [
+"42-ஆவது திருத்தம்",
+"86-ஆவது திருத்தம்",
+"44-ஆவது திருத்தம்",
+"73-ஆவது திருத்தம்"
+],
+"o_en": [
+"42nd Amendment",
+"86th Amendment",
+"44th Amendment",
+"73rd Amendment"
+]
+},
+{
+"id": "P02-GK-23",
+"subject": "Environment",
+"q_ta": "மான்ட்ரியல் நெறிமுறை (1987) எதனுடன் தொடர்புடையது?",
+"q_en": "The Montreal Protocol (1987) is related to",
+"o_ta": [
+"ஓசோன் படலப் பாதுகாப்பு",
+"சதுப்பு நிலப் பாதுகாப்பு",
+"உயிரியல் பல்வகைமை",
+"கார்பன் வரவு (Carbon credit)"
+],
+"o_en": [
+"protection of the ozone layer",
+"conservation of wetlands",
+"biological diversity",
+"carbon credits"
+]
+},
+{
+"id": "P02-GK-24",
+"subject": "Physics",
+"q_ta": "1500 கி.கி நிறையுள்ள ஒரு காருக்கு 2 மீ/வி² முடுக்கம் அளிக்கத் தேவையான விசை",
+"q_en": "The force needed to give a car of mass 1500 kg an acceleration of 2 m/s² is",
+"o_ta": [
+"750 N",
+"1502 N",
+"1500 N",
+"3000 N"
+],
+"o_en": [
+"750 N",
+"1502 N",
+"1500 N",
+"3000 N"
+]
+},
+{
+"id": "P02-GK-25",
+"subject": "History",
+"q_ta": "அசோகரின் கல்வெட்டுகளில் உள்ள பிராமி எழுத்தை 1837-இல் முதன்முதலில் படித்தறிந்தவர்",
+"q_en": "Who first deciphered the Brahmi script of Ashoka's inscriptions in 1837?",
+"o_ta": [
+"அலெக்சாண்டர் கன்னிங்ஹாம்",
+"வில்லியம் ஜோன்ஸ்",
+"ஜேம்ஸ் பிரின்செப்",
+"ஜான் மார்ஷல்"
+],
+"o_en": [
+"Alexander Cunningham",
+"William Jones",
+"James Prinsep",
+"John Marshall"
+]
+},
+{
+"id": "P02-GK-26",
+"subject": "Polity",
+"q_ta": "தற்போது உறுப்பு 19(1) எத்தனை சுதந்திரங்களை உறுதி செய்கிறது?",
+"q_en": "How many freedoms does Article 19(1) guarantee at present?",
+"o_ta": [
+"ஏழு",
+"ஆறு",
+"ஐந்து",
+"நான்கு"
+],
+"o_en": [
+"Seven",
+"Six",
+"Five",
+"Four"
+]
+},
+{
+"id": "P02-GK-27",
+"subject": "Geography",
+"q_ta": "கூற்று I: S-அலைகள் திரவங்கள் வழியாகப் பயணிக்கும்.\nகூற்று II: P-அலைகள் திரவங்கள் வழியாகப் பயணிக்காது.",
+"q_en": "Statement I: S-waves can travel through liquids.\nStatement II: P-waves cannot travel through liquids.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-28",
+"subject": "Chemistry",
+"q_ta": "பொருத்துக:\na) ஐசோடோப்புகள் – 1) ஒரே நியூட்ரான் எண்ணிக்கை\nb) ஐசோபார்கள் – 2) ஒரே எலக்ட்ரான் எண்ணிக்கை\nc) ஐசோடோன்கள் – 3) ஒரே அணு எண்\nd) ஐசோஎலக்ட்ரானிக் – 4) ஒரே நிறை எண்",
+"q_en": "Match the following:\na) Isotopes – 1) Same number of neutrons\nb) Isobars – 2) Same number of electrons\nc) Isotones – 3) Same atomic number\nd) Isoelectronic species – 4) Same mass number",
+"o_ta": [
+"a-3, b-4, c-1, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-1, b-4, c-3, d-2"
+],
+"o_en": [
+"a-3, b-4, c-1, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-1, b-4, c-3, d-2"
+]
+},
+{
+"id": "P02-GK-29",
+"subject": "History",
+"q_ta": "கூற்று I: புத்தர் புத்தகயாவில் அரச மரத்தடியில் ஞானம் பெற்றார்.\nகூற்று II: புத்தர் தமது முதல் சொற்பொழிவைக் குசிநகரில் நிகழ்த்தினார்.",
+"q_en": "Statement I: The Buddha attained enlightenment under a pipal tree at Bodh Gaya.\nStatement II: The Buddha delivered his first sermon at Kushinagar.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-30",
+"subject": "Current Affairs",
+"q_ta": "கூற்று I: 2026 தமிழ்நாடு சட்டமன்றத் தேர்தலில் தமிழக வெற்றிக் கழகம் (தவெக) 234 இடங்களில் 108 இடங்களை வென்றது.\nகூற்று II: சி. ஜோசப் விஜய் 10 மே 2026 அன்று தமிழ்நாட்டு முதலமைச்சராகப் பதவியேற்றார்.",
+"q_en": "Statement I: In the 2026 Tamil Nadu Assembly election, the Tamilaga Vettri Kazhagam (TVK) won 108 of the 234 seats.\nStatement II: C. Joseph Vijay was sworn in as Chief Minister of Tamil Nadu on 10 May 2026.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-31",
+"subject": "Polity",
+"q_ta": "சொத்துரிமையை அடிப்படை உரிமைகள் பட்டியலிலிருந்து நீக்கிய திருத்தம் எது?",
+"q_en": "Which Amendment removed the right to property from the list of Fundamental Rights?",
+"o_ta": [
+"42-ஆவது திருத்தம்",
+"44-ஆவது திருத்தம்",
+"24-ஆவது திருத்தம்",
+"52-ஆவது திருத்தம்"
+],
+"o_en": [
+"42nd Amendment",
+"44th Amendment",
+"24th Amendment",
+"52nd Amendment"
+]
+},
+{
+"id": "P02-GK-32",
+"subject": "Biology",
+"q_ta": "கூற்று I: நீராவிப்போக்கு பெரும்பாலும் இலைத்துளைகள் (stomata) வழியாக நடைபெறுகிறது.\nகூற்று II: சைலம் உணவையும், ஃபுளோயம் நீரையும் கடத்துகின்றன.",
+"q_en": "Statement I: Most transpiration takes place through the stomata.\nStatement II: Xylem transports food and phloem transports water.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-33",
+"subject": "History",
+"q_ta": "அசோகரின் பாறைக் கல்வெட்டுகளில் அவரது பேரரசுக்கு அப்பால் உள்ள அண்டை நாடுகளாகக் குறிப்பிடப்படும் தமிழ் அரசுகள்",
+"q_en": "Which Tamil kingdoms are mentioned in Ashoka's rock edicts as neighbours lying beyond his empire?",
+"o_ta": [
+"பல்லவர்கள், களப்பிரர்கள்",
+"சாளுக்கியர்கள், இராஷ்டிரகூடர்கள்",
+"கதம்பர்கள், கங்கர்கள்",
+"சோழர்கள், பாண்டியர்கள்"
+],
+"o_en": [
+"Pallavas and Kalabhras",
+"Chalukyas and Rashtrakutas",
+"Kadambas and Gangas",
+"Cholas and Pandyas"
+]
+},
+{
+"id": "P02-GK-34",
+"subject": "Geography",
+"q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது (நிலத்தோற்றம் – உருவாக்கும் காரணி)?",
+"q_en": "Which pair (landform – agent) is wrongly matched?",
+"o_ta": [
+"V-வடிவப் பள்ளத்தாக்கு – ஆறு",
+"U-வடிவப் பள்ளத்தாக்கு – பனியாறு",
+"மணல் குன்று – காற்று",
+"கசிவுத்தூண் (Stalactite) – கடல் அலைகள்"
+],
+"o_en": [
+"V-shaped valley – river",
+"U-shaped valley – glacier",
+"Sand dune – wind",
+"Stalactite – sea waves"
+]
+},
+{
+"id": "P02-GK-35",
+"subject": "Economy",
+"q_ta": "கூற்று I: முதல் ஐந்தாண்டுத் திட்டம் ஹாரட்–டோமர் மாதிரியை அடிப்படையாகக் கொண்டது.\nகூற்று II: இரண்டாம் ஐந்தாண்டுத் திட்டம் காட்கில் சூத்திரத்தை அடிப்படையாகக் கொண்டது.",
+"q_en": "Statement I: The First Five Year Plan was based on the Harrod–Domar model.\nStatement II: The Second Five Year Plan was based on the Gadgil formula.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-36",
+"subject": "Polity",
+"q_ta": "உறுப்பு 24, எந்த வயதுக்குக் குறைந்த குழந்தைகளைத் தொழிற்சாலைகள், சுரங்கங்கள், அபாயகரமான பணிகளில் அமர்த்துவதைத் தடை செய்கிறது?",
+"q_en": "Article 24 prohibits employing children below what age in factories, mines and hazardous work?",
+"o_ta": [
+"12 வயது",
+"16 வயது",
+"14 வயது",
+"18 வயது"
+],
+"o_en": [
+"12 years",
+"16 years",
+"14 years",
+"18 years"
+]
+},
+{
+"id": "P02-GK-37",
+"subject": "History",
+"q_ta": "கூற்று I: அசோகரின் பெரும்பாலான கல்வெட்டுகள் பிராகிருத மொழியில், பிராமி எழுத்தில் உள்ளன.\nகூற்று II: வடமேற்கில் உள்ள ஷாபாஸ்கர்ஹி, மான்செரா கல்வெட்டுகள் கரோஷ்டி எழுத்தில் உள்ளன.",
+"q_en": "Statement I: Most of Ashoka's inscriptions are in the Prakrit language written in the Brahmi script.\nStatement II: The north-western edicts at Shahbazgarhi and Mansehra are written in the Kharosthi script.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-38",
+"subject": "Physics",
+"q_ta": "கூற்று I: வினையும் எதிர்வினையும் ஒரே பொருளின் மீது செயல்படுகின்றன.\nகூற்று II: துப்பாக்கியால் சுடும்போது அது பின்னோக்கி உதைப்பதை நியூட்டனின் மூன்றாம் விதி விளக்குகிறது.",
+"q_en": "Statement I: Action and reaction act on the same body.\nStatement II: The recoil of a gun on firing is explained by Newton's third law.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-39",
+"subject": "Misc",
+"q_ta": "தமிழ்நாடு காவல் அகாடமி (Tamil Nadu Police Academy) அமைந்துள்ள இடம்",
+"q_en": "The Tamil Nadu Police Academy is located at",
+"o_ta": [
+"கோயம்புத்தூர்",
+"ஊனமாஞ்சேரி (வண்டலூர் அருகில்)",
+"திருச்சிராப்பள்ளி",
+"வேலூர்"
+],
+"o_en": [
+"Coimbatore",
+"Oonamancheri (near Vandalur)",
+"Tiruchirappalli",
+"Vellore"
+]
+},
+{
+"id": "P02-GK-40",
+"subject": "Polity",
+"q_ta": "பின்வரும் அடிப்படை உரிமைகளில் வெளிநாட்டவருக்கும் கிடைக்கும் உரிமை எது?",
+"q_en": "Which of the following Fundamental Rights is available to foreigners as well?",
+"o_ta": [
+"உறுப்பு 15",
+"உறுப்பு 19",
+"உறுப்பு 16",
+"உறுப்பு 21"
+],
+"o_en": [
+"Article 15",
+"Article 19",
+"Article 16",
+"Article 21"
+]
+},
+{
+"id": "P02-GK-41",
+"subject": "History",
+"q_ta": "கி.பி. 1336-இல் விஜயநகரப் பேரரசை நிறுவியவர்கள்",
+"q_en": "The Vijayanagar empire was founded in 1336 CE by",
+"o_ta": [
+"ஹரிஹரர், புக்கர்",
+"கிருஷ்ணதேவராயர்",
+"முதலாம், இரண்டாம் தேவராயர்",
+"ஹசன் கங்கு"
+],
+"o_en": [
+"Harihara and Bukka",
+"Krishnadevaraya",
+"Devaraya I and Devaraya II",
+"Hasan Gangu"
+]
+},
+{
+"id": "P02-GK-42",
+"subject": "Geography",
+"q_ta": "குதிரைக் குளம்பு ஏரி (Ox-bow lake) எதனால் உருவாகிறது?",
+"q_en": "An ox-bow lake is formed by",
+"o_ta": [
+"பனியாறுகள்",
+"ஆறுகள்",
+"காற்று",
+"கடல் அலைகள்"
+],
+"o_en": [
+"glaciers",
+"rivers",
+"wind",
+"sea waves"
+]
+},
+{
+"id": "P02-GK-43",
+"subject": "Current Affairs",
+"q_ta": "19 ஜூலை 2026 அன்று நடைபெற்ற FIFA உலகக் கோப்பை 2026 இறுதிப் போட்டியில் அர்ஜென்டினாவை வென்று கோப்பையைக் கைப்பற்றிய நாடு",
+"q_en": "Which country won the FIFA World Cup 2026, defeating Argentina in the final on 19 July 2026?",
+"o_ta": [
+"பிரான்ஸ்",
+"ஜெர்மனி",
+"ஸ்பெயின்",
+"பிரேசில்"
+],
+"o_en": [
+"France",
+"Germany",
+"Spain",
+"Brazil"
+]
+},
+{
+"id": "P02-GK-44",
+"subject": "Polity",
+"q_ta": "தேசிய நெருக்கடி நிலையின்போதும் நிறுத்தி வைக்க முடியாத அடிப்படை உரிமைகள் எவை?",
+"q_en": "Which Fundamental Rights cannot be suspended even during a National Emergency?",
+"o_ta": [
+"உறுப்புகள் 19, 21",
+"உறுப்புகள் 14, 21",
+"உறுப்புகள் 20, 22",
+"உறுப்புகள் 20, 21"
+],
+"o_en": [
+"Articles 19 and 21",
+"Articles 14 and 21",
+"Articles 20 and 22",
+"Articles 20 and 21"
+]
+},
+{
+"id": "P02-GK-45",
+"subject": "Chemistry",
+"q_ta": "ஒரு அணுவின் M கூட்டில் (n = 3) இடம்பெறக்கூடிய அதிகபட்ச எலக்ட்ரான்களின் எண்ணிக்கை",
+"q_en": "The maximum number of electrons that the M shell (n = 3) of an atom can hold is",
+"o_ta": [
+"8",
+"18",
+"32",
+"2"
+],
+"o_en": [
+"8",
+"18",
+"32",
+"2"
+]
+},
+{
+"id": "P02-GK-46",
+"subject": "History",
+"q_ta": "பொருத்துக (போர் – ஆண்டு):\na) கான்வா போர் – 1) 1576\nb) சௌசா போர் – 2) 1556\nc) இரண்டாம் பானிப்பட் போர் – 3) 1539\nd) ஹல்திகாட்டி போர் – 4) 1527",
+"q_en": "Match the battle with its year:\na) Battle of Khanwa – 1) 1576\nb) Battle of Chausa – 2) 1556\nc) Second Battle of Panipat – 3) 1539\nd) Battle of Haldighati – 4) 1527",
+"o_ta": [
+"a-4, b-2, c-3, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2"
+],
+"o_en": [
+"a-4, b-2, c-3, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2"
+]
+},
+{
+"id": "P02-GK-47",
+"subject": "Biology",
+"q_ta": "பொருத்துக (தாவர ஹார்மோன் – பணி):\na) ஆக்சின் – 1) இலைத்துளை மூடல், உறக்கநிலை\nb) ஜிப்ரல்லின் – 2) செல் பகுப்பு\nc) சைட்டோகைனின் – 3) நுனி ஆதிக்கம்\nd) அப்சிசிக் அமிலம் – 4) தண்டு நீட்சி (போல்டிங்)",
+"q_en": "Match the plant hormone with its function:\na) Auxin – 1) Closure of stomata, dormancy\nb) Gibberellin – 2) Cell division\nc) Cytokinin – 3) Apical dominance\nd) Abscisic acid – 4) Stem elongation (bolting)",
+"o_ta": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-3, b-2, c-4, d-1",
+"a-2, b-4, c-3, d-1"
+],
+"o_en": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-3, b-2, c-4, d-1",
+"a-2, b-4, c-3, d-1"
+]
+},
+{
+"id": "P02-GK-48",
+"subject": "Polity",
+"q_ta": "சிறுபான்மையினர் தங்களுக்கான கல்வி நிறுவனங்களை நிறுவி நிர்வகிக்கும் உரிமையை வழங்கும் உறுப்பு",
+"q_en": "Which Article gives minorities the right to establish and administer educational institutions of their choice?",
+"o_ta": [
+"உறுப்பு 28",
+"உறுப்பு 29",
+"உறுப்பு 32",
+"உறுப்பு 30"
+],
+"o_en": [
+"Article 28",
+"Article 29",
+"Article 32",
+"Article 30"
+]
+},
+{
+"id": "P02-GK-49",
+"subject": "Geography",
+"q_ta": "'நெருப்பு வளையம்' (Ring of Fire) எந்தப் பெருங்கடலைச் சுற்றி அமைந்துள்ளது?",
+"q_en": "The 'Ring of Fire' surrounds which ocean?",
+"o_ta": [
+"அட்லாண்டிக் பெருங்கடல்",
+"இந்தியப் பெருங்கடல்",
+"பசிபிக் பெருங்கடல்",
+"ஆர்க்டிக் பெருங்கடல்"
+],
+"o_en": [
+"Atlantic Ocean",
+"Indian Ocean",
+"Pacific Ocean",
+"Arctic Ocean"
+]
+},
+{
+"id": "P02-GK-50",
+"subject": "Physics",
+"q_ta": "சீரான வட்ட இயக்கத்தில் மாறாமல் இருப்பது எது?",
+"q_en": "In uniform circular motion, which of the following remains constant?",
+"o_ta": [
+"திசைவேகம்",
+"வேகம் (speed)",
+"முடுக்க வெக்டர்",
+"இயக்கத்தின் திசை"
+],
+"o_en": [
+"Velocity",
+"Speed",
+"Acceleration vector",
+"Direction of motion"
+]
+},
+{
+"id": "P02-GK-51",
+"subject": "History",
+"q_ta": "பொருத்துக (1857 புரட்சி மையம் – தலைவர்):\na) கான்பூர் – 1) பேகம் ஹஸ்ரத் மஹால்\nb) ஜான்சி – 2) குன்வர் சிங்\nc) லக்னோ – 3) நானா சாகிப்\nd) ஜகதீஷ்பூர் (பீகார்) – 4) ராணி லட்சுமிபாய்",
+"q_en": "Match the centre of the 1857 revolt with its leader:\na) Kanpur – 1) Begum Hazrat Mahal\nb) Jhansi – 2) Kunwar Singh\nc) Lucknow – 3) Nana Saheb\nd) Jagdishpur (Bihar) – 4) Rani Lakshmibai",
+"o_ta": [
+"a-3, b-1, c-4, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-1, d-2"
+],
+"o_en": [
+"a-3, b-1, c-4, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-1, d-2"
+]
+},
+{
+"id": "P02-GK-52",
+"subject": "Diet & Nutrition",
+"q_ta": "குவாஷியோர்கர் நோய் எதன் குறைபாட்டால் ஏற்படுகிறது?",
+"q_en": "Kwashiorkor is caused by the deficiency of",
+"o_ta": [
+"புரதம்",
+"இரும்பு",
+"அயோடின்",
+"வைட்டமின் A"
+],
+"o_en": [
+"protein",
+"iron",
+"iodine",
+"vitamin A"
+]
+},
+{
+"id": "P02-GK-53",
+"subject": "Polity",
+"q_ta": "பொருத்துக (அமைப்பு – உறுப்பு):\na) தேர்தல் ஆணையம் – 1) உறுப்பு 280\nb) தலைமைக் கணக்குத் தணிக்கையாளர் (CAG) – 2) உறுப்பு 315\nc) நிதி ஆணையம் – 3) உறுப்பு 324\nd) ஒன்றிய அரசுப் பணியாளர் தேர்வாணையம் (UPSC) – 4) உறுப்பு 148",
+"q_en": "Match the body with its Article:\na) Election Commission – 1) Article 280\nb) Comptroller and Auditor General – 2) Article 315\nc) Finance Commission – 3) Article 324\nd) Union Public Service Commission – 4) Article 148",
+"o_ta": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-1, d-2",
+"a-3, b-1, c-4, d-2",
+"a-2, b-4, c-1, d-3"
+],
+"o_en": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-1, d-2",
+"a-3, b-1, c-4, d-2",
+"a-2, b-4, c-1, d-3"
+]
+},
+{
+"id": "P02-GK-54",
+"subject": "Current Affairs",
+"q_ta": "24 நவம்பர் 2025 அன்று பதவியேற்ற நீதிபதி சூர்யகாந்த் பற்றிய பின்வரும் கூற்றுகளைக் கவனி:\n1. அவர் இந்தியாவின் 53-ஆவது தலைமை நீதிபதி.\n2. அவர் பி.ஆர். கவாய்க்குப் பின் பதவியேற்றார்.\n3. அவர் உறுப்பு 124(2)-இன் கீழ் குடியரசுத் தலைவரால் நியமிக்கப்பட்டார்.\nசரியானவை எவை?",
+"q_en": "Consider the following about Justice Surya Kant, who took oath on 24 November 2025:\n1. He is the 53rd Chief Justice of India.\n2. He succeeded B.R. Gavai.\n3. He was appointed by the President under Article 124(2).\nWhich of these are correct?",
+"o_ta": [
+"1, 2 மட்டும்",
+"2, 3 மட்டும்",
+"1, 2, 3 அனைத்தும்",
+"1, 3 மட்டும்"
+],
+"o_en": [
+"1 and 2 only",
+"2 and 3 only",
+"1, 2 and 3",
+"1 and 3 only"
+]
+},
+{
+"id": "P02-GK-55",
+"subject": "Environment",
+"q_ta": "கூற்று I: உயிரிப் பெருக்கத்தில் (Biomagnification) மாசுப்பொருளின் செறிவு உயர் உணவூட்ட நிலைகளில் குறைகிறது.\nகூற்று II: DDT என்பது மட்காத பூச்சிக்கொல்லி; அது உயிரினங்களின் கொழுப்புத் திசுக்களில் சேர்கிறது.",
+"q_en": "Statement I: In biomagnification, the concentration of a pollutant decreases at higher trophic levels.\nStatement II: DDT is a non-biodegradable pesticide that accumulates in fatty tissues of organisms.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-56",
+"subject": "History",
+"q_ta": "பின்வரும் தலைமை ஆளுநர் – கொள்கை/சீர்திருத்த இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+"q_en": "Which of the following Governor-General – policy/reform pairs is wrongly matched?",
+"o_ta": [
+"அவகாசியிலிக் கொள்கை – லிட்டன் பிரபு",
+"துணைப்படைத் திட்டம் – வெல்லஸ்லி பிரபு",
+"நிலையான நிலவரித் திட்டம் – காரன்வாலிஸ் பிரபு",
+"சதி ஒழிப்பு – வில்லியம் பெண்டிங்க் பிரபு"
+],
+"o_en": [
+"Doctrine of Lapse – Lord Lytton",
+"Subsidiary Alliance – Lord Wellesley",
+"Permanent Settlement – Lord Cornwallis",
+"Abolition of Sati – Lord William Bentinck"
+]
+},
+{
+"id": "P02-GK-57",
+"subject": "Geography",
+"q_ta": "தென்னிந்தியாவின் மிக உயர்ந்த சிகரம் எது?",
+"q_en": "Which is the highest peak in South India?",
+"o_ta": [
+"தொட்டபெட்டா",
+"மகேந்திரகிரி",
+"அகத்தியமலை",
+"ஆனைமுடி"
+],
+"o_en": [
+"Doddabetta",
+"Mahendragiri",
+"Agasthyamalai",
+"Anamudi"
+]
+},
+{
+"id": "P02-GK-58",
+"subject": "Physics",
+"q_ta": "45 மீ உயரத்திலிருந்து ஒரு கல் கீழே விடப்படுகிறது. அது தரையை அடைய எடுக்கும் நேரம் (g = 10 மீ/வி²)",
+"q_en": "A stone is dropped from a height of 45 m. The time it takes to reach the ground is (g = 10 m/s²)",
+"o_ta": [
+"3 வி",
+"4.5 வி",
+"9 வி",
+"2 வி"
+],
+"o_en": [
+"3 s",
+"4.5 s",
+"9 s",
+"2 s"
+]
+},
+{
+"id": "P02-GK-59",
+"subject": "Misc",
+"q_ta": "இந்தியா முழுவதும் காவல், தீயணைப்பு, மருத்துவ உதவிகளுக்கான ஒருங்கிணைந்த அவசர உதவி எண் (ERSS)",
+"q_en": "The single pan-India emergency number (ERSS) for police, fire and medical help is",
+"o_ta": [
+"100",
+"108",
+"1098",
+"112"
+],
+"o_en": [
+"100",
+"108",
+"1098",
+"112"
+]
+},
+{
+"id": "P02-GK-60",
+"subject": "Polity",
+"q_ta": "கூற்று I: உறுப்பு 280-இன் கீழ் ஐந்தாண்டுகளுக்கு ஒருமுறை குடியரசுத் தலைவர் நிதி ஆணையத்தை அமைக்கிறார்.\nகூற்று II: பதினாறாவது நிதி ஆணையத்தின் தலைவர் அரவிந்த் பனகாரியா.",
+"q_en": "Statement I: The Finance Commission is constituted by the President every five years under Article 280.\nStatement II: The Sixteenth Finance Commission was chaired by Arvind Panagariya.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-61",
+"subject": "History",
+"q_ta": "கூற்று I: சம்பாரண் சத்தியாகிரகம் (1917) அவுரி (இண்டிகோ) தோட்ட முதலாளிகளுக்கு எதிராக நடத்தப்பட்டது.\nகூற்று II: சௌரி சௌரா நிகழ்வுக்குப் (1922) பின் ஒத்துழையாமை இயக்கம் திரும்பப் பெறப்பட்டது.",
+"q_en": "Statement I: The Champaran Satyagraha (1917) was against the indigo planters.\nStatement II: The Non-Cooperation Movement was withdrawn after the Chauri Chaura incident (1922).",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-62",
+"subject": "Chemistry",
+"q_ta": "கூற்று I: போர் அணு மாதிரி ஹைட்ரஜன் அணுவின் வரி நிறமாலையை விளக்குகிறது.\nகூற்று II: ஹைசன்பர்க் நிச்சயமின்மைக் கொள்கைப்படி ஒரு எலக்ட்ரானின் நிலையையும் உந்தத்தையும் ஒரே நேரத்தில் துல்லியமாக அளவிட முடியும்.",
+"q_en": "Statement I: Bohr's atomic model explains the line spectrum of the hydrogen atom.\nStatement II: According to Heisenberg's uncertainty principle, the position and momentum of an electron can be measured exactly at the same time.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-63",
+"subject": "Economy",
+"q_ta": "பொருத்துக (ஐந்தாண்டுத் திட்டம் – முக்கிய நோக்கம்):\na) முதல் திட்டம் – 1) விரைவான, நிலைத்த, அனைவரையும் உள்ளடக்கிய வளர்ச்சி\nb) இரண்டாம் திட்டம் – 2) வறுமை ஒழிப்பு (கரிபி ஹடாவோ)\nc) ஐந்தாம் திட்டம் – 3) கனரகத் தொழில்கள்\nd) பன்னிரண்டாம் திட்டம் – 4) வேளாண்மைக்கு முன்னுரிமை",
+"q_en": "Match the Five Year Plan with its main focus:\na) First Plan – 1) Faster, more sustainable and more inclusive growth\nb) Second Plan – 2) Removal of poverty (Garibi Hatao)\nc) Fifth Plan – 3) Heavy industries\nd) Twelfth Plan – 4) Priority to agriculture",
+"o_ta": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-4, b-2, c-3, d-1"
+],
+"o_en": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-4, b-2, c-3, d-1"
+]
+},
+{
+"id": "P02-GK-64",
+"subject": "Geography",
+"q_ta": "மேட்டூர் அணை (ஸ்டான்லி நீர்த்தேக்கம்) எந்த ஆற்றின் குறுக்கே கட்டப்பட்டுள்ளது?",
+"q_en": "The Mettur Dam (Stanley Reservoir) is built across which river?",
+"o_ta": [
+"வைகை",
+"தாமிரபரணி",
+"பவானி",
+"காவிரி"
+],
+"o_en": [
+"Vaigai",
+"Thamirabarani",
+"Bhavani",
+"Cauvery"
+]
+},
+{
+"id": "P02-GK-65",
+"subject": "History",
+"q_ta": "ஆகஸ்ட் 1942-இல் அகில இந்திய காங்கிரஸ் குழு 'வெள்ளையனே வெளியேறு' தீர்மானத்தை நிறைவேற்றிய இடம்",
+"q_en": "Where did the All India Congress Committee adopt the Quit India Resolution in August 1942?",
+"o_ta": [
+"வார்தா",
+"பம்பாய்",
+"லாகூர்",
+"கல்கத்தா"
+],
+"o_en": [
+"Wardha",
+"Bombay",
+"Lahore",
+"Calcutta"
+]
+},
+{
+"id": "P02-GK-66",
+"subject": "Polity",
+"q_ta": "பொருத்துக (அரசியலமைப்புத் திருத்தம் – பொருள்):\na) 52-ஆவது திருத்தம் – 1) சரக்கு மற்றும் சேவை வரி (GST)\nb) 61-ஆவது திருத்தம் – 2) பஞ்சாயத்து ராஜ்\nc) 73-ஆவது திருத்தம் – 3) வாக்களிக்கும் வயது 21-இலிருந்து 18 ஆகக் குறைப்பு\nd) 101-ஆவது திருத்தம் – 4) கட்சித்தாவல் தடை",
+"q_en": "Match the Constitutional Amendment with its subject:\na) 52nd Amendment – 1) Goods and Services Tax\nb) 61st Amendment – 2) Panchayati Raj\nc) 73rd Amendment – 3) Voting age lowered from 21 to 18\nd) 101st Amendment – 4) Anti-defection",
+"o_ta": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-2, c-3, d-1",
+"a-4, b-3, c-1, d-2"
+],
+"o_en": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-2, c-3, d-1",
+"a-4, b-3, c-1, d-2"
+]
+},
+{
+"id": "P02-GK-67",
+"subject": "Physics",
+"q_ta": "வாகனங்களின் நீரியல் தடை (Hydraulic brake) எந்தத் தத்துவத்தின் அடிப்படையில் செயல்படுகிறது?",
+"q_en": "Hydraulic brakes in vehicles work on",
+"o_ta": [
+"ஆர்க்கிமிடிஸ் தத்துவம்",
+"பெர்னௌலி தத்துவம்",
+"பாஸ்கல் விதி",
+"நியூட்டனின் ஈர்ப்பு விதி"
+],
+"o_en": [
+"Archimedes' principle",
+"Bernoulli's principle",
+"Pascal's law",
+"Newton's law of gravitation"
+]
+},
+{
+"id": "P02-GK-68",
+"subject": "Current Affairs",
+"q_ta": "பிப்ரவரி 2026-இல் நடைபெற்ற XXV குளிர்கால ஒலிம்பிக் போட்டிகளை நடத்திய இடம்",
+"q_en": "The XXV Olympic Winter Games held in February 2026 were hosted by",
+"o_ta": [
+"பிரெஞ்சு ஆல்ப்ஸ், பிரான்ஸ்",
+"சப்போரோ, ஜப்பான்",
+"சால்ட் லேக் சிட்டி, அமெரிக்கா",
+"மிலன்–கோர்டினா, இத்தாலி"
+],
+"o_en": [
+"French Alps, France",
+"Sapporo, Japan",
+"Salt Lake City, USA",
+"Milan–Cortina, Italy"
+]
+},
+{
+"id": "P02-GK-69",
+"subject": "Biology",
+"q_ta": "இன்சுலினைச் சுரப்பவை",
+"q_en": "Insulin is secreted by the",
+"o_ta": [
+"கணையத்தின் ஆல்ஃபா செல்கள்",
+"லாங்கர்ஹான் திட்டுகளின் பீட்டா செல்கள்",
+"அட்ரீனல் புறணி",
+"தைராய்டு சுரப்பி"
+],
+"o_en": [
+"alpha cells of the pancreas",
+"beta cells of the islets of Langerhans",
+"adrenal cortex",
+"thyroid gland"
+]
+},
+{
+"id": "P02-GK-70",
+"subject": "History",
+"q_ta": "1930-இல் திருச்சியிலிருந்து வேதாரண்யத்துக்கு உப்புச் சத்தியாகிரகப் பயணத்தை வழிநடத்தியவர்",
+"q_en": "Who led the 1930 salt satyagraha march from Tiruchirappalli to Vedaranyam?",
+"o_ta": [
+"சி. இராஜகோபாலாச்சாரி",
+"வ.உ. சிதம்பரனார்",
+"சுப்பிரமணிய பாரதி",
+"கு. காமராசர்"
+],
+"o_en": [
+"C. Rajagopalachari",
+"V.O. Chidambaram",
+"Subramania Bharati",
+"K. Kamaraj"
+]
+},
+{
+"id": "P02-GK-71",
+"subject": "Environment",
+"q_ta": "சதுப்பு நிலங்கள் பற்றிய ராம்சர் உடன்படிக்கை (1971) கையெழுத்தான ராம்சர் நகரம் எந்த நாட்டில் உள்ளது?",
+"q_en": "The Ramsar Convention on wetlands (1971) was signed at Ramsar, a city in",
+"o_ta": [
+"பிரேசில்",
+"ஜப்பான்",
+"ஈரான்",
+"சுவிட்சர்லாந்து"
+],
+"o_en": [
+"Brazil",
+"Japan",
+"Iran",
+"Switzerland"
+]
+},
+{
+"id": "P02-GK-72",
+"subject": "Geography",
+"q_ta": "கடகரேகை (Tropic of Cancer) இந்தியாவின் எத்தனை மாநிலங்கள் வழியாகச் செல்கிறது?",
+"q_en": "The Tropic of Cancer passes through how many Indian states?",
+"o_ta": [
+"7",
+"8",
+"9",
+"6"
+],
+"o_en": [
+"7",
+"8",
+"9",
+"6"
+]
+},
+{
+"id": "P02-GK-73",
+"subject": "Physics",
+"q_ta": "5 கி.கி நிறையுள்ள துப்பாக்கியிலிருந்து 50 கி நிறையுள்ள குண்டு 200 மீ/வி திசைவேகத்தில் சுடப்படுகிறது. துப்பாக்கியின் பின்னுதைப்புத் திசைவேகம்",
+"q_en": "A gun of mass 5 kg fires a bullet of mass 50 g with a velocity of 200 m/s. The recoil velocity of the gun is",
+"o_ta": [
+"20 மீ/வி",
+"0.2 மீ/வி",
+"200 மீ/வி",
+"2 மீ/வி"
+],
+"o_en": [
+"20 m/s",
+"0.2 m/s",
+"200 m/s",
+"2 m/s"
+]
+},
+{
+"id": "P02-GK-74",
+"subject": "Misc",
+"q_ta": "பொருத்துக (நூல் – ஆசிரியர்):\na) அக்னிச் சிறகுகள் (Wings of Fire) – 1) கல்கி\nb) இந்தியாவின் கண்டுபிடிப்பு (The Discovery of India) – 2) மௌலானா அபுல் கலாம் ஆசாத்\nc) India Wins Freedom – 3) ஜவஹர்லால் நேரு\nd) பொன்னியின் செல்வன் – 4) ஏ.பி.ஜே. அப்துல் கலாம்",
+"q_en": "Match the book with its author:\na) Wings of Fire – 1) Kalki\nb) The Discovery of India – 2) Maulana Abul Kalam Azad\nc) India Wins Freedom – 3) Jawaharlal Nehru\nd) Ponniyin Selvan – 4) A.P.J. Abdul Kalam",
+"o_ta": [
+"a-4, b-2, c-3, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2"
+],
+"o_en": [
+"a-4, b-2, c-3, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2"
+]
+},
+{
+"id": "P02-GK-75",
+"subject": "History",
+"q_ta": "கூற்று I: வேலூர்ப் புரட்சி 1806-இல் டல்ஹௌசி பிரபு தலைமை ஆளுநராக இருந்தபோது நடந்தது.\nகூற்று II: புதிய தலைப்பாகை, சமயக் குறிகளுக்குத் தடை போன்ற புதிய உடை விதிமுறைகள் அதன் காரணங்களில் அடங்கும்.",
+"q_en": "Statement I: The Vellore Mutiny took place in 1806, when Lord Dalhousie was Governor-General.\nStatement II: New dress regulations, including a new turban and a ban on caste/religious marks, were among its causes.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-GK-76",
+"subject": "Chemistry",
+"q_ta": "தனிமங்களின் பண்புகள் அவற்றின் அணு எண்ணின் ஆவர்த்தனச் சார்பு எனக் கூறும் நவீன ஆவர்த்தன விதியை முன்வைத்தவர்",
+"q_en": "The modern periodic law, which states that the properties of elements are a periodic function of their atomic numbers, was given by",
+"o_ta": [
+"ஹென்றி மோஸ்லே",
+"மெண்டலீஃப்",
+"நியூலாண்ட்ஸ்",
+"டாபர்னீர்"
+],
+"o_en": [
+"Henry Moseley",
+"Mendeleev",
+"Newlands",
+"Döbereiner"
+]
+},
+{
+"id": "P02-GK-77",
+"subject": "Economy",
+"q_ta": "இந்தியாவில் சரக்கு மற்றும் சேவை வரி (GST) நடைமுறைக்கு வந்த நாள்",
+"q_en": "The Goods and Services Tax (GST) came into force in India on",
+"o_ta": [
+"1 ஏப்ரல் 2017",
+"1 ஜூலை 2016",
+"1 ஏப்ரல் 2018",
+"1 ஜூலை 2017"
+],
+"o_en": [
+"1 April 2017",
+"1 July 2016",
+"1 April 2018",
+"1 July 2017"
+]
+},
+{
+"id": "P02-GK-78",
+"subject": "Current Affairs",
+"q_ta": "9 அக்டோபர் 2026 அன்று அறிவிக்கப்பட்ட 2026 அமைதிக்கான நோபல் பரிசைப் பெற்றவர் – தமிழ் வம்சாவளியைச் சேர்ந்த தென்னாப்பிரிக்க நீதியாளரும், ஐ.நா. மனித உரிமைகள் முன்னாள் உயர் ஆணையருமானவர்",
+"q_en": "Who received the Nobel Peace Prize 2026 (announced on 9 October 2026) – a South African jurist of Tamil origin and former UN High Commissioner for Human Rights?",
+"o_ta": [
+"நர்கீஸ் முகம்மதி",
+"மரியா கொரினா மச்சாடோ",
+"நிஹான் ஹிடான்கியோ",
+"நவி பிள்ளை"
+],
+"o_en": [
+"Narges Mohammadi",
+"María Corina Machado",
+"Nihon Hidankyo",
+"Navi Pillay"
+]
+},
+{
+"id": "P02-GK-79",
+"subject": "Biology",
+"q_ta": "'அனைவரிடமிருந்தும் இரத்தம் பெறக்கூடியவர்' (Universal recipient) எந்த இரத்த வகையினர்?",
+"q_en": "Which blood group is known as the universal recipient?",
+"o_ta": [
+"AB",
+"O",
+"A",
+"B"
+],
+"o_en": [
+"AB",
+"O",
+"A",
+"B"
+]
+},
+{
+"id": "P02-GK-80",
+"subject": "Misc",
+"q_ta": "கூற்று I: காவலர் வீரவணக்க நாள் (Police Commemoration Day) அக்டோபர் 21 அன்று கடைப்பிடிக்கப்படுகிறது.\nகூற்று II: சர்தார் வல்லபாய் படேலின் பிறந்தநாளான அக்டோபர் 31 தேசிய ஒற்றுமை நாளாக (ராஷ்ட்ரிய ஏக்தா திவஸ்) கடைப்பிடிக்கப்படுகிறது.",
+"q_en": "Statement I: Police Commemoration Day is observed on 21 October.\nStatement II: 31 October, the birth anniversary of Sardar Vallabhbhai Patel, is observed as National Unity Day (Rashtriya Ekta Diwas).",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P02-PSY-81",
+"subject": "English",
+"q_en": "Choose the correct option:\nBy the time we reached the station, the train ______.",
+"o_en": [
+"has left",
+"had left",
+"left",
+"was leaving"
+]
+},
+{
+"id": "P02-PSY-82",
+"subject": "English",
+"q_en": "Choose the correct option:\nShe ______ in this police station since 2019.",
+"o_en": [
+"works",
+"is working",
+"has been working",
+"worked"
+]
+},
+{
+"id": "P02-PSY-83",
+"subject": "English",
+"q_en": "Choose the correct option:\nIf it rains tomorrow, we ______ the match.",
+"o_en": [
+"will cancel",
+"would cancel",
+"would have cancelled",
+"cancelled"
+]
+},
+{
+"id": "P02-PSY-84",
+"subject": "English",
+"q_en": "Choose the correct option:\nI ______ to Ooty last year.",
+"o_en": [
+"have gone",
+"went",
+"had been going",
+"go"
+]
+},
+{
+"id": "P02-PSY-85",
+"subject": "English",
+"q_en": "Find the part of the sentence that has an error:\nHe is knowing (A) / the answer (B) / to this question (C) / No error (D)",
+"o_en": [
+"He is knowing",
+"the answer",
+"to this question",
+"No error"
+]
+},
+{
+"id": "P02-PSY-86",
+"subject": "English",
+"q_en": "Choose the correct option:\nLook! The children ______ in the rain.",
+"o_en": [
+"play",
+"played",
+"are playing",
+"have played"
+]
+},
+{
+"id": "P02-PSY-87",
+"subject": "English",
+"q_en": "Choose the correct option:\nBy next June, I ______ my degree.",
+"o_en": [
+"complete",
+"completed",
+"have completed",
+"will have completed"
+]
+},
+{
+"id": "P02-PSY-88",
+"subject": "English",
+"q_en": "Choose the correct question tag:\nLet's go for a walk, ______?",
+"o_en": [
+"shall we",
+"will we",
+"don't we",
+"won't you"
+]
+},
+{
+"id": "P02-PSY-89",
+"subject": "English",
+"q_en": "Choose the meaning of the idiom 'to burn the midnight oil':",
+"o_en": [
+"to waste resources",
+"to work or study late into the night",
+"to start a quarrel",
+"to celebrate a festival"
+]
+},
+{
+"id": "P02-PSY-90",
+"subject": "English",
+"q_en": "Choose the correct option:\nThe police ______ arrested the thief.",
+"o_en": [
+"has",
+"is",
+"was",
+"have"
+]
+},
+{
+"id": "P02-PSY-91",
+"subject": "Tamil",
+"q_ta": "'மரக்கிளை' – பிரித்து எழுதுக.",
+"o_ta": [
+"மரக் + கிளை",
+"மர + க்கிளை",
+"மரம் + கிளை",
+"மரு + கிளை"
+]
+},
+{
+"id": "P02-PSY-92",
+"subject": "Tamil",
+"q_ta": "'Constitution' என்ற ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+"o_ta": [
+"சட்டமன்றம்",
+"அரசியலமைப்பு",
+"நாடாளுமன்றம்",
+"ஆட்சிமொழி"
+]
+},
+{
+"id": "P02-PSY-93",
+"subject": "Tamil",
+"q_ta": "'அடடா! எவ்வளவு அழகான காட்சி!' – இது எவ்வகை வாக்கியம்?",
+"o_ta": [
+"செய்தி வாக்கியம்",
+"வினா வாக்கியம்",
+"கட்டளை வாக்கியம்",
+"உணர்ச்சி வாக்கியம்"
+]
+},
+{
+"id": "P02-PSY-94",
+"subject": "Tamil",
+"q_ta": "'உயர்வு' – இச்சொல்லின் எதிர்ச்சொல்",
+"o_ta": [
+"மேன்மை",
+"தாழ்வு",
+"சிறப்பு",
+"பெருமை"
+]
+},
+{
+"id": "P02-PSY-95",
+"subject": "Tamil",
+"q_ta": "பிழையற்ற தொடரைத் தேர்ந்தெடு.",
+"o_ta": [
+"ஒவ்வொரு மாணவனும் தேர்வு எழுதினான்.",
+"ஒவ்வொரு மாணவர்களும் தேர்வு எழுதினர்.",
+"ஒவ்வொரு மாணவனும் தேர்வு எழுதினார்கள்.",
+"ஒவ்வொரு மாணவர்களும் தேர்வு எழுதினான்."
+]
+},
+{
+"id": "P02-PSY-96",
+"subject": "Numerical Analysis",
+"q_ta": "480-இன் 25% என்ன?",
+"q_en": "What is 25% of 480?",
+"o_ta": [
+"100",
+"140",
+"160",
+"120"
+],
+"o_en": [
+"100",
+"140",
+"160",
+"120"
+]
+},
+{
+"id": "P02-PSY-97",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் அடுத்த எண்: 3, 7, 15, 31, 63, ?",
+"q_en": "Find the next number: 3, 7, 15, 31, 63, ?",
+"o_ta": [
+"125",
+"126",
+"127",
+"131"
+],
+"o_en": [
+"125",
+"126",
+"127",
+"131"
+]
+},
+{
+"id": "P02-PSY-98",
+"subject": "Logical Analysis",
+"q_ta": "கூற்றுகள்: எல்லாப் பேனாக்களும் புத்தகங்கள். சில புத்தகங்கள் பைகள்.\nமுடிவுகள்: I. சில பேனாக்கள் பைகள். II. சில பைகள் புத்தகங்கள்.",
+"q_en": "Statements: All pens are books. Some books are bags.\nConclusions: I. Some pens are bags. II. Some bags are books.",
+"o_ta": [
+"முடிவு I மட்டும் பொருந்தும்",
+"முடிவு II மட்டும் பொருந்தும்",
+"I, II இரண்டும் பொருந்தும்",
+"இரண்டும் பொருந்தாது"
+],
+"o_en": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+]
+},
+{
+"id": "P02-PSY-99",
+"subject": "Numerical Analysis",
+"q_ta": "3/8 ஐ சதவீதமாக மாற்றுக.",
+"q_en": "Express 3/8 as a percentage.",
+"o_ta": [
+"37.5%",
+"33.3%",
+"38%",
+"35.5%"
+],
+"o_en": [
+"37.5%",
+"33.3%",
+"38%",
+"35.5%"
+]
+},
+{
+"id": "P02-PSY-100",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் அடுத்த எண்: 243, 81, 27, 9, 3, ?",
+"q_en": "Find the next number: 243, 81, 27, 9, 3, ?",
+"o_ta": [
+"0",
+"2",
+"1/3",
+"1"
+],
+"o_en": [
+"0",
+"2",
+"1/3",
+"1"
+]
+},
+{
+"id": "P02-PSY-101",
+"subject": "Information Handling",
+"q_ta": "எந்த ஆண்டில் மொத்த வழக்குகள் (திருட்டு + இணையக் குற்றம்) அதிகம்?\nஒரு மாவட்டத்தில் பதிவான வழக்குகள்:\nஆண்டு: 2021 | 2022 | 2023 | 2024 | 2025\nதிருட்டு: 120 | 150 | 135 | 160 | 180\nஇணையக் குற்றம்: 40 | 60 | 90 | 120 | 150",
+"q_en": "In which year were the total cases (theft + cyber crime) the highest?\nCases registered in a district:\nYear: 2021 | 2022 | 2023 | 2024 | 2025\nTheft: 120 | 150 | 135 | 160 | 180\nCyber crime: 40 | 60 | 90 | 120 | 150",
+"o_ta": [
+"2025",
+"2024",
+"2023",
+"2022"
+],
+"o_en": [
+"2025",
+"2024",
+"2023",
+"2022"
+]
+},
+{
+"id": "P02-PSY-102",
+"subject": "Information Handling",
+"q_ta": "2021 முதல் 2025 வரை இணையக் குற்ற வழக்குகளின் சதவீத உயர்வு என்ன?\nஆண்டு: 2021 | 2022 | 2023 | 2024 | 2025\nதிருட்டு: 120 | 150 | 135 | 160 | 180\nஇணையக் குற்றம்: 40 | 60 | 90 | 120 | 150",
+"q_en": "What is the percentage increase in cyber crime cases from 2021 to 2025?\nYear: 2021 | 2022 | 2023 | 2024 | 2025\nTheft: 120 | 150 | 135 | 160 | 180\nCyber crime: 40 | 60 | 90 | 120 | 150",
+"o_ta": [
+"250%",
+"275%",
+"375%",
+"110%"
+],
+"o_en": [
+"250%",
+"275%",
+"375%",
+"110%"
+]
+},
+{
+"id": "P02-PSY-103",
+"subject": "Information Handling",
+"q_ta": "ஐந்து ஆண்டுகளில் திருட்டு வழக்குகளின் சராசரி என்ன?\nஆண்டு: 2021 | 2022 | 2023 | 2024 | 2025\nதிருட்டு: 120 | 150 | 135 | 160 | 180\nஇணையக் குற்றம்: 40 | 60 | 90 | 120 | 150",
+"q_en": "What is the average number of theft cases over the five years?\nYear: 2021 | 2022 | 2023 | 2024 | 2025\nTheft: 120 | 150 | 135 | 160 | 180\nCyber crime: 40 | 60 | 90 | 120 | 150",
+"o_ta": [
+"145",
+"147",
+"149",
+"151"
+],
+"o_en": [
+"145",
+"147",
+"149",
+"151"
+]
+},
+{
+"id": "P02-PSY-104",
+"subject": "Information Handling",
+"q_ta": "இணையக் குற்றம் : திருட்டு விகிதம் முதன்முதலில் 3 : 4 அல்லது அதற்கு மேல் ஆன ஆண்டு எது?\nஆண்டு: 2021 | 2022 | 2023 | 2024 | 2025\nதிருட்டு: 120 | 150 | 135 | 160 | 180\nஇணையக் குற்றம்: 40 | 60 | 90 | 120 | 150",
+"q_en": "In which year did the ratio of cyber crime to theft cases first reach 3 : 4 or more?\nYear: 2021 | 2022 | 2023 | 2024 | 2025\nTheft: 120 | 150 | 135 | 160 | 180\nCyber crime: 40 | 60 | 90 | 120 | 150",
+"o_ta": [
+"2025",
+"2022",
+"2023",
+"2024"
+],
+"o_en": [
+"2025",
+"2022",
+"2023",
+"2024"
+]
+},
+{
+"id": "P02-PSY-105",
+"subject": "Numerical Analysis",
+"q_ta": "அரிசியின் விலை 20% உயர்ந்தால், செலவு மாறாமல் இருக்க நுகர்வை எத்தனை சதவீதம் குறைக்க வேண்டும்?",
+"q_en": "If the price of rice rises by 20%, by what percentage must consumption be reduced so that expenditure stays the same?",
+"o_ta": [
+"20%",
+"16⅔%",
+"25%",
+"15%"
+],
+"o_en": [
+"20%",
+"16⅔%",
+"25%",
+"15%"
+]
+},
+{
+"id": "P02-PSY-106",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் அடுத்த எழுத்து: B, E, H, K, N, ?",
+"q_en": "Find the next letter: B, E, H, K, N, ?",
+"o_ta": [
+"P",
+"R",
+"S",
+"Q"
+],
+"o_en": [
+"P",
+"R",
+"S",
+"Q"
+]
+},
+{
+"id": "P02-PSY-107",
+"subject": "Logical Analysis",
+"q_ta": "கூற்றுகள்: எல்லா அலுவலர்களும் பட்டதாரிகள். எந்தப் பட்டதாரியும் கல்லாதவர் அல்ல.\nமுடிவுகள்: I. எந்த அலுவலரும் கல்லாதவர் அல்ல. II. சில பட்டதாரிகள் அலுவலர்கள்.",
+"q_en": "Statements: All officers are graduates. No graduate is illiterate.\nConclusions: I. No officer is illiterate. II. Some graduates are officers.",
+"o_ta": [
+"முடிவு I மட்டும் பொருந்தும்",
+"முடிவு II மட்டும் பொருந்தும்",
+"I, II இரண்டும் பொருந்தும்",
+"இரண்டும் பொருந்தாது"
+],
+"o_en": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+]
+},
+{
+"id": "P02-PSY-108",
+"subject": "Numerical Analysis",
+"q_ta": "ஒரு எண் 10% அதிகரிக்கப்பட்டு, பின்னர் 10% குறைக்கப்படுகிறது. நிகர மாற்றம்",
+"q_en": "A number is first increased by 10% and then decreased by 10%. The net change is",
+"o_ta": [
+"மாற்றமில்லை",
+"1% அதிகரிப்பு",
+"1% குறைவு",
+"2% குறைவு"
+],
+"o_en": [
+"no change",
+"1% increase",
+"1% decrease",
+"2% decrease"
+]
+},
+{
+"id": "P02-PSY-109",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் அடுத்தது: B2, D4, F8, H16, ?",
+"q_en": "Find the next term: B2, D4, F8, H16, ?",
+"o_ta": [
+"J32",
+"I32",
+"J24",
+"K32"
+],
+"o_en": [
+"J32",
+"I32",
+"J24",
+"K32"
+]
+},
+{
+"id": "P02-PSY-110",
+"subject": "Logical Analysis",
+"q_ta": "இரவுப் பணியின்போது பேருந்து நிலையத்தில் ஐந்து வயதுக் குழந்தை தனியாக அழுதுகொண்டிருப்பதைக் காண்கிறீர்கள். உங்கள் முதல் சரியான நடவடிக்கை",
+"q_en": "On night duty you find a five-year-old child crying alone at a bus stand. Your best first action is to",
+"o_ta": [
+"பெற்றோர் வந்து பார்க்கட்டும் என்று குழந்தையை அங்கேயே விட்டுவிடுவது",
+"குழந்தையை ஆறுதல்படுத்தி, பாதுகாப்பில் வைத்து, கட்டுப்பாட்டு அறைக்கும் குழந்தைகள் உதவி எண் 1098-க்கும் தெரிவிப்பது",
+"உதவ முன்வரும் முதல் அந்நியரிடம் குழந்தையை ஒப்படைப்பது",
+"குழந்தையின் படத்தைச் சமூக ஊடகத்தில் பதிவிட்டு விட்டுச் செல்வது"
+],
+"o_en": [
+"leave the child there so that the parents can find it",
+"comfort the child, keep it in safe custody and inform the control room and child helpline 1098",
+"hand the child over to the first stranger who offers help",
+"post the child's photo on social media and move on"
+]
+},
+{
+"id": "P02-PSY-111",
+"subject": "Numerical Analysis",
+"q_ta": "A-இன் சம்பளம் B-இன் சம்பளத்தைவிட 25% அதிகம். அப்படியெனில் B-இன் சம்பளம் A-இன் சம்பளத்தைவிட எத்தனை சதவீதம் குறைவு?",
+"q_en": "A's salary is 25% more than B's. By what percentage is B's salary less than A's?",
+"o_ta": [
+"25%",
+"15%",
+"22.5%",
+"20%"
+],
+"o_en": [
+"25%",
+"15%",
+"22.5%",
+"20%"
+]
+},
+{
+"id": "P02-PSY-112",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் தவறான எண்ணைக் கண்டறிக: 4, 9, 16, 25, 35, 49",
+"q_en": "Find the wrong number in the series: 4, 9, 16, 25, 35, 49",
+"o_ta": [
+"9",
+"16",
+"35",
+"49"
+],
+"o_en": [
+"9",
+"16",
+"35",
+"49"
+]
+},
+{
+"id": "P02-PSY-113",
+"subject": "Information Handling",
+"q_ta": "60 காவலர்களில் 35 பேருக்கு நீச்சல் தெரியும், 30 பேருக்கு வாகனம் ஓட்டத் தெரியும், 10 பேருக்கு இரண்டும் தெரியாது. இரண்டும் தெரிந்தவர்கள் எத்தனை பேர்?",
+"q_en": "Of 60 constables, 35 can swim, 30 can drive and 10 can do neither. How many can do both?",
+"o_ta": [
+"10",
+"15",
+"20",
+"25"
+],
+"o_en": [
+"10",
+"15",
+"20",
+"25"
+]
+},
+{
+"id": "P02-PSY-114",
+"subject": "Numerical Analysis",
+"q_ta": "ஒரு நகரின் மக்கள்தொகை 50,000. அது ஆண்டுதோறும் 10% பெருகினால், 2 ஆண்டுகளுக்குப் பின் மக்கள்தொகை",
+"q_en": "The population of a town is 50,000. If it grows by 10% every year, the population after 2 years will be",
+"o_ta": [
+"60,500",
+"60,000",
+"61,000",
+"55,000"
+],
+"o_en": [
+"60,500",
+"60,000",
+"61,000",
+"55,000"
+]
+},
+{
+"id": "P02-PSY-115",
+"subject": "Mental Ability",
+"q_ta": "விடுபட்ட எண்: 1, 8, 27, 64, ?, 216",
+"q_en": "Find the missing number: 1, 8, 27, 64, ?, 216",
+"o_ta": [
+"100",
+"150",
+"144",
+"125"
+],
+"o_en": [
+"100",
+"150",
+"144",
+"125"
+]
+},
+{
+"id": "P02-PSY-116",
+"subject": "Logical Analysis",
+"q_ta": "கூற்றுகள்: சில பூனைகள் நாய்கள். எல்லா நாய்களும் எலிகள். எந்த எலியும் பசு அல்ல.\nமுடிவுகள்: I. சில பூனைகள் எலிகள். II. எந்த நாயும் பசு அல்ல. III. சில பூனைகள் பசுக்கள் அல்ல.",
+"q_en": "Statements: Some cats are dogs. All dogs are rats. No rat is a cow.\nConclusions: I. Some cats are rats. II. No dog is a cow. III. Some cats are not cows.",
+"o_ta": [
+"I, II மட்டும் பொருந்தும்",
+"II, III மட்டும் பொருந்தும்",
+"I, II, III அனைத்தும் பொருந்தும்",
+"I மட்டும் பொருந்தும்"
+],
+"o_en": [
+"Only I and II follow",
+"Only II and III follow",
+"All of I, II and III follow",
+"Only I follows"
+]
+},
+{
+"id": "P02-PSY-117",
+"subject": "Numerical Analysis",
+"q_ta": "தேர்ச்சி பெற 35% மதிப்பெண் தேவை. ஒரு மாணவர் 210 மதிப்பெண் பெற்று 35 மதிப்பெண்களில் தோல்வியடைந்தார். மொத்த மதிப்பெண்",
+"q_en": "A student needs 35% to pass. He scores 210 marks and fails by 35 marks. The maximum marks are",
+"o_ta": [
+"600",
+"650",
+"700",
+"750"
+],
+"o_en": [
+"600",
+"650",
+"700",
+"750"
+]
+},
+{
+"id": "P02-PSY-118",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் அடுத்த எண்: 5, 11, 23, 47, 95, ?",
+"q_en": "Find the next number: 5, 11, 23, 47, 95, ?",
+"o_ta": [
+"191",
+"189",
+"190",
+"193"
+],
+"o_en": [
+"191",
+"189",
+"190",
+"193"
+]
+},
+{
+"id": "P02-PSY-119",
+"subject": "Information Handling",
+"q_ta": "P-இன் வயது என்ன?\nI. P, Q-ஐவிட 5 வயது மூத்தவர்.\nII. Q-இன் வயது R-இன் வயதில் பாதி; R-இன் வயது 40.",
+"q_en": "What is P's age?\nI. P is 5 years older than Q.\nII. Q's age is half of R's age, and R is 40.",
+"o_ta": [
+"I மட்டும் போதுமானது",
+"II மட்டும் போதுமானது",
+"I அல்லது II ஏதேனும் ஒன்று போதுமானது",
+"I, II இரண்டும் சேர்ந்து தேவை"
+],
+"o_en": [
+"I alone is sufficient",
+"II alone is sufficient",
+"Either I or II alone is sufficient",
+"Both I and II together are needed"
+]
+},
+{
+"id": "P02-PSY-120",
+"subject": "Numerical Analysis",
+"q_ta": "இரு வேட்பாளர்கள் போட்டியிட்ட தேர்தலில் வென்றவர் 60% செல்லுபடியான வாக்குகளைப் பெற்று 2,400 வாக்கு வித்தியாசத்தில் வென்றார். மொத்த செல்லுபடியான வாக்குகள்",
+"q_en": "In an election between two candidates, the winner got 60% of the valid votes and won by 2,400 votes. The total number of valid votes was",
+"o_ta": [
+"10,000",
+"12,000",
+"14,400",
+"24,000"
+],
+"o_en": [
+"10,000",
+"12,000",
+"14,400",
+"24,000"
+]
+},
+{
+"id": "P02-PSY-121",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் அடுத்தது: AZ, BY, CX, DW, ?",
+"q_en": "Find the next term: AZ, BY, CX, DW, ?",
+"o_ta": [
+"EV",
+"EU",
+"FV",
+"EW"
+],
+"o_en": [
+"EV",
+"EU",
+"FV",
+"EW"
+]
+},
+{
+"id": "P02-PSY-122",
+"subject": "Logical Analysis",
+"q_ta": "கூற்று: ஒரு பகுதியில் இரவு ரோந்து அதிகரிக்கப்பட்ட பின், சங்கிலிப் பறிப்புச் சம்பவங்கள் 40% குறைந்தன.\nமுடிவுகள்: I. ரோந்து குற்றங்களைத் தடுக்க உதவுகிறது. II. சங்கிலிப் பறிப்பாளர்கள் அனைவரும் மாநிலத்தை விட்டு வெளியேறிவிட்டனர்.",
+"q_en": "Statement: After night patrolling was increased in an area, chain-snatching incidents fell by 40%.\nConclusions: I. Patrolling helps to deter crime. II. All chain-snatchers have left the state.",
+"o_ta": [
+"முடிவு I மட்டும் பொருந்தும்",
+"முடிவு II மட்டும் பொருந்தும்",
+"I, II இரண்டும் பொருந்தும்",
+"இரண்டும் பொருந்தாது"
+],
+"o_en": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+]
+},
+{
+"id": "P02-PSY-123",
+"subject": "Numerical Analysis",
+"q_ta": "ஒரு பொருள் ₹800-க்கு வாங்கப்பட்டு ₹920-க்கு விற்கப்படுகிறது. இலாப சதவீதம்",
+"q_en": "An article is bought for ₹800 and sold for ₹920. The profit percentage is",
+"o_ta": [
+"12%",
+"15%",
+"13%",
+"18%"
+],
+"o_en": [
+"12%",
+"15%",
+"13%",
+"18%"
+]
+},
+{
+"id": "P02-PSY-124",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் அடுத்த எண்: 7, 10, 16, 28, 52, ?",
+"q_en": "Find the next number: 7, 10, 16, 28, 52, ?",
+"o_ta": [
+"96",
+"76",
+"100",
+"104"
+],
+"o_en": [
+"96",
+"76",
+"100",
+"104"
+]
+},
+{
+"id": "P02-PSY-125",
+"subject": "Information Handling",
+"q_ta": "x ஒரு முழு எண். x இரட்டைப்படை எண்ணா?\nI. x² இரட்டைப்படை எண்.\nII. x என்பது 3-இன் மடங்கு.",
+"q_en": "x is an integer. Is x even?\nI. x² is even.\nII. x is a multiple of 3.",
+"o_ta": [
+"I மட்டும் போதுமானது",
+"II மட்டும் போதுமானது",
+"I அல்லது II ஏதேனும் ஒன்று போதுமானது",
+"I, II இரண்டும் சேர்ந்து தேவை"
+],
+"o_en": [
+"I alone is sufficient",
+"II alone is sufficient",
+"Either I or II alone is sufficient",
+"Both I and II together are needed"
+]
+},
+{
+"id": "P02-PSY-126",
+"subject": "Numerical Analysis",
+"q_ta": "6-இன் முதல் ஐந்து மடங்குகளின் சராசரி",
+"q_en": "The average of the first five multiples of 6 is",
+"o_ta": [
+"15",
+"18",
+"20",
+"21"
+],
+"o_en": [
+"15",
+"18",
+"20",
+"21"
+]
+},
+{
+"id": "P02-PSY-127",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் அடுத்தது: ZA, XC, VE, TG, ?",
+"q_en": "Find the next term: ZA, XC, VE, TG, ?",
+"o_ta": [
+"RH",
+"SI",
+"RI",
+"QJ"
+],
+"o_en": [
+"RH",
+"SI",
+"RI",
+"QJ"
+]
+},
+{
+"id": "P02-PSY-128",
+"subject": "Logical Analysis",
+"q_ta": "கூற்று (போக்குவரத்துக் காவல் அறிவிப்பு): 'இருசக்கர வாகனம் ஓட்டும்போது தலைக்கவசம் அணியுங்கள்.'\nஊகங்கள்: I. தலைக்கவசம் தலைக்காயங்களைக் குறைக்கிறது. II. மக்கள் இத்தகைய அறிவிப்புகளைப் படித்துப் பின்பற்றுவர்.",
+"q_en": "Statement (traffic police notice): 'Wear a helmet while riding a two-wheeler.'\nAssumptions: I. Helmets reduce head injuries. II. People read such notices and follow them.",
+"o_ta": [
+"ஊகம் I மட்டும் உள்ளடங்கியது",
+"ஊகம் II மட்டும் உள்ளடங்கியது",
+"I, II இரண்டும் உள்ளடங்கியவை",
+"எதுவும் உள்ளடங்கவில்லை"
+],
+"o_en": [
+"Only assumption I is implicit",
+"Only assumption II is implicit",
+"Both I and II are implicit",
+"Neither I nor II is implicit"
+]
+},
+{
+"id": "P02-PSY-129",
+"subject": "Numerical Analysis",
+"q_ta": "₹5,000-க்கு ஆண்டுக்கு 8% தனிவட்டி வீதத்தில் 3 ஆண்டுகளுக்கான தனிவட்டி",
+"q_en": "The simple interest on ₹5,000 at 8% per annum for 3 years is",
+"o_ta": [
+"₹1,000",
+"₹1,250",
+"₹1,500",
+"₹1,200"
+],
+"o_en": [
+"₹1,000",
+"₹1,250",
+"₹1,500",
+"₹1,200"
+]
+},
+{
+"id": "P02-PSY-130",
+"subject": "Mental Ability",
+"q_ta": "ஒரு குறியீட்டு மொழியில் POLICE என்பது QPMJDF என எழுதப்படுகிறது. அதே முறையில் THANA எவ்வாறு எழுதப்படும்?",
+"q_en": "In a certain code, POLICE is written as QPMJDF. How is THANA written in that code?",
+"o_ta": [
+"UIBOB",
+"UJBOB",
+"SGZMZ",
+"UIBNB"
+],
+"o_en": [
+"UIBOB",
+"UJBOB",
+"SGZMZ",
+"UIBNB"
+]
+},
+{
+"id": "P02-PSY-131",
+"subject": "Information Handling",
+"q_ta": "'இரவுப் பணியில் உள்ள ஒவ்வொரு அலுவலரும் பதிவேட்டில் கையொப்பமிட வேண்டும். திங்கள் அன்று ரவி இரவுப் பணியில் இருந்தார்; ஆனால் பதிவேட்டில் அவரது கையொப்பம் இல்லை.' – உறுதியாக உண்மையானது எது?",
+"q_en": "'Every officer on night duty must sign the register. Ravi was on night duty on Monday, but his signature is missing from the register.' Which of the following is definitely true?",
+"o_ta": [
+"திங்கள் அன்று ரவி இரவுப் பணியில் இல்லை",
+"திங்கள் அன்று ரவி விதியைப் பின்பற்றவில்லை",
+"இரவுப் பணியில் கையொப்பமிடுவது விருப்பத்தேர்வு",
+"பதிவேடு தொலைந்துவிட்டது"
+],
+"o_en": [
+"Ravi was not on night duty on Monday",
+"Ravi did not follow the rule on Monday",
+"Signing the register on night duty is optional",
+"The register was lost"
+]
+},
+{
+"id": "P02-PSY-132",
+"subject": "Numerical Analysis",
+"q_ta": "₹1,200-ஐ 3 : 5 என்ற விகிதத்தில் பிரித்தால், பெரிய பங்கு",
+"q_en": "If ₹1,200 is divided in the ratio 3 : 5, the larger share is",
+"o_ta": [
+"₹450",
+"₹720",
+"₹750",
+"₹800"
+],
+"o_en": [
+"₹450",
+"₹720",
+"₹750",
+"₹800"
+]
+},
+{
+"id": "P02-PSY-133",
+"subject": "Mental Ability",
+"q_ta": "ஒரு புகைப்படத்தைச் சுட்டிக்காட்டி அருண், 'இவள் என் தாத்தாவின் ஒரே மகனுடைய மகள்' என்கிறான். அந்தப் பெண் அருணுக்கு என்ன உறவு?",
+"q_en": "Pointing to a photograph, Arun says, 'She is the daughter of my grandfather's only son.' How is the girl related to Arun?",
+"o_ta": [
+"தாய்",
+"அத்தை",
+"உறவினர் மகள் (cousin)",
+"சகோதரி"
+],
+"o_en": [
+"Mother",
+"Aunt",
+"Cousin",
+"Sister"
+]
+},
+{
+"id": "P02-PSY-134",
+"subject": "Logical Analysis",
+"q_ta": "கூற்று: போலி வங்கி அழைப்புகள் மூலம் இணைய மோசடி பற்றிய புகார்கள் அதிகரித்துள்ளன.\nநடவடிக்கைகள்: I. பொதுமக்களுக்கு விழிப்புணர்வுப் பிரச்சாரம் நடத்த வேண்டும். II. அனைத்துக் கைப்பேசிகளையும் தடை செய்ய வேண்டும்.",
+"q_en": "Statement: Complaints of cyber fraud through fake bank calls have increased.\nCourses of action: I. Conduct awareness campaigns for the public. II. Ban all mobile phones.",
+"o_ta": [
+"I மட்டும் பின்பற்றத்தக்கது",
+"II மட்டும் பின்பற்றத்தக்கது",
+"I, II இரண்டும் பின்பற்றத்தக்கவை",
+"இரண்டும் பின்பற்றத்தக்கவை அல்ல"
+],
+"o_en": [
+"Only I follows",
+"Only II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+]
+},
+{
+"id": "P02-PSY-135",
+"subject": "Numerical Analysis",
+"q_ta": "150 மீ நீளமுள்ள ஒரு தொடர்வண்டி மணிக்கு 54 கி.மீ வேகத்தில் செல்கிறது. 300 மீ நீளமுள்ள நடைமேடையைக் கடக்க அது எடுக்கும் நேரம்",
+"q_en": "A train 150 m long runs at 54 km/h. The time it takes to cross a platform 300 m long is",
+"o_ta": [
+"20 வி",
+"26 வி",
+"28 வி",
+"30 வி"
+],
+"o_en": [
+"20 s",
+"26 s",
+"28 s",
+"30 s"
+]
+},
+{
+"id": "P02-PSY-136",
+"subject": "Mental Ability",
+"q_ta": "ஒருவர் 6 கி.மீ வடக்கே நடந்து, வலப்புறம் திரும்பி 8 கி.மீ நடக்கிறார். தொடக்க இடத்திலிருந்து அவர் உள்ள நேர்த்தொலைவு",
+"q_en": "A man walks 6 km north, turns right and walks 8 km. How far is he now from the starting point?",
+"o_ta": [
+"14 கி.மீ",
+"10 கி.மீ",
+"12 கி.மீ",
+"2 கி.மீ"
+],
+"o_en": [
+"14 km",
+"10 km",
+"12 km",
+"2 km"
+]
+},
+{
+"id": "P02-PSY-137",
+"subject": "Information Handling",
+"q_ta": "ஒரு பேருந்து நிலையத்திலிருந்து காலை 6:00 மணி முதல் ஒவ்வொரு 40 நிமிடத்துக்கும் ஒரு பேருந்து புறப்படுகிறது. 7-ஆவது பேருந்து புறப்படும் நேரம்",
+"q_en": "Buses leave a stand every 40 minutes, starting at 6:00 a.m. At what time does the 7th bus leave?",
+"o_ta": [
+"காலை 9:20",
+"காலை 10:40",
+"காலை 11:00",
+"காலை 10:00"
+],
+"o_en": [
+"9:20 a.m.",
+"10:40 a.m.",
+"11:00 a.m.",
+"10:00 a.m."
+]
+},
+{
+"id": "P02-PSY-138",
+"subject": "Logical Analysis",
+"q_ta": "கூற்று I: நீர்ப்பிடிப்புப் பகுதிகளில் ஒரு வாரமாகக் கனமழை பெய்தது.\nகூற்று II: அணையிலிருந்து உபரி நீரைத் திறந்துவிட அரசு உத்தரவிட்டது.",
+"q_en": "Statement I: Heavy rain fell in the catchment areas for a week.\nStatement II: The government ordered the release of surplus water from the dam.",
+"o_ta": [
+"I காரணம், II அதன் விளைவு",
+"II காரணம், I அதன் விளைவு",
+"இரண்டும் தனித்தனிக் காரணங்கள்",
+"இரண்டும் ஒரு பொதுக் காரணத்தின் விளைவுகள்"
+],
+"o_en": [
+"I is the cause and II is its effect",
+"II is the cause and I is its effect",
+"Both are independent causes",
+"Both are effects of a common cause"
+]
+},
+{
+"id": "P02-PSY-139",
+"subject": "Mental Ability",
+"q_ta": "40 பேர் கொண்ட வரிசையில் ரவி இடமிருந்து 12-ஆவது இடத்தில் உள்ளான். வலமிருந்து அவனது இடம்",
+"q_en": "In a row of 40 people, Ravi is 12th from the left. What is his position from the right?",
+"o_ta": [
+"28",
+"30",
+"27",
+"29"
+],
+"o_en": [
+"28",
+"30",
+"27",
+"29"
+]
+},
+{
+"id": "P02-PSY-140",
+"subject": "Mental Ability",
+"q_ta": "3:40 மணிக்குக் கடிகாரத்தின் மணி முள்ளுக்கும் நிமிட முள்ளுக்கும் இடையிலான கோணம்",
+"q_en": "What is the angle between the hour hand and the minute hand of a clock at 3:40?",
+"o_ta": [
+"120°",
+"140°",
+"130°",
+"150°"
+],
+"o_en": [
+"120°",
+"140°",
+"130°",
+"150°"
+]
+}
+]

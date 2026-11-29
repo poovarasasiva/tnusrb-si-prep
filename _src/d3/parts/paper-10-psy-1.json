@@ -1,0 +1,377 @@
+[
+ {
+  "n": 81,
+  "subject": "Communication – English",
+  "topic": "Sentence improvement – comparison",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Choose the best replacement for the underlined part. If no improvement is needed, choose 'No improvement'.\nHe is **senior than me** in service.",
+  "o_en": [
+   "senior to me",
+   "more senior than me",
+   "senior from me",
+   "No improvement"
+  ],
+  "ans": "A",
+  "exp_en": "Latin comparatives such as senior, junior, superior and inferior take 'to', not 'than'.",
+  "exp_ta": "senior, junior, superior, inferior போன்ற சொற்களுக்குப் பின் 'than' அல்ல, 'to' வரும்."
+ },
+ {
+  "n": 82,
+  "subject": "Communication – English",
+  "topic": "Sentence improvement – 'hardly … when'",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Choose the correct form of the sentence:\nHardly I had reached the station than the train left.",
+  "o_en": [
+   "Hardly I reached the station when the train left.",
+   "Hardly had I reached the station than the train left.",
+   "Hardly had I reached the station when the train left.",
+   "No improvement"
+  ],
+  "ans": "C",
+  "exp_en": "'Hardly' at the start needs inversion (had I reached) and pairs with 'when', not 'than' ('than' goes with 'no sooner').",
+  "exp_ta": "'Hardly' வாக்கியத் தொடக்கத்தில் வந்தால் 'had I reached' எனத் தலைகீழ் அமைப்பு வேண்டும்; அது 'when' உடன் வரும். 'than' – 'no sooner' உடன் மட்டும்."
+ },
+ {
+  "n": 83,
+  "subject": "Communication – English",
+  "topic": "Sentence improvement – conditionals",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Choose the best replacement for the underlined part:\n**If I would have known** about the traffic jam, I would have taken another route.",
+  "o_en": [
+   "If I knew",
+   "If I had known",
+   "If I have known",
+   "No improvement"
+  ],
+  "ans": "B",
+  "exp_en": "Third conditional (unreal past): If + past perfect, would have + past participle. 'Would' is not used in the if-clause.",
+  "exp_ta": "மூன்றாம் நிபந்தனை வாக்கியம்: If + past perfect (had known), would have + V3. if-பகுதியில் 'would' வராது."
+ },
+ {
+  "n": 84,
+  "subject": "Communication – English",
+  "topic": "Subject–verb agreement",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Choose the grammatically correct sentence:",
+  "o_en": [
+   "One of my friends are a police officer.",
+   "One of my friend is a police officer.",
+   "One of my friends is a police officer.",
+   "One of my friend are a police officer."
+  ],
+  "ans": "C",
+  "exp_en": "'One of' takes a plural noun (friends) but a singular verb (is), because the subject is 'one'.",
+  "exp_ta": "'One of' பின் பன்மைப் பெயர் (friends), ஆனால் எழுவாய் 'one' என்பதால் ஒருமை வினை (is)."
+ },
+ {
+  "n": 85,
+  "subject": "Communication – English",
+  "topic": "Error spotting – subject–verb agreement with 'each'",
+  "diff": "H",
+  "type": "analytical",
+  "q_en": "Find the part of the sentence that has an error:\n(A) Each of the constables have / (B) received a new / (C) uniform this year. / (D) No error",
+  "o_en": [
+   "(A) Each of the constables have",
+   "(B) received a new",
+   "(C) uniform this year",
+   "(D) No error"
+  ],
+  "ans": "A",
+  "exp_en": "'Each of + plural noun' is singular, so the verb must be 'has': 'Each of the constables has received a new uniform this year.'",
+  "exp_ta": "'Each of' + பன்மைப் பெயர் என்றாலும் எழுவாய் ஒருமை; எனவே 'have' அல்ல, 'has' வர வேண்டும்."
+ },
+ {
+  "n": 86,
+  "subject": "Communication – English",
+  "topic": "Idioms",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Choose the meaning of the idiom 'to bell the cat':",
+  "o_en": [
+   "to make a lot of noise about nothing",
+   "to escape from danger",
+   "to tease a pet",
+   "to undertake a dangerous task for the good of all"
+  ],
+  "ans": "D",
+  "exp_en": "'To bell the cat' means to take on a risky task for the common good (from the fable of mice who wanted to tie a bell on the cat).",
+  "exp_ta": "'To bell the cat' – அனைவரின் நலனுக்காக ஆபத்தான பணியை ஏற்றுக்கொள்வது (பூனைக்கு மணி கட்ட விரும்பிய எலிகள் கதை)."
+ },
+ {
+  "n": 87,
+  "subject": "Communication – English",
+  "topic": "One-word substitution",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Choose the one word for: 'A person who cannot be reformed or corrected'",
+  "o_en": [
+   "Incorrigible",
+   "Invincible",
+   "Indelible",
+   "Infallible"
+  ],
+  "ans": "A",
+  "exp_en": "Incorrigible = cannot be corrected. Invincible = cannot be defeated; indelible = cannot be erased; infallible = never wrong.",
+  "exp_ta": "Incorrigible – திருத்த முடியாதவர். Invincible – வெல்ல முடியாத; Indelible – அழிக்க முடியாத; Infallible – தவறே செய்யாத."
+ },
+ {
+  "n": 88,
+  "subject": "Communication – English",
+  "topic": "Question tags",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Choose the correct question tag:\nNobody called me while I was out, ____?",
+  "o_en": [
+   "didn't they",
+   "did they",
+   "did he",
+   "didn't he"
+  ],
+  "ans": "B",
+  "exp_en": "'Nobody' is negative, so the tag is positive, and indefinite pronouns like nobody/somebody take 'they' in tags: 'did they?'.",
+  "exp_ta": "'Nobody' எதிர்மறைப் பொருள் தருவதால் வினா இணைப்பு உடன்பாடாக வரும்; nobody போன்றவற்றுக்கு 'they' – 'did they?'."
+ },
+ {
+  "n": 89,
+  "subject": "Communication – English",
+  "topic": "Spelling",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "Choose the correctly spelt word:",
+  "o_en": [
+   "Accomodation",
+   "Accommodation",
+   "Acommodation",
+   "Accommadation"
+  ],
+  "ans": "B",
+  "exp_en": "'Accommodation' has double c and double m: a-c-c-o-m-m-o-d-a-t-i-o-n.",
+  "exp_ta": "'Accommodation' – c இரண்டு, m இரண்டு."
+ },
+ {
+  "n": 90,
+  "subject": "Communication – English",
+  "topic": "Sentence improvement – 'no sooner … than'",
+  "diff": "H",
+  "type": "application",
+  "q_en": "Choose the best option. If the sentence is correct, choose 'No improvement'.\nNo sooner had the thief seen the police than he ran away.",
+  "o_en": [
+   "No sooner did the thief saw the police than he ran away.",
+   "No sooner the thief had seen the police than he ran away.",
+   "No sooner had the thief seen the police when he ran away.",
+   "No improvement"
+  ],
+  "ans": "D",
+  "exp_en": "The sentence is correct: 'No sooner' takes inverted word order (had the thief seen) and is followed by 'than'. A uses 'did … saw' (double past); B lacks inversion; C wrongly uses 'when'.",
+  "exp_ta": "வாக்கியம் சரியானது: 'No sooner' தலைகீழ் அமைப்புடன் (had the thief seen) வந்து 'than' உடன் இணையும். A – 'did … saw' தவறு; B – தலைகீழ் அமைப்பு இல்லை; C – 'when' தவறு."
+ },
+ {
+  "n": 91,
+  "subject": "Communication – Tamil",
+  "topic": "பிரித்து எழுதுதல்",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "'பொற்கோவில்' – இச்சொல்லைப் பிரித்து எழுதுக.",
+  "o_ta": [
+   "பொற் + கோவில்",
+   "பொல் + கோவில்",
+   "பொன் + கோவில்",
+   "பொற்கோ + இல்"
+  ],
+  "ans": "C",
+  "exp_en": "பொன் + கோவில்: the final ன் becomes ற் before a hard consonant (வல்லினம்) – பொற்கோவில்.",
+  "exp_ta": "பொன் + கோவில் – வல்லினம் முன் னகர மெய் றகர மெய்யாகத் திரிந்து 'பொற்கோவில்' ஆனது."
+ },
+ {
+  "n": 92,
+  "subject": "Communication – Tamil",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'FIRST INFORMATION REPORT' – என்பதற்கு நிகரான தமிழ்ச் சொல்",
+  "o_ta": [
+   "முதல் தகவல் அறிக்கை",
+   "குற்றப் பத்திரிகை",
+   "பிணை ஆணை",
+   "விசாரணை அறிக்கை"
+  ],
+  "ans": "A",
+  "exp_en": "FIR = முதல் தகவல் அறிக்கை. குற்றப் பத்திரிகை = charge sheet; பிணை ஆணை = bail order.",
+  "exp_ta": "FIR – முதல் தகவல் அறிக்கை. குற்றப் பத்திரிகை – Charge sheet; பிணை ஆணை – Bail order."
+ },
+ {
+  "n": 93,
+  "subject": "Communication – Tamil",
+  "topic": "வாக்கிய வகை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'நீ நாளை காலை அலுவலகத்திற்கு வா.' – இது எவ்வகை வாக்கியம்?",
+  "o_ta": [
+   "செய்தி வாக்கியம்",
+   "வினா வாக்கியம்",
+   "உணர்ச்சி வாக்கியம்",
+   "விழைவு (கட்டளை) வாக்கியம்"
+  ],
+  "ans": "D",
+  "exp_en": "The sentence gives an order to the listener, so it is an imperative sentence (விழைவு வாக்கியம் – கட்டளை).",
+  "exp_ta": "முன்னிலையில் உள்ளவருக்குக் கட்டளையிடுவதால் இது விழைவு (கட்டளை) வாக்கியம்."
+ },
+ {
+  "n": 94,
+  "subject": "Communication – Tamil",
+  "topic": "பிழை திருத்தம் – ஒருமை பன்மை, சந்திப்பிழை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "பிழையற்ற வாக்கியத்தைத் தேர்ந்தெடு:",
+  "o_ta": [
+   "மாணவர்கள் பள்ளிக்குச் சென்றான்.",
+   "மாணவர்கள் பள்ளிக்குச் சென்றனர்.",
+   "மாணவர்கள் பள்ளிக்குச் சென்றது.",
+   "மாணவர்கள் பள்ளிக்கு சென்றனர்."
+  ],
+  "ans": "B",
+  "exp_en": "A plural subject (மாணவர்கள்) needs the plural verb சென்றனர், and ச் must be doubled after the dative -க்கு before ச (பள்ளிக்குச் சென்றனர்). Option D misses the ச்.",
+  "exp_ta": "பன்மை எழுவாய்க்கு (மாணவர்கள்) பன்மை வினை 'சென்றனர்' வேண்டும்; நான்காம் வேற்றுமை உருபு 'கு' பின் வல்லினம் மிகும் – 'பள்ளிக்குச்'. D இல் சந்திப்பிழை உள்ளது."
+ },
+ {
+  "n": 95,
+  "subject": "Communication – Tamil",
+  "topic": "தன்வினை – பிறவினை",
+  "diff": "H",
+  "type": "application",
+  "q_ta": "'அவன் திருந்தினான்' – இதன் பிறவினை வடிவம் எது?",
+  "o_ta": [
+   "அவன் திருந்தப்பட்டான்",
+   "அவன் திருந்துவான்",
+   "அவன் திருத்தினான்",
+   "அவன் திருந்தியவன்"
+  ],
+  "ans": "C",
+  "exp_en": "திருந்து (to reform oneself) is the self-action form; திருத்து (to correct someone) is the causative form, so திருந்தினான் → திருத்தினான். Option A is passive voice, not causative.",
+  "exp_ta": "திருந்து – தன்வினை; திருத்து – பிறவினை (வல்லின மெய் மாற்றம்). எனவே திருந்தினான் → திருத்தினான். 'திருந்தப்பட்டான்' செயப்பாட்டுவினை."
+ },
+ {
+  "n": 96,
+  "subject": "Numerical Analysis",
+  "topic": "HCF",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "84, 126 ஆகியவற்றின் மீ.பொ.வ. (HCF) என்ன?",
+  "q_en": "What is the HCF of 84 and 126?",
+  "o_ta": [
+   "21",
+   "42",
+   "14",
+   "252"
+  ],
+  "o_en": [
+   "21",
+   "42",
+   "14",
+   "252"
+  ],
+  "ans": "B",
+  "exp_en": "84 = 2² × 3 × 7 and 126 = 2 × 3² × 7, so HCF = 2 × 3 × 7 = 42. 252 is the LCM.",
+  "exp_ta": "84 = 2² × 3 × 7; 126 = 2 × 3² × 7; மீ.பொ.வ. = 2 × 3 × 7 = 42. 252 என்பது மீ.பொ.ம."
+ },
+ {
+  "n": 97,
+  "subject": "Mental Ability",
+  "topic": "Analogy",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "பேனா : எழுது :: கத்தி : ?",
+  "q_en": "Pen : Write :: Knife : ?",
+  "o_ta": [
+   "வெட்டு",
+   "கூர்மை",
+   "எஃகு",
+   "சமையலறை"
+  ],
+  "o_en": [
+   "Cut",
+   "Sharp",
+   "Steel",
+   "Kitchen"
+  ],
+  "ans": "A",
+  "exp_en": "The relation is object : its function. A pen is used to write; a knife is used to cut.",
+  "exp_ta": "பொருள் : அதன் பயன். பேனா எழுதப் பயன்படும்; கத்தி வெட்டப் பயன்படும்."
+ },
+ {
+  "n": 98,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லாக் காவல் அதிகாரிகளும் பயிற்சி பெற்றவர்கள். சில பயிற்சி பெற்றவர்கள் விளையாட்டு வீரர்கள்.\nமுடிவுகள்:\nI. சில காவல் அதிகாரிகள் விளையாட்டு வீரர்கள்.\nII. சில விளையாட்டு வீரர்கள் பயிற்சி பெற்றவர்கள்.",
+  "q_en": "Statements: All police officers are trained persons. Some trained persons are athletes.\nConclusions:\nI. Some police officers are athletes.\nII. Some athletes are trained persons.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டுமே பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "B",
+  "exp_en": "II is the converse of 'Some trained persons are athletes', so it follows. The athletes among trained persons need not be police officers, so I does not follow.",
+  "exp_ta": "II என்பது 'சில பயிற்சி பெற்றவர்கள் விளையாட்டு வீரர்கள்' என்பதன் மறுதலை; எனவே பின்பற்றும். பயிற்சி பெற்ற விளையாட்டு வீரர்கள் காவலர்களாக இருக்க வேண்டியதில்லை; I பின்பற்றாது."
+ },
+ {
+  "n": 99,
+  "subject": "Numerical Analysis",
+  "topic": "Number series",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "அடுத்த எண்ணைக் காண்க: 7, 12, 19, 28, 39, ?",
+  "q_en": "Find the next number: 7, 12, 19, 28, 39, ?",
+  "o_ta": [
+   "50",
+   "51",
+   "52",
+   "54"
+  ],
+  "o_en": [
+   "50",
+   "51",
+   "52",
+   "54"
+  ],
+  "ans": "C",
+  "exp_en": "Differences are 5, 7, 9, 11, so the next is 13: 39 + 13 = 52.",
+  "exp_ta": "வேறுபாடுகள் 5, 7, 9, 11; அடுத்தது 13: 39 + 13 = 52."
+ },
+ {
+  "n": 100,
+  "subject": "Mental Ability",
+  "topic": "Blood relations",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒருவரைச் சுட்டிக்காட்டி மீனா, \"இவர் என் தந்தையின் தந்தைக்கு ஒரே மகனாக இருப்பவரின் மகன்\" என்கிறார். அவர் மீனாவுக்கு என்ன உறவு?",
+  "q_en": "Pointing to a man, Meena says, \"He is the son of the only son of my father's father.\" How is the man related to Meena?",
+  "o_ta": [
+   "ஒன்றுவிட்ட சகோதரர்",
+   "மாமா/சித்தப்பா",
+   "தந்தை",
+   "சகோதரர்"
+  ],
+  "o_en": [
+   "Cousin",
+   "Uncle",
+   "Father",
+   "Brother"
+  ],
+  "ans": "D",
+  "exp_en": "Meena's father's father is her paternal grandfather; his only son is Meena's father, and her father's son is her brother.",
+  "exp_ta": "தந்தையின் தந்தைக்கு ஒரே மகன் மீனாவின் தந்தை; தந்தையின் மகன் மீனாவின் சகோதரர்."
+ }
+]

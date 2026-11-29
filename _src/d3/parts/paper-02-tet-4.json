@@ -1,0 +1,482 @@
+[
+{
+"n": 61,
+"subject": "Tamil Literature",
+"topic": "காப்பியம் – சீவகசிந்தாமணி",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘மணநூல்’ என்று அழைக்கப்படும் காப்பியம்",
+"q_en": "Which epic is called ‘Mananool’ (the book of marriages)?",
+"o_ta": [
+"சீவகசிந்தாமணி",
+"மணிமேகலை",
+"வளையாபதி",
+"குண்டலகேசி"
+],
+"o_en": [
+"Seevaka Sinthamani",
+"Manimegalai",
+"Valaiyaapathi",
+"Kundalakesi"
+],
+"ans": "A",
+"exp_en": "Seevaka Sinthamani by Thiruthakka Thevar narrates Seevakan's eight marriages, hence ‘Mananool’.",
+"exp_ta": "திருத்தக்கதேவரின் சீவகசிந்தாமணி சீவகனின் எட்டு மணங்களைக் கூறுவதால் ‘மணநூல்’ எனப்படுகிறது."
+},
+{
+"n": 62,
+"subject": "Tamil Literature",
+"topic": "காப்பியம் – கம்பராமாயணம்",
+"diff": "H",
+"type": "factual",
+"q_ta": "கம்பர் தம் நூலுக்கு இட்ட பெயர்",
+"q_en": "What name did Kambar himself give to his Ramayana?",
+"o_ta": [
+"இராமகாதை",
+"இராமசரிதம்",
+"சக்கரவர்த்தித் திருமகன்",
+"இராமாவதாரம்"
+],
+"o_en": [
+"Ramakathai",
+"Ramacharitham",
+"Chakravarthi Thirumagan",
+"Ramavatharam"
+],
+"ans": "D",
+"exp_en": "Kambar called his work Ramavatharam; it is popularly known as Kamba Ramayanam. Chakravarthi Thirumagan is Rajaji's prose work.",
+"exp_ta": "கம்பர் தம் நூலுக்கு இட்ட பெயர் ‘இராமாவதாரம்’. சக்கரவர்த்தித் திருமகன் – இராஜாஜி."
+},
+{
+"n": 63,
+"subject": "Tamil Literature",
+"topic": "காப்பியம் – இரட்டைக் காப்பியங்கள்",
+"diff": "M",
+"type": "statement",
+"q_ta": "கூற்று 1: சிலப்பதிகாரம் ‘குடிமக்கள் காப்பியம்’ எனப்படுகிறது.\nகூற்று 2: சிலப்பதிகாரமும் மணிமேகலையும் ‘இரட்டைக் காப்பியங்கள்’ எனப்படுகின்றன.",
+"q_en": "Statement 1: Silappathikaram is called the ‘citizens' epic’.\nStatement 2: Silappathikaram and Manimegalai are called the ‘twin epics’.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"இரண்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only 1 true",
+"Both true",
+"Only 2 true",
+"Both false"
+],
+"ans": "B",
+"exp_en": "Both are true: Silappathikaram is about ordinary citizens (Kovalan, Kannagi), and with its sequel Manimegalai forms the twin epics.",
+"exp_ta": "இரண்டும் சரி. குடிமக்களைத் தலைமாந்தராகக் கொண்டதால் குடிமக்கள் காப்பியம்; கதைத்தொடர்ச்சியால் மணிமேகலையுடன் இரட்டைக் காப்பியம்."
+},
+{
+"n": 64,
+"subject": "Tamil Literature",
+"topic": "சிற்றிலக்கியம் – கலம்பகம்",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘நந்திக் கலம்பகம்’ பாடப்பெற்ற பல்லவ மன்னன்",
+"q_en": "Which Pallava king is the hero of ‘Nandi Kalambakam’?",
+"o_ta": [
+"முதலாம் மகேந்திரவர்மன்",
+"மூன்றாம் நந்திவர்மன்",
+"முதலாம் நரசிம்மவர்மன்",
+"இரண்டாம் நரசிம்மவர்மன்"
+],
+"o_en": [
+"Mahendravarman I",
+"Nandivarman III",
+"Narasimhavarman I",
+"Narasimhavarman II"
+],
+"ans": "B",
+"exp_en": "Nandi Kalambakam praises the Pallava king Nandivarman III; its author is not known.",
+"exp_ta": "நந்திக் கலம்பகம் மூன்றாம் நந்திவர்மனைப் பாடுகிறது; ஆசிரியர் பெயர் தெரியவில்லை."
+},
+{
+"n": 65,
+"subject": "Tamil Literature",
+"topic": "சிற்றிலக்கியம் – உலா",
+"diff": "H",
+"type": "factual",
+"q_ta": "மூன்று சோழ மன்னர்களைப் பாடிய ‘மூவருலா’ நூலின் ஆசிரியர்",
+"q_en": "Who wrote ‘Moovarula’, on three Chola kings?",
+"o_ta": [
+"ஒட்டக்கூத்தர்",
+"செயங்கொண்டார்",
+"கம்பர்",
+"புகழேந்திப் புலவர்"
+],
+"o_en": [
+"Ottakoothar",
+"Jayamkondar",
+"Kambar",
+"Pugazhendhi Pulavar"
+],
+"ans": "A",
+"exp_en": "Ottakoothar wrote Moovarula on Vikrama Chola, Kulothunga II and Rajaraja II. Jayamkondar wrote Kalingathuparani.",
+"exp_ta": "மூவருலா – ஒட்டக்கூத்தர் (விக்கிரம சோழன், இரண்டாம் குலோத்துங்கன், இரண்டாம் இராசராசன்). கலிங்கத்துப்பரணி – செயங்கொண்டார்."
+},
+{
+"n": 66,
+"subject": "Tamil Literature",
+"topic": "சிற்றிலக்கியம் – அந்தாதி",
+"diff": "E",
+"type": "conceptual",
+"q_ta": "ஒரு பாடலின் இறுதிச் சொல்லோ எழுத்தோ அடுத்த பாடலின் தொடக்கமாக அமையப் பாடப்படும் சிற்றிலக்கியம்",
+"q_en": "In which minor genre does the last word/letter of one verse begin the next verse?",
+"o_ta": [
+"அந்தாதி",
+"கலம்பகம்",
+"உலா",
+"பரணி"
+],
+"o_en": [
+"Anthaathi",
+"Kalambakam",
+"Ula",
+"Parani"
+],
+"ans": "A",
+"exp_en": "Anthaathi = antham (end) + aathi (beginning): each verse's end starts the next.",
+"exp_ta": "அந்தம் + ஆதி = அந்தாதி; ஒரு பாடலின் முடிவு அடுத்த பாடலின் தொடக்கமாக அமையும்."
+},
+{
+"n": 67,
+"subject": "Tamil Literature",
+"topic": "சிற்றிலக்கியம் – பிள்ளைத்தமிழ்",
+"diff": "M",
+"type": "factual",
+"q_ta": "பிள்ளைத்தமிழின் முதல் பருவம் எது?",
+"q_en": "What is the first paruvam (stage) of a Pillaithamizh?",
+"o_ta": [
+"செங்கீரைப் பருவம்",
+"தாலப் பருவம்",
+"சப்பாணிப் பருவம்",
+"காப்புப் பருவம்"
+],
+"o_en": [
+"Sengeerai",
+"Thaalam",
+"Sappaani",
+"Kaappu"
+],
+"ans": "D",
+"exp_en": "Both aanpaal and penpaal pillaithamizh begin with kaappu paruvam (prayer for the child's protection), followed by sengeerai, thaalam, sappaani…",
+"exp_ta": "ஆண்பால், பெண்பால் இரண்டிலும் முதல் பருவம் காப்பு; அடுத்து செங்கீரை, தாலம், சப்பாணி…"
+},
+{
+"n": 68,
+"subject": "Tamil Literature",
+"topic": "சிற்றிலக்கியம் – பிள்ளைத்தமிழ்",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘மீனாட்சியம்மை பிள்ளைத்தமிழ்’ நூலின் ஆசிரியர்",
+"q_en": "Who wrote ‘Meenakshi Ammai Pillaithamizh’?",
+"o_ta": [
+"ஒட்டக்கூத்தர்",
+"சிவப்பிரகாசர்",
+"குமரகுருபரர்",
+"பகழிக்கூத்தர்"
+],
+"o_en": [
+"Ottakoothar",
+"Sivaprakasar",
+"Kumaraguruparar",
+"Pagazhikkoothar"
+],
+"ans": "C",
+"exp_en": "Kumaraguruparar wrote Meenakshi Ammai Pillaithamizh (and Madurai Kalambakam). Pagazhikkoothar wrote Thiruchendur Pillaithamizh.",
+"exp_ta": "மீனாட்சியம்மை பிள்ளைத்தமிழ் – குமரகுருபரர். திருச்செந்தூர்ப் பிள்ளைத்தமிழ் – பகழிக்கூத்தர்."
+},
+{
+"n": 69,
+"subject": "Tamil Literature",
+"topic": "திருக்குறள் – உழவு",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘சுழன்றும்ஏர்ப் பின்னது உலகம் அதனால்\n_______ உழவே தலை’ – விடுபட்ட சொல்",
+"q_en": "Fill in the missing word of the Kural on farming (‘சுழன்றும்ஏர்ப் பின்னது உலகம்…’).",
+"o_ta": [
+"உழுதும்",
+"இழந்தும்",
+"அழுதும்",
+"உழந்தும்"
+],
+"o_en": [
+"உழுதும்",
+"இழந்தும்",
+"அழுதும்",
+"உழந்தும்"
+],
+"ans": "D",
+"exp_en": "‘சுழன்றும்ஏர்ப் பின்னது உலகம் அதனால் உழந்தும் உழவே தலை’ (உழவு அதிகாரம்) – though toilsome, farming is foremost.",
+"exp_ta": "‘…அதனால் உழந்தும் உழவே தலை’ – வருந்தினாலும் உழவுத்தொழிலே சிறந்தது (உழவு அதிகாரம்)."
+},
+{
+"n": 70,
+"subject": "Tamil Literature",
+"topic": "திருக்குறள் – அதிகாரம்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘கற்க கசடறக் கற்பவை கற்றபின்\nநிற்க அதற்குத் தக’ – இக்குறள் இடம்பெறும் அதிகாரம்",
+"q_en": "In which adhikaram is the Kural ‘கற்க கசடற…’?",
+"o_ta": [
+"கேள்வி",
+"அறிவுடைமை",
+"கல்வி",
+"கல்லாமை"
+],
+"o_en": [
+"Kelvi (listening)",
+"Arivudaimai (wisdom)",
+"Kalvi (learning)",
+"Kallaamai (ignorance)"
+],
+"ans": "C",
+"exp_en": "It is the first Kural of the Kalvi (learning) chapter.",
+"exp_ta": "இது ‘கல்வி’ அதிகாரத்தின் முதல் குறள்."
+},
+{
+"n": 71,
+"subject": "Tamil Literature",
+"topic": "திருக்குறள் – பொருள்",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "‘சொல்லுதல் யார்க்கும் எளிய அரியவாம்\nசொல்லிய வண்ணம் செயல்’ – இக்குறளின் பொருள்",
+"q_en": "Meaning of the Kural ‘சொல்லுதல் யார்க்கும் எளிய…’",
+"o_ta": [
+"சொல்வது எளிது; சொன்னபடி செய்வதே அரிது",
+"சொல்வதும் செய்வதும் அரிது",
+"செய்வது எளிது; சொல்வது அரிது",
+"யாரிடமும் சொல்லாமல் செய்ய வேண்டும்"
+],
+"o_en": [
+"Saying is easy; doing as said is hard",
+"Both saying and doing are hard",
+"Doing is easy; saying is hard",
+"Act without telling anyone"
+],
+"ans": "A",
+"exp_en": "Anyone can say things; acting exactly as one has said is rare (வினைத்திட்பம் chapter).",
+"exp_ta": "சொல்லுதல் எல்லார்க்கும் எளிது; சொன்னபடி செய்தலே அரிது (வினைத்திட்பம்)."
+},
+{
+"n": 72,
+"subject": "Tamil Literature",
+"topic": "திருக்குறள் – விடுபட்ட சொல்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள்\nமெய்ப்பொருள் காண்பது _______’ – விடுபட்ட சொல்",
+"q_en": "Fill in the missing last word of the Kural ‘எப்பொருள் யார்யார்வாய்…’",
+"o_ta": [
+"கல்வி",
+"ஒழுக்கம்",
+"அன்பு",
+"அறிவு"
+],
+"o_en": [
+"கல்வி",
+"ஒழுக்கம்",
+"அன்பு",
+"அறிவு (wisdom)"
+],
+"ans": "D",
+"exp_en": "‘…மெய்ப்பொருள் காண்பது அறிவு’ – whoever says a thing, finding its truth is wisdom (அறிவுடைமை).",
+"exp_ta": "‘…மெய்ப்பொருள் காண்பது அறிவு’ – யார் சொன்னாலும் உண்மையை ஆராய்ந்து காண்பதே அறிவு (அறிவுடைமை)."
+},
+{
+"n": 73,
+"subject": "Tamil Literature",
+"topic": "திருக்குறள் – அமைப்பு",
+"diff": "H",
+"type": "factual",
+"q_ta": "திருக்குறள் பொருட்பாலில் உள்ள அதிகாரங்களின் எண்ணிக்கை",
+"q_en": "How many adhikarams are in the Porutpaal of Thirukkural?",
+"o_ta": [
+"70",
+"38",
+"25",
+"133"
+],
+"o_en": [
+"70",
+"38",
+"25",
+"133"
+],
+"ans": "A",
+"exp_en": "Arathuppaal 38, Porutpaal 70, Inbathuppaal 25 – total 133 chapters.",
+"exp_ta": "அறத்துப்பால் 38, பொருட்பால் 70, இன்பத்துப்பால் 25 – மொத்தம் 133 அதிகாரங்கள்."
+},
+{
+"n": 74,
+"subject": "Tamil Literature",
+"topic": "பக்தி இலக்கியம் – தேவாரம்",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "தேவாரம் பாடிய மூவருள் இடம்பெறாதவர்",
+"q_en": "Who is NOT one of the three Thevaram poets (Moovar)?",
+"o_ta": [
+"திருஞானசம்பந்தர்",
+"மாணிக்கவாசகர்",
+"திருநாவுக்கரசர்",
+"சுந்தரர்"
+],
+"o_en": [
+"Thirugnanasambandar",
+"Manikkavasagar",
+"Thirunavukkarasar",
+"Sundarar"
+],
+"ans": "B",
+"exp_en": "Thevaram was sung by Sambandar, Appar (Thirunavukkarasar) and Sundarar. Manikkavasagar wrote Thiruvasagam.",
+"exp_ta": "தேவார மூவர்: சம்பந்தர், அப்பர், சுந்தரர். மாணிக்கவாசகர் – திருவாசகம்."
+},
+{
+"n": 75,
+"subject": "Tamil Literature",
+"topic": "பக்தி இலக்கியம் – வைணவம்",
+"diff": "H",
+"type": "factual",
+"q_ta": "நாலாயிரத் திவ்வியப் பிரபந்தத்தைத் தொகுத்தவர்",
+"q_en": "Who compiled the Naalaayira Divya Prabandham?",
+"o_ta": [
+"நம்பியாண்டார் நம்பி",
+"சேக்கிழார்",
+"நாதமுனிகள்",
+"இராமானுசர்"
+],
+"o_en": [
+"Nambiyandar Nambi",
+"Sekkizhar",
+"Nathamunigal",
+"Ramanujar"
+],
+"ans": "C",
+"exp_en": "Nathamunigal compiled the Vaishnava Naalaayira Divya Prabandham. Nambiyandar Nambi compiled the Saiva Thirumurai.",
+"exp_ta": "நாலாயிரத் திவ்வியப் பிரபந்தம் – நாதமுனிகள் தொகுத்தார். சைவத் திருமுறைகளைத் தொகுத்தவர் நம்பியாண்டார் நம்பி."
+},
+{
+"n": 76,
+"subject": "Tamil Literature",
+"topic": "பக்தி இலக்கியம் – திருவாசகம்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘திருவாசகத்திற்கு உருகார் ஒரு வாசகத்திற்கும் உருகார்’ – எனப் போற்றப்படும் நூலின் ஆசிரியர்",
+"q_en": "Who wrote the work praised as ‘one not melted by Thiruvasagam will melt for no words’?",
+"o_ta": [
+"திருமூலர்",
+"மாணிக்கவாசகர்",
+"சுந்தரர்",
+"சேக்கிழார்"
+],
+"o_en": [
+"Thirumoolar",
+"Manikkavasagar",
+"Sundarar",
+"Sekkizhar"
+],
+"ans": "B",
+"exp_en": "Thiruvasagam is by Manikkavasagar. Thirumoolar wrote Thirumandiram; Sekkizhar wrote Periyapuranam.",
+"exp_ta": "திருவாசகம் – மாணிக்கவாசகர். திருமந்திரம் – திருமூலர்; பெரியபுராணம் – சேக்கிழார்."
+},
+{
+"n": 77,
+"subject": "Tamil Literature",
+"topic": "அற இலக்கியம் – பதினெண்கீழ்க்கணக்கு",
+"diff": "H",
+"type": "match",
+"q_ta": "பொருத்துக:\na) திரிகடுகம் – 1) கணிமேதாவியார்\nb) இனியவை நாற்பது – 2) விளம்பிநாகனார்\nc) நான்மணிக்கடிகை – 3) நல்லாதனார்\nd) ஏலாதி – 4) பூதஞ்சேந்தனார்",
+"q_en": "Match the work with its author:\na) Thirikadugam – 1) Kanimethaviyar\nb) Iniyavai Narpathu – 2) Vilambinaganar\nc) Naanmanikkadigai – 3) Nallaathanar\nd) Elaathi – 4) Boothanchendhanar",
+"o_ta": [
+"a-3, b-2, c-4, d-1",
+"a-1, b-4, c-2, d-3",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1"
+],
+"o_en": [
+"a-3, b-2, c-4, d-1",
+"a-1, b-4, c-2, d-3",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1"
+],
+"ans": "D",
+"exp_en": "Thirikadugam – Nallaathanar; Iniyavai Narpathu – Boothanchendhanar; Naanmanikkadigai – Vilambinaganar; Elaathi – Kanimethaviyar.",
+"exp_ta": "திரிகடுகம் – நல்லாதனார்; இனியவை நாற்பது – பூதஞ்சேந்தனார்; நான்மணிக்கடிகை – விளம்பிநாகனார்; ஏலாதி – கணிமேதாவியார்."
+},
+{
+"n": 78,
+"subject": "Tamil Prose GK",
+"topic": "இலக்கண நூல் – தொல்காப்பியம்",
+"diff": "M",
+"type": "factual",
+"q_ta": "தொல்காப்பியத்தில் உள்ள மொத்த இயல்களின் எண்ணிக்கை",
+"q_en": "How many iyals (sections) are there in Tholkappiyam in all?",
+"o_ta": [
+"3",
+"9",
+"27",
+"33"
+],
+"o_en": [
+"3",
+"9",
+"27",
+"33"
+],
+"ans": "C",
+"exp_en": "Tholkappiyam has 3 adhikarams (Ezhuthu, Sol, Porul), each with 9 iyals – 27 in all.",
+"exp_ta": "எழுத்து, சொல், பொருள் என மூன்று அதிகாரங்கள்; ஒவ்வொன்றிலும் 9 இயல்கள்; மொத்தம் 27."
+},
+{
+"n": 79,
+"subject": "Tamil Prose GK",
+"topic": "மொழி வரலாறு – 'திராவிடம்' சொல்",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘திராவிடம்’ என்ற சொல்லை முதன்முதலில் குறிப்பிட்டவர்",
+"q_en": "Who first used the term ‘Dravida’ (Dravidam) for the language group?",
+"o_ta": [
+"குமரிலபட்டர்",
+"இராபர்ட் கால்டுவெல்",
+"ஹோக்கன்",
+"மாக்ஸ் முல்லர்"
+],
+"o_en": [
+"Kumarila Bhatta",
+"Robert Caldwell",
+"Hodgson",
+"Max Müller"
+],
+"ans": "A",
+"exp_en": "As taught in the Samacheer Tamil lesson on the Dravidian language family, Kumarila Bhatta first used the term (‘Andhra-Dravida bhasha’). Caldwell later gave it scientific standing in his Comparative Grammar.",
+"exp_ta": "திராவிட மொழிக் குடும்பப் பாடத்தின்படி ‘திராவிடம்’ என்ற சொல்லை முதலில் குறிப்பிட்டவர் குமரிலபட்டர் (‘ஆந்திர-திராவிட பாஷா’). பின்னர் கால்டுவெல் அதை அறிவியல் முறையில் நிறுவினார்."
+},
+{
+"n": 80,
+"subject": "Tamil Prose GK",
+"topic": "இலக்கண நூல் – நன்னூல் நூற்பா",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘பழையன கழிதலும் புதியன புகுதலும் வழுவல கால வகையினானே’ என்ற நூற்பா இடம்பெறும் இலக்கண நூல்",
+"q_en": "The rule ‘Pazhaiyana kazhithalum puthiyana puguthalum…’ (giving up the old and taking in the new) appears in which grammar work?",
+"o_ta": [
+"தொல்காப்பியம்",
+"நன்னூல்",
+"யாப்பருங்கலக்காரிகை",
+"தண்டியலங்காரம்"
+],
+"o_en": [
+"Tholkappiyam",
+"Nannool",
+"Yaapparungalakkaarigai",
+"Thandiyalangaaram"
+],
+"ans": "B",
+"exp_en": "This well-known sutra is from Pavananthi Munivar's Nannool. It says that dropping old forms and accepting new ones over time is not an error.",
+"exp_ta": "இந்நூற்பா பவணந்தி முனிவரின் நன்னூலில் உள்ளது; காலப்போக்கில் பழையன நீங்கிப் புதியன சேர்வது குற்றமன்று என்கிறது."
+}
+]

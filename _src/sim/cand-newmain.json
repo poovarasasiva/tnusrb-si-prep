@@ -1,0 +1,842 @@
+[
+{
+"id": "GK-1",
+"pick": "B",
+"basis": "C",
+"src": "07-04 refraction"
+},
+{
+"id": "GK-2",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "GK-3",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "GK-4",
+"pick": "B",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-5",
+"pick": "C",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-6",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "GK-7",
+"pick": "B",
+"basis": "C",
+"src": "07-06 reactor"
+},
+{
+"id": "GK-8",
+"pick": "A",
+"basis": "C",
+"src": "07-05 Lenz"
+},
+{
+"id": "GK-9",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "GK-10",
+"pick": "D",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-11",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "GK-12",
+"pick": "D",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-13",
+"pick": "C",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-14",
+"pick": "B",
+"basis": "C",
+"src": "07-09 PoP"
+},
+{
+"id": "GK-15",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "GK-16",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "GK-17",
+"pick": "D",
+"basis": "C",
+"src": "07-10 carbocation"
+},
+{
+"id": "GK-18",
+"pick": "A",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-19",
+"pick": "D",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-20",
+"pick": "B",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-21",
+"pick": "B",
+"basis": "C",
+"src": "08-03 dengue"
+},
+{
+"id": "GK-22",
+"pick": "B",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-23",
+"pick": "D",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-24",
+"pick": "B",
+"basis": "C",
+"src": "08-01 stroma"
+},
+{
+"id": "GK-25",
+"pick": "D",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-26",
+"pick": "C",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-27",
+"pick": "B",
+"basis": "C",
+"src": "08-04 marasmus"
+},
+{
+"id": "GK-28",
+"pick": "D",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-29",
+"pick": "A",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-30",
+"pick": "C",
+"basis": "C",
+"src": "06-04 Manas Assam"
+},
+{
+"id": "GK-31",
+"pick": "A",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-32",
+"pick": "A",
+"basis": "C",
+"src": "08-06 pyramids"
+},
+{
+"id": "GK-33",
+"pick": "A",
+"basis": "C",
+"src": "06-03 ToC"
+},
+{
+"id": "GK-34",
+"pick": "B",
+"basis": "C",
+"src": "06-03 Narmada"
+},
+{
+"id": "GK-35",
+"pick": "A",
+"basis": "C",
+"src": "06-05 TN hills"
+},
+{
+"id": "GK-36",
+"pick": "C",
+"basis": "C",
+"src": "06-06"
+},
+{
+"id": "GK-37",
+"pick": "B",
+"basis": "C",
+"src": "06-02 stratosphere"
+},
+{
+"id": "GK-38",
+"pick": "D",
+"basis": "C",
+"src": "06-01 stack waves"
+},
+{
+"id": "GK-39",
+"pick": "A",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-40",
+"pick": "B",
+"basis": "C",
+"src": "06-03 rain shadow"
+},
+{
+"id": "GK-41",
+"pick": "A",
+"basis": "C",
+"src": "06-04/09-03 nicknames"
+},
+{
+"id": "GK-42",
+"pick": "D",
+"basis": "C",
+"src": "06-03 Tehri"
+},
+{
+"id": "GK-43",
+"pick": "D",
+"basis": "C",
+"src": "06-04 sex ratio"
+},
+{
+"id": "GK-44",
+"pick": "A",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-45",
+"pick": "C",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-46",
+"pick": "A",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-47",
+"pick": "C",
+"basis": "C",
+"src": "04-01"
+},
+{
+"id": "GK-48",
+"pick": "A",
+"basis": "C",
+"src": "04-04"
+},
+{
+"id": "GK-49",
+"pick": "A",
+"basis": "C",
+"src": "04-05"
+},
+{
+"id": "GK-50",
+"pick": "C",
+"basis": "C",
+"src": "04-06"
+},
+{
+"id": "GK-51",
+"pick": "D",
+"basis": "C",
+"src": "04-08"
+},
+{
+"id": "GK-52",
+"pick": "C",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-53",
+"pick": "D",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-54",
+"pick": "B",
+"basis": "C",
+"src": "04-03"
+},
+{
+"id": "GK-55",
+"pick": "C",
+"basis": "C",
+"src": "05-02"
+},
+{
+"id": "GK-56",
+"pick": "A",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-57",
+"pick": "C",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-58",
+"pick": "B",
+"basis": "C",
+"src": "05-02 FR groups"
+},
+{
+"id": "GK-59",
+"pick": "C",
+"basis": "C",
+"src": "05-03"
+},
+{
+"id": "GK-60",
+"pick": "B",
+"basis": "C",
+"src": "05-01"
+},
+{
+"id": "GK-61",
+"pick": "C",
+"basis": "C",
+"src": "05-02"
+},
+{
+"id": "GK-62",
+"pick": "C",
+"basis": "C",
+"src": "05-05"
+},
+{
+"id": "GK-63",
+"pick": "D",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-64",
+"pick": "B",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-65",
+"pick": "A",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-66",
+"pick": "C",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-67",
+"pick": "D",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-68",
+"pick": "B",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-69",
+"pick": "C",
+"basis": "C",
+"src": "09-05"
+},
+{
+"id": "GK-70",
+"pick": "C",
+"basis": "C",
+"src": "09-04"
+},
+{
+"id": "GK-71",
+"pick": "B",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-72",
+"pick": "B",
+"basis": "C",
+"src": "09-04"
+},
+{
+"id": "GK-73",
+"pick": "D",
+"basis": "C",
+"src": "09-05"
+},
+{
+"id": "GK-74",
+"pick": "A",
+"basis": "C",
+"src": "13-05"
+},
+{
+"id": "GK-75",
+"pick": "B",
+"basis": "C",
+"src": "13-04"
+},
+{
+"id": "GK-76",
+"pick": "A",
+"basis": "G",
+"src": ""
+},
+{
+"id": "GK-77",
+"pick": "A",
+"basis": "C",
+"src": "05-01/09-05"
+},
+{
+"id": "GK-78",
+"pick": "A",
+"basis": "C",
+"src": "13-05"
+},
+{
+"id": "GK-79",
+"pick": "B",
+"basis": "C",
+"src": "13-05"
+},
+{
+"id": "GK-80",
+"pick": "B",
+"basis": "C",
+"src": "06-06"
+},
+{
+"id": "PSY-81",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-82",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-83",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-84",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-85",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-86",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-87",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-88",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-89",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-90",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-91",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-92",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-93",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-94",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-95",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-96",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-97",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-98",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-99",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-100",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-101",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-102",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-103",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-104",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-105",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-106",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-107",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-108",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-109",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-110",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-111",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-112",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-113",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-114",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-115",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-116",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-117",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-118",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-119",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-120",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-121",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-122",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-123",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-124",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-125",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-126",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-127",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-128",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-129",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-130",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-131",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-132",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-133",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-134",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-135",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-136",
+"pick": "A",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-137",
+"pick": "D",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-138",
+"pick": "C",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-139",
+"pick": "B",
+"basis": "M",
+"src": ""
+},
+{
+"id": "PSY-140",
+"pick": "B",
+"basis": "M",
+"src": ""
+}
+]

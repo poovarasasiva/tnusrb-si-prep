@@ -1,0 +1,314 @@
+[
+ {
+  "id": "19-159",
+  "pick": "Röntgen",
+  "flag": "ok",
+  "note": "X-rays 1895"
+ },
+ {
+  "id": "19-162",
+  "pick": "2 eV",
+  "flag": "ok",
+  "note": "1240/620=2.0 eV"
+ },
+ {
+  "id": "19-163",
+  "pick": "3 eV",
+  "flag": "ok",
+  "note": "5-2"
+ },
+ {
+  "id": "19-164",
+  "pick": "3 eV",
+  "flag": "ok",
+  "note": "eV=3"
+ },
+ {
+  "id": "19-172",
+  "pick": "−3.4 eV",
+  "flag": "ok",
+  "note": "-13.6/4"
+ },
+ {
+  "id": "19-174",
+  "pick": "10.2 eV",
+  "flag": "ok",
+  "note": "13.6*(1-1/4)"
+ },
+ {
+  "id": "19-181",
+  "pick": "1/8",
+  "flag": "ok",
+  "note": "(1/2)^3"
+ },
+ {
+  "id": "19-182",
+  "pick": "10 g",
+  "flag": "ok",
+  "note": "80/8"
+ },
+ {
+  "id": "19-189",
+  "pick": "5730 years",
+  "flag": "ok",
+  "note": "known"
+ },
+ {
+  "id": "19-191",
+  "pick": "0",
+  "flag": "ok",
+  "note": "NAND(1,1)=0"
+ },
+ {
+  "id": "19-194",
+  "pick": "50",
+  "flag": "ok",
+  "note": "1mA/20uA"
+ },
+ {
+  "id": "19-195",
+  "pick": "Both are true",
+  "flag": "ok",
+  "note": "CE inverts; FWR doubles freq"
+ },
+ {
+  "id": "19-197",
+  "pick": "11",
+  "flag": "ok",
+  "note": "8+2+1"
+ },
+ {
+  "id": "19-198",
+  "pick": "100 Hz",
+  "flag": "ok",
+  "note": "2x50"
+ },
+ {
+  "id": "19-209",
+  "pick": "10⁻¹⁰ m",
+  "flag": "ok",
+  "note": "known"
+ },
+ {
+  "id": "19-211",
+  "pick": "2",
+  "flag": "ok",
+  "note": "36/18"
+ },
+ {
+  "id": "19-213",
+  "pick": "44.8 L",
+  "flag": "ok",
+  "note": "2x22.4"
+ },
+ {
+  "id": "19-214",
+  "pick": "66 g",
+  "flag": "ok",
+  "note": "1.5x44"
+ },
+ {
+  "id": "19-217",
+  "pick": "32 g",
+  "flag": "ok",
+  "note": "2 mol H2 -> 1 mol O2"
+ },
+ {
+  "id": "19-218",
+  "pick": "CH₂O",
+  "flag": "ok",
+  "note": "3.33:6.65:3.33 =1:2:1"
+ },
+ {
+  "id": "19-219",
+  "pick": "3.011 × 10²³",
+  "flag": "ok",
+  "note": "0.5xNA"
+ },
+ {
+  "id": "19-221",
+  "pick": "0, 1, 2",
+  "flag": "ok",
+  "note": "l=0..n-1"
+ },
+ {
+  "id": "19-222",
+  "pick": "18",
+  "flag": "ok",
+  "note": "2n^2"
+ },
+ {
+  "id": "19-223",
+  "pick": "[Ar] 3d⁵ 4s¹",
+  "flag": "ok",
+  "note": "Cr exception"
+ },
+ {
+  "id": "19-228",
+  "pick": "9",
+  "flag": "ok",
+  "note": "n^2"
+ },
+ {
+  "id": "19-229",
+  "pick": "[Ar] 3d¹⁰ 4s¹",
+  "flag": "ok",
+  "note": "Cu exception"
+ },
+ {
+  "id": "19-245",
+  "pick": "Both are true and II explains I",
+  "flag": "ok",
+  "note": "LP-BP > BP-BP"
+ },
+ {
+  "id": "19-251",
+  "pick": "0.5 L",
+  "flag": "ok",
+  "note": "2x1/4"
+ },
+ {
+  "id": "19-252",
+  "pick": "6 L",
+  "flag": "ok",
+  "note": "3x2"
+ },
+ {
+  "id": "19-258",
+  "pick": "−150 kJ",
+  "flag": "ok",
+  "note": "Hess"
+ },
+ {
+  "id": "19-260",
+  "pick": "5 atm",
+  "flag": "ok",
+  "note": "Dalton"
+ },
+ {
+  "id": "19-261",
+  "pick": "[NH₃]²/([N₂][H₂]³)",
+  "flag": "ok",
+  "note": "Kc"
+ },
+ {
+  "id": "19-267",
+  "pick": "4",
+  "flag": "ok",
+  "note": "16/4"
+ },
+ {
+  "id": "19-271",
+  "pick": "2",
+  "flag": "ok",
+  "note": "-log0.01"
+ },
+ {
+  "id": "19-272",
+  "pick": "11",
+  "flag": "ok",
+  "note": "14-3"
+ },
+ {
+  "id": "19-273",
+  "pick": "1 × 10⁻¹⁴",
+  "flag": "ok",
+  "note": "Kw"
+ },
+ {
+  "id": "19-277",
+  "pick": "10⁻¹⁰",
+  "flag": "ok",
+  "note": "s^2"
+ },
+ {
+  "id": "19-282",
+  "pick": "10 min",
+  "flag": "ok",
+  "note": "0.693/0.0693"
+ },
+ {
+  "id": "19-294",
+  "pick": "96 500 C",
+  "flag": "ok",
+  "note": "F"
+ },
+ {
+  "id": "19-298",
+  "pick": "108 g",
+  "flag": "ok",
+  "note": "1 F deposits 1 eq; Ag eq wt=108"
+ },
+ {
+  "id": "19-332",
+  "pick": "Hexamethylenediamine and adipic acid",
+  "flag": "ok",
+  "note": "known"
+ },
+ {
+  "id": "19-348",
+  "pick": "900",
+  "flag": "ok",
+  "note": "9/16x1600"
+ },
+ {
+  "id": "19-374",
+  "pick": "20 %",
+  "flag": "ok",
+  "note": "A=T=30,G=C=20"
+ },
+ {
+  "id": "19-382",
+  "pick": "0.32",
+  "flag": "ok",
+  "note": "q=.2,p=.8"
+ },
+ {
+  "id": "19-384",
+  "pick": "Amino acids can form from simple gases",
+  "flag": "ok",
+  "note": "known"
+ },
+ {
+  "id": "19-415",
+  "pick": "Both are true",
+  "flag": "ok",
+  "note": "2,4-D synthetic auxin, dicot weedicide"
+ },
+ {
+  "id": "19-424",
+  "pick": "14",
+  "flag": "ok",
+  "note": "known"
+ },
+ {
+  "id": "19-433",
+  "pick": "5 L/min",
+  "flag": "ok",
+  "note": "70x72=5040 mL"
+ },
+ {
+  "id": "19-449",
+  "pick": "Banting and Best",
+  "flag": "ok",
+  "note": "known"
+ },
+ {
+  "id": "19-458",
+  "pick": "Cohen and Boyer",
+  "flag": "ok",
+  "note": "known"
+ },
+ {
+  "id": "19-461",
+  "pick": "Lindeman",
+  "flag": "ok",
+  "note": "Lindeman 1942"
+ },
+ {
+  "id": "19-463",
+  "pick": "100 J",
+  "flag": "ok",
+  "note": "10000->1000->100"
+ }
+]

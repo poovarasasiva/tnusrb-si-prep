@@ -1,0 +1,10 @@
+Paper 8: replace these questions (each repeats an earlier paper's question). Keep section, n, subject, difficulty, type and per-subject counts, and keep answer letters balanced; write a DIFFERENT original question on a different fact of the same subject/topic (grep `_src/d3/parts` first so you do not reuse facts that other papers already ask). Edit the chunk file shown.
+- GK Q77 in paper-08-gk-4.json [Misc / Important days / E]: National Voters' Day, marking the foundation of the Election Commission of India, is obser   (repeats Paper 6)
+- PSY Q87 in paper-08-psy-1.json [Communication – English / Subject–verb agreement / M]: Fill in the blank: The Inspector, along with his constables, ______ arrived at the spot.   (repeats Paper 5)
+- PSY Q97 in paper-08-psy-1.json [Mental Ability / Clock – angle between hands / H]: What is the angle between the hour hand and the minute hand of a clock at 4:20?   (repeats Paper 5)
+- TET Q40 in paper-08-tet-2.json [Tamil Literature / நவீன இலக்கியம் – பாரதிதாசன் / M]: Which work was NOT written by Bharathidasan?   (repeats Paper 2)
+- TET Q44 in paper-08-tet-3.json [Tamil Literature / நவீன இலக்கியம் – பட்டுக்கோட்டை கல்யாணசுந்தரம் / M]: Who is called 'Makkal Kavignar' (People's Poet)?   (repeats Paper 5)
+- TET Q74 in paper-08-tet-4.json [Tamil Literature / பக்தி இலக்கியம் – தேவாரம் / E]: Who is NOT one of the three Thevaram poets?   (repeats Paper 6)
+- TET Q79 in paper-08-tet-4.json [Tamil Scholars / தமிழ் அறிஞர்கள் – மறைமலை அடிகள் / M]: Who founded the Thanithamizh (pure Tamil) movement?   (repeats Paper 2)
+- TET Q87 in paper-08-tet-5.json [Tamil Prose GK / மொழி வரலாறு – செம்மொழி / M]: In which year did the Government of India declare Tamil a classical language?   (repeats Paper 1)
+- TET Q96 in paper-08-tet-5.json [Tamil Prose GK / சமூகச் சீர்திருத்தம் – முத்துலட்சுமி ரெட்டி / M]: Who was India's first woman legislator?   (repeats Paper 7)

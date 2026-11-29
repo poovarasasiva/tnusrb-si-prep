@@ -1,0 +1,482 @@
+[
+ {
+  "n": 81,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அணி",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "‘உடுக்கை இழந்தவன் கைபோல ஆங்கே\nஇடுக்கண் களைவதாம் நட்பு’ – இக்குறளில் பயின்று வரும் அணி எது?",
+  "q_en": "Figure of speech in the Kural 'Udukkai izhanthavan kaipola...'?",
+  "o_ta": [
+   "உவமை அணி",
+   "உருவக அணி",
+   "தற்குறிப்பேற்ற அணி",
+   "வஞ்சப்புகழ்ச்சி அணி"
+  ],
+  "o_en": [
+   "Simile",
+   "Metaphor",
+   "Tharkurippetram",
+   "Vanjappukazhchi"
+  ],
+  "ans": "A",
+  "exp_en": "The comparison marker 'pola' openly likens a friend's help to a hand catching slipping clothes: uvamai.",
+  "exp_ta": "‘போல’ என்னும் உவம உருபு வெளிப்படையாக வருவதால் உவமை அணி."
+ },
+ {
+  "n": 82,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – நிரப்புக",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘இடுக்கண் வருங்கால் ______ அதனை\nஅடுத்தூர்வது அஃதொப்ப தில்’ – விடுபட்ட சொல் எது?",
+  "q_en": "Fill the Kural: 'Idukkan varungaal ____ athanai...'",
+  "o_ta": [
+   "அழுக",
+   "அஞ்சுக",
+   "ஓடுக",
+   "நகுக"
+  ],
+  "o_en": [
+   "Weep",
+   "Fear",
+   "Run",
+   "Laugh"
+  ],
+  "ans": "D",
+  "exp_en": "'When trouble comes, laugh': nothing overcomes trouble better (Idukkan Azhiyaamai chapter).",
+  "exp_ta": "துன்பம் வரும்போது நகுக; அதனை வெல்ல அதைப் போன்றது வேறில்லை (இடுக்கண் அழியாமை)."
+ },
+ {
+  "n": 83,
+  "subject": "Tamil Literature",
+  "topic": "அற நூல் – நாலடியார்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘வேளாண் வேதம்’ எனச் சிறப்பிக்கப்படும் நூல் எது?",
+  "q_en": "Which work is honoured as 'Velaan Vetham'?",
+  "o_ta": [
+   "நாலடியார்",
+   "பழமொழி நானூறு",
+   "ஏலாதி",
+   "திரிகடுகம்"
+  ],
+  "o_en": [
+   "Naaladiyaar",
+   "Pazhamozhi Naanooru",
+   "Elaathi",
+   "Thirikadukam"
+  ],
+  "ans": "A",
+  "exp_en": "Naaladiyaar, 400 quatrains by Jain monks, is called Velaan Vetham.",
+  "exp_ta": "சமண முனிவர்கள் பாடிய நானூறு பாடல்களைக் கொண்ட நாலடியார் வேளாண் வேதம் எனப்படும்."
+ },
+ {
+  "n": 84,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – தேவாரம்",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "தேவாரம் பாடிய மூவருள் அல்லாதவர் யார்?",
+  "q_en": "Who is NOT one of the three Thevaram poets?",
+  "o_ta": [
+   "திருஞானசம்பந்தர்",
+   "திருநாவுக்கரசர்",
+   "மாணிக்கவாசகர்",
+   "சுந்தரர்"
+  ],
+  "o_en": [
+   "Thirugnanasambandar",
+   "Thirunavukkarasar",
+   "Manikkavasagar",
+   "Sundarar"
+  ],
+  "ans": "C",
+  "exp_en": "Thevaram is by Sambandar, Appar and Sundarar. Manikkavasagar wrote Thiruvasagam.",
+  "exp_ta": "தேவார மூவர்: சம்பந்தர், அப்பர், சுந்தரர். மாணிக்கவாசகர் திருவாசகம் பாடியவர்."
+ },
+ {
+  "n": 85,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – திவ்வியப் பிரபந்தம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "நாலாயிர திவ்வியப் பிரபந்தத்தில் இடம்பெறும் ‘திருவாய்மொழி’யை இயற்றியவர் யார்?",
+  "q_en": "Who composed 'Thiruvaimozhi', part of the Naalaayira Divya Prabandham?",
+  "o_ta": [
+   "பெரியாழ்வார்",
+   "திருமங்கையாழ்வார்",
+   "ஆண்டாள்",
+   "நம்மாழ்வார்"
+  ],
+  "o_en": [
+   "Periyalvar",
+   "Thirumangai Alvar",
+   "Andal",
+   "Nammalvar"
+  ],
+  "ans": "D",
+  "exp_en": "Thiruvaimozhi (1,102 verses) is by Nammalvar and is called the 'Dravida Veda'. Andal composed Thiruppaavai.",
+  "exp_ta": "திருவாய்மொழி (1102 பாடல்கள்) நம்மாழ்வார் இயற்றியது; 'திராவிட வேதம்' எனப்படும். திருப்பாவை – ஆண்டாள்."
+ },
+ {
+  "n": 86,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – ஆழ்வார்கள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘திருப்பாவை’யைப் பாடியவர் யார்?",
+  "q_en": "Who sang 'Thiruppaavai'?",
+  "o_ta": [
+   "ஆண்டாள்",
+   "காரைக்கால் அம்மையார்",
+   "ஔவையார்",
+   "பெரியாழ்வார்"
+  ],
+  "o_en": [
+   "Andal",
+   "Karaikkal Ammaiyar",
+   "Avvaiyar",
+   "Periyazhvar"
+  ],
+  "ans": "A",
+  "exp_en": "Thiruppaavai is by Andal, foster-daughter of Periyazhvar.",
+  "exp_ta": "திருப்பாவை – ஆண்டாள் (பெரியாழ்வாரின் வளர்ப்பு மகள்)."
+ },
+ {
+  "n": 87,
+  "subject": "Tamil Scholars",
+  "topic": "உ.வே. சாமிநாதையர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘என் சரித்திரம்’ யாருடைய தன்வரலாற்று நூல்?",
+  "q_en": "'En Sarithiram' is whose autobiography?",
+  "o_ta": [
+   "மறைமலை அடிகள்",
+   "உ.வே. சாமிநாதையர்",
+   "திரு.வி.க.",
+   "பரிதிமாற் கலைஞர்"
+  ],
+  "o_en": [
+   "Maraimalai Adigal",
+   "U.Ve. Swaminatha Iyer",
+   "Thiru.Vi.Ka.",
+   "Parithimaar Kalaignar"
+  ],
+  "ans": "B",
+  "exp_en": "En Sarithiram is the autobiography of U.Ve.Sa., the 'Tamil Thatha'.",
+  "exp_ta": "என் சரித்திரம் – தமிழ்த் தாத்தா உ.வே.சா.வின் தன்வரலாறு."
+ },
+ {
+  "n": 88,
+  "subject": "Tamil Scholars",
+  "topic": "தேவநேயப் பாவாணர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘மொழிஞாயிறு’ எனப் போற்றப்படுபவர் யார்?",
+  "q_en": "Who is hailed as 'Mozhignaayiru'?",
+  "o_ta": [
+   "தேவநேயப் பாவாணர்",
+   "மறைமலை அடிகள்",
+   "பெருஞ்சித்திரனார்",
+   "கால்டுவெல்"
+  ],
+  "o_en": [
+   "Devaneya Paavaanar",
+   "Maraimalai Adigal",
+   "Perunchithiranar",
+   "Caldwell"
+  ],
+  "ans": "A",
+  "exp_en": "Devaneya Paavaanar, the etymologist of Tamil, is called Mozhignaayiru.",
+  "exp_ta": "சொல்லாராய்ச்சி அறிஞர் தேவநேயப் பாவாணர் மொழிஞாயிறு எனப்படுவார்."
+ },
+ {
+  "n": 89,
+  "subject": "Tamil Scholars",
+  "topic": "மறைமலை அடிகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தனித்தமிழ் இயக்கம் கண்ட மறைமலை அடிகளின் இயற்பெயர் யாது?",
+  "q_en": "Real name of Maraimalai Adigal, founder of the Thanithamizh movement?",
+  "o_ta": [
+   "சூரியநாராயணன்",
+   "சாமிநாதன்",
+   "வேதாசலம்",
+   "இராமலிங்கம்"
+  ],
+  "o_en": [
+   "Suryanarayanan",
+   "Swaminathan",
+   "Vedhachalam",
+   "Ramalingam"
+  ],
+  "ans": "C",
+  "exp_en": "Vedhachalam changed his name to its pure Tamil form, Maraimalai.",
+  "exp_ta": "வேதாசலம் என்ற பெயரைத் தனித்தமிழில் மறைமலை என மாற்றிக்கொண்டார்."
+ },
+ {
+  "n": 90,
+  "subject": "Tamil Scholars",
+  "topic": "பரிதிமாற் கலைஞர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பரிதிமாற் கலைஞரின் இயற்பெயர் யாது?",
+  "q_en": "Real name of Parithimaar Kalaignar?",
+  "o_ta": [
+   "வேதாசலம்",
+   "சாமிநாதன்",
+   "கல்யாணசுந்தரம்",
+   "வி.கோ. சூரியநாராயண சாஸ்திரி"
+  ],
+  "o_en": [
+   "Vedhachalam",
+   "Swaminathan",
+   "Kalyanasundaram",
+   "V.G. Suryanarayana Sastri"
+  ],
+  "ans": "D",
+  "exp_en": "V.G. Suryanarayana Sastri rendered his name in Tamil as Parithimaar Kalaignar; he first argued that Tamil is a classical language.",
+  "exp_ta": "வி.கோ. சூரியநாராயண சாஸ்திரி தம் பெயரைப் பரிதிமாற் கலைஞர் என மாற்றினார்; தமிழ் செம்மொழி என முதலில் நிறுவ முயன்றவர்."
+ },
+ {
+  "n": 91,
+  "subject": "Tamil Scholars",
+  "topic": "கால்டுவெல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ராபர்ட் கால்டுவெல் எழுதிய நூல் எது?",
+  "q_en": "Which book did Robert Caldwell write?",
+  "o_ta": [
+   "திராவிட மொழிகளின் ஒப்பிலக்கணம்",
+   "தொன்னூல் விளக்கம்",
+   "சதுரகராதி",
+   "திருக்குறள் ஆங்கில மொழிபெயர்ப்பு"
+  ],
+  "o_en": [
+   "Comparative Grammar of the Dravidian Languages",
+   "Thonnool Vilakkam",
+   "Sathuragaraathi",
+   "English Thirukkural"
+  ],
+  "ans": "A",
+  "exp_en": "Caldwell wrote the Comparative Grammar of the Dravidian Languages. Thonnool Vilakkam and Sathuragaraathi are Veeramamunivar's; the English Kural is G.U. Pope's.",
+  "exp_ta": "கால்டுவெல் – திராவிட மொழிகளின் ஒப்பிலக்கணம். தொன்னூல் விளக்கம், சதுரகராதி – வீரமாமுனிவர்."
+ },
+ {
+  "n": 92,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – செம்மொழி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "2010 ஜூனில் உலகத் தமிழ்ச் செம்மொழி மாநாடு எந்த நகரில் நடைபெற்றது?",
+  "q_en": "In which city was the World Classical Tamil Conference held in June 2010?",
+  "o_ta": [
+   "மதுரை",
+   "தஞ்சாவூர்",
+   "கோயம்புத்தூர்",
+   "சென்னை"
+  ],
+  "o_en": [
+   "Madurai",
+   "Thanjavur",
+   "Coimbatore",
+   "Chennai"
+  ],
+  "ans": "C",
+  "exp_en": "The World Classical Tamil Conference was held at Coimbatore in June 2010, after Tamil was declared a classical language.",
+  "exp_ta": "தமிழ் செம்மொழியாக அறிவிக்கப்பட்ட பின், உலகத் தமிழ்ச் செம்மொழி மாநாடு 2010 ஜூனில் கோயம்புத்தூரில் நடைபெற்றது."
+ },
+ {
+  "n": 93,
+  "subject": "Tamil Prose GK",
+  "topic": "இலக்கண நூல்கள் – நன்னூல்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "பவணந்தி முனிவர் ‘நன்னூலை’ யாருடைய வேண்டுகோளுக்கு இணங்க இயற்றினார்?",
+  "q_en": "At whose request (patronage) did Pavananthi Munivar write 'Nannool'?",
+  "o_ta": [
+   "குலோத்துங்க சோழன்",
+   "சீயகங்கன்",
+   "இராசராச சோழன்",
+   "பாண்டியன் நெடுஞ்செழியன்"
+  ],
+  "o_en": [
+   "Kulothunga Chola",
+   "Seeyagangan",
+   "Rajaraja Chola",
+   "Pandiyan Nedunchezhiyan"
+  ],
+  "ans": "B",
+  "exp_en": "Pavananthi Munivar wrote Nannool at the request of the Ganga chieftain Seeyagangan (Amarabharanan).",
+  "exp_ta": "கங்க மரபுச் சிற்றரசன் சீயகங்கனின் (அமராபரணன்) வேண்டுகோளுக்கு இணங்கப் பவணந்தி முனிவர் நன்னூலை இயற்றினார்."
+ },
+ {
+  "n": 94,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாட்டின் மாநிலச் சின்னங்கள்",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "தமிழ்நாட்டின் மாநிலச் சின்னங்களைப் பொருத்துக:\na) மாநில மரம் – 1) வரையாடு\nb) மாநில விலங்கு – 2) செங்காந்தள்\nc) மாநிலப் பறவை – 3) பனை\nd) மாநில மலர் – 4) மரகதப் புறா",
+  "q_en": "Match Tamil Nadu state symbols:\na) Tree 1) Nilgiri tahr\nb) Animal 2) Glory lily\nc) Bird 3) Palmyra\nd) Flower 4) Emerald dove",
+  "o_ta": [
+   "a-3, b-4, c-1, d-2",
+   "a-2, b-1, c-4, d-3",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "o_en": [
+   "a-3, b-4, c-1, d-2",
+   "a-2, b-1, c-4, d-3",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Tree – palmyra (panai); animal – Nilgiri tahr (varaiyaadu); bird – emerald dove; flower – glory lily (senkaanthal).",
+  "exp_ta": "மரம் – பனை; விலங்கு – வரையாடு; பறவை – மரகதப் புறா; மலர் – செங்காந்தள்."
+ },
+ {
+  "n": 95,
+  "subject": "Tamil Prose GK",
+  "topic": "நாட்டுப்புறக் கலைகள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "கம்பைக் கொண்டு ஆடப்படும் தமிழரின் தற்காப்புக் கலை எது?",
+  "q_en": "Which Tamil martial art is performed with a staff?",
+  "o_ta": [
+   "ஒயிலாட்டம்",
+   "சிலம்பாட்டம்",
+   "கரகாட்டம்",
+   "மயிலாட்டம்"
+  ],
+  "o_en": [
+   "Oyilaattam",
+   "Silambaattam",
+   "Karagaattam",
+   "Mayilaattam"
+  ],
+  "ans": "B",
+  "exp_en": "Silambam is the staff-based martial art; karagam is balanced pots, mayilaattam is the peacock dance.",
+  "exp_ta": "சிலம்பாட்டம் கம்பு கொண்டு ஆடும் தற்காப்புக் கலை; கரகம் – குடம், மயிலாட்டம் – மயில் வேடம்."
+ },
+ {
+  "n": 96,
+  "subject": "Tamil Prose GK",
+  "topic": "காமராசர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘கல்விக் கண் திறந்தவர்’ எனப் போற்றப்படுபவர் யார்?",
+  "q_en": "Who is praised as 'Kalvik Kan Thiranthavar' (one who opened the eyes of education)?",
+  "o_ta": [
+   "பெரியார்",
+   "அண்ணா",
+   "காமராசர்",
+   "இராஜாஜி"
+  ],
+  "o_en": [
+   "Periyar",
+   "Anna",
+   "Kamarajar",
+   "Rajaji"
+  ],
+  "ans": "C",
+  "exp_en": "Kamarajar opened many schools and extended the midday-meal scheme, hence the title.",
+  "exp_ta": "பல பள்ளிகளைத் திறந்து, மதிய உணவுத் திட்டத்தை விரிவாக்கியதால் காமராசர் கல்விக் கண் திறந்தவர்."
+ },
+ {
+  "n": 97,
+  "subject": "Tamil Prose GK",
+  "topic": "அப்துல் கலாம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘அக்னிச் சிறகுகள்’ (Wings of Fire) என்னும் தன்வரலாற்று நூலின் ஆசிரியர் யார்?",
+  "q_en": "Author of the autobiography 'Wings of Fire' (Akni Siragugal)?",
+  "o_ta": [
+   "ஏ.பி.ஜே. அப்துல் கலாம்",
+   "சி.வி. இராமன்",
+   "ஜி.டி. நாயுடு",
+   "சுப்பிரமணியன் சந்திரசேகர்"
+  ],
+  "o_en": [
+   "A.P.J. Abdul Kalam",
+   "C.V. Raman",
+   "G.D. Naidu",
+   "S. Chandrasekhar"
+  ],
+  "ans": "A",
+  "exp_en": "Wings of Fire is Dr A.P.J. Abdul Kalam's autobiography.",
+  "exp_ta": "அக்னிச் சிறகுகள் – டாக்டர் ஏ.பி.ஜே. அப்துல் கலாமின் தன்வரலாறு."
+ },
+ {
+  "n": 98,
+  "subject": "Tamil Prose GK",
+  "topic": "ஜி.டி. நாயுடு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘இந்தியாவின் எடிசன்’ என அழைக்கப்படும் தமிழர் யார்?",
+  "q_en": "Which Tamilian is called 'the Edison of India'?",
+  "o_ta": [
+   "சி.வி. இராமன்",
+   "அப்துல் கலாம்",
+   "சீனிவாச இராமானுஜன்",
+   "ஜி.டி. நாயுடு"
+  ],
+  "o_en": [
+   "C.V. Raman",
+   "Abdul Kalam",
+   "Srinivasa Ramanujan",
+   "G.D. Naidu"
+  ],
+  "ans": "D",
+  "exp_en": "Coimbatore inventor G.D. Naidu is called the Edison of India.",
+  "exp_ta": "கோவையைச் சேர்ந்த கண்டுபிடிப்பாளர் ஜி.டி. நாயுடு இந்தியாவின் எடிசன்."
+ },
+ {
+  "n": 99,
+  "subject": "Tamil Prose GK",
+  "topic": "வ.உ. சிதம்பரனார்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘மெய்யறம்’ என்னும் நூலை எழுதியவர் யார்?",
+  "q_en": "Who wrote 'Meyyaram'?",
+  "o_ta": [
+   "சுப்பிரமணிய சிவா",
+   "பாரதியார்",
+   "திரு.வி.க.",
+   "வ.உ. சிதம்பரனார்"
+  ],
+  "o_en": [
+   "Subramania Siva",
+   "Bharathiyar",
+   "Thiru.Vi.Ka.",
+   "V.O. Chidambaranar"
+  ],
+  "ans": "D",
+  "exp_en": "'Kappalottiya Thamizhan' V.O. Chidambaranar wrote Meyyaram and Meyyarivu.",
+  "exp_ta": "கப்பலோட்டிய தமிழர் வ.உ.சி. மெய்யறம், மெய்யறிவு ஆகிய நூல்களை எழுதினார்."
+ },
+ {
+  "n": 100,
+  "subject": "Tamil Scholars",
+  "topic": "ம.பொ. சிவஞானம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘சிலம்புச் செல்வர்’ என அழைக்கப்படுபவர் யார்?",
+  "q_en": "Who is called 'Silambuch Selvar'?",
+  "o_ta": [
+   "கி.ஆ.பெ. விசுவநாதம்",
+   "ம.பொ. சிவஞானம்",
+   "திரு.வி.க.",
+   "மு. வரதராசனார்"
+  ],
+  "o_en": [
+   "Ki.Aa.Pe. Viswanatham",
+   "Ma.Po. Sivagnanam",
+   "Thiru.Vi.Ka.",
+   "Mu. Varadarasanar"
+  ],
+  "ans": "B",
+  "exp_en": "Ma.Po.Si. popularised Silappathikaram widely, earning the title Silambuch Selvar.",
+  "exp_ta": "சிலப்பதிகாரத்தைப் பரப்பியதால் ம.பொ.சி. சிலம்புச் செல்வர் எனப்பட்டார்."
+ }
+]

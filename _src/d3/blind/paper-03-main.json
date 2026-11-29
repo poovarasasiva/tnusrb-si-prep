@@ -1,0 +1,2417 @@
+[
+{
+"id": "P03-GK-1",
+"subject": "Physics",
+"q_ta": "கூற்று I: புவியீர்ப்பு முடுக்கம் (g) நிலநடுக்கோட்டை விட துருவங்களில் அதிகம்.\nகூற்று II: புவியின் மேற்பரப்பிலிருந்து ஆழத்திற்குச் செல்லச் செல்ல g இன் மதிப்பு குறைகிறது.",
+"q_en": "Statement I: The acceleration due to gravity (g) is greater at the poles than at the equator.\nStatement II: The value of g decreases as we go deeper below the Earth's surface.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-2",
+"subject": "Geography",
+"q_ta": "புவியின் மேற்பரப்பிலிருந்து மேல்நோக்கி வளிமண்டல அடுக்குகளின் சரியான வரிசை எது?",
+"q_en": "Which is the correct order of the layers of the atmosphere from the Earth's surface upwards?",
+"o_ta": [
+"அடிவளிமண்டலம் → மீவளிமண்டலம் → இடைவளிமண்டலம் → வெப்பவளிமண்டலம் → புறவளிமண்டலம்",
+"மீவளிமண்டலம் → அடிவளிமண்டலம் → இடைவளிமண்டலம் → புறவளிமண்டலம் → வெப்பவளிமண்டலம்",
+"அடிவளிமண்டலம் → இடைவளிமண்டலம் → மீவளிமண்டலம் → வெப்பவளிமண்டலம் → புறவளிமண்டலம்",
+"அடிவளிமண்டலம் → மீவளிமண்டலம் → வெப்பவளிமண்டலம் → இடைவளிமண்டலம் → புறவளிமண்டலம்"
+],
+"o_en": [
+"Troposphere → Stratosphere → Mesosphere → Thermosphere → Exosphere",
+"Stratosphere → Troposphere → Mesosphere → Exosphere → Thermosphere",
+"Troposphere → Mesosphere → Stratosphere → Thermosphere → Exosphere",
+"Troposphere → Stratosphere → Thermosphere → Mesosphere → Exosphere"
+]
+},
+{
+"id": "P03-GK-3",
+"subject": "Chemistry",
+"q_ta": "நவீன ஆவர்த்தன விதியின்படி, தனிமங்களின் பண்புகள் எதன் ஆவர்த்தனச் சார்பு ஆகும்?",
+"q_en": "According to the modern periodic law, the properties of elements are a periodic function of their:",
+"o_ta": [
+"அணு நிறை",
+"அணு எண்",
+"நியூட்ரான்களின் எண்ணிக்கை",
+"அணுக் கனஅளவு"
+],
+"o_en": [
+"Atomic mass",
+"Atomic number",
+"Number of neutrons",
+"Atomic volume"
+]
+},
+{
+"id": "P03-GK-4",
+"subject": "Geography",
+"q_ta": "அடிவளிமண்டலத்தின் (Troposphere) உயரம் எப்பகுதிக்கு மேலே மிக அதிகமாக உள்ளது?",
+"q_en": "The height of the troposphere is greatest over the:",
+"o_ta": [
+"துருவங்கள்",
+"கடகரேகை",
+"ஆர்க்டிக் வட்டம்",
+"நிலநடுக்கோடு"
+],
+"o_en": [
+"Poles",
+"Tropic of Cancer",
+"Arctic Circle",
+"Equator"
+]
+},
+{
+"id": "P03-GK-5",
+"subject": "History",
+"q_ta": "சமுத்திரகுப்தரின் வெற்றிகளைப் புகழும் பிரயாகை (அலகாபாத்) தூண் கல்வெட்டை இயற்றியவர் யார்?",
+"q_en": "Who composed the Prayag (Allahabad) Pillar inscription praising the conquests of Samudragupta?",
+"o_ta": [
+"பாணபட்டர்",
+"காளிதாசர்",
+"ஹரிசேனர்",
+"ரவிகீர்த்தி"
+],
+"o_en": [
+"Banabhatta",
+"Kalidasa",
+"Harisena",
+"Ravikirti"
+]
+},
+{
+"id": "P03-GK-6",
+"subject": "Physics",
+"q_ta": "60 கி.கி. நிறையுள்ள ஒருவரின் நிலவில் எடை என்ன? (புவியில் g = 9.8 மீ/வி², நிலவில் g புவியின் 1/6 பங்கு)",
+"q_en": "What is the weight on the Moon of a person of mass 60 kg? (g on Earth = 9.8 m/s²; g on the Moon = 1/6 of Earth's)",
+"o_ta": [
+"60 N",
+"98 N",
+"588 N",
+"10 N"
+],
+"o_en": [
+"60 N",
+"98 N",
+"588 N",
+"10 N"
+]
+},
+{
+"id": "P03-GK-7",
+"subject": "Biology",
+"q_ta": "கூற்று I: பித்தநீர் கல்லீரலில் உற்பத்தியாகி பித்தப்பையில் சேமிக்கப்படுகிறது.\nகூற்று II: பித்தநீரில் கொழுப்பைச் செரிக்கும் நொதிகள் உள்ளன.",
+"q_en": "Statement I: Bile is produced in the liver and stored in the gall bladder.\nStatement II: Bile contains enzymes that digest fats.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-8",
+"subject": "Geography",
+"q_ta": "கூற்று I: கொரியாலிஸ் விசை காற்றுகளை வட அரைக்கோளத்தில் வலப்புறமாகவும், தென் அரைக்கோளத்தில் இடப்புறமாகவும் திருப்புகிறது.\nகூற்று II: கொரியாலிஸ் விசை நிலநடுக்கோட்டில் பூஜ்ஜியமாகவும் துருவங்களில் அதிகபட்சமாகவும் இருக்கும்.",
+"q_en": "Statement I: The Coriolis force deflects winds to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.\nStatement II: The Coriolis force is zero at the equator and maximum at the poles.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-9",
+"subject": "Indian Polity",
+"q_ta": "இந்திய அரசியலமைப்பின் அரசு நெறிமுறைக் கோட்பாடுகள் (DPSP) எந்நாட்டு அரசியலமைப்பிலிருந்து பெறப்பட்டவை?",
+"q_en": "The Directive Principles of State Policy in the Indian Constitution were borrowed from the Constitution of:",
+"o_ta": [
+"அமெரிக்கா",
+"அயர்லாந்து",
+"இங்கிலாந்து",
+"கனடா"
+],
+"o_en": [
+"USA",
+"Ireland",
+"United Kingdom",
+"Canada"
+]
+},
+{
+"id": "P03-GK-10",
+"subject": "Environmental Science",
+"q_ta": "1987 ஆம் ஆண்டின் மாண்ட்ரீல் நெறிமுறையின் (Montreal Protocol) முதன்மை நோக்கம் எது?",
+"q_en": "The main aim of the Montreal Protocol (1987) is to:",
+"o_ta": [
+"ஓசோன் சிதைக்கும் பொருட்களைப் படிப்படியாக நீக்கி ஓசோன் படலத்தைப் பாதுகாத்தல்",
+"ஈரநிலங்களைப் பாதுகாத்தல்",
+"அபாயகரக் கழிவுகளின் எல்லை கடந்த நகர்வைக் கட்டுப்படுத்துதல்",
+"அழியும் உயிரினங்களின் வர்த்தகத்தைக் கட்டுப்படுத்துதல்"
+],
+"o_en": [
+"Protect the ozone layer by phasing out ozone-depleting substances",
+"Conserve wetlands",
+"Control trans-boundary movement of hazardous wastes",
+"Regulate trade in endangered species"
+]
+},
+{
+"id": "P03-GK-11",
+"subject": "Geography",
+"q_ta": "பொருத்துக:\nபட்டியல் I:\na. சமஅழுத்தக் கோடு (Isobar)\nb. சமமழைக் கோடு (Isohyet)\nc. சமவெப்பக் கோடு (Isotherm)\nd. சமஉவர்ப்புக் கோடு (Isohaline)\nபட்டியல் II:\n1. சம மழையளவு\n2. சம வளிமண்டல அழுத்தம்\n3. சம வெப்பநிலை\n4. சம கடல்நீர் உவர்ப்பு",
+"q_en": "Match the following:\nList I:\na. Isobar\nb. Isohyet\nc. Isotherm\nd. Isohaline\nList II:\n1. Equal rainfall\n2. Equal atmospheric pressure\n3. Equal temperature\n4. Equal ocean salinity",
+"o_ta": [
+"a-1, b-2, c-3, d-4",
+"a-2, b-1, c-4, d-3",
+"a-3, b-1, c-2, d-4",
+"a-2, b-1, c-3, d-4"
+],
+"o_en": [
+"a-1, b-2, c-3, d-4",
+"a-2, b-1, c-4, d-3",
+"a-3, b-1, c-2, d-4",
+"a-2, b-1, c-3, d-4"
+]
+},
+{
+"id": "P03-GK-12",
+"subject": "Chemistry",
+"q_ta": "ஆவர்த்தன அட்டவணையில் அதிக எலக்ட்ரான் கவர்தன்மை (electronegativity) கொண்ட தனிமம் எது?",
+"q_en": "Which element has the highest electronegativity in the periodic table?",
+"o_ta": [
+"ஆக்சிஜன்",
+"குளோரின்",
+"ஃப்ளூரின்",
+"நைட்ரஜன்"
+],
+"o_en": [
+"Oxygen",
+"Chlorine",
+"Fluorine",
+"Nitrogen"
+]
+},
+{
+"id": "P03-GK-13",
+"subject": "Physics",
+"q_ta": "500 N விசை 0.25 மீ² பரப்பின் மீது சீராகச் செயல்படுகிறது. அழுத்தம் எவ்வளவு?",
+"q_en": "A force of 500 N acts uniformly on an area of 0.25 m². What is the pressure?",
+"o_ta": [
+"125 Pa",
+"2000 Pa",
+"500 Pa",
+"1250 Pa"
+],
+"o_en": [
+"125 Pa",
+"2000 Pa",
+"500 Pa",
+"1250 Pa"
+]
+},
+{
+"id": "P03-GK-14",
+"subject": "Geography",
+"q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது? (உள்ளூர்க் காற்று – பகுதி)",
+"q_en": "Which pair is wrongly matched? (Local wind – Region)",
+"o_ta": [
+"சினூக் – ராக்கி மலைகள் (வட அமெரிக்கா)",
+"ஃபோன் – ஆல்ப்ஸ் மலைகள்",
+"சிராக்கோ – சஹாராவிலிருந்து மத்தியதரைக் கடல் பகுதிக்கு",
+"மிஸ்ட்ரல் – சஹாரா பாலைவனம்"
+],
+"o_en": [
+"Chinook – Rocky Mountains (North America)",
+"Foehn – Alps",
+"Sirocco – from the Sahara towards the Mediterranean",
+"Mistral – Sahara Desert"
+]
+},
+{
+"id": "P03-GK-15",
+"subject": "Biology",
+"q_ta": "இரைப்பையில் சுரக்கும் பெப்சின் நொதி எதன் மீது செயல்படுகிறது?",
+"q_en": "Pepsin secreted in the stomach acts on:",
+"o_ta": [
+"ஸ்டார்ச்",
+"புரதங்கள்",
+"கொழுப்புகள்",
+"நியூக்ளிக் அமிலங்கள்"
+],
+"o_en": [
+"Starch",
+"Proteins",
+"Fats",
+"Nucleic acids"
+]
+},
+{
+"id": "P03-GK-16",
+"subject": "Current Affairs",
+"q_ta": "நவம்பர் 2025 இல் நடைபெற்ற ஐ.நா. காலநிலை மாற்ற மாநாடு COP30 எங்கு நடைபெற்றது?",
+"q_en": "Where was the UN Climate Change Conference COP30 held in November 2025?",
+"o_ta": [
+"பாகு, அசர்பைஜான்",
+"துபாய், ஐ.அ.அமீரகம்",
+"பெலெம், பிரேசில்",
+"அண்டால்யா, துருக்கி"
+],
+"o_en": [
+"Baku, Azerbaijan",
+"Dubai, UAE",
+"Belém, Brazil",
+"Antalya, Türkiye"
+]
+},
+{
+"id": "P03-GK-17",
+"subject": "Geography",
+"q_ta": "கடல் மட்டத்தில் வெப்பநிலை 30°C. இயல்பு வெப்பக் குறைவு வீதம் (normal lapse rate) 1000 மீட்டருக்கு 6.5°C எனில், 3000 மீ உயரமுள்ள மலை உச்சியின் வெப்பநிலை என்ன?",
+"q_en": "The temperature at sea level is 30°C. If the normal lapse rate is 6.5°C per 1000 m, what is the temperature at the top of a 3000 m high mountain?",
+"o_ta": [
+"10.5°C",
+"19.5°C",
+"12°C",
+"15°C"
+],
+"o_en": [
+"10.5°C",
+"19.5°C",
+"12°C",
+"15°C"
+]
+},
+{
+"id": "P03-GK-18",
+"subject": "Diet & Nutrition",
+"q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது?",
+"q_en": "Which pair is wrongly matched?",
+"o_ta": [
+"குவாஷியார்கர் – புரதக் குறைபாடு",
+"மராஸ்மஸ் – புரதமும் கலோரியும் சேர்ந்த குறைபாடு",
+"முன்கழுத்துக் கழலை – அயோடின் குறைபாடு",
+"மாலைக்கண் நோய் – வைட்டமின் D குறைபாடு"
+],
+"o_en": [
+"Kwashiorkor – protein deficiency",
+"Marasmus – combined protein and calorie deficiency",
+"Goitre – iodine deficiency",
+"Night blindness – Vitamin D deficiency"
+]
+},
+{
+"id": "P03-GK-19",
+"subject": "Physics",
+"q_ta": "புவியின் மேற்பரப்பிலிருந்து விடுபடு திசைவேகம் சுமார் 11.2 கி.மீ/வி. இது எதனைச் சார்ந்தது?",
+"q_en": "The escape velocity from the Earth's surface is about 11.2 km/s. It depends on:",
+"o_ta": [
+"எறியப்படும் பொருளின் நிறை",
+"எறியப்படும் திசை",
+"புவியின் நிறை மற்றும் ஆரம்",
+"பொருளின் வடிவம்"
+],
+"o_en": [
+"The mass of the body projected",
+"The direction of projection",
+"The mass and radius of the Earth",
+"The shape of the body"
+]
+},
+{
+"id": "P03-GK-20",
+"subject": "Economy",
+"q_ta": "கூற்று I: இந்திய ரிசர்வ் வங்கி 1 ஏப்ரல் 1935 அன்று செயல்படத் தொடங்கியது.\nகூற்று II: ரிசர்வ் வங்கி 1969 இல் 14 வணிக வங்கிகளுடன் சேர்த்து நாட்டுடைமையாக்கப்பட்டது.",
+"q_en": "Statement I: The Reserve Bank of India began functioning on 1 April 1935.\nStatement II: The RBI was nationalised in 1969 along with 14 commercial banks.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-21",
+"subject": "Geography",
+"q_ta": "வானொலி அலைகளைப் புவிக்குத் திருப்பி எதிரொளிக்கும் அயனிமண்டலம் (Ionosphere) எந்த அடுக்கில் அமைந்துள்ளது?",
+"q_en": "The ionosphere, which reflects radio waves back to the Earth, lies in the:",
+"o_ta": [
+"அடிவளிமண்டலம்",
+"மீவளிமண்டலம்",
+"வெப்பவளிமண்டலம்",
+"புறவளிமண்டலம்"
+],
+"o_en": [
+"Troposphere",
+"Stratosphere",
+"Thermosphere",
+"Exosphere"
+]
+},
+{
+"id": "P03-GK-22",
+"subject": "Chemistry",
+"q_ta": "கூற்று I: ஒரு வரிசையில் (period) இடமிருந்து வலமாகச் செல்லும்போது அயனியாக்க ஆற்றல் பொதுவாக அதிகரிக்கிறது.\nகூற்று II: ஒரு வரிசையில் இடமிருந்து வலமாகச் செல்லும்போது அணு ஆரம் அதிகரிக்கிறது.",
+"q_en": "Statement I: Ionisation energy generally increases from left to right across a period.\nStatement II: Atomic radius increases from left to right across a period.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-23",
+"subject": "Physics",
+"q_ta": "பொருத்துக:\nபட்டியல் I:\na. பாஸ்கல் விதி\nb. ஆர்க்கிமிடிஸ் தத்துவம்\nc. பெர்னௌலி தத்துவம்\nd. பாயில் விதி\nபட்டியல் II:\n1. விமான இறக்கையில் மேல்நோக்கு உந்து\n2. நீரியல் தடை (hydraulic brake)\n3. பால்மானி (lactometer)\n4. மாறா வெப்பநிலையில் வாயுவின் அழுத்தம்–கனஅளவு தொடர்பு",
+"q_en": "Match the following:\nList I:\na. Pascal's law\nb. Archimedes' principle\nc. Bernoulli's principle\nd. Boyle's law\nList II:\n1. Lift on an aircraft wing\n2. Hydraulic brake\n3. Lactometer\n4. Pressure–volume relation of a gas at constant temperature",
+"o_ta": [
+"a-3, b-2, c-1, d-4",
+"a-2, b-3, c-1, d-4",
+"a-2, b-1, c-3, d-4",
+"a-4, b-3, c-1, d-2"
+],
+"o_en": [
+"a-3, b-2, c-1, d-4",
+"a-2, b-3, c-1, d-4",
+"a-2, b-1, c-3, d-4",
+"a-4, b-3, c-1, d-2"
+]
+},
+{
+"id": "P03-GK-24",
+"subject": "Biology",
+"q_ta": "பொருத்துக (நொதி – செயல்படும் பொருள்):\na. உமிழ்நீர் அமைலேஸ்\nb. டிரிப்சின்\nc. லைப்பேஸ்\nd. லாக்டேஸ்\n1. புரதங்கள்\n2. ஸ்டார்ச்\n3. கொழுப்புகள்\n4. லாக்டோஸ் (பால் சர்க்கரை)",
+"q_en": "Match (Enzyme – Substrate):\na. Salivary amylase\nb. Trypsin\nc. Lipase\nd. Lactase\n1. Proteins\n2. Starch\n3. Fats\n4. Lactose (milk sugar)",
+"o_ta": [
+"a-1, b-2, c-3, d-4",
+"a-2, b-3, c-1, d-4",
+"a-4, b-1, c-3, d-2",
+"a-2, b-1, c-3, d-4"
+],
+"o_en": [
+"a-1, b-2, c-3, d-4",
+"a-2, b-3, c-1, d-4",
+"a-4, b-1, c-3, d-2",
+"a-2, b-1, c-3, d-4"
+]
+},
+{
+"id": "P03-GK-25",
+"subject": "Geography",
+"q_ta": "கடகரேகை (Tropic of Cancer) பின்வரும் எந்த மாநிலத்தின் வழியாகச் செல்லவில்லை?",
+"q_en": "The Tropic of Cancer does NOT pass through which of the following states?",
+"o_ta": [
+"ஜார்கண்ட்",
+"மிசோரம்",
+"ஒடிசா",
+"திரிபுரா"
+],
+"o_en": [
+"Jharkhand",
+"Mizoram",
+"Odisha",
+"Tripura"
+]
+},
+{
+"id": "P03-GK-26",
+"subject": "Indian Polity",
+"q_ta": "கூற்று I: அடிப்படைக் கடமைகள் சுவரண் சிங் குழுவின் பரிந்துரைப்படி 1976 இன் 42 ஆவது திருத்தத்தால் சேர்க்கப்பட்டன.\nகூற்று II: அடிப்படை உரிமைகளைப் போலவே அடிப்படைக் கடமைகளும் நீதிமன்றங்களால் நேரடியாகச் செயல்படுத்தத்தக்கவை.",
+"q_en": "Statement I: Fundamental Duties were added by the 42nd Amendment, 1976, on the recommendation of the Swaran Singh Committee.\nStatement II: Like Fundamental Rights, Fundamental Duties are directly enforceable by the courts.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-27",
+"subject": "Environmental Science",
+"q_ta": "பின்வருவனவற்றுள் பசுமை இல்ல வாயு அல்லாதது எது?",
+"q_en": "Which of the following is NOT a greenhouse gas?",
+"o_ta": [
+"மீத்தேன்",
+"நைட்ரஸ் ஆக்சைடு",
+"நைட்ரஜன்",
+"நீராவி"
+],
+"o_en": [
+"Methane",
+"Nitrous oxide",
+"Nitrogen",
+"Water vapour"
+]
+},
+{
+"id": "P03-GK-28",
+"subject": "Physics",
+"q_ta": "ஒரு நீர்த்தொட்டியில் 10 மீ ஆழத்தில் நீரால் ஏற்படும் அழுத்தம் எவ்வளவு? (நீரின் அடர்த்தி = 1000 கி.கி/மீ³, g = 9.8 மீ/வி²; வளிமண்டல அழுத்தத்தைக் கணக்கில் கொள்ள வேண்டாம்)",
+"q_en": "What is the pressure due to water at a depth of 10 m in a tank? (Density of water = 1000 kg/m³, g = 9.8 m/s²; ignore atmospheric pressure)",
+"o_ta": [
+"9.8 kPa",
+"98 kPa",
+"980 kPa",
+"1 kPa"
+],
+"o_en": [
+"9.8 kPa",
+"98 kPa",
+"980 kPa",
+"1 kPa"
+]
+},
+{
+"id": "P03-GK-29",
+"subject": "History",
+"q_ta": "நாளந்தா மகாவிகாரையை (பல்கலைக்கழகம்) நிறுவியதாகக் கருதப்படும் குப்த அரசர் யார்?",
+"q_en": "Which Gupta ruler is credited with founding the Nalanda Mahavihara (university)?",
+"o_ta": [
+"முதலாம் சந்திரகுப்தர்",
+"ஸ்கந்தகுப்தர்",
+"ஹர்ஷவர்தனர்",
+"முதலாம் குமாரகுப்தர்"
+],
+"o_en": [
+"Chandragupta I",
+"Skandagupta",
+"Harshavardhana",
+"Kumaragupta I"
+]
+},
+{
+"id": "P03-GK-30",
+"subject": "Geography",
+"q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது? (வெப்பமண்டலப் புயலின் பெயர் – பகுதி)",
+"q_en": "Which pair is wrongly matched? (Name of tropical cyclone – Region)",
+"o_ta": [
+"டைஃபூன் – மெக்சிகோ வளைகுடா",
+"ஹரிகேன் – கரீபியன் கடல் / வட அட்லாண்டிக்",
+"வில்லி-வில்லி – வடமேற்கு ஆஸ்திரேலியா",
+"சைக்ளோன் – இந்தியப் பெருங்கடல் (வங்காள விரிகுடா)"
+],
+"o_en": [
+"Typhoon – Gulf of Mexico",
+"Hurricane – Caribbean Sea / North Atlantic",
+"Willy-willy – North-west Australia",
+"Cyclone – Indian Ocean (Bay of Bengal)"
+]
+},
+{
+"id": "P03-GK-31",
+"subject": "Chemistry",
+"q_ta": "ஒரு தனிமத்தின் எலக்ட்ரான் அமைப்பு 2, 8, 8, 2. அந்தத் தனிமம் எது?",
+"q_en": "An element has the electronic configuration 2, 8, 8, 2. The element is:",
+"o_ta": [
+"மெக்னீசியம்",
+"ஆர்கான்",
+"கால்சியம்",
+"ஸ்ட்ரான்ஷியம்"
+],
+"o_en": [
+"Magnesium",
+"Argon",
+"Calcium",
+"Strontium"
+]
+},
+{
+"id": "P03-GK-32",
+"subject": "Diet & Nutrition",
+"q_ta": "ஒரு சிற்றுண்டியில் 10 கி கொழுப்பு, 20 கி கார்போஹைட்ரேட், 5 கி புரதம் உள்ளன. அது தரும் தோராயமான ஆற்றல் எவ்வளவு? (கொழுப்பு 9 kcal/கி; கார்போஹைட்ரேட், புரதம் தலா 4 kcal/கி)",
+"q_en": "A snack contains 10 g fat, 20 g carbohydrate and 5 g protein. What is its approximate energy value? (Fat 9 kcal/g; carbohydrate and protein 4 kcal/g each)",
+"o_ta": [
+"140 kcal",
+"190 kcal",
+"245 kcal",
+"175 kcal"
+],
+"o_en": [
+"140 kcal",
+"190 kcal",
+"245 kcal",
+"175 kcal"
+]
+},
+{
+"id": "P03-GK-33",
+"subject": "Geography",
+"q_ta": "தமிழ்நாடு தனது ஆண்டு மழையின் பெரும்பகுதியை எந்தப் பருவத்தில் பெறுகிறது?",
+"q_en": "Tamil Nadu receives the bulk of its annual rainfall during the:",
+"o_ta": [
+"தென்மேற்குப் பருவக்காற்று (ஜூன்–செப்டம்பர்)",
+"வடகிழக்குப் பருவக்காற்று (அக்டோபர்–டிசம்பர்)",
+"குளிர்காலம் (ஜனவரி–பிப்ரவரி)",
+"கோடைகாலம் (மார்ச்–மே)"
+],
+"o_en": [
+"South-west monsoon (June–September)",
+"North-east monsoon (October–December)",
+"Winter season (January–February)",
+"Hot weather season (March–May)"
+]
+},
+{
+"id": "P03-GK-34",
+"subject": "Physics",
+"q_ta": "கூற்று I: சூரியனையும் கோளையும் இணைக்கும் கோடு சம கால இடைவெளிகளில் சம பரப்புகளைக் கடக்கிறது.\nகூற்று II: எனவே ஒரு கோள் சூரியனிலிருந்து மிகத் தொலைவில் (சேய்மைநிலை) இருக்கும்போது மிக வேகமாக நகர்கிறது.",
+"q_en": "Statement I: The line joining the Sun and a planet sweeps out equal areas in equal intervals of time.\nStatement II: Hence a planet moves fastest when it is farthest from the Sun (aphelion).",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-35",
+"subject": "Biology",
+"q_ta": "இரைப்பையில் ஹைட்ரோகுளோரிக் அமிலத்தைச் சுரக்கும் செல்கள் எவை?",
+"q_en": "Which cells of the gastric glands secrete hydrochloric acid?",
+"o_ta": [
+"முதன்மை (பெப்டிக்) செல்கள்",
+"பெரைட்டல் (ஆக்சின்டிக்) செல்கள்",
+"கோப்லெட் செல்கள்",
+"கூப்ஃபர் செல்கள்"
+],
+"o_en": [
+"Chief (peptic) cells",
+"Parietal (oxyntic) cells",
+"Goblet cells",
+"Kupffer cells"
+]
+},
+{
+"id": "P03-GK-36",
+"subject": "Current Affairs",
+"q_ta": "8 மார்ச் 2026 அன்று அகமதாபாத்தில் நடைபெற்ற ICC ஆடவர் T20 உலகக் கோப்பை 2026 இறுதிப் போட்டியில் இந்தியா எந்த அணியைத் தோற்கடித்தது?",
+"q_en": "In the final of the ICC Men's T20 World Cup 2026, played at Ahmedabad on 8 March 2026, India defeated:",
+"o_ta": [
+"ஆஸ்திரேலியா",
+"தென் ஆப்பிரிக்கா",
+"இங்கிலாந்து",
+"நியூசிலாந்து"
+],
+"o_en": [
+"Australia",
+"South Africa",
+"England",
+"New Zealand"
+]
+},
+{
+"id": "P03-GK-37",
+"subject": "Geography",
+"q_ta": "உலர்ந்த காற்றில் நைட்ரஜன், ஆக்சிஜனுக்கு அடுத்து மூன்றாவது அதிக அளவில் உள்ள வாயு எது?",
+"q_en": "After nitrogen and oxygen, which is the third most abundant gas in dry air?",
+"o_ta": [
+"ஆர்கான்",
+"கார்பன் டைஆக்சைடு",
+"நியான்",
+"ஹீலியம்"
+],
+"o_en": [
+"Argon",
+"Carbon dioxide",
+"Neon",
+"Helium"
+]
+},
+{
+"id": "P03-GK-38",
+"subject": "Economy",
+"q_ta": "அரசுப் பத்திரங்களை அடமானமாகக் கொண்டு ரிசர்வ் வங்கி வணிக வங்கிகளுக்குக் குறுகிய காலக் கடன் வழங்கும் வட்டி வீதம்:",
+"q_en": "The rate at which the RBI lends short-term funds to commercial banks against government securities is called the:",
+"o_ta": [
+"எதிர் ரெப்போ வீதம்",
+"ரொக்க இருப்பு விகிதம் (CRR)",
+"சட்டப்பூர்வ நீர்மை விகிதம் (SLR)",
+"ரெப்போ வீதம்"
+],
+"o_en": [
+"Reverse repo rate",
+"Cash Reserve Ratio (CRR)",
+"Statutory Liquidity Ratio (SLR)",
+"Repo rate"
+]
+},
+{
+"id": "P03-GK-39",
+"subject": "Physics",
+"q_ta": "இரு பொருள்களுக்கிடையேயான ஈர்ப்பு விசை F. இரு பொருள்களின் நிறைகளும் இருமடங்காக்கப்பட்டு, அவற்றுக்கிடையேயான தொலைவு மும்மடங்காக்கப்பட்டால் புதிய விசை என்ன?",
+"q_en": "The gravitational force between two bodies is F. If the mass of each body is doubled and the distance between them is tripled, the new force will be:",
+"o_ta": [
+"4F/9",
+"2F/3",
+"4F/3",
+"F/9"
+],
+"o_en": [
+"4F/9",
+"2F/3",
+"4F/3",
+"F/9"
+]
+},
+{
+"id": "P03-GK-40",
+"subject": "Environmental Science",
+"q_ta": "ஒரு உணவுச் சங்கிலியில் உற்பத்தியாளர்கள் 10,000 J ஆற்றலைச் சேமிக்கின்றனர். லிண்டமேனின் 10% விதிப்படி மூன்றாம் நிலை நுகர்வோருக்குக் கிடைக்கும் ஆற்றல் எவ்வளவு?",
+"q_en": "In a food chain, producers store 10,000 J of energy. According to Lindeman's 10% law, how much energy reaches the tertiary consumers?",
+"o_ta": [
+"1000 J",
+"100 J",
+"10 J",
+"1 J"
+],
+"o_en": [
+"1000 J",
+"100 J",
+"10 J",
+"1 J"
+]
+},
+{
+"id": "P03-GK-41",
+"subject": "Geography",
+"q_ta": "பொருத்துக:\nபட்டியல் I:\na. வாணிபக் காற்றுகள்\nb. மேற்கத்தியக் காற்றுகள்\nc. துருவக் கிழக்குக் காற்றுகள்\nd. அமைதி மண்டலம் (Doldrums)\nபட்டியல் II:\n1. நிலநடுக்கோட்டுத் தாழ்வழுத்த அமைதிப் பகுதி\n2. உபஅயனமண்டல உயர் அழுத்தம் → நிலநடுக்கோட்டுத் தாழ்வழுத்தம்\n3. உபஅயனமண்டல உயர் அழுத்தம் → உபதுருவத் தாழ்வழுத்தம்\n4. துருவ உயர் அழுத்தம் → உபதுருவத் தாழ்வழுத்தம்",
+"q_en": "Match the following:\nList I:\na. Trade winds\nb. Westerlies\nc. Polar easterlies\nd. Doldrums\nList II:\n1. Equatorial low-pressure calm belt\n2. Subtropical high → Equatorial low\n3. Subtropical high → Subpolar low\n4. Polar high → Subpolar low",
+"o_ta": [
+"a-3, b-2, c-4, d-1",
+"a-2, b-4, c-3, d-1",
+"a-2, b-3, c-4, d-1",
+"a-1, b-3, c-4, d-2"
+],
+"o_en": [
+"a-3, b-2, c-4, d-1",
+"a-2, b-4, c-3, d-1",
+"a-2, b-3, c-4, d-1",
+"a-1, b-3, c-4, d-2"
+]
+},
+{
+"id": "P03-GK-42",
+"subject": "Chemistry",
+"q_ta": "லாந்தனைடு சுருக்கத்தின் (lanthanide contraction) விளைவாகக் கிட்டத்தட்ட ஒரே அணு ஆரம் கொண்ட தனிம இணை எது?",
+"q_en": "As a result of the lanthanide contraction, which pair of elements has almost identical atomic radii?",
+"o_ta": [
+"Zr மற்றும் Hf",
+"Ti மற்றும் Zr",
+"Sc மற்றும் Y",
+"Cu மற்றும் Ag"
+],
+"o_en": [
+"Zr and Hf",
+"Ti and Zr",
+"Sc and Y",
+"Cu and Ag"
+]
+},
+{
+"id": "P03-GK-43",
+"subject": "Physics",
+"q_ta": "கூற்று I: புவிநிலைத் துணைக்கோள் (geostationary satellite) நிலநடுக்கோட்டுத் தளத்தில் சுமார் 36,000 கி.மீ. உயரத்தில் சுற்றுகிறது.\nகூற்று II: அதன் சுற்றுக்காலம் சுமார் 24 மணி நேரம்; இது புவியின் தற்சுழற்சிக் காலத்திற்குச் சமம்.",
+"q_en": "Statement I: A geostationary satellite orbits in the equatorial plane at a height of about 36,000 km.\nStatement II: Its time period is about 24 hours, equal to the Earth's period of rotation.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-44",
+"subject": "Biology",
+"q_ta": "சிறுகுடலில் உறிஞ்சும் பரப்பை அதிகரிக்கும் விரல் போன்ற நீட்சிகள் எவை?",
+"q_en": "The finger-like projections that increase the surface area for absorption in the small intestine are:",
+"o_ta": [
+"காற்றுநுண்ணறைகள் (Alveoli)",
+"குடலுறிஞ்சிகள் (Villi)",
+"நெஃப்ரான்கள்",
+"ருகே (Rugae)"
+],
+"o_en": [
+"Alveoli",
+"Villi",
+"Nephrons",
+"Rugae"
+]
+},
+{
+"id": "P03-GK-45",
+"subject": "Indian Polity",
+"q_ta": "பொருத்துக (விதி – அரசு நெறிமுறைக் கோட்பாடு):\na. விதி 40\nb. விதி 44\nc. விதி 48A\nd. விதி 50\n1. சுற்றுச்சூழல், காடுகள், வனவிலங்குப் பாதுகாப்பு\n2. கிராமப் பஞ்சாயத்துகள் அமைத்தல்\n3. நீதித்துறையை நிர்வாகத்துறையிலிருந்து பிரித்தல்\n4. பொது சிவில் சட்டம்",
+"q_en": "Match (Article – Directive Principle):\na. Article 40\nb. Article 44\nc. Article 48A\nd. Article 50\n1. Protection of environment, forests and wildlife\n2. Organisation of village panchayats\n3. Separation of judiciary from executive\n4. Uniform Civil Code",
+"o_ta": [
+"a-2, b-1, c-4, d-3",
+"a-4, b-2, c-1, d-3",
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-1, d-3"
+],
+"o_en": [
+"a-2, b-1, c-4, d-3",
+"a-4, b-2, c-1, d-3",
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-1, d-3"
+]
+},
+{
+"id": "P03-GK-46",
+"subject": "Geography",
+"q_ta": "இந்தியாவில் மிக அதிக சராசரி ஆண்டு மழை பெறும் இடம் எது?",
+"q_en": "Which place receives the highest average annual rainfall in India?",
+"o_ta": [
+"சிரபுஞ்சி",
+"ஆகும்பே",
+"மகாபலேஷ்வர்",
+"மௌசின்ராம்"
+],
+"o_en": [
+"Cherrapunji",
+"Agumbe",
+"Mahabaleshwar",
+"Mawsynram"
+]
+},
+{
+"id": "P03-GK-47",
+"subject": "Physics",
+"q_ta": "50 செ.மீ குவியத்தொலைவு கொண்ட குவிலென்சின் திறன் என்ன?",
+"q_en": "What is the power of a convex lens of focal length 50 cm?",
+"o_ta": [
+"+0.5 D",
+"+2 D",
+"−2 D",
+"+50 D"
+],
+"o_en": [
+"+0.5 D",
+"+2 D",
+"−2 D",
+"+50 D"
+]
+},
+{
+"id": "P03-GK-48",
+"subject": "Environmental Science",
+"q_ta": "பொருத்துக:\na. ராம்சார் உடன்படிக்கை\nb. CITES\nc. பேசல் உடன்படிக்கை\nd. ஸ்டாக்ஹோம் உடன்படிக்கை\n1. நிலைத்த கரிம மாசுபடுத்திகள் (POPs)\n2. ஈரநிலங்கள்\n3. அபாயகரக் கழிவுகளின் எல்லை கடந்த நகர்வு\n4. காட்டு உயிரினங்கள், தாவரங்களின் சர்வதேச வர்த்தகம்",
+"q_en": "Match the following:\na. Ramsar Convention\nb. CITES\nc. Basel Convention\nd. Stockholm Convention\n1. Persistent Organic Pollutants (POPs)\n2. Wetlands\n3. Trans-boundary movement of hazardous wastes\n4. International trade in wild fauna and flora",
+"o_ta": [
+"a-2, b-4, c-3, d-1",
+"a-2, b-3, c-4, d-1",
+"a-4, b-2, c-3, d-1",
+"a-1, b-4, c-3, d-2"
+],
+"o_en": [
+"a-2, b-4, c-3, d-1",
+"a-2, b-3, c-4, d-1",
+"a-4, b-2, c-3, d-1",
+"a-1, b-4, c-3, d-2"
+]
+},
+{
+"id": "P03-GK-49",
+"subject": "Geography",
+"q_ta": "இந்தியாவின் பருவமழைக்கு முந்தைய மழை / உள்ளூர்க் காற்று – பகுதி: தவறாகப் பொருத்தப்பட்ட இணை எது?",
+"q_en": "Pre-monsoon shower / local wind of India – Region: which pair is wrongly matched?",
+"o_ta": [
+"மாம்பழ மழை – கேரளம், கடலோரக் கர்நாடகம்",
+"கால்பைசாகி – மேற்கு வங்காளம்",
+"செர்ரி மலர் மழை (காபி மழை) – கர்நாடகம்",
+"லூ – அசாம் பள்ளத்தாக்கு"
+],
+"o_en": [
+"Mango showers – Kerala and coastal Karnataka",
+"Kalbaisakhi – West Bengal",
+"Cherry blossom (coffee) showers – Karnataka",
+"Loo – Assam valley"
+]
+},
+{
+"id": "P03-GK-50",
+"subject": "Chemistry",
+"q_ta": "அணு ஆரத்தின் ஏறுவரிசையை (சிறியது முதல் பெரியது) தேர்ந்தெடு: C, N, O, F",
+"q_en": "Choose the increasing order of atomic radius (smallest first): C, N, O, F",
+"o_ta": [
+"C < N < O < F",
+"F < O < N < C",
+"O < F < N < C",
+"N < C < F < O"
+],
+"o_en": [
+"C < N < O < F",
+"F < O < N < C",
+"O < F < N < C",
+"N < C < F < O"
+]
+},
+{
+"id": "P03-GK-51",
+"subject": "History",
+"q_ta": "பொருத்துக (ஆசிரியர் – நூல்):\na. பாணபட்டர்\nb. காளிதாசர்\nc. விசாகதத்தர்\nd. ஆரியபட்டர்\n1. முத்ராராட்சசம்\n2. ஆரியபட்டீயம்\n3. ஹர்ஷசரிதம்\n4. அபிஞான சாகுந்தலம்",
+"q_en": "Match (Author – Work):\na. Banabhatta\nb. Kalidasa\nc. Vishakhadatta\nd. Aryabhata\n1. Mudrarakshasa\n2. Aryabhatiya\n3. Harshacharita\n4. Abhijnana Shakuntalam",
+"o_ta": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-1, d-2",
+"a-1, b-4, c-3, d-2"
+],
+"o_en": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-1, d-2",
+"a-1, b-4, c-3, d-2"
+]
+},
+{
+"id": "P03-GK-52",
+"subject": "Diet & Nutrition",
+"q_ta": "கோபால்ட் உலோகத்தைக் கொண்டுள்ள வைட்டமின் எது?",
+"q_en": "Which vitamin contains the metal cobalt?",
+"o_ta": [
+"வைட்டமின் B1",
+"வைட்டமின் B12",
+"வைட்டமின் C",
+"வைட்டமின் K"
+],
+"o_en": [
+"Vitamin B1",
+"Vitamin B12",
+"Vitamin C",
+"Vitamin K"
+]
+},
+{
+"id": "P03-GK-53",
+"subject": "Geography",
+"q_ta": "கூற்று I: எல் நினோ என்பது பெரு கடற்கரைக்கு அப்பால் மத்திய, கிழக்கு நிலநடுக்கோட்டுப் பசிபிக் பெருங்கடலின் மேற்பரப்பு நீர் இயல்புக்கு மாறாக வெப்பமடைதல் ஆகும்.\nகூற்று II: எல் நினோ ஆண்டுகள் பொதுவாக இந்தியாவில் பலவீனமான தென்மேற்குப் பருவமழையுடன் தொடர்புடையவை.",
+"q_en": "Statement I: El Niño is the abnormal warming of surface waters of the central and eastern equatorial Pacific Ocean off the coast of Peru.\nStatement II: El Niño years are generally associated with a weaker south-west monsoon in India.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-54",
+"subject": "Physics",
+"q_ta": "ஒவ்வொன்றும் 6 Ω மின்தடை கொண்ட மூன்று மின்தடையாக்கிகள் பக்க இணைப்பில் (parallel) இணைக்கப்பட்டுள்ளன. தொகுபயன் மின்தடை என்ன?",
+"q_en": "Three resistors of 6 Ω each are connected in parallel. What is the effective resistance?",
+"o_ta": [
+"18 Ω",
+"3 Ω",
+"2 Ω",
+"9 Ω"
+],
+"o_en": [
+"18 Ω",
+"3 Ω",
+"2 Ω",
+"9 Ω"
+]
+},
+{
+"id": "P03-GK-55",
+"subject": "Biology",
+"q_ta": "பித்தப்பையைச் சுருங்கச் செய்து பித்தநீரை முன்சிறுகுடலுக்குள் வெளியேற்றத் தூண்டும் ஹார்மோன் எது?",
+"q_en": "Which hormone stimulates the gall bladder to contract and release bile into the duodenum?",
+"o_ta": [
+"காஸ்ட்ரின்",
+"செக்ரிட்டின்",
+"இன்சுலின்",
+"கோலிசிஸ்டோகைனின் (CCK)"
+],
+"o_en": [
+"Gastrin",
+"Secretin",
+"Insulin",
+"Cholecystokinin (CCK)"
+]
+},
+{
+"id": "P03-GK-56",
+"subject": "Economy",
+"q_ta": "பின்வருவனவற்றுள் ரிசர்வ் வங்கியின் தரம்சார் (தேர்ந்தெடுத்த) கடன் கட்டுப்பாட்டுக் கருவி எது?",
+"q_en": "Which of the following is a qualitative (selective) credit control tool of the RBI?",
+"o_ta": [
+"ரொக்க இருப்பு விகிதம் (CRR)",
+"அறிவுறுத்தல் (Moral suasion)",
+"திறந்த சந்தை நடவடிக்கைகள்",
+"வங்கி வீதம்"
+],
+"o_en": [
+"Cash Reserve Ratio (CRR)",
+"Moral suasion",
+"Open market operations",
+"Bank rate"
+]
+},
+{
+"id": "P03-GK-57",
+"subject": "Geography",
+"q_ta": "பின்வருவனவற்றுள் குளிர்ந்த கடல் நீரோட்டம் எது?",
+"q_en": "Which of the following is a cold ocean current?",
+"o_ta": [
+"வளைகுடா நீரோட்டம் (Gulf Stream)",
+"குரோஷியோ நீரோட்டம்",
+"ஹம்போல்ட் (பெரு) நீரோட்டம்",
+"பிரேசில் நீரோட்டம்"
+],
+"o_en": [
+"Gulf Stream",
+"Kuroshio Current",
+"Humboldt (Peru) Current",
+"Brazil Current"
+]
+},
+{
+"id": "P03-GK-58",
+"subject": "Static GK",
+"q_ta": "உலக வானிலை அமைப்பின் (WMO) தலைமையகம் எங்கு உள்ளது?",
+"q_en": "Where is the headquarters of the World Meteorological Organization (WMO)?",
+"o_ta": [
+"ஜெனீவா",
+"நைரோபி",
+"நியூயார்க்",
+"பாரிஸ்"
+],
+"o_en": [
+"Geneva",
+"Nairobi",
+"New York",
+"Paris"
+]
+},
+{
+"id": "P03-GK-59",
+"subject": "Chemistry",
+"q_ta": "எத்தைனில் (அசிட்டிலீன், C₂H₂) உள்ள கார்பன் அணுக்களின் இனக்கலப்பு (hybridisation) என்ன?",
+"q_en": "What is the hybridisation of the carbon atoms in ethyne (acetylene, C₂H₂)?",
+"o_ta": [
+"sp³",
+"sp²",
+"dsp²",
+"sp"
+],
+"o_en": [
+"sp³",
+"sp²",
+"dsp²",
+"sp"
+]
+},
+{
+"id": "P03-GK-60",
+"subject": "Geography",
+"q_ta": "கூற்று I: மேற்கத்தியக் கலக்கங்கள் (Western disturbances) மத்தியதரைக் கடல் பகுதியில் தோன்றி குளிர்காலத்தில் வடமேற்கு இந்தியாவை அடைகின்றன.\nகூற்று II: அவை தரும் குளிர்கால மழை கோதுமை போன்ற ரபி பயிர்களுக்குத் தீங்கானது.",
+"q_en": "Statement I: Western disturbances originate over the Mediterranean region and reach north-west India in winter.\nStatement II: The winter rain they bring is harmful to rabi crops such as wheat.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-61",
+"subject": "Physics",
+"q_ta": "கடல் மட்டத்தில் இயல்பான வளிமண்டல அழுத்தம் சுமார் எவ்வளவு?",
+"q_en": "Normal atmospheric pressure at sea level is about:",
+"o_ta": [
+"76 செ.மீ பாதரச உயரம்",
+"76 மி.மீ பாதரச உயரம்",
+"1 பாஸ்கல்",
+"10 செ.மீ பாதரச உயரம்"
+],
+"o_en": [
+"76 cm of mercury",
+"76 mm of mercury",
+"1 pascal",
+"10 cm of mercury"
+]
+},
+{
+"id": "P03-GK-62",
+"subject": "Geography",
+"q_ta": "இடி, மின்னல், கனமழை ஆகியவற்றுடன் தொடர்புடைய கருமையான, செங்குத்தாக உயர்ந்த மேகங்கள் எவை?",
+"q_en": "Dark, vertically towering clouds associated with thunder, lightning and heavy rain are:",
+"o_ta": [
+"கீற்று மேகங்கள் (Cirrus)",
+"படை மேகங்கள் (Stratus)",
+"கார்திரள் மேகங்கள் (Cumulonimbus)",
+"இடைப்படை மேகங்கள் (Altostratus)"
+],
+"o_en": [
+"Cirrus",
+"Stratus",
+"Cumulonimbus",
+"Altostratus"
+]
+},
+{
+"id": "P03-GK-63",
+"subject": "Biology",
+"q_ta": "மெண்டலின் ஒரு பண்புக் கலப்பில் (monohybrid cross) F₂ தலைமுறையின் புறத்தோற்ற விகிதம் என்ன?",
+"q_en": "What is the phenotypic ratio of the F₂ generation in Mendel's monohybrid cross?",
+"o_ta": [
+"1 : 2 : 1",
+"9 : 3 : 3 : 1",
+"1 : 1",
+"3 : 1"
+],
+"o_en": [
+"1 : 2 : 1",
+"9 : 3 : 3 : 1",
+"1 : 1",
+"3 : 1"
+]
+},
+{
+"id": "P03-GK-64",
+"subject": "Indian Polity",
+"q_ta": "அடிப்படைக் கடமைகள் இந்திய அரசியலமைப்பின் எப்பகுதியில், எந்த விதியில் இடம்பெற்றுள்ளன?",
+"q_en": "In which Part and Article of the Constitution are the Fundamental Duties contained?",
+"o_ta": [
+"பகுதி III, விதி 32",
+"பகுதி IVA, விதி 51A",
+"பகுதி IV, விதி 36",
+"பகுதி V, விதி 52"
+],
+"o_en": [
+"Part III, Article 32",
+"Part IVA, Article 51A",
+"Part IV, Article 36",
+"Part V, Article 52"
+]
+},
+{
+"id": "P03-GK-65",
+"subject": "Chemistry",
+"q_ta": "கூற்று I: போரான் எண்ம நிலையை முழுமையாகப் பெறாததால் BF₃ எலக்ட்ரான் இணையை ஏற்கும் லூயிஸ் அமிலமாகச் செயல்படுகிறது.\nகூற்று II: NH₃ தனி எலக்ட்ரான் இணையைத் தருவதால் லூயிஸ் காரமாகச் செயல்படுகிறது.",
+"q_en": "Statement I: BF₃ acts as a Lewis acid because boron has an incomplete octet and can accept an electron pair.\nStatement II: NH₃ acts as a Lewis base because it can donate its lone pair of electrons.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-66",
+"subject": "Environmental Science",
+"q_ta": "ஒளிவேதிப் புகைமூட்டத்தின் (photochemical smog) முக்கியக் கூறுகள் எவை?",
+"q_en": "The main constituents of photochemical smog are:",
+"o_ta": [
+"ஓசோன், PAN, நைட்ரஜன் ஆக்சைடுகள்",
+"சல்பர் டைஆக்சைடு, கரித்துகள்",
+"கார்பன் மோனாக்சைடு, மூடுபனி",
+"மீத்தேன், அம்மோனியா"
+],
+"o_en": [
+"Ozone, PAN and nitrogen oxides",
+"Sulphur dioxide and soot",
+"Carbon monoxide and fog",
+"Methane and ammonia"
+]
+},
+{
+"id": "P03-GK-67",
+"subject": "History",
+"q_ta": "டெல்லி மெஹ்ரௌலியில் உள்ள துருப்பிடிக்காத இரும்புத் தூண் எந்த அரச மரபுடன் தொடர்புடையது?",
+"q_en": "The rust-resistant Iron Pillar at Mehrauli, Delhi, is associated with which dynasty?",
+"o_ta": [
+"மௌரியர்",
+"குப்தர்",
+"குஷாணர்",
+"சோழர்"
+],
+"o_en": [
+"Mauryas",
+"Guptas",
+"Kushanas",
+"Cholas"
+]
+},
+{
+"id": "P03-GK-68",
+"subject": "Biology",
+"q_ta": "'பொதுக் கொடையாளர்' (universal donor) எனப்படும் இரத்த வகை எது?",
+"q_en": "Which blood group is called the 'universal donor'?",
+"o_ta": [
+"AB பாசிட்டிவ்",
+"A பாசிட்டிவ்",
+"O நெகட்டிவ்",
+"B நெகட்டிவ்"
+],
+"o_en": [
+"AB positive",
+"A positive",
+"O negative",
+"B negative"
+]
+},
+{
+"id": "P03-GK-69",
+"subject": "Geography",
+"q_ta": "தருமபுரி மாவட்டத்தில் உள்ள ஒகேனக்கல் அருவி எந்த ஆற்றில் அமைந்துள்ளது?",
+"q_en": "Hogenakkal Falls in Dharmapuri district is on which river?",
+"o_ta": [
+"காவிரி",
+"வைகை",
+"தாமிரபரணி",
+"பாலாறு"
+],
+"o_en": [
+"Kaveri",
+"Vaigai",
+"Thamirabarani",
+"Palar"
+]
+},
+{
+"id": "P03-GK-70",
+"subject": "Physics",
+"q_ta": "சிலிக்கானுடன் பின்வரும் எந்தத் தனிமத்தைச் சேர்த்தால் n-வகைக் குறைகடத்தி கிடைக்கும்?",
+"q_en": "Doping silicon with which of the following elements produces an n-type semiconductor?",
+"o_ta": [
+"போரான்",
+"அலுமினியம்",
+"காலியம்",
+"பாஸ்பரஸ்"
+],
+"o_en": [
+"Boron",
+"Aluminium",
+"Gallium",
+"Phosphorus"
+]
+},
+{
+"id": "P03-GK-71",
+"subject": "Diet & Nutrition",
+"q_ta": "கூற்று I: குழந்தைகளில் ரிக்கெட்ஸ் நோய் வைட்டமின் D குறைபாட்டால் ஏற்படுகிறது.\nகூற்று II: வைட்டமின் D ஒரு நீரில் கரையும் வைட்டமின் ஆகும்.",
+"q_en": "Statement I: Rickets in children is caused by deficiency of Vitamin D.\nStatement II: Vitamin D is a water-soluble vitamin.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-72",
+"subject": "Chemistry",
+"q_ta": "பொருத்துக (அறிவியலாளர் – பங்களிப்பு):\na. டாபெரைனர்\nb. நியூலேண்ட்ஸ்\nc. மெண்டலீஃப்\nd. மோஸ்லே\n1. எண்ம விதி (Law of octaves)\n2. அணு எண் அடிப்படை\n3. மும்மை விதி (Triads)\n4. அணு நிறை அடிப்படையிலான ஆவர்த்தன அட்டவணை",
+"q_en": "Match (Scientist – Contribution):\na. Döbereiner\nb. Newlands\nc. Mendeleev\nd. Moseley\n1. Law of octaves\n2. Atomic number as the basis\n3. Law of triads\n4. Periodic table based on atomic mass",
+"o_ta": [
+"a-1, b-3, c-4, d-2",
+"a-3, b-1, c-4, d-2",
+"a-3, b-4, c-1, d-2",
+"a-4, b-1, c-3, d-2"
+],
+"o_en": [
+"a-1, b-3, c-4, d-2",
+"a-3, b-1, c-4, d-2",
+"a-3, b-4, c-1, d-2",
+"a-4, b-1, c-3, d-2"
+]
+},
+{
+"id": "P03-GK-73",
+"subject": "Current Affairs",
+"q_ta": "நவம்பர் 2026 இல் நடைபெறும் ஐ.நா. காலநிலை மாற்ற மாநாடு COP31-ஐ நடத்தும் நாடு எது?",
+"q_en": "Which country hosts the UN Climate Change Conference COP31 in November 2026?",
+"o_ta": [
+"பிரேசில்",
+"அசர்பைஜான்",
+"துருக்கி (அண்டால்யா)",
+"ஐக்கிய அரபு அமீரகம்"
+],
+"o_en": [
+"Brazil",
+"Azerbaijan",
+"Türkiye (Antalya)",
+"United Arab Emirates"
+]
+},
+{
+"id": "P03-GK-74",
+"subject": "Geography",
+"q_ta": "கூற்று I: காற்று பனிநிலை வெப்பநிலைக்கு (dew point) குளிர்விக்கப்படும்போது அதன் ஒப்பு ஈரப்பதம் 100% ஆகிறது.\nகூற்று II: குளிர்ந்த காற்றை விட வெப்பமான காற்று குறைவான நீராவியையே தாங்க முடியும்.",
+"q_en": "Statement I: When air is cooled to its dew point, its relative humidity becomes 100%.\nStatement II: Warm air can hold less water vapour than cold air.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-75",
+"subject": "Biology",
+"q_ta": "மனித உணவுப்பாதையின் மிக நீளமான பகுதி எது?",
+"q_en": "Which is the longest part of the human alimentary canal?",
+"o_ta": [
+"பெருங்குடல்",
+"உணவுக்குழல்",
+"இரைப்பை",
+"சிறுகுடல்"
+],
+"o_en": [
+"Large intestine",
+"Oesophagus",
+"Stomach",
+"Small intestine"
+]
+},
+{
+"id": "P03-GK-76",
+"subject": "Environmental Science",
+"q_ta": "கூற்று I: ஓசோன் படலம் பெரும்பாலும் மீவளிமண்டலத்தில் (stratosphere) உள்ளது.\nகூற்று II: CFC-களிலிருந்து வெளியாகும் குளோரின் அணுக்கள் ஓசோன் மூலக்கூறுகளைச் சிதைக்கின்றன.",
+"q_en": "Statement I: The ozone layer lies mainly in the stratosphere.\nStatement II: Chlorine atoms released from CFCs break down ozone molecules.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I மற்றும் II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+]
+},
+{
+"id": "P03-GK-77",
+"subject": "Physics",
+"q_ta": "கடலின் ஆழத்தை அளக்கவும் நீருக்கடியில் உள்ள பொருள்களைக் கண்டறியவும் SONAR பயன்படுத்துவது:",
+"q_en": "To measure the depth of the sea and locate underwater objects, SONAR uses:",
+"o_ta": [
+"குற்றொலி அலைகள் (Infrasonic)",
+"மீயொலி அலைகள் (Ultrasonic)",
+"கேட்கக்கூடிய ஒலி",
+"நுண்ணலைகள்"
+],
+"o_en": [
+"Infrasonic waves",
+"Ultrasonic waves",
+"Audible sound",
+"Microwaves"
+]
+},
+{
+"id": "P03-GK-78",
+"subject": "Indian Polity",
+"q_ta": "86 ஆவது அரசியலமைப்புத் திருத்தத்திற்குப் (2002) பிறகு, விதி 45 அரசுக்கு எதை வழங்குமாறு வழிகாட்டுகிறது?",
+"q_en": "After the 86th Constitutional Amendment (2002), Article 45 directs the State to provide:",
+"o_ta": [
+"6–14 வயதுக் குழந்தைகளுக்கு இலவசக் கட்டாயக் கல்வி",
+"6 வயதுக்குட்பட்ட அனைத்துக் குழந்தைகளுக்கும் இளம்பருவப் பராமரிப்பும் கல்வியும்",
+"பள்ளிகளில் மதிய உணவு",
+"முதியோர் கல்வி"
+],
+"o_en": [
+"Free and compulsory education to children aged 6–14",
+"Early childhood care and education for all children below 6 years",
+"Midday meals in schools",
+"Adult education"
+]
+},
+{
+"id": "P03-GK-79",
+"subject": "History",
+"q_ta": "ஹர்ஷவர்தனர் ஆட்சிக் காலத்தில் இந்தியாவுக்கு வந்து நாளந்தாவில் பயின்ற சீனப் பயணி யார்?",
+"q_en": "Which Chinese traveller visited India during Harshavardhana's reign and studied at Nalanda?",
+"o_ta": [
+"பாஹியான்",
+"இட்சிங்",
+"மெகஸ்தனிஸ்",
+"யுவான் சுவாங்"
+],
+"o_en": [
+"Fa-Hien",
+"I-Tsing",
+"Megasthenes",
+"Hiuen Tsang (Xuanzang)"
+]
+},
+{
+"id": "P03-GK-80",
+"subject": "Static GK",
+"q_ta": "உலக வானிலை நாள் (World Meteorological Day) எப்போது கடைப்பிடிக்கப்படுகிறது?",
+"q_en": "World Meteorological Day is observed on:",
+"o_ta": [
+"மார்ச் 22",
+"மார்ச் 23",
+"ஜூன் 5",
+"செப்டம்பர் 16"
+],
+"o_en": [
+"22 March",
+"23 March",
+"5 June",
+"16 September"
+]
+},
+{
+"id": "P03-PSY-81",
+"subject": "Communication – English",
+"q_en": "Choose the correct verb: The number of cyclones that hit the coast this year ____ higher than last year.",
+"o_en": [
+"are",
+"were",
+"is",
+"have been"
+]
+},
+{
+"id": "P03-PSY-82",
+"subject": "Communication – English",
+"q_en": "Choose the correct verb: A number of candidates ____ absent for the physical test.",
+"o_en": [
+"was",
+"has",
+"is",
+"were"
+]
+},
+{
+"id": "P03-PSY-83",
+"subject": "Communication – English",
+"q_en": "Choose the correct verb: Bread and butter ____ my usual breakfast.",
+"o_en": [
+"are",
+"were",
+"have",
+"is"
+]
+},
+{
+"id": "P03-PSY-84",
+"subject": "Communication – English",
+"q_en": "Choose the correct verb: The jury ____ divided in their opinions.",
+"o_en": [
+"is",
+"was",
+"were",
+"has"
+]
+},
+{
+"id": "P03-PSY-85",
+"subject": "Communication – English",
+"q_en": "Choose the correct verb: Mathematics ____ my favourite subject.",
+"o_en": [
+"is",
+"are",
+"were",
+"have"
+]
+},
+{
+"id": "P03-PSY-86",
+"subject": "Communication – English",
+"q_en": "Choose the grammatically correct sentence.",
+"o_en": [
+"The police has arrested the thief.",
+"The police have arrested the thief.",
+"The police is arresting the thief yesterday.",
+"The police was arrested the thief."
+]
+},
+{
+"id": "P03-PSY-87",
+"subject": "Communication – English",
+"q_en": "Fill in the blank: He was accused ____ stealing the money.",
+"o_en": [
+"for",
+"with",
+"of",
+"on"
+]
+},
+{
+"id": "P03-PSY-88",
+"subject": "Communication – English",
+"q_en": "Change into passive voice: The villagers caught the thief.",
+"o_en": [
+"The thief was caught by the villagers.",
+"The thief is caught by the villagers.",
+"The thief had been caught by the villagers.",
+"The villagers were caught by the thief."
+]
+},
+{
+"id": "P03-PSY-89",
+"subject": "Communication – English",
+"q_en": "Choose the word closest in meaning to VIGILANT.",
+"o_en": [
+"Careless",
+"Watchful",
+"Lazy",
+"Timid"
+]
+},
+{
+"id": "P03-PSY-90",
+"subject": "Communication – English",
+"q_en": "One word for 'a person who cannot be corrected or reformed':",
+"o_en": [
+"Incorrigible",
+"Invincible",
+"Infallible",
+"Illegible"
+]
+},
+{
+"id": "P03-PSY-91",
+"subject": "Communication – Tamil",
+"q_ta": "'வெண்ணிலவு' – பிரித்து எழுதுக.",
+"o_ta": [
+"வெண் + நிலவு",
+"வெண்மை + நிலவு",
+"வெண்ணி + லவு",
+"வெண்ணில் + அவு"
+]
+},
+{
+"id": "P03-PSY-92",
+"subject": "Communication – Tamil",
+"q_ta": "'Satellite' என்ற ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்:",
+"o_ta": [
+"செயற்கைக்கோள்",
+"தொலைநோக்கி",
+"விண்கலம்",
+"வானூர்தி"
+]
+},
+{
+"id": "P03-PSY-93",
+"subject": "Communication – Tamil",
+"q_ta": "'உயர்வு' – என்பதன் எதிர்ச்சொல்:",
+"o_ta": [
+"மேன்மை",
+"சிறப்பு",
+"தாழ்வு",
+"பெருமை"
+]
+},
+{
+"id": "P03-PSY-94",
+"subject": "Communication – Tamil",
+"q_ta": "பிழையற்ற தொடரைத் தேர்ந்தெடு.",
+"o_ta": [
+"மாணவர்கள் மைதானத்தில் விளையாடினான்.",
+"மாணவர்கள் மைதானத்தில் விளையாடினர்.",
+"மாணவன் மைதானத்தில் விளையாடினர்.",
+"மாணவர்கள் மைதானத்தில் விளையாடியது."
+]
+},
+{
+"id": "P03-PSY-95",
+"subject": "Communication – Tamil",
+"q_ta": "'என்னே இயற்கையின் அழகு!' – இது எவ்வகை வாக்கியம்?",
+"o_ta": [
+"செய்தி வாக்கியம்",
+"வினா வாக்கியம்",
+"விழைவு வாக்கியம்",
+"உணர்ச்சி வாக்கியம்"
+]
+},
+{
+"id": "P03-PSY-96",
+"subject": "Numerical Analysis",
+"q_ta": "A : B = 2 : 3 மற்றும் B : C = 4 : 5 எனில், A : B : C = ?",
+"q_en": "If A : B = 2 : 3 and B : C = 4 : 5, then A : B : C = ?",
+"o_ta": [
+"2 : 3 : 5",
+"8 : 12 : 10",
+"8 : 12 : 15",
+"4 : 6 : 5"
+],
+"o_en": [
+"2 : 3 : 5",
+"8 : 12 : 10",
+"8 : 12 : 15",
+"4 : 6 : 5"
+]
+},
+{
+"id": "P03-PSY-97",
+"subject": "Mental Ability",
+"q_ta": "ஒரு குறியீட்டில் CLOUD என்பது DMPVE என எழுதப்படுகிறது. அதே குறியீட்டில் RAIN என்பது எவ்வாறு எழுதப்படும்?",
+"q_en": "In a code, CLOUD is written as DMPVE. How is RAIN written in that code?",
+"o_ta": [
+"SBJO",
+"QZHM",
+"SBKO",
+"TCJP"
+],
+"o_en": [
+"SBJO",
+"QZHM",
+"SBKO",
+"TCJP"
+]
+},
+{
+"id": "P03-PSY-98",
+"subject": "Logical Analysis",
+"q_ta": "கூற்றுகள்: எல்லா மேகங்களும் நீராவிகள். சில நீராவிகள் வாயுக்கள்.\nமுடிவுகள்: I. சில மேகங்கள் வாயுக்கள். II. சில வாயுக்கள் நீராவிகள்.",
+"q_en": "Statements: All clouds are vapours. Some vapours are gases.\nConclusions: I. Some clouds are gases. II. Some gases are vapours.",
+"o_ta": [
+"I மட்டும் பின்பற்றுகிறது",
+"II மட்டும் பின்பற்றுகிறது",
+"I, II இரண்டும் பின்பற்றுகின்றன",
+"எதுவும் பின்பற்றவில்லை"
+],
+"o_en": [
+"Only I follows",
+"Only II follows",
+"Both I and II follow",
+"Neither follows"
+]
+},
+{
+"id": "P03-PSY-99",
+"subject": "Information Handling",
+"q_ta": "60 மாணவர்கள் உள்ள வகுப்பில் 35 பேர் தேநீர், 30 பேர் காபி விரும்புகின்றனர்; 10 பேர் இரண்டையும் விரும்புகின்றனர். எத்தனை பேர் இரண்டையும் விரும்பவில்லை?",
+"q_en": "In a class of 60 students, 35 like tea and 30 like coffee; 10 like both. How many like neither?",
+"o_ta": [
+"15",
+"10",
+"0",
+"5"
+],
+"o_en": [
+"15",
+"10",
+"0",
+"5"
+]
+},
+{
+"id": "P03-PSY-100",
+"subject": "Numerical Analysis",
+"q_ta": "A ₹40,000-ஐ 12 மாதங்களுக்கும், B ₹60,000-ஐ 8 மாதங்களுக்கும் ஒரு தொழிலில் முதலீடு செய்தனர். மொத்த லாபம் ₹36,000 எனில் B-யின் பங்கு என்ன?",
+"q_en": "A invested ₹40,000 for 12 months and B invested ₹60,000 for 8 months in a business. If the total profit is ₹36,000, what is B's share?",
+"o_ta": [
+"₹21,600",
+"₹14,400",
+"₹18,000",
+"₹24,000"
+],
+"o_en": [
+"₹21,600",
+"₹14,400",
+"₹18,000",
+"₹24,000"
+]
+},
+{
+"id": "P03-PSY-101",
+"subject": "Mental Ability",
+"q_ta": "ஒரு குறியீட்டில் STORM என்பது MROTS என எழுதப்படுகிறது. அதே குறியீட்டில் CYCLONE என்பது:",
+"q_en": "In a code, STORM is written as MROTS. In the same code, CYCLONE is written as:",
+"o_ta": [
+"ENOLCYC",
+"ENOLYCC",
+"ENLOCYC",
+"EONLCYC"
+],
+"o_en": [
+"ENOLCYC",
+"ENOLYCC",
+"ENLOCYC",
+"EONLCYC"
+]
+},
+{
+"id": "P03-PSY-102",
+"subject": "Numerical Analysis",
+"q_ta": "₹1,800-ஐ 4 : 5 என்ற விகிதத்தில் பிரித்தால் பெரிய பங்கு எவ்வளவு?",
+"q_en": "If ₹1,800 is divided in the ratio 4 : 5, what is the larger share?",
+"o_ta": [
+"₹800",
+"₹900",
+"₹1,000",
+"₹1,200"
+],
+"o_en": [
+"₹800",
+"₹900",
+"₹1,000",
+"₹1,200"
+]
+},
+{
+"id": "P03-PSY-103",
+"subject": "Logical Analysis",
+"q_ta": "கூற்று: 'நுழைவுச் சீட்டு (hall ticket) இல்லாத தேர்வர்கள் தேர்வு அறைக்குள் அனுமதிக்கப்படமாட்டார்கள்.'\nமுடிவுகள்: I. நுழைவுச் சீட்டை மறந்து வரும் தேர்வர் அந்த மையத்தில் தேர்வு எழுத இயலாது. II. நுழைவுச் சீட்டு மட்டுமே சரிபார்க்கப்படும் ஒரே ஆவணம்.",
+"q_en": "Statement: 'Candidates without a hall ticket will not be allowed into the examination hall.'\nConclusions: I. A candidate who forgets the hall ticket cannot write the exam at that centre. II. The hall ticket is the only document that will be checked.",
+"o_ta": [
+"II மட்டும் பின்பற்றுகிறது",
+"எதுவும் பின்பற்றவில்லை",
+"I மட்டும் பின்பற்றுகிறது",
+"I, II இரண்டும் பின்பற்றுகின்றன"
+],
+"o_en": [
+"Only II follows",
+"Neither follows",
+"Only I follows",
+"Both I and II follow"
+]
+},
+{
+"id": "P03-PSY-104",
+"subject": "Information Handling",
+"q_ta": "மூன்று மாதங்களிலும் சேர்த்து அதிக மொத்த மழை பெற்ற மாவட்டம் எது?\nஅட்டவணை: நான்கு மாவட்டங்களின் வடகிழக்குப் பருவமழை (மி.மீ.)\nமாவட்டம் | அக் | நவ | டிச\nசென்னை | 280 | 410 | 190\nகடலூர் | 250 | 390 | 160\nநாகப்பட்டினம் | 300 | 450 | 230\nதிருவள்ளூர் | 220 | 350 | 150",
+"q_en": "Which district received the highest total rainfall over the three months?\nTable: North-east monsoon rainfall (mm) in four districts\nDistrict | Oct | Nov | Dec\nChennai | 280 | 410 | 190\nCuddalore | 250 | 390 | 160\nNagapattinam | 300 | 450 | 230\nTiruvallur | 220 | 350 | 150",
+"o_ta": [
+"சென்னை",
+"கடலூர்",
+"நாகப்பட்டினம்",
+"திருவள்ளூர்"
+],
+"o_en": [
+"Chennai",
+"Cuddalore",
+"Nagapattinam",
+"Tiruvallur"
+]
+},
+{
+"id": "P03-PSY-105",
+"subject": "Information Handling",
+"q_ta": "நான்கு மாவட்டங்களின் நவம்பர் மாதச் சராசரி மழை எவ்வளவு?\nஅட்டவணை: நான்கு மாவட்டங்களின் வடகிழக்குப் பருவமழை (மி.மீ.)\nமாவட்டம் | அக் | நவ | டிச\nசென்னை | 280 | 410 | 190\nகடலூர் | 250 | 390 | 160\nநாகப்பட்டினம் | 300 | 450 | 230\nதிருவள்ளூர் | 220 | 350 | 150",
+"q_en": "What is the average November rainfall of the four districts?\nTable: North-east monsoon rainfall (mm) in four districts\nDistrict | Oct | Nov | Dec\nChennai | 280 | 410 | 190\nCuddalore | 250 | 390 | 160\nNagapattinam | 300 | 450 | 230\nTiruvallur | 220 | 350 | 150",
+"o_ta": [
+"380 மி.மீ.",
+"400 மி.மீ.",
+"410 மி.மீ.",
+"420 மி.மீ."
+],
+"o_en": [
+"380 mm",
+"400 mm",
+"410 mm",
+"420 mm"
+]
+},
+{
+"id": "P03-PSY-106",
+"subject": "Information Handling",
+"q_ta": "கடலூரின் நவம்பர் மழை அதன் அக்டோபர் மழையை விட எத்தனை சதவீதம் அதிகம்?\nஅட்டவணை: நான்கு மாவட்டங்களின் வடகிழக்குப் பருவமழை (மி.மீ.)\nமாவட்டம் | அக் | நவ | டிச\nசென்னை | 280 | 410 | 190\nகடலூர் | 250 | 390 | 160\nநாகப்பட்டினம் | 300 | 450 | 230\nதிருவள்ளூர் | 220 | 350 | 150",
+"q_en": "By what percentage is Cuddalore's November rainfall more than its October rainfall?\nTable: North-east monsoon rainfall (mm) in four districts\nDistrict | Oct | Nov | Dec\nChennai | 280 | 410 | 190\nCuddalore | 250 | 390 | 160\nNagapattinam | 300 | 450 | 230\nTiruvallur | 220 | 350 | 150",
+"o_ta": [
+"56%",
+"140%",
+"35.9%",
+"64%"
+],
+"o_en": [
+"56%",
+"140%",
+"35.9%",
+"64%"
+]
+},
+{
+"id": "P03-PSY-107",
+"subject": "Mental Ability",
+"q_ta": "ஒரு குறியீட்டில் CAT = 24 எனில், DOG = ?",
+"q_en": "In a code, CAT = 24. Then DOG = ?",
+"o_ta": [
+"24",
+"26",
+"27",
+"25"
+],
+"o_en": [
+"24",
+"26",
+"27",
+"25"
+]
+},
+{
+"id": "P03-PSY-108",
+"subject": "Numerical Analysis",
+"q_ta": "A ₹15,000 முதலீட்டில் ஒரு தொழிலைத் தொடங்கினார். சில மாதங்களுக்குப் பின் B ₹20,000 உடன் சேர்ந்தார். ஆண்டு இறுதியில் லாபம் A : B = 3 : 2 என்ற விகிதத்தில் பகிரப்பட்டது. B எத்தனை மாதங்களுக்குப் பின் சேர்ந்தார்?",
+"q_en": "A started a business with ₹15,000. After some months, B joined with ₹20,000. At the end of the year the profit was shared as A : B = 3 : 2. After how many months did B join?",
+"o_ta": [
+"4",
+"5",
+"8",
+"6"
+],
+"o_en": [
+"4",
+"5",
+"8",
+"6"
+]
+},
+{
+"id": "P03-PSY-109",
+"subject": "Logical Analysis",
+"q_ta": "கூற்றுகள்: எந்த ஆறும் ஏரி அல்ல. எல்லா ஏரிகளும் குளங்கள்.\nமுடிவுகள்: I. சில குளங்கள் ஆறுகள் அல்ல. II. எந்தக் குளமும் ஆறு அல்ல.",
+"q_en": "Statements: No river is a lake. All lakes are ponds.\nConclusions: I. Some ponds are not rivers. II. No pond is a river.",
+"o_ta": [
+"I மட்டும் பின்பற்றுகிறது",
+"II மட்டும் பின்பற்றுகிறது",
+"I, II இரண்டும் பின்பற்றுகின்றன",
+"I அல்லது II ஏதேனும் ஒன்று பின்பற்றுகிறது"
+],
+"o_en": [
+"Only I follows",
+"Only II follows",
+"Both I and II follow",
+"Either I or II follows"
+]
+},
+{
+"id": "P03-PSY-110",
+"subject": "Mental Ability",
+"q_ta": "ஒரு குறியீட்டில் SUN என்பது HFM என எழுதப்படுகிறது. அதே குறியீட்டில் MOON என்பது:",
+"q_en": "In a code, SUN is written as HFM. In the same code, MOON is written as:",
+"o_ta": [
+"NMMN",
+"MLLN",
+"NLLN",
+"NLLM"
+],
+"o_en": [
+"NMMN",
+"MLLN",
+"NLLN",
+"NLLM"
+]
+},
+{
+"id": "P03-PSY-111",
+"subject": "Numerical Analysis",
+"q_ta": "4 மற்றும் 25 இன் இடைவிகிதம் (mean proportional) என்ன?",
+"q_en": "What is the mean proportional between 4 and 25?",
+"o_ta": [
+"14.5",
+"10",
+"100",
+"20"
+],
+"o_en": [
+"14.5",
+"10",
+"100",
+"20"
+]
+},
+{
+"id": "P03-PSY-112",
+"subject": "Logical Analysis",
+"q_ta": "ரோந்துப் பணியின்போது சாலையோரம் இரத்தம் வழியக் கிடக்கும் விபத்தில் சிக்கியவரை ஒரு உதவி ஆய்வாளர் காண்கிறார். அவர் முதலில் செய்ய வேண்டியது:",
+"q_en": "While on patrol, an SI finds a road-accident victim lying by the roadside, bleeding. What should he do FIRST?",
+"o_ta": [
+"வாகன எண்ணைக் குறித்துக்கொண்டு புறப்படுதல்",
+"உடனடி முதலுதவி செய்து பாதிக்கப்பட்டவரை மருத்துவமனைக்கு அனுப்புதல்",
+"பாதிக்கப்பட்டவரின் உறவினர்கள் வரும் வரை காத்திருத்தல்",
+"சுற்றியுள்ளவர்களை விசாரிக்கத் தொடங்குதல்"
+],
+"o_en": [
+"Note down the vehicle number and leave",
+"Arrange immediate first aid and shift the victim to hospital",
+"Wait for the victim's relatives to arrive",
+"Start questioning the bystanders"
+]
+},
+{
+"id": "P03-PSY-113",
+"subject": "Information Handling",
+"q_ta": "ரவியின் தற்போதைய வயது என்ன?\nதகவல் I: ரவி குமாரை விட 4 வயது மூத்தவர்.\nதகவல் II: குமாரின் வயது 24 வயதில் பாதி.",
+"q_en": "What is Ravi's present age?\nStatement I: Ravi is 4 years older than Kumar.\nStatement II: Kumar's age is half of 24 years.",
+"o_ta": [
+"தகவல் I மட்டுமே போதுமானது",
+"தகவல் II மட்டுமே போதுமானது",
+"I அல்லது II ஏதேனும் ஒன்று தனியே போதுமானது",
+"I, II இரண்டும் சேர்ந்தால்தான் போதுமானது"
+],
+"o_en": [
+"Statement I alone is sufficient",
+"Statement II alone is sufficient",
+"Either I or II alone is sufficient",
+"Both I and II together are needed"
+]
+},
+{
+"id": "P03-PSY-114",
+"subject": "Mental Ability",
+"q_ta": "ஒரு மொழியில்:\n'pit na sa' = 'heavy rain today'\n'sa lo ru' = 'today is cold'\n'na ru ki' = 'rain is good'\n'is' என்பதன் குறியீடு எது?",
+"q_en": "In a certain language:\n'pit na sa' = 'heavy rain today'\n'sa lo ru' = 'today is cold'\n'na ru ki' = 'rain is good'\nWhat is the code for 'is'?",
+"o_ta": [
+"sa",
+"na",
+"ru",
+"ki"
+],
+"o_en": [
+"sa",
+"na",
+"ru",
+"ki"
+]
+},
+{
+"id": "P03-PSY-115",
+"subject": "Numerical Analysis",
+"q_ta": "இரு சகோதரர்களின் தற்போதைய வயது விகிதம் 5 : 7. 6 ஆண்டுகளுக்குப் பின் விகிதம் 3 : 4 ஆகும். மூத்தவரின் தற்போதைய வயது என்ன?",
+"q_en": "The present ages of two brothers are in the ratio 5 : 7. After 6 years the ratio will be 3 : 4. What is the elder brother's present age?",
+"o_ta": [
+"35 ஆண்டுகள்",
+"42 ஆண்டுகள்",
+"30 ஆண்டுகள்",
+"28 ஆண்டுகள்"
+],
+"o_en": [
+"35 years",
+"42 years",
+"30 years",
+"28 years"
+]
+},
+{
+"id": "P03-PSY-116",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் அடுத்த எண் என்ன? 2, 5, 10, 17, 26, ?",
+"q_en": "Find the next number: 2, 5, 10, 17, 26, ?",
+"o_ta": [
+"35",
+"36",
+"37",
+"39"
+],
+"o_en": [
+"35",
+"36",
+"37",
+"39"
+]
+},
+{
+"id": "P03-PSY-117",
+"subject": "Information Handling",
+"q_ta": "ஒரு குடும்பத்தின் மாதச் செலவு ₹30,000 வட்ட விளக்கப்படத்தில் (pie chart) காட்டப்பட்டுள்ளது. வாடகைக்கான பகுதியின் கோணம் 72° எனில் வாடகைச் செலவு எவ்வளவு?",
+"q_en": "A family's monthly expenditure of ₹30,000 is shown in a pie chart. If the sector for rent has an angle of 72°, how much is spent on rent?",
+"o_ta": [
+"₹6,000",
+"₹7,200",
+"₹5,000",
+"₹8,000"
+],
+"o_en": [
+"₹6,000",
+"₹7,200",
+"₹5,000",
+"₹8,000"
+]
+},
+{
+"id": "P03-PSY-118",
+"subject": "Logical Analysis",
+"q_ta": "I. கர்நாடகத்தில் காவிரி நீர்ப்பிடிப்புப் பகுதியில் ஒரு வாரமாகக் கனமழை பெய்தது.\nII. மேட்டூர் அணையின் நீர்மட்டம் கூர்மையாக உயர்ந்தது.",
+"q_en": "I. Heavy rain lashed the Kaveri catchment area in Karnataka for a week.\nII. The water level in Mettur dam rose sharply.",
+"o_ta": [
+"I காரணம், II அதன் விளைவு",
+"II காரணம், I அதன் விளைவு",
+"இரண்டும் தனித்தனிக் காரணங்கள்",
+"இரண்டும் தனித்தனிக் காரணங்களின் விளைவுகள்"
+],
+"o_en": [
+"I is the cause and II is its effect",
+"II is the cause and I is its effect",
+"Both are independent causes",
+"Both are effects of independent causes"
+]
+},
+{
+"id": "P03-PSY-119",
+"subject": "Mental Ability",
+"q_ta": "தொடரில் அடுத்த எழுத்து என்ன? B, E, I, N, ?",
+"q_en": "Find the next letter: B, E, I, N, ?",
+"o_ta": [
+"S",
+"T",
+"R",
+"U"
+],
+"o_en": [
+"S",
+"T",
+"R",
+"U"
+]
+},
+{
+"id": "P03-PSY-120",
+"subject": "Numerical Analysis",
+"q_ta": "ஒரு பையில் ₹1, ₹2, ₹5 நாணயங்கள் 5 : 3 : 2 என்ற எண்ணிக்கை விகிதத்தில் உள்ளன. மொத்த மதிப்பு ₹63 எனில் ₹5 நாணயங்கள் எத்தனை?",
+"q_en": "A bag contains ₹1, ₹2 and ₹5 coins in the ratio 5 : 3 : 2 by number. If the total value is ₹63, how many ₹5 coins are there?",
+"o_ta": [
+"9",
+"15",
+"3",
+"6"
+],
+"o_en": [
+"9",
+"15",
+"3",
+"6"
+]
+},
+{
+"id": "P03-PSY-121",
+"subject": "Mental Ability",
+"q_ta": "காற்றுவேகமானி (Anemometer) : காற்றின் வேகம் :: ஈரப்பதமானி (Hygrometer) : ?",
+"q_en": "Anemometer : Wind speed :: Hygrometer : ?",
+"o_ta": [
+"மழையளவு",
+"அழுத்தம்",
+"வெப்பநிலை",
+"ஈரப்பதம்"
+],
+"o_en": [
+"Rainfall",
+"Pressure",
+"Temperature",
+"Humidity"
+]
+},
+{
+"id": "P03-PSY-122",
+"subject": "Numerical Analysis",
+"q_ta": "3, 5, 12 ஆகியவற்றின் நான்காம் விகிதசமம் (fourth proportional) என்ன?",
+"q_en": "What is the fourth proportional to 3, 5 and 12?",
+"o_ta": [
+"15",
+"20",
+"7.2",
+"36"
+],
+"o_en": [
+"15",
+"20",
+"7.2",
+"36"
+]
+},
+{
+"id": "P03-PSY-123",
+"subject": "Logical Analysis",
+"q_ta": "கூற்று: இந்திய வானிலை ஆய்வு மையத்தின் அறிவிப்பு – 'மீனவர்கள் அடுத்த மூன்று நாட்களுக்குக் கடலுக்குச் செல்ல வேண்டாம் என அறிவுறுத்தப்படுகிறார்கள்.'\nஅனுமானங்கள்: I. அடுத்த மூன்று நாட்களில் கடல் கொந்தளிப்பாக / வானிலை மோசமாக இருக்கும் என IMD எதிர்பார்க்கிறது. II. மீனவர்கள் பொதுவாக IMD அறிவுரைகளுக்குச் செவிசாய்க்கின்றனர்.",
+"q_en": "Statement: IMD notice – 'Fishermen are advised not to venture into the sea for the next three days.'\nAssumptions: I. The IMD expects rough sea / adverse weather in the next three days. II. Fishermen generally pay heed to IMD advisories.",
+"o_ta": [
+"I மட்டும் மறைந்துள்ளது",
+"II மட்டும் மறைந்துள்ளது",
+"I, II இரண்டும் மறைந்துள்ளன",
+"எதுவும் மறைந்திருக்கவில்லை"
+],
+"o_en": [
+"Only I is implicit",
+"Only II is implicit",
+"Both I and II are implicit",
+"Neither is implicit"
+]
+},
+{
+"id": "P03-PSY-124",
+"subject": "Mental Ability",
+"q_ta": "ஒரு குறியீட்டில் CAT என்பது DCW என எழுதப்படுகிறது. அதே குறியீட்டில் DOG என்பது:",
+"q_en": "In a code, CAT is written as DCW. In the same code, DOG is written as:",
+"o_ta": [
+"EPI",
+"EQJ",
+"FQJ",
+"EQK"
+],
+"o_en": [
+"EPI",
+"EQJ",
+"FQJ",
+"EQK"
+]
+},
+{
+"id": "P03-PSY-125",
+"subject": "Information Handling",
+"q_ta": "பத்தி: 'இவ்வாண்டு வடகிழக்குப் பருவமழை அம்மாவட்டத்துக்கு இயல்பை விட 20% கூடுதல் மழையைத் தந்தது. மாவட்டத்தின் பெரும்பாலான ஏரிகள் நிரம்பியுள்ளன; விவசாயிகள் வழக்கத்தை விட முன்னதாகவே சம்பா நடவைத் தொடங்கியுள்ளனர்.'\nபின்வருவனவற்றுள் உறுதியாக உண்மையானது எது?",
+"q_en": "Passage: 'This year the north-east monsoon gave the district 20% more rain than normal. Most tanks in the district are full, and farmers have begun samba transplanting earlier than usual.'\nWhich of the following is definitely true?",
+"o_ta": [
+"மாவட்டத்தின் ஒவ்வொரு ஏரியும் நிரம்பியுள்ளது",
+"மாவட்டத்தில் இவ்வாண்டு சாதனை அறுவடை கிடைக்கும்",
+"இவ்வாண்டு தென்மேற்குப் பருவமழை பொய்த்தது",
+"இவ்வாண்டு மாவட்டம் இயல்புக்கு மேல் வடகிழக்குப் பருவமழை பெற்றது"
+],
+"o_en": [
+"Every tank in the district is full",
+"The district will have a record harvest this year",
+"The south-west monsoon failed this year",
+"The district received above-normal north-east monsoon rain this year"
+]
+},
+{
+"id": "P03-PSY-126",
+"subject": "Numerical Analysis",
+"q_ta": "60 லிட்டர் கலவையில் பால் : நீர் = 2 : 1. விகிதத்தை 1 : 2 ஆக மாற்ற எத்தனை லிட்டர் நீர் சேர்க்க வேண்டும்?",
+"q_en": "A 60-litre mixture has milk and water in the ratio 2 : 1. How many litres of water must be added to make the ratio 1 : 2?",
+"o_ta": [
+"40",
+"80",
+"20",
+"60"
+],
+"o_en": [
+"40",
+"80",
+"20",
+"60"
+]
+},
+{
+"id": "P03-PSY-127",
+"subject": "Mental Ability",
+"q_ta": "ஒருவரைச் சுட்டிக்காட்டி காவ்யா கூறினார்: 'இவர் என் தாத்தாவின் ஒரே மகனுடைய மகன்.' அவர் காவ்யாவுக்கு என்ன உறவு?",
+"q_en": "Pointing to a man, Kavya said, 'He is the son of my grandfather's only son.' How is the man related to Kavya?",
+"o_ta": [
+"சகோதரன்",
+"தந்தை",
+"உறவுமுறைச் சகோதரன் (cousin)",
+"மாமா / சித்தப்பா"
+],
+"o_en": [
+"Brother",
+"Father",
+"Cousin",
+"Uncle"
+]
+},
+{
+"id": "P03-PSY-128",
+"subject": "Logical Analysis",
+"q_ta": "கூற்றுகள்: எல்லாப் பேனாக்களும் பென்சில்கள். எல்லாப் பென்சில்களும் அழிப்பான்கள். சில அழிப்பான்கள் அளவுகோல்கள்.\nமுடிவுகள்: I. எல்லாப் பேனாக்களும் அழிப்பான்கள். II. சில அளவுகோல்கள் பென்சில்கள். III. சில அழிப்பான்கள் பேனாக்கள்.",
+"q_en": "Statements: All pens are pencils. All pencils are erasers. Some erasers are scales.\nConclusions: I. All pens are erasers. II. Some scales are pencils. III. Some erasers are pens.",
+"o_ta": [
+"I மட்டும் பின்பற்றுகிறது",
+"I, II மட்டும் பின்பற்றுகின்றன",
+"I, III மட்டும் பின்பற்றுகின்றன",
+"மூன்றும் பின்பற்றுகின்றன"
+],
+"o_en": [
+"Only I follows",
+"Only I and II follow",
+"Only I and III follow",
+"All three follow"
+]
+},
+{
+"id": "P03-PSY-129",
+"subject": "Numerical Analysis",
+"q_ta": "ஒருவரின் சம்பளம் முதலில் 20% உயர்த்தப்பட்டுப் பின்னர் 20% குறைக்கப்பட்டது. மொத்த மாற்றம் என்ன?",
+"q_en": "A man's salary is first increased by 20% and then decreased by 20%. What is the net change?",
+"o_ta": [
+"மாற்றம் இல்லை",
+"4% உயர்வு",
+"4% குறைவு",
+"2% குறைவு"
+],
+"o_en": [
+"No change",
+"4% increase",
+"4% decrease",
+"2% decrease"
+]
+},
+{
+"id": "P03-PSY-130",
+"subject": "Mental Ability",
+"q_ta": "ஒருவர் 10 கி.மீ. வடக்கே நடந்து, வலப்புறம் திரும்பி 6 கி.மீ., மீண்டும் வலப்புறம் திரும்பி 18 கி.மீ. நடக்கிறார். தொடக்க இடத்திலிருந்து அவர் எவ்வளவு தொலைவில், எத்திசையில் உள்ளார்?",
+"q_en": "A man walks 10 km north, turns right and walks 6 km, then turns right again and walks 18 km. How far and in which direction is he from the starting point?",
+"o_ta": [
+"10 கி.மீ., தென்கிழக்கு",
+"10 கி.மீ., வடகிழக்கு",
+"14 கி.மீ., தென்கிழக்கு",
+"8 கி.மீ., தெற்கு"
+],
+"o_en": [
+"10 km, South-East",
+"10 km, North-East",
+"14 km, South-East",
+"8 km, South"
+]
+},
+{
+"id": "P03-PSY-131",
+"subject": "Information Handling",
+"q_ta": "ஒரு சதுரத்தின் பரப்பு என்ன?\nதகவல் I: அதன் மூலைவிட்டம் 10 செ.மீ.\nதகவல் II: அதன் சுற்றளவு 20√2 செ.மீ.",
+"q_en": "What is the area of a square?\nStatement I: Its diagonal is 10 cm.\nStatement II: Its perimeter is 20√2 cm.",
+"o_ta": [
+"தகவல் I மட்டுமே போதுமானது",
+"தகவல் II மட்டுமே போதுமானது",
+"I அல்லது II ஏதேனும் ஒன்று தனியே போதுமானது",
+"I, II இரண்டும் சேர்ந்தால்தான் போதுமானது"
+],
+"o_en": [
+"Statement I alone is sufficient",
+"Statement II alone is sufficient",
+"Either I or II alone is sufficient",
+"Both I and II together are needed"
+]
+},
+{
+"id": "P03-PSY-132",
+"subject": "Numerical Analysis",
+"q_ta": "360 மீ நீளமுள்ள ஒரு ரயில் மணிக்கு 72 கி.மீ. வேகத்தில் செல்கிறது. அது ஒரு மின்கம்பத்தைக் கடக்க எவ்வளவு நேரம் ஆகும்?",
+"q_en": "A train 360 m long runs at 72 km/h. How long will it take to cross a pole?",
+"o_ta": [
+"20 வினாடி",
+"18 வினாடி",
+"5 வினாடி",
+"36 வினாடி"
+],
+"o_en": [
+"20 s",
+"18 s",
+"5 s",
+"36 s"
+]
+},
+{
+"id": "P03-PSY-133",
+"subject": "Mental Ability",
+"q_ta": "ஒரு வரிசையில் ரவி மேலிருந்து 14 ஆவது இடத்திலும் கீழிருந்து 23 ஆவது இடத்திலும் உள்ளார். வரிசையில் மொத்தம் எத்தனை பேர்?",
+"q_en": "In a row, Ravi is 14th from the top and 23rd from the bottom. How many people are in the row?",
+"o_ta": [
+"37",
+"35",
+"38",
+"36"
+],
+"o_en": [
+"37",
+"35",
+"38",
+"36"
+]
+},
+{
+"id": "P03-PSY-134",
+"subject": "Logical Analysis",
+"q_ta": "கூற்று: 'SI எழுத்துத் தேர்வு ஒத்திவைக்கப்பட்டதாகப் போலிச் செய்திகள் சமூக ஊடகங்களில் பரவுகின்றன.'\nநடவடிக்கைகள்: I. தேர்வு வாரியம் தன் இணையதளத்திலும் ஊடகங்கள் வழியாகவும் அதிகாரபூர்வ விளக்கம் வெளியிட வேண்டும். II. மாநிலத்தில் அனைத்துச் சமூக ஊடகங்களையும் தடை செய்ய வேண்டும்.",
+"q_en": "Statement: 'Fake messages claiming that the SI written exam has been postponed are spreading on social media.'\nCourses of action: I. The recruitment board should issue an official clarification on its website and through the media. II. All social-media platforms should be banned in the state.",
+"o_ta": [
+"I மட்டும் பின்பற்றத்தக்கது",
+"II மட்டும் பின்பற்றத்தக்கது",
+"I, II இரண்டும் பின்பற்றத்தக்கவை",
+"எதுவும் பின்பற்றத்தக்கதல்ல"
+],
+"o_en": [
+"Only I follows",
+"Only II follows",
+"Both I and II follow",
+"Neither follows"
+]
+},
+{
+"id": "P03-PSY-135",
+"subject": "Mental Ability",
+"q_ta": "ஒரு நாளில் (24 மணி நேரம்) கடிகாரத்தின் மணி முள்ளும் நிமிட முள்ளும் எத்தனை முறை செங்கோணத்தில் (90°) அமையும்?",
+"q_en": "How many times in a day (24 hours) are the hour hand and the minute hand of a clock at right angles (90°)?",
+"o_ta": [
+"48",
+"44",
+"22",
+"24"
+],
+"o_en": [
+"48",
+"44",
+"22",
+"24"
+]
+},
+{
+"id": "P03-PSY-136",
+"subject": "Numerical Analysis",
+"q_ta": "₹5,000-க்கு ஆண்டுக்கு 8% தனிவட்டி வீதத்தில் 3 ஆண்டுகளுக்குப் பின் கிடைக்கும் மொத்தத் தொகை என்ன?",
+"q_en": "What is the amount on ₹5,000 at 8% per annum simple interest after 3 years?",
+"o_ta": [
+"₹6,200",
+"₹1,200",
+"₹6,298.56",
+"₹6,000"
+],
+"o_en": [
+"₹6,200",
+"₹1,200",
+"₹6,298.56",
+"₹6,000"
+]
+},
+{
+"id": "P03-PSY-137",
+"subject": "Mental Ability",
+"q_ta": "1 ஜனவரி 2026 வியாழக்கிழமை. 26 ஜனவரி 2026 (குடியரசு நாள்) என்ன கிழமை?",
+"q_en": "1 January 2026 was a Thursday. What day of the week was 26 January 2026 (Republic Day)?",
+"o_ta": [
+"ஞாயிறு",
+"செவ்வாய்",
+"திங்கள்",
+"புதன்"
+],
+"o_en": [
+"Sunday",
+"Tuesday",
+"Monday",
+"Wednesday"
+]
+},
+{
+"id": "P03-PSY-138",
+"subject": "Information Handling",
+"q_ta": "100 பேர் கொண்ட குழுவில் 50 பேர் தமிழ் நாளிதழ், 40 பேர் ஆங்கில நாளிதழ், 30 பேர் இந்தி நாளிதழ் படிக்கின்றனர். தமிழ் & ஆங்கிலம் 15, ஆங்கிலம் & இந்தி 10, தமிழ் & இந்தி 12 பேர்; மூன்றையும் படிப்பவர் 5 பேர். எத்தனை பேர் எந்த நாளிதழையும் படிப்பதில்லை?",
+"q_en": "In a group of 100 people, 50 read a Tamil daily, 40 an English daily and 30 a Hindi daily. 15 read Tamil & English, 10 English & Hindi and 12 Tamil & Hindi; 5 read all three. How many read none of the dailies?",
+"o_ta": [
+"7",
+"17",
+"22",
+"12"
+],
+"o_en": [
+"7",
+"17",
+"22",
+"12"
+]
+},
+{
+"id": "P03-PSY-139",
+"subject": "Mental Ability",
+"q_ta": "P, Q, R, S, T என்ற ஐவர் வடக்கு நோக்கி ஒரு வரிசையில் அமர்ந்துள்ளனர். R நடுவில் உள்ளார். P இடது ஓரத்தில் உள்ளார். T, R-க்கு உடனடி வலப்புறம் உள்ளார். Q, P-க்கு அருகில் இல்லை. இடமிருந்து இரண்டாவதாக அமர்ந்திருப்பவர் யார்?",
+"q_en": "Five friends P, Q, R, S and T sit in a row facing north. R is in the middle. P is at the extreme left. T is to the immediate right of R. Q is not next to P. Who sits second from the left?",
+"o_ta": [
+"Q",
+"S",
+"T",
+"R"
+],
+"o_en": [
+"Q",
+"S",
+"T",
+"R"
+]
+},
+{
+"id": "P03-PSY-140",
+"subject": "Numerical Analysis",
+"q_ta": "14 செ.மீ ஆரமுள்ள வட்டத்தின் பரப்பு என்ன? (π = 22/7)",
+"q_en": "What is the area of a circle of radius 14 cm? (π = 22/7)",
+"o_ta": [
+"88 செ.மீ²",
+"154 செ.மீ²",
+"308 செ.மீ²",
+"616 செ.மீ²"
+],
+"o_en": [
+"88 cm²",
+"154 cm²",
+"308 cm²",
+"616 cm²"
+]
+}
+]

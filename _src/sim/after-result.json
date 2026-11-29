@@ -1,0 +1,982 @@
+[
+{
+"id": "GK-1",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Physics"
+},
+{
+"id": "GK-2",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Physics"
+},
+{
+"id": "GK-3",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Physics"
+},
+{
+"id": "GK-4",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Physics"
+},
+{
+"id": "GK-5",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Physics"
+},
+{
+"id": "GK-6",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Physics"
+},
+{
+"id": "GK-7",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Physics"
+},
+{
+"id": "GK-8",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Physics"
+},
+{
+"id": "GK-9",
+"basis": "G",
+"good": false,
+"valid": null,
+"subject": "Physics"
+},
+{
+"id": "GK-10",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Physics"
+},
+{
+"id": "GK-11",
+"basis": "G",
+"good": false,
+"valid": null,
+"subject": "Physics"
+},
+{
+"id": "GK-12",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Chemistry"
+},
+{
+"id": "GK-13",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Chemistry"
+},
+{
+"id": "GK-14",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Chemistry"
+},
+{
+"id": "GK-15",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Chemistry"
+},
+{
+"id": "GK-16",
+"basis": "G",
+"good": true,
+"valid": null,
+"subject": "Chemistry"
+},
+{
+"id": "GK-17",
+"basis": "G",
+"good": false,
+"valid": null,
+"subject": "Chemistry"
+},
+{
+"id": "GK-18",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Chemistry"
+},
+{
+"id": "GK-19",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Biology"
+},
+{
+"id": "GK-20",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Biology"
+},
+{
+"id": "GK-21",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Biology"
+},
+{
+"id": "GK-22",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Biology"
+},
+{
+"id": "GK-23",
+"basis": "G",
+"good": false,
+"valid": null,
+"subject": "Biology"
+},
+{
+"id": "GK-24",
+"basis": "G",
+"good": false,
+"valid": null,
+"subject": "Biology"
+},
+{
+"id": "GK-25",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Biology"
+},
+{
+"id": "GK-26",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Diet & Nutrition"
+},
+{
+"id": "GK-27",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Diet & Nutrition"
+},
+{
+"id": "GK-28",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Diet & Nutrition"
+},
+{
+"id": "GK-29",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Environment"
+},
+{
+"id": "GK-30",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Environment"
+},
+{
+"id": "GK-31",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Environment"
+},
+{
+"id": "GK-32",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Environment"
+},
+{
+"id": "GK-33",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-34",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-35",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-36",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-37",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-38",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-39",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-40",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-41",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-42",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-43",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-44",
+"basis": "G",
+"good": false,
+"valid": null,
+"subject": "Geography"
+},
+{
+"id": "GK-45",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-46",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Geography"
+},
+{
+"id": "GK-47",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "History"
+},
+{
+"id": "GK-48",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "History"
+},
+{
+"id": "GK-49",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "History"
+},
+{
+"id": "GK-50",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "History"
+},
+{
+"id": "GK-51",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "History"
+},
+{
+"id": "GK-52",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "History"
+},
+{
+"id": "GK-53",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "History"
+},
+{
+"id": "GK-54",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "History"
+},
+{
+"id": "GK-55",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Polity"
+},
+{
+"id": "GK-56",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Polity"
+},
+{
+"id": "GK-57",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Polity"
+},
+{
+"id": "GK-58",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Polity"
+},
+{
+"id": "GK-59",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Polity"
+},
+{
+"id": "GK-60",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Polity"
+},
+{
+"id": "GK-61",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Polity"
+},
+{
+"id": "GK-62",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Polity"
+},
+{
+"id": "GK-63",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Economy"
+},
+{
+"id": "GK-64",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Economy"
+},
+{
+"id": "GK-65",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Economy"
+},
+{
+"id": "GK-66",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Economy"
+},
+{
+"id": "GK-67",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Economy"
+},
+{
+"id": "GK-68",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Current Affairs"
+},
+{
+"id": "GK-69",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Current Affairs"
+},
+{
+"id": "GK-70",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Current Affairs"
+},
+{
+"id": "GK-71",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Current Affairs"
+},
+{
+"id": "GK-72",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Current Affairs"
+},
+{
+"id": "GK-73",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Current Affairs"
+},
+{
+"id": "GK-74",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Static GK"
+},
+{
+"id": "GK-75",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Static GK"
+},
+{
+"id": "GK-76",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Static GK"
+},
+{
+"id": "GK-77",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Static GK"
+},
+{
+"id": "GK-78",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Static GK"
+},
+{
+"id": "GK-79",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Static GK"
+},
+{
+"id": "GK-80",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "Static GK"
+},
+{
+"id": "PSY-81",
+"basis": "G",
+"good": false,
+"valid": null,
+"subject": "English Usage"
+},
+{
+"id": "PSY-82",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "English Usage"
+},
+{
+"id": "PSY-83",
+"basis": "G",
+"good": false,
+"valid": null,
+"subject": "English Usage"
+},
+{
+"id": "PSY-84",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "English Usage"
+},
+{
+"id": "PSY-85",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "English Usage"
+},
+{
+"id": "PSY-86",
+"basis": "G",
+"good": false,
+"valid": null,
+"subject": "English Usage"
+},
+{
+"id": "PSY-87",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "English Usage"
+},
+{
+"id": "PSY-88",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "English Usage"
+},
+{
+"id": "PSY-89",
+"basis": "G",
+"good": true,
+"valid": null,
+"subject": "English Usage"
+},
+{
+"id": "PSY-90",
+"basis": "C",
+"good": true,
+"valid": true,
+"subject": "English Usage"
+},
+{
+"id": "PSY-91",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-92",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-93",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-94",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-95",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-96",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-97",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-98",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-99",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-100",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-101",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-102",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-103",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-104",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Numerical Ability"
+},
+{
+"id": "PSY-105",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-106",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-107",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-108",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-109",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-110",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-111",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-112",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-113",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-114",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-115",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-116",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Logical Analysis"
+},
+{
+"id": "PSY-117",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Information Handling"
+},
+{
+"id": "PSY-118",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Information Handling"
+},
+{
+"id": "PSY-119",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Information Handling"
+},
+{
+"id": "PSY-120",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Information Handling"
+},
+{
+"id": "PSY-121",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Information Handling"
+},
+{
+"id": "PSY-122",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Information Handling"
+},
+{
+"id": "PSY-123",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Information Handling"
+},
+{
+"id": "PSY-124",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Information Handling"
+},
+{
+"id": "PSY-125",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-126",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-127",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-128",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-129",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-130",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-131",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-132",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-133",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-134",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-135",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-136",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-137",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-138",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-139",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+},
+{
+"id": "PSY-140",
+"basis": "M",
+"good": true,
+"valid": null,
+"subject": "Mental Ability"
+}
+]

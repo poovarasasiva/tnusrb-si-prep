@@ -1,0 +1,482 @@
+[
+ {
+  "n": 81,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – தேவநேயப் பாவாணர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மொழிஞாயிறு' என்று போற்றப்படுபவர்",
+  "q_en": "Who is honoured as 'Mozhignaayiru' (Sun of Language)?",
+  "o_ta": [
+   "மறைமலை அடிகள்",
+   "தேவநேயப் பாவாணர்",
+   "கால்டுவெல்",
+   "பெருஞ்சித்திரனார்"
+  ],
+  "o_en": [
+   "Maraimalai Adigal",
+   "Devaneya Paavanar",
+   "Caldwell",
+   "Perunchithiranaar"
+  ],
+  "ans": "B",
+  "exp_en": "Devaneya Paavanar, the etymologist who headed the Tamil etymological dictionary project, is called Mozhignaayiru.",
+  "exp_ta": "செந்தமிழ்ச் சொற்பிறப்பியல் அகரமுதலித் திட்ட இயக்குநராக இருந்த தேவநேயப் பாவாணர் 'மொழிஞாயிறு' எனப் போற்றப்படுகிறார்."
+ },
+ {
+  "n": 82,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ்த் தொண்டு – அயல்நாட்டு அறிஞர்கள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) கால்டுவெல்\nb) வீரமாமுனிவர்\nc) ஜி.யு. போப்\nd) சீகன்பால்கு\n1) தேம்பாவணி\n2) திருவாசக ஆங்கில மொழிபெயர்ப்பு\n3) தரங்கம்பாடியில் அச்சுக்கூடம்\n4) திராவிட மொழிகளின் ஒப்பிலக்கணம்",
+  "q_en": "Match the scholars with their contributions:\na) Caldwell b) Veeramamunivar c) G.U. Pope d) Ziegenbalg\n1) Thembaavani 2) English translation of Thiruvasagam 3) Printing press at Tharangambadi 4) Comparative Grammar of the Dravidian Languages",
+  "o_ta": [
+   "a-1, b-4, c-2, d-3",
+   "a-4, b-1, c-3, d-2",
+   "a-4, b-2, c-1, d-3",
+   "a-4, b-1, c-2, d-3"
+  ],
+  "o_en": [
+   "a-1, b-4, c-2, d-3",
+   "a-4, b-1, c-3, d-2",
+   "a-4, b-2, c-1, d-3",
+   "a-4, b-1, c-2, d-3"
+  ],
+  "ans": "D",
+  "exp_en": "Caldwell – Comparative Grammar of the Dravidian languages; Veeramamunivar – Thembaavani; G.U. Pope – Thiruvasagam in English; Ziegenbalg – printing press at Tranquebar.",
+  "exp_ta": "கால்டுவெல் – திராவிட மொழிகளின் ஒப்பிலக்கணம்; வீரமாமுனிவர் – தேம்பாவணி; ஜி.யு. போப் – திருவாசக மொழிபெயர்ப்பு; சீகன்பால்கு – தரங்கம்பாடி அச்சுக்கூடம்."
+ },
+ {
+  "n": 83,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – திரு.வி.க.",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'தமிழ்த் தென்றல்' என்று அழைக்கப்படுபவர்",
+  "q_en": "Who is called 'Thamizh Thendral'?",
+  "o_ta": [
+   "மு. வரதராசனார்",
+   "ரா.பி. சேதுப்பிள்ளை",
+   "திரு.வி. கலியாணசுந்தரனார்",
+   "கி.ஆ.பெ. விசுவநாதம்"
+  ],
+  "o_en": [
+   "Mu. Varadarasanar",
+   "Ra.Pi. Sethu Pillai",
+   "Thiru.Vi. Kalyanasundaranar",
+   "Ki.Aa.Pe. Viswanatham"
+  ],
+  "ans": "C",
+  "exp_en": "Thiru.Vi.Ka., known for his gentle, flowing Tamil prose and speeches, is called Thamizh Thendral.",
+  "exp_ta": "இனிய மென்மையான தமிழ் நடைக்காக திரு.வி.க. 'தமிழ்த் தென்றல்' எனப் போற்றப்படுகிறார்."
+ },
+ {
+  "n": 84,
+  "subject": "Tamil Grammar",
+  "topic": "இலக்கண நூல்கள் – தொல்காப்பியம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தொல்காப்பியத்துக்குச் சிறப்புப் பாயிரம் பாடியவர்",
+  "q_en": "Who composed the 'sirappup paayiram' (preface) of Tholkaappiyam?",
+  "o_ta": [
+   "அதங்கோட்டாசான்",
+   "பனம்பாரனார்",
+   "தொல்காப்பியர்",
+   "பவணந்தி முனிவர்"
+  ],
+  "o_en": [
+   "Athangottaasaan",
+   "Panambaaranaar",
+   "Tholkaappiyar",
+   "Pavananthi Munivar"
+  ],
+  "ans": "B",
+  "exp_en": "Panambaaranaar, a fellow student of Tholkaappiyar, wrote the preface. Athangottaasaan presided over the assembly where the work was presented – a common trap.",
+  "exp_ta": "தொல்காப்பியரின் உடன் பயின்ற பனம்பாரனார் சிறப்புப் பாயிரம் பாடினார். நூல் அரங்கேறிய அவைக்குத் தலைமை தாங்கியவர் அதங்கோட்டாசான்."
+ },
+ {
+  "n": 85,
+  "subject": "Tamil Grammar",
+  "topic": "இலக்கண நூல்கள் – நூல் / ஆசிரியர்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) நன்னூல்\nb) தண்டியலங்காரம்\nc) புறப்பொருள் வெண்பாமாலை\nd) யாப்பருங்கலக் காரிகை\n1) ஐயனாரிதனார்\n2) அமிதசாகரர்\n3) பவணந்தி முனிவர்\n4) தண்டி",
+  "q_en": "Match the grammar works with their authors:\na) Nannool b) Thandiyalangaaram c) Purapporul Venbaamaalai d) Yaapparungalak Kaarigai\n1) Aiyanaarithanaar 2) Amithasaagarar 3) Pavananthi Munivar 4) Thandi",
+  "o_ta": [
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "o_en": [
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "Nannool – Pavananthi; Thandiyalangaaram – Thandi; Purapporul Venbaamaalai – Aiyanaarithanaar; Yaapparungalak Kaarigai – Amithasaagarar.",
+  "exp_ta": "நன்னூல் – பவணந்தி முனிவர்; தண்டியலங்காரம் – தண்டி; புறப்பொருள் வெண்பாமாலை – ஐயனாரிதனார்; யாப்பருங்கலக் காரிகை – அமிதசாகரர்."
+ },
+ {
+  "n": 86,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – திராவிட மொழிக் குடும்பம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "வடதிராவிட மொழிகளுள் ஒன்று எது?",
+  "q_en": "Which of these is a North Dravidian language?",
+  "o_ta": [
+   "துளு",
+   "கோண்டி",
+   "குடகு",
+   "பிராகுயி"
+  ],
+  "o_en": [
+   "Tulu",
+   "Gondi",
+   "Kodagu",
+   "Brahui"
+  ],
+  "ans": "D",
+  "exp_en": "North Dravidian: Kurukh, Malto, Brahui. Gondi is Central Dravidian; Tulu and Kodagu are South Dravidian.",
+  "exp_ta": "வடதிராவிட மொழிகள்: குரூக், மால்தோ, பிராகுயி. கோண்டி – நடுத்திராவிடம்; துளு, குடகு – தென்திராவிடம்."
+ },
+ {
+  "n": 87,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – செம்மொழி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தமிழுக்கு அடுத்து இந்தியாவில் இரண்டாவதாகச் செம்மொழியாக அறிவிக்கப்பட்ட மொழி",
+  "q_en": "Which language was the second, after Tamil, to be declared a classical language in India?",
+  "o_ta": [
+   "தெலுங்கு",
+   "கன்னடம்",
+   "சமஸ்கிருதம்",
+   "மலையாளம்"
+  ],
+  "o_en": [
+   "Telugu",
+   "Kannada",
+   "Sanskrit",
+   "Malayalam"
+  ],
+  "ans": "C",
+  "exp_en": "Tamil (2004) was followed by Sanskrit (2005), Telugu and Kannada (2008), Malayalam (2013) and Odia (2014).",
+  "exp_ta": "தமிழ் (2004), சமஸ்கிருதம் (2005), தெலுங்கு, கன்னடம் (2008), மலையாளம் (2013), ஒடியா (2014)."
+ },
+ {
+  "n": 88,
+  "subject": "Tamil Prose GK",
+  "topic": "தொல்லியல் – கீழடி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கீழடி அகழாய்வு நடைபெறும் இடம் எந்த மாவட்டத்தில் உள்ளது?",
+  "q_en": "Keezhadi excavation site is in which district?",
+  "o_ta": [
+   "மதுரை",
+   "சிவகங்கை",
+   "இராமநாதபுரம்",
+   "விருதுநகர்"
+  ],
+  "o_en": [
+   "Madurai",
+   "Sivaganga",
+   "Ramanathapuram",
+   "Virudhunagar"
+  ],
+  "ans": "B",
+  "exp_en": "Keezhadi lies on the Vaigai river bank in Sivaganga district, close to Madurai city – hence the Madurai trap.",
+  "exp_ta": "வைகை ஆற்றங்கரையில் உள்ள கீழடி சிவகங்கை மாவட்டத்தில் உள்ளது; மதுரைக்கு அருகில் இருப்பதால் 'மதுரை' என்பது தவறான தேர்வு."
+ },
+ {
+  "n": 89,
+  "subject": "Tamil Prose GK",
+  "topic": "நாட்டுப்புறக் கலைகள் – தோல்பாவைக் கூத்து",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "விளக்கொளியின் உதவியால் திரையில் பாவைகளின் நிழலை விழச் செய்து கதை சொல்லும் கலை",
+  "q_en": "Which art tells a story by casting the shadows of puppets on a screen using lamplight?",
+  "o_ta": [
+   "தோல்பாவைக் கூத்து",
+   "தெருக்கூத்து",
+   "ஒயிலாட்டம்",
+   "மயிலாட்டம்"
+  ],
+  "o_en": [
+   "Tholpaavai kooththu (leather puppetry)",
+   "Therukkooththu",
+   "Oyilaattam",
+   "Mayilaattam"
+  ],
+  "ans": "A",
+  "exp_en": "Tholpaavai kooththu uses leather puppets behind a lit cloth screen to narrate epics. The others are performed by people, not shadows.",
+  "exp_ta": "தோலால் ஆன பாவைகளை விளக்கொளியில் திரையில் நிழலாக இயக்கிக் கதை சொல்வது தோல்பாவைக் கூத்து."
+ },
+ {
+  "n": 90,
+  "subject": "Tamil Prose GK",
+  "topic": "பண்பாடு – தஞ்சைப் பெரிய கோவில்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தஞ்சைப் பெரிய கோவிலைக் கட்டியவர்",
+  "q_en": "Who built the Thanjavur Big Temple?",
+  "o_ta": [
+   "முதலாம் இராசேந்திர சோழன்",
+   "இரண்டாம் நரசிம்மவர்மன்",
+   "கரிகால் சோழன்",
+   "முதலாம் இராசராச சோழன்"
+  ],
+  "o_en": [
+   "Rajendra Chola I",
+   "Narasimhavarman II",
+   "Karikaal Chola",
+   "Rajaraja Chola I"
+  ],
+  "ans": "D",
+  "exp_en": "Rajaraja Chola I built the Brihadeeswarar (Big) Temple at Thanjavur. Rajendra I built Gangaikonda Cholapuram; Narasimhavarman II built the Kailasanathar temple.",
+  "exp_ta": "தஞ்சைப் பெரிய கோவில் – முதலாம் இராசராசன். கங்கைகொண்ட சோழபுரம் – முதலாம் இராசேந்திரன்; காஞ்சி கைலாசநாதர் கோவில் – இரண்டாம் நரசிம்மவர்மன்."
+ },
+ {
+  "n": 91,
+  "subject": "Tamil Prose GK",
+  "topic": "அறிவியல் ஆளுமைகள் – அப்துல் கலாம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "ஏ.பி.ஜே. அப்துல் கலாமின் தன்வரலாற்று நூலின் தமிழ்ப் பெயர்",
+  "q_en": "Tamil title of A.P.J. Abdul Kalam's autobiography:",
+  "o_ta": [
+   "இந்தியா 2020",
+   "எழுச்சி தீபங்கள்",
+   "அக்னிச் சிறகுகள்",
+   "என் சரித்திரம்"
+  ],
+  "o_en": [
+   "India 2020",
+   "Ezhuchi Theebangal",
+   "Agni Siragugal (Wings of Fire)",
+   "En Sarithiram"
+  ],
+  "ans": "C",
+  "exp_en": "Wings of Fire = Agni Siragugal. India 2020 and Ezhuchi Theebangal (Ignited Minds) are his other books; En Sarithiram is U.Ve.Sa.'s autobiography.",
+  "exp_ta": "Wings of Fire – அக்னிச் சிறகுகள். இந்தியா 2020, எழுச்சி தீபங்கள் – கலாமின் பிற நூல்கள்; என் சரித்திரம் – உ.வே.சா."
+ },
+ {
+  "n": 92,
+  "subject": "Tamil Prose GK",
+  "topic": "சமூகச் சீர்திருத்தம் – பெரியார்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "1924இல் கேரளத்தில் நடைபெற்ற வைக்கம் போராட்டத்தில் பங்கேற்றதால் 'வைக்கம் வீரர்' எனப் போற்றப்படுபவர்",
+  "q_en": "Who is called 'Vaikom Veerar' for his role in the 1924 Vaikom struggle in Kerala?",
+  "o_ta": [
+   "பேரறிஞர் அண்ணா",
+   "தந்தை பெரியார்",
+   "திரு.வி.க.",
+   "காமராசர்"
+  ],
+  "o_en": [
+   "C.N. Annadurai",
+   "Periyar E.V. Ramasamy",
+   "Thiru.Vi.Ka.",
+   "Kamarajar"
+  ],
+  "ans": "B",
+  "exp_en": "Periyar led the Vaikom Satyagraha for the right of all castes to use the temple streets, earning the title Vaikom Veerar.",
+  "exp_ta": "கோவில் தெருக்களில் அனைவரும் நடக்கும் உரிமைக்காக நடந்த வைக்கம் போராட்டத்தில் பங்கேற்ற பெரியார் 'வைக்கம் வீரர்' எனப்பட்டார்."
+ },
+ {
+  "n": 93,
+  "subject": "Tamil Prose GK",
+  "topic": "தலைவர்கள் – காமராசர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'பெருந்தலைவர்', 'கல்விக் கண் திறந்தவர்' எனப் போற்றப்படுபவர்",
+  "q_en": "Who is honoured as 'Perunthalaivar' and 'the one who opened the eyes of education'?",
+  "o_ta": [
+   "காமராசர்",
+   "இராசாசி",
+   "அண்ணா",
+   "பக்தவத்சலம்"
+  ],
+  "o_en": [
+   "Kamarajar",
+   "Rajaji",
+   "Anna",
+   "Bhakthavatsalam"
+  ],
+  "ans": "A",
+  "exp_en": "Kamarajar expanded schools and the free midday-meal scheme as Chief Minister, earning these titles.",
+  "exp_ta": "முதலமைச்சராகப் பள்ளிகளைப் பெருக்கி மதிய உணவுத் திட்டத்தை விரிவுபடுத்திய காமராசர் 'கல்விக் கண் திறந்தவர்' எனப் போற்றப்படுகிறார்."
+ },
+ {
+  "n": 94,
+  "subject": "Tamil Prose GK",
+  "topic": "விடுதலைப் போராட்டம் – வ.உ.சி.",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: வ.உ. சிதம்பரனார் சுதேசி நாவாய்ச் சங்கத்தை (சுதேசிக் கப்பல் நிறுவனம்) தொடங்கினார்.\nகூற்று 2: வ.உ.சி.யின் கப்பல்கள் சென்னைத் துறைமுகத்திலிருந்து ரங்கூனுக்கு இயக்கப்பட்டன.",
+  "q_en": "Statement 1: V.O. Chidambaranar started the Swadeshi Steam Navigation Company. Statement 2: His ships sailed from Chennai port to Rangoon.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "A",
+  "exp_en": "Statement 1 is correct. Statement 2 is wrong: the Swadeshi ships ran between Thoothukudi and Colombo.",
+  "exp_ta": "வ.உ.சி. சுதேசிக் கப்பல் நிறுவனத்தைத் தொடங்கினார் – சரி. அவரது கப்பல்கள் தூத்துக்குடி – கொழும்பு இடையே இயங்கின; கூற்று 2 தவறு."
+ },
+ {
+  "n": 95,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ் வளர்ச்சி – உலகத் தமிழ் மாநாடு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "முதல் உலகத் தமிழ் மாநாடு நடைபெற்ற இடம்",
+  "q_en": "Where was the first World Tamil Conference held?",
+  "o_ta": [
+   "சென்னை",
+   "மதுரை",
+   "யாழ்ப்பாணம்",
+   "கோலாலம்பூர்"
+  ],
+  "o_en": [
+   "Chennai",
+   "Madurai",
+   "Jaffna",
+   "Kuala Lumpur"
+  ],
+  "ans": "D",
+  "exp_en": "The first World Tamil Conference was held in Kuala Lumpur (1966); the second was in Chennai (1968).",
+  "exp_ta": "முதல் உலகத் தமிழ் மாநாடு கோலாலம்பூரில் (1966); இரண்டாவது சென்னையில் (1968)."
+ },
+ {
+  "n": 96,
+  "subject": "Tamil Prose GK",
+  "topic": "சமூகச் சீர்திருத்தம் – முத்துலட்சுமி ரெட்டி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சென்னை சட்டமன்ற மேலவையின் முதல் பெண் துணைத் தலைவர் (Deputy President) என்ற பெருமை பெற்றவர்",
+  "q_en": "Who became the first woman Deputy President of the Madras Legislative Council?",
+  "o_ta": [
+   "மூவலூர் இராமாமிர்தம்",
+   "டாக்டர் முத்துலட்சுமி ரெட்டி",
+   "அம்புஜம்மாள்",
+   "அன்னை மீனாம்பாள்"
+  ],
+  "o_en": [
+   "Moovalur Ramamirtham",
+   "Dr. Muthulakshmi Reddy",
+   "Ambujammal",
+   "Annai Meenambal"
+  ],
+  "ans": "B",
+  "exp_en": "Dr. Muthulakshmi Reddy was nominated to the Madras Legislative Council in 1927 and was elected its Deputy President, the first woman to hold such a post.",
+  "exp_ta": "1927-ல் சென்னை சட்டமன்ற மேலவைக்கு நியமிக்கப்பட்ட டாக்டர் முத்துலட்சுமி ரெட்டி அதன் துணைத் தலைவராகத் தேர்ந்தெடுக்கப்பட்டார் – இப்பதவி வகித்த முதல் பெண்."
+ },
+ {
+  "n": 97,
+  "subject": "Tamil Prose GK",
+  "topic": "விடுதலைப் போராட்டம் – வேலுநாச்சியார்",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: வேலுநாச்சியார் சிவகங்கைச் சீமையின் அரசி.\nகூற்று 2: ஆங்கிலேயருக்கு எதிரான போரில் வேலுநாச்சியாருக்கு ஹைதர் அலி உதவினார்.",
+  "q_en": "Statement 1: Velu Nachiyar was the queen of Sivaganga. Statement 2: Hyder Ali helped her in the war against the British.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Velu Nachiyar, queen of Sivaganga, regained her kingdom with help from Hyder Ali.",
+  "exp_ta": "இரண்டும் சரி: சிவகங்கை அரசி வேலுநாச்சியார் ஹைதர் அலியின் உதவியுடன் தம் நாட்டை மீட்டார்."
+ },
+ {
+  "n": 98,
+  "subject": "Tamil Prose GK",
+  "topic": "இசைக் கருவிகள் – வகைகள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) யாழ்\nb) முழவு\nc) குழல்\nd) தாளம்\n1) தோல் கருவி\n2) நரம்புக் கருவி\n3) கஞ்சக் கருவி\n4) துளைக் கருவி",
+  "q_en": "Match the instruments with their class:\na) Yaazh b) Muzhavu c) Kuzhal d) Thaalam\n1) skin (thol) 2) string (narambu) 3) metal (kanjam) 4) wind (thulai)",
+  "o_ta": [
+   "a-1, b-2, c-4, d-3",
+   "a-2, b-1, c-3, d-4",
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-1, c-4, d-3"
+  ],
+  "o_en": [
+   "a-1, b-2, c-4, d-3",
+   "a-2, b-1, c-3, d-4",
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-1, c-4, d-3"
+  ],
+  "ans": "D",
+  "exp_en": "Yaazh – string; Muzhavu (drum) – skin; Kuzhal (flute) – wind; Thaalam (cymbals) – metal (kanjak karuvi).",
+  "exp_ta": "யாழ் – நரம்புக் கருவி; முழவு – தோல் கருவி; குழல் – துளைக் கருவி; தாளம் – கஞ்சக் கருவி."
+ },
+ {
+  "n": 99,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாடு – மாநிலச் சின்னங்கள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தமிழ்நாட்டின் மாநில மலர்",
+  "q_en": "The state flower of Tamil Nadu:",
+  "o_ta": [
+   "தாமரை",
+   "மல்லிகை",
+   "செங்காந்தள்",
+   "குறிஞ்சி"
+  ],
+  "o_en": [
+   "Lotus",
+   "Jasmine",
+   "Senkaanthal (glory lily)",
+   "Kurinji"
+  ],
+  "ans": "C",
+  "exp_en": "Senkaanthal (glory lily) is Tamil Nadu's state flower. Lotus is India's national flower.",
+  "exp_ta": "தமிழ்நாட்டின் மாநில மலர் செங்காந்தள். தாமரை – இந்தியாவின் தேசிய மலர்."
+ },
+ {
+  "n": 100,
+  "subject": "Tamil Prose GK",
+  "topic": "இதழியல் – பாரதியார்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பாரதியார் துணை ஆசிரியராகப் பணியாற்றிய இதழ்",
+  "q_en": "The journal in which Bharathiyar worked as sub-editor:",
+  "o_ta": [
+   "சுதேசமித்திரன்",
+   "குடியரசு",
+   "நவசக்தி",
+   "விடுதலை"
+  ],
+  "o_en": [
+   "Swadesamitran",
+   "Kudiyarasu",
+   "Navasakthi",
+   "Viduthalai"
+  ],
+  "ans": "A",
+  "exp_en": "Bharathiyar worked as sub-editor of Swadesamitran (founded by G. Subramania Iyer). Kudiyarasu and Viduthalai were Periyar's; Navasakthi was Thiru.Vi.Ka.'s.",
+  "exp_ta": "ஜி. சுப்பிரமணிய ஐயர் தொடங்கிய சுதேசமித்திரனில் பாரதியார் துணை ஆசிரியர். குடியரசு, விடுதலை – பெரியார்; நவசக்தி – திரு.வி.க."
+ }
+]

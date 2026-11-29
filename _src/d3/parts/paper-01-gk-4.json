@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "History",
+  "topic": "Keezhadi excavations",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "வைகை ஆற்றங்கரையில் சங்ககால நகர நாகரிகச் சான்றுகள் கண்டெடுக்கப்பட்ட கீழடி எந்த மாவட்டத்தில் உள்ளது?",
+  "q_en": "Keezhadi, where evidence of a Sangam-age urban settlement was found on the banks of the Vaigai, is in which district?",
+  "o_ta": [
+   "மதுரை",
+   "சிவகங்கை",
+   "தூத்துக்குடி",
+   "ராமநாதபுரம்"
+  ],
+  "o_en": [
+   "Madurai",
+   "Sivaganga",
+   "Thoothukudi",
+   "Ramanathapuram"
+  ],
+  "ans": "B",
+  "exp_en": "Keezhadi is in Sivaganga district, about 12 km south-east of Madurai city – which is why Madurai is the usual trap. Excavations there show brick structures, Tamil-Brahmi inscribed potsherds and evidence of literacy and urban life.",
+  "exp_ta": "கீழடி சிவகங்கை மாவட்டத்தில், மதுரை நகரிலிருந்து சுமார் 12 கி.மீ தென்கிழக்கில் உள்ளது – எனவே மதுரை என்பது பொதுவான குழப்பம். அங்கு செங்கல் கட்டுமானங்கள், தமிழ்-பிராமி எழுத்துகள் பொறித்த பானை ஓடுகள் கிடைத்துள்ளன."
+ },
+ {
+  "n": 62,
+  "subject": "Chemistry",
+  "topic": "Isotopes",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "ஐசோடோப்புகள் (Isotopes) என்பவை",
+  "q_en": "Isotopes are atoms of the same element that have",
+  "o_ta": [
+   "ஒரே நிறை எண், வெவ்வேறு அணு எண்",
+   "ஒரே நியூட்ரான் எண்ணிக்கை, வெவ்வேறு அணு எண்",
+   "வெவ்வேறு எலக்ட்ரான் எண்ணிக்கை, ஒரே நிறை எண்",
+   "ஒரே அணு எண், வெவ்வேறு நிறை எண்"
+  ],
+  "o_en": [
+   "the same mass number but different atomic numbers",
+   "the same number of neutrons but different atomic numbers",
+   "different numbers of electrons but the same mass number",
+   "the same atomic number but different mass numbers"
+  ],
+  "ans": "D",
+  "exp_en": "Isotopes have the same number of protons (atomic number) but different numbers of neutrons, so different mass numbers – e.g. ¹²C and ¹⁴C. Same mass number with different atomic numbers describes isobars.",
+  "exp_ta": "ஐசோடோப்புகள் – ஒரே புரோட்டான் எண்ணிக்கை (அணு எண்), வெவ்வேறு நியூட்ரான் எண்ணிக்கை; எனவே வெவ்வேறு நிறை எண் (எ.கா. ¹²C, ¹⁴C). ஒரே நிறை எண், வெவ்வேறு அணு எண் – ஐசோபார்கள்."
+ },
+ {
+  "n": 63,
+  "subject": "Current Affairs",
+  "topic": "Sports – FIFA World Cup 2026",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "ஜூலை 2026-இல் நடைபெற்ற FIFA உலகக் கோப்பைக் கால்பந்து இறுதிப் போட்டியில் அர்ஜென்டினாவைத் தோற்கடித்துக் கோப்பையை வென்ற நாடு எது?",
+  "q_en": "Which country won the FIFA World Cup 2026, defeating Argentina in the final in July 2026?",
+  "o_ta": [
+   "ஸ்பெயின்",
+   "பிரான்ஸ்",
+   "இங்கிலாந்து",
+   "பிரேசில்"
+  ],
+  "o_en": [
+   "Spain",
+   "France",
+   "England",
+   "Brazil"
+  ],
+  "ans": "A",
+  "exp_en": "Spain beat Argentina 1–0 after extra time on 19 July 2026 at MetLife Stadium, New Jersey (USA), for its second World Cup title (first in 2010). The 2026 World Cup was co-hosted by the USA, Canada and Mexico.",
+  "exp_ta": "19 ஜூலை 2026 அன்று அமெரிக்காவின் நியூ ஜெர்சி மெட்லைஃப் மைதானத்தில் ஸ்பெயின் அர்ஜென்டினாவை கூடுதல் நேரத்தில் 1–0 என வென்றது; இது ஸ்பெயினின் இரண்டாவது உலகக் கோப்பை (முதல் – 2010). 2026 போட்டியை அமெரிக்கா, கனடா, மெக்சிகோ இணைந்து நடத்தின."
+ },
+ {
+  "n": 64,
+  "subject": "Physics",
+  "topic": "Scalars and vectors",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: வேகம் (Speed) ஒரு வெக்டர் அளவு.\nகூற்று II: ஒரு பொருள் கடந்த தொலைவு சுழியாக இல்லாதபோதும் அதன் இடப்பெயர்ச்சி சுழியாக இருக்கலாம்.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: Speed is a vector quantity.\nStatement II: The displacement of a body can be zero even when the distance it travelled is not zero.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "B",
+  "exp_en": "Speed has only magnitude, so it is a scalar (velocity is the vector). A runner completing one full lap travels 400 m but has zero displacement, so II is correct.",
+  "exp_ta": "வேகத்துக்கு எண்மதிப்பு மட்டுமே உண்டு; எனவே அது ஸ்கேலார் (திசைவேகமே வெக்டர்). ஓட்டப்பாதையில் ஒரு சுற்று முடித்தவர் 400 மீ கடந்தாலும் இடப்பெயர்ச்சி சுழி; எனவே II சரி."
+ },
+ {
+  "n": 65,
+  "subject": "Biology",
+  "topic": "Red blood cells",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று I: முதிர்ந்த மனித இரத்தச் சிவப்பணுக்களில் பெரிய உட்கரு உள்ளது.\nகூற்று II: மனித இரத்தச் சிவப்பணுவின் சராசரி வாழ்நாள் சுமார் 30 நாள்கள்.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: Mature human red blood cells have a large nucleus.\nStatement II: The average life span of a human red blood cell is about 30 days.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "D",
+  "exp_en": "Both are wrong. Mature human RBCs have no nucleus (more room for haemoglobin), and they live about 120 days before being destroyed in the spleen and liver.",
+  "exp_ta": "இரண்டும் தவறு. முதிர்ந்த மனிதச் சிவப்பணுக்களில் உட்கரு இல்லை (ஹீமோகுளோபினுக்கு அதிக இடம்); அவற்றின் வாழ்நாள் சுமார் 120 நாள்கள்; பின்னர் மண்ணீரல், கல்லீரலில் அழிக்கப்படுகின்றன."
+ },
+ {
+  "n": 66,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – highest peak",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தமிழ்நாட்டின் எல்லைக்குள் அமைந்துள்ள மிக உயர்ந்த சிகரம் எது?",
+  "q_en": "Which is the highest peak located within Tamil Nadu?",
+  "o_ta": [
+   "தொட்டபெட்டா",
+   "முக்குருத்தி",
+   "வெள்ளியங்கிரி",
+   "மகேந்திரகிரி"
+  ],
+  "o_en": [
+   "Doddabetta",
+   "Mukurthi",
+   "Velliangiri",
+   "Mahendragiri"
+  ],
+  "ans": "A",
+  "exp_en": "Doddabetta (about 2,637 m) in the Nilgiris is the highest peak in Tamil Nadu; Mukurthi (about 2,554 m), also in the Nilgiris, is lower. (Anamudi, the highest peak of South India, is in Kerala.)",
+  "exp_ta": "நீலகிரியிலுள்ள தொட்டபெட்டா (சுமார் 2,637 மீ) தமிழ்நாட்டின் மிக உயர்ந்த சிகரம்; அதே மாவட்டத்திலுள்ள முக்குருத்தி (சுமார் 2,554 மீ) உயரம் குறைவு. (தென்னிந்தியாவின் மிக உயர்ந்த ஆனைமுடி கேரளத்தில் உள்ளது.)"
+ },
+ {
+  "n": 67,
+  "subject": "Indian Polity",
+  "topic": "Fundamental Rights – abolition of untouchability",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தீண்டாமையை ஒழித்து, அதை எந்த வடிவிலும் கடைப்பிடிப்பதைத் தடை செய்யும் சட்டப்பிரிவு எது?",
+  "q_en": "Which Article of the Constitution abolishes untouchability and forbids its practice in any form?",
+  "o_ta": [
+   "சட்டப்பிரிவு 14",
+   "சட்டப்பிரிவு 15",
+   "சட்டப்பிரிவு 16",
+   "சட்டப்பிரிவு 17"
+  ],
+  "o_en": [
+   "Article 14",
+   "Article 15",
+   "Article 16",
+   "Article 17"
+  ],
+  "ans": "D",
+  "exp_en": "Article 17 abolishes untouchability. Article 14 – equality before law; Article 15 – no discrimination on grounds of religion, race, caste, sex or place of birth; Article 16 – equality of opportunity in public employment.",
+  "exp_ta": "சட்டப்பிரிவு 17 தீண்டாமையை ஒழிக்கிறது. பிரிவு 14 – சட்டத்தின் முன் சமம்; 15 – மதம், இனம், சாதி, பாலினம், பிறப்பிடம் அடிப்படையில் பாகுபாடு கூடாது; 16 – அரசு வேலைவாய்ப்பில் சம வாய்ப்பு."
+ },
+ {
+  "n": 68,
+  "subject": "Misc",
+  "topic": "Sports terms",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக (விளையாட்டுச் சொல் – விளையாட்டு):\na. டியூஸ் (Deuce) – 1. சதுரங்கம்\nb. செக்மேட் (Checkmate) – 2. ஹாக்கி\nc. LBW – 3. டென்னிஸ்\nd. புல்லி (Bully) – 4. கிரிக்கெட்",
+  "q_en": "Match the sports term with the game:\na. Deuce – 1. Chess\nb. Checkmate – 2. Hockey\nc. LBW – 3. Tennis\nd. Bully – 4. Cricket",
+  "o_ta": [
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-3, c-4, d-2",
+   "a-4, b-1, c-3, d-2"
+  ],
+  "o_en": [
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-3, c-4, d-2",
+   "a-4, b-1, c-3, d-2"
+  ],
+  "ans": "B",
+  "exp_en": "Deuce – tennis (40–40), Checkmate – chess, LBW (leg before wicket) – cricket, Bully – hockey (the old way of starting play).",
+  "exp_ta": "டியூஸ் – டென்னிஸ் (40–40), செக்மேட் – சதுரங்கம், LBW – கிரிக்கெட், புல்லி – ஹாக்கி."
+ },
+ {
+  "n": 69,
+  "subject": "Environmental Science",
+  "topic": "Natural resources",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் புதுப்பிக்க இயலாத (Non-renewable) வளம் எது?",
+  "q_en": "Which of the following is a non-renewable resource?",
+  "o_ta": [
+   "சூரிய ஆற்றல்",
+   "காற்று ஆற்றல்",
+   "நிலக்கரி",
+   "காடுகள்"
+  ],
+  "o_en": [
+   "Solar energy",
+   "Wind energy",
+   "Coal",
+   "Forests"
+  ],
+  "ans": "C",
+  "exp_en": "Coal is a fossil fuel formed over millions of years; once used it cannot be replaced in human time. Solar and wind energy are renewable, and forests can regrow if managed well.",
+  "exp_ta": "நிலக்கரி பல மில்லியன் ஆண்டுகளில் உருவான புதைபடிவ எரிபொருள்; பயன்படுத்தியபின் மீண்டும் உருவாக்க இயலாது. சூரிய, காற்று ஆற்றல்கள் புதுப்பிக்கத்தக்கவை; காடுகள் முறையாகப் பேணினால் மீண்டும் வளரும்."
+ },
+ {
+  "n": 70,
+  "subject": "History",
+  "topic": "Tamil Nadu in the freedom struggle",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "1930-இல் வேதாரண்யம் உப்புச் சத்தியாகிரகத்துக்குத் தலைமை தாங்கியவர் யார்?",
+  "q_en": "Who led the Vedaranyam Salt Satyagraha in 1930?",
+  "o_ta": [
+   "காமராஜர்",
+   "வ.உ. சிதம்பரனார்",
+   "சுப்பிரமணிய சிவா",
+   "சி. ராஜகோபாலாச்சாரி (ராஜாஜி)"
+  ],
+  "o_en": [
+   "K. Kamaraj",
+   "V.O. Chidambaranar",
+   "Subramaniya Siva",
+   "C. Rajagopalachari (Rajaji)"
+  ],
+  "ans": "D",
+  "exp_en": "In April 1930, Rajaji marched from Tiruchirappalli to Vedaranyam (in present Nagapattinam district) and broke the salt law, in parallel with Gandhi's Dandi March.",
+  "exp_ta": "ஏப்ரல் 1930-இல் ராஜாஜி திருச்சிராப்பள்ளியிலிருந்து வேதாரண்யம் (இன்றைய நாகப்பட்டினம் மாவட்டம்) வரை நடைப்பயணம் சென்று உப்புச் சட்டத்தை மீறினார்; இது காந்தியின் தண்டி யாத்திரைக்கு இணையாக நடந்தது."
+ },
+ {
+  "n": 71,
+  "subject": "Geography",
+  "topic": "Indian Standard Time",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "இந்திய திட்ட நேரத்துக்கான (IST) 82°30′ கிழக்கு தீர்க்கக்கோடு எந்த நகரின் அருகே செல்கிறது?",
+  "q_en": "The 82°30′ E meridian used for Indian Standard Time passes near which town?",
+  "o_ta": [
+   "மிர்சாபூர் (உத்தரப் பிரதேசம்)",
+   "நாக்பூர் (மகாராஷ்டிரம்)",
+   "உஜ்ஜைன் (மத்தியப் பிரதேசம்)",
+   "கட்டாக் (ஒடிசா)"
+  ],
+  "o_en": [
+   "Mirzapur (Uttar Pradesh)",
+   "Nagpur (Maharashtra)",
+   "Ujjain (Madhya Pradesh)",
+   "Cuttack (Odisha)"
+  ],
+  "ans": "A",
+  "exp_en": "The Standard Meridian of India (82°30′ E) passes near Mirzapur in Uttar Pradesh. IST is GMT + 5 h 30 min (82.5° × 4 min = 330 min). Ujjain is on the Tropic of Cancer, a common trap.",
+  "exp_ta": "இந்தியத் திட்டத் தீர்க்கக்கோடு (82°30′ கி) உத்தரப் பிரதேசத்தின் மிர்சாபூர் அருகே செல்கிறது. IST = GMT + 5 மணி 30 நிமிடம் (82.5° × 4 நிமிடம் = 330 நிமிடம்). உஜ்ஜைன் கடகரேகையில் உள்ளது – இது பொதுவான குழப்பம்."
+ },
+ {
+  "n": 72,
+  "subject": "Current Affairs",
+  "topic": "Sports – Winter Olympics 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பிப்ரவரி 2026-இல் XXV குளிர்கால ஒலிம்பிக் போட்டிகள் 'மிலானோ–கோர்டினா' என்ற பெயரில் எந்த நாட்டில் நடைபெற்றன?",
+  "q_en": "In February 2026, the XXV Winter Olympic Games, named 'Milano Cortina 2026', were held in which country?",
+  "o_ta": [
+   "பிரான்ஸ்",
+   "இத்தாலி",
+   "சுவிட்சர்லாந்து",
+   "ஆஸ்திரியா"
+  ],
+  "o_en": [
+   "France",
+   "Italy",
+   "Switzerland",
+   "Austria"
+  ],
+  "ans": "B",
+  "exp_en": "Milano Cortina 2026 was held in Italy from 6 to 22 February 2026, with the opening ceremony at San Siro, Milan, and the closing ceremony in the Verona Arena. It was the first Winter Games officially shared by two host cities.",
+  "exp_ta": "மிலானோ–கோர்டினா 2026 இத்தாலியில் 6–22 பிப்ரவரி 2026 வரை நடைபெற்றது; தொடக்க விழா மிலான் சான் சிரோ மைதானத்திலும் நிறைவு விழா வெரோனா அரங்கிலும் நடந்தன."
+ },
+ {
+  "n": 73,
+  "subject": "Chemistry",
+  "topic": "Acids in daily life",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "வினிகரில் (காடி) உள்ள அமிலம் எது?",
+  "q_en": "Which acid is present in vinegar?",
+  "o_ta": [
+   "சிட்ரிக் அமிலம்",
+   "லாக்டிக் அமிலம்",
+   "டார்டாரிக் அமிலம்",
+   "அசிட்டிக் அமிலம்"
+  ],
+  "o_en": [
+   "Citric acid",
+   "Lactic acid",
+   "Tartaric acid",
+   "Acetic acid"
+  ],
+  "ans": "D",
+  "exp_en": "Vinegar is a dilute (about 5–8%) solution of acetic (ethanoic) acid. Citric acid – lemon; lactic acid – curd; tartaric acid – tamarind and grapes.",
+  "exp_ta": "வினிகர் என்பது நீர்த்த (சுமார் 5–8%) அசிட்டிக் (எத்தனாயிக்) அமிலம். சிட்ரிக் – எலுமிச்சை; லாக்டிக் – தயிர்; டார்டாரிக் – புளி, திராட்சை."
+ },
+ {
+  "n": 74,
+  "subject": "Physics",
+  "topic": "Speed of sound in media",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "ஒலி எந்த ஊடகத்தில் மிக வேகமாகப் பரவும்?",
+  "q_en": "In which medium does sound travel the fastest?",
+  "o_ta": [
+   "எஃகு",
+   "நீர்",
+   "காற்று",
+   "வெற்றிடம்"
+  ],
+  "o_en": [
+   "Steel",
+   "Water",
+   "Air",
+   "Vacuum"
+  ],
+  "ans": "A",
+  "exp_en": "Sound is fastest in solids (steel ≈ 5,000 m/s), slower in water (≈ 1,500 m/s) and slowest in air (≈ 343 m/s). Sound cannot travel in a vacuum.",
+  "exp_ta": "ஒலி திண்மங்களில் மிக வேகம் (எஃகு ≈ 5,000 மீ/வி), நீரில் குறைவு (≈ 1,500 மீ/வி), காற்றில் மிகக் குறைவு (≈ 343 மீ/வி). வெற்றிடத்தில் ஒலி பரவாது."
+ },
+ {
+  "n": 75,
+  "subject": "Indian Polity",
+  "topic": "73rd Amendment – Panchayats",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "73-வது அரசியலமைப்புத் திருத்தச் சட்டம் (1992) மூலம் பஞ்சாயத்துகள் தொடர்பாகச் சேர்க்கப்பட்ட பகுதி (Part) எது?",
+  "q_en": "Which Part of the Constitution, dealing with Panchayats, was added by the 73rd Constitutional Amendment Act (1992)?",
+  "o_ta": [
+   "பகுதி VIII",
+   "பகுதி IX",
+   "பகுதி IX-A",
+   "பகுதி X"
+  ],
+  "o_en": [
+   "Part VIII",
+   "Part IX",
+   "Part IX-A",
+   "Part X"
+  ],
+  "ans": "B",
+  "exp_en": "The 73rd Amendment added Part IX (Panchayats) and the 11th Schedule (29 subjects). The 74th Amendment added Part IX-A (Municipalities) and the 12th Schedule. Part VIII deals with Union Territories.",
+  "exp_ta": "73-வது திருத்தம் பகுதி IX (பஞ்சாயத்துகள்) மற்றும் 11-வது அட்டவணையை (29 துறைகள்) சேர்த்தது. 74-வது திருத்தம் பகுதி IX-A (நகராட்சிகள்), 12-வது அட்டவணையைச் சேர்த்தது. பகுதி VIII – ஒன்றியப் பிரதேசங்கள்."
+ },
+ {
+  "n": 76,
+  "subject": "Economics",
+  "topic": "Reserve Bank of India",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: இந்திய ரிசர்வ் வங்கி 1934-ஆம் ஆண்டு RBI சட்டத்தின்படி 1 ஏப்ரல் 1935 அன்று தொடங்கப்பட்டது.\nகூற்று II: இந்திய ரிசர்வ் வங்கி 1 ஜனவரி 1949 அன்று நாட்டுடைமையாக்கப்பட்டது.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: The Reserve Bank of India was established on 1 April 1935 under the RBI Act, 1934.\nStatement II: The RBI was nationalised on 1 January 1949.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. The RBI started as a shareholders' bank in 1935 (first headquarters in Kolkata, moved to Mumbai in 1937) and was nationalised on 1 January 1949.",
+  "exp_ta": "இரண்டும் சரி. RBI 1935-இல் பங்குதாரர் வங்கியாகத் தொடங்கியது (முதலில் கொல்கத்தா; 1937-இல் மும்பைக்கு மாற்றம்); 1 ஜனவரி 1949 அன்று நாட்டுடைமையாக்கப்பட்டது."
+ },
+ {
+  "n": 77,
+  "subject": "Geography",
+  "topic": "Layers of the atmosphere",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மேகங்கள், மழை, புயல் போன்ற வானிலை நிகழ்வுகள் பெரும்பாலும் நடைபெறும் வளிமண்டல அடுக்கு எது?",
+  "q_en": "In which layer of the atmosphere do most weather phenomena such as clouds, rain and storms occur?",
+  "o_ta": [
+   "அடுக்குக் கோளம்",
+   "இடைக் கோளம்",
+   "வெப்பக் கோளம்",
+   "அடிவளி மண்டலம் (Troposphere)"
+  ],
+  "o_en": [
+   "Stratosphere",
+   "Mesosphere",
+   "Thermosphere",
+   "Troposphere"
+  ],
+  "ans": "D",
+  "exp_en": "The troposphere, the lowest layer, holds almost all the water vapour and dust, so weather occurs there; temperature falls with height in it. Jet aircraft fly in the lower stratosphere.",
+  "exp_ta": "மிகக் கீழுள்ள அடிவளி மண்டலத்தில்தான் பெரும்பாலான நீராவியும் தூசியும் உள்ளன; எனவே வானிலை நிகழ்வுகள் அங்கு நடைபெறுகின்றன. உயரம் கூடக்கூட அங்கு வெப்பநிலை குறையும். ஜெட் விமானங்கள் அடுக்குக் கோளத்தின் கீழ்ப்பகுதியில் பறக்கின்றன."
+ },
+ {
+  "n": 78,
+  "subject": "History",
+  "topic": "Revolt of 1857",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "1857 பெரும் புரட்சி 10 மே 1857 அன்று எங்கு தொடங்கியது?",
+  "q_en": "The Revolt of 1857 began on 10 May 1857 at",
+  "o_ta": [
+   "மீரட்",
+   "தில்லி",
+   "கான்பூர்",
+   "லக்னோ"
+  ],
+  "o_en": [
+   "Meerut",
+   "Delhi",
+   "Kanpur",
+   "Lucknow"
+  ],
+  "ans": "A",
+  "exp_en": "Sepoys at Meerut rose on 10 May 1857 and marched to Delhi, where they proclaimed Bahadur Shah Zafar as emperor. (Mangal Pandey's earlier act was at Barrackpore in March 1857.)",
+  "exp_ta": "10 மே 1857 அன்று மீரட் சிப்பாய்கள் கிளர்ந்தெழுந்து தில்லிக்குச் சென்று பகதூர் ஷா ஜாபரைப் பேரரசராக அறிவித்தனர். (மங்கள் பாண்டேயின் நிகழ்வு மார்ச் 1857-இல் பாரக்பூரில்.)"
+ },
+ {
+  "n": 79,
+  "subject": "Misc",
+  "topic": "Important days – National Voters' Day",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியத் தேர்தல் ஆணையம் தோன்றிய நாளை நினைவுகூர்ந்து 'தேசிய வாக்காளர் தினம்' கொண்டாடப்படும் நாள்",
+  "q_en": "National Voters' Day, marking the foundation day of the Election Commission of India, is observed on",
+  "o_ta": [
+   "26 ஜனவரி",
+   "25 ஜனவரி",
+   "24 ஜனவரி",
+   "26 நவம்பர்"
+  ],
+  "o_en": [
+   "26 January",
+   "25 January",
+   "24 January",
+   "26 November"
+  ],
+  "ans": "B",
+  "exp_en": "The Election Commission of India was set up on 25 January 1950, a day before the Republic came into being; National Voters' Day has been observed on 25 January since 2011.",
+  "exp_ta": "இந்தியத் தேர்தல் ஆணையம் 25 ஜனவரி 1950 அன்று – குடியரசு தோன்றுவதற்கு ஒரு நாள் முன் – அமைக்கப்பட்டது; 2011 முதல் ஜனவரி 25 தேசிய வாக்காளர் தினமாகக் கொண்டாடப்படுகிறது."
+ },
+ {
+  "n": 80,
+  "subject": "Biology",
+  "topic": "Connective tissue",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தசையை எலும்புடன் இணைக்கும் இணைப்புத் திசு எது?",
+  "q_en": "Which connective tissue joins a muscle to a bone?",
+  "o_ta": [
+   "தசைநார் (Ligament)",
+   "குருத்தெலும்பு",
+   "ஏரியோலார் திசு",
+   "தசைநாண் (Tendon)"
+  ],
+  "o_en": [
+   "Ligament",
+   "Cartilage",
+   "Areolar tissue",
+   "Tendon"
+  ],
+  "ans": "D",
+  "exp_en": "Tendons join muscle to bone; ligaments join bone to bone. Memory trick: 'TMB – Tendon: Muscle–Bone'.",
+  "exp_ta": "தசைநாண் (Tendon) தசையை எலும்புடன் இணைக்கிறது; தசைநார் (Ligament) எலும்பை எலும்புடன் இணைக்கிறது. நினைவுக் குறிப்பு: 'TMB – Tendon: Muscle–Bone'."
+ }
+]

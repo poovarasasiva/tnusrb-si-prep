@@ -1,0 +1,2340 @@
+[
+{
+"id": "P06-GK-1",
+"subject": "Physics",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஓர் ஊடகத்தின் ஒளிவிலகல் எண் = வெற்றிடத்தில் ஒளியின் வேகம் ÷ அந்த ஊடகத்தில் ஒளியின் வேகம்.\nII. அடர்மிகு ஊடகத்திலிருந்து அடர்குறை ஊடகத்திற்குச் செல்லும் ஒளி, குத்துக்கோட்டை நோக்கி விலகும்.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. Refractive index of a medium = speed of light in vacuum ÷ speed of light in that medium.\nII. Light passing from a denser medium to a rarer medium bends towards the normal.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-2",
+"subject": "Chemistry",
+"q_ta": "25 °C வெப்பநிலையில் தூய நீரின் pH மதிப்பு என்ன?",
+"q_en": "What is the pH of pure water at 25 °C?",
+"o_ta": [
+"0",
+"7",
+"14",
+"1"
+],
+"o_en": [
+"0",
+"7",
+"14",
+"1"
+]
+},
+{
+"id": "P06-GK-3",
+"subject": "Geography",
+"q_ta": "பருவமழைக்கு முன் பெய்யும் 'மாஞ்சாரல்' (Mango showers) எந்த மாநிலங்களில் மாம்பழம் விரைவில் பழுக்க உதவுகிறது?",
+"q_en": "The pre-monsoon 'mango showers' that help in the early ripening of mangoes are common in which states?",
+"o_ta": [
+"பஞ்சாப், ஹரியானா",
+"கேரளா, கர்நாடகா",
+"மேற்கு வங்கம், அசாம்",
+"ராஜஸ்தான், குஜராத்"
+],
+"o_en": [
+"Punjab and Haryana",
+"Kerala and Karnataka",
+"West Bengal and Assam",
+"Rajasthan and Gujarat"
+]
+},
+{
+"id": "P06-GK-4",
+"subject": "History",
+"q_ta": "டெல்லி சுல்தான்களில் சந்தைச் சீர்திருத்தங்கள் மூலம் பொருட்களின் விலையைக் கட்டுப்படுத்தியவர் யார்?",
+"q_en": "Which Delhi Sultan controlled the prices of goods through his market reforms?",
+"o_ta": [
+"இல்துத்மிஷ்",
+"பால்பன்",
+"முகமது பின் துக்ளக்",
+"அலாவுதீன் கில்ஜி"
+],
+"o_en": [
+"Iltutmish",
+"Balban",
+"Muhammad bin Tughlaq",
+"Alauddin Khalji"
+]
+},
+{
+"id": "P06-GK-5",
+"subject": "Polity",
+"q_ta": "பொருத்துக:\na. ஆட்கொணர்வு நீதிப்பேராணை (Habeas Corpus)\nb. கட்டளையுறுத்தும் நீதிப்பேராணை (Mandamus)\nc. நெறிமுறை உணர்த்தும் நீதிப்பேராணை (Certiorari)\nd. தகுதிமுறை வினவும் நீதிப்பேராணை (Quo Warranto)\n1. எந்த அதிகாரத்தால்?\n2. நாங்கள் கட்டளையிடுகிறோம்\n3. உடலைக் கொண்டு வா\n4. சான்றளிக்கப்பட / தெரிவிக்கப்பட",
+"q_en": "Match the writ with its literal meaning:\na. Habeas Corpus\nb. Mandamus\nc. Certiorari\nd. Quo Warranto\n1. By what authority\n2. We command\n3. To have the body\n4. To be certified / informed",
+"o_ta": [
+"a-3, b-4, c-2, d-1",
+"a-2, b-3, c-4, d-1",
+"a-3, b-2, c-4, d-1",
+"a-1, b-2, c-4, d-3"
+],
+"o_en": [
+"a-3, b-4, c-2, d-1",
+"a-2, b-3, c-4, d-1",
+"a-3, b-2, c-4, d-1",
+"a-1, b-2, c-4, d-3"
+]
+},
+{
+"id": "P06-GK-6",
+"subject": "Biology",
+"q_ta": "பின்வருவனவற்றுள் புரோட்டோசோவாவால் ஏற்படும் நோய் எது?",
+"q_en": "Which of the following diseases is caused by a protozoan?",
+"o_ta": [
+"மலேரியா",
+"டைபாய்டு",
+"காலரா",
+"தட்டம்மை"
+],
+"o_en": [
+"Malaria",
+"Typhoid",
+"Cholera",
+"Measles"
+]
+},
+{
+"id": "P06-GK-7",
+"subject": "Current Affairs",
+"q_ta": "2 நவம்பர் 2025 அன்று நவி மும்பையில் நடைபெற்ற ICC மகளிர் ஒருநாள் உலகக்கோப்பை இறுதிப் போட்டியில் இந்தியா எந்த அணியை வென்று முதல் முறையாகக் கோப்பையைக் கைப்பற்றியது?",
+"q_en": "In the ICC Women's ODI World Cup final at Navi Mumbai on 2 November 2025, India won its first title by defeating which team?",
+"o_ta": [
+"ஆஸ்திரேலியா",
+"இங்கிலாந்து",
+"தென் ஆப்பிரிக்கா",
+"நியூசிலாந்து"
+],
+"o_en": [
+"Australia",
+"England",
+"South Africa",
+"New Zealand"
+]
+},
+{
+"id": "P06-GK-8",
+"subject": "Physics",
+"q_ta": "ஒரு குவி லென்சின் குவியத் தொலைவு 50 cm எனில் அதன் திறன் என்ன?",
+"q_en": "A convex lens has a focal length of 50 cm. What is its power?",
+"o_ta": [
+"+0.5 D",
+"+2 D",
+"−2 D",
+"+50 D"
+],
+"o_en": [
+"+0.5 D",
+"+2 D",
+"−2 D",
+"+50 D"
+]
+},
+{
+"id": "P06-GK-9",
+"subject": "Economy",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. சுரேஷ் டெண்டுல்கர் குழு, கலோரி அடிப்படையிலான வறுமைக்கோட்டிலிருந்து நுகர்வுப் பொருள் தொகுப்பு (consumption basket) அடிப்படைக்கு மாற பரிந்துரைத்தது.\nII. ரங்கராஜன் குழு (2014) 2011–12 ஆண்டுக்கான வறுமை அளவை மதிப்பிட்டது.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. The Suresh Tendulkar Committee recommended moving away from a calorie-based poverty line to a consumption-basket approach.\nII. The Rangarajan Committee (2014) estimated poverty for the year 2011–12.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-10",
+"subject": "Geography",
+"q_ta": "'ரீகர்' (Regur) என அழைக்கப்படும், பருத்தி சாகுபடிக்கு மிகவும் ஏற்ற மண் எது?",
+"q_en": "Which soil, known as 'Regur', is best suited for cotton cultivation?",
+"o_ta": [
+"கரிசல் (கருப்பு) மண்",
+"வண்டல் மண்",
+"சரளை (லேட்டரைட்) மண்",
+"செம்மண்"
+],
+"o_en": [
+"Black soil",
+"Alluvial soil",
+"Laterite soil",
+"Red soil"
+]
+},
+{
+"id": "P06-GK-11",
+"subject": "Chemistry",
+"q_ta": "பொருத்துக (இயற்கை மூலம் – அமிலம்):\na. புளி\nb. தக்காளி\nc. தயிர்\nd. வினிகர்\n1. லாக்டிக் அமிலம்\n2. அசிட்டிக் அமிலம்\n3. டார்டாரிக் அமிலம்\n4. ஆக்சாலிக் அமிலம்",
+"q_en": "Match the natural source with the acid it contains:\na. Tamarind\nb. Tomato\nc. Curd\nd. Vinegar\n1. Lactic acid\n2. Acetic acid\n3. Tartaric acid\n4. Oxalic acid",
+"o_ta": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-1, b-4, c-3, d-2",
+"a-3, b-4, c-1, d-2"
+],
+"o_en": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-1, b-4, c-3, d-2",
+"a-3, b-4, c-1, d-2"
+]
+},
+{
+"id": "P06-GK-12",
+"subject": "History",
+"q_ta": "கி.பி. 1336-இல் ஹரிஹரர், புக்கர் ஆகியோரால் நிறுவப்பட்ட விஜயநகரப் பேரரசின் முதல் அரச மரபு எது?",
+"q_en": "Vijayanagar was founded in 1336 CE by Harihara and Bukka. Which was its first ruling dynasty?",
+"o_ta": [
+"சாளுவ மரபு",
+"துளுவ மரபு",
+"சங்கம மரபு",
+"அரவீடு மரபு"
+],
+"o_en": [
+"Saluva",
+"Tuluva",
+"Sangama",
+"Aravidu"
+]
+},
+{
+"id": "P06-GK-13",
+"subject": "Physics",
+"q_ta": "பின்வருவனவற்றுள் முழு அக எதிரொளிப்பை (Total internal reflection) அடிப்படையாகக் கொள்ளாதது எது?",
+"q_en": "Which of the following is NOT based on total internal reflection?",
+"o_ta": [
+"ஒளி இழை (Optical fibre) தொடர்பு",
+"வைரத்தின் மின்னுதல்",
+"கானல் நீர்",
+"சமதள ஆடியில் பிம்பம் தோன்றுதல்"
+],
+"o_en": [
+"Optical fibre communication",
+"Sparkling of a diamond",
+"Mirage",
+"Image formation in a plane mirror"
+]
+},
+{
+"id": "P06-GK-14",
+"subject": "Geography",
+"q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது? (காடு வகை – பகுதி)",
+"q_en": "Which pair is wrongly matched? (Forest type – Region)",
+"o_ta": [
+"அயனமண்டலப் பசுமைமாறாக் காடுகள் – மேற்குத் தொடர்ச்சி மலை",
+"ஆல்பைன் காடுகள் – அந்தமான் நிக்கோபார் தீவுகள்",
+"சதுப்புநிலக் காடுகள் – சுந்தரவனம்",
+"முட்புதர்க் காடுகள் – மேற்கு ராஜஸ்தான்"
+],
+"o_en": [
+"Tropical evergreen – Western Ghats",
+"Alpine – Andaman & Nicobar Islands",
+"Mangrove – Sundarbans",
+"Thorn and scrub – Western Rajasthan"
+]
+},
+{
+"id": "P06-GK-15",
+"subject": "Polity",
+"q_ta": "உறுப்பு 32-ஐ (அரசியலமைப்புத் தீர்வுகளுக்கான உரிமை) அரசியலமைப்பின் 'இதயமும் ஆன்மாவும்' என்று வர்ணித்தவர் யார்?",
+"q_en": "Who described Article 32 (Right to Constitutional Remedies) as the 'heart and soul' of the Constitution?",
+"o_ta": [
+"டாக்டர் ராஜேந்திர பிரசாத்",
+"ஜவஹர்லால் நேரு",
+"சர்தார் வல்லபாய் படேல்",
+"டாக்டர் பி.ஆர். அம்பேத்கர்"
+],
+"o_en": [
+"Dr Rajendra Prasad",
+"Jawaharlal Nehru",
+"Sardar Vallabhbhai Patel",
+"Dr B.R. Ambedkar"
+]
+},
+{
+"id": "P06-GK-16",
+"subject": "Biology",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. தடுப்பூசிகள் செயல்படு பெறப்பட்ட நோய்த்தடைக்காப்பை (active acquired immunity) அளிக்கின்றன.\nII. எதிர்ப்பொருள்கள் (antibodies) B-லிம்போசைட்டுகளிலிருந்து உருவாகும் பிளாஸ்மா செல்களால் உற்பத்தி செய்யப்படுகின்றன.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. Vaccines give active acquired immunity.\nII. Antibodies are produced by plasma cells derived from B-lymphocytes.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-17",
+"subject": "Misc",
+"q_ta": "இந்தியத் தேர்தல் ஆணையம் நிறுவப்பட்ட நாளை நினைவுகூரும் 'தேசிய வாக்காளர் தினம்' எப்போது கொண்டாடப்படுகிறது?",
+"q_en": "National Voters' Day, marking the foundation of the Election Commission of India, is observed on:",
+"o_ta": [
+"ஜனவரி 25",
+"ஜனவரி 26",
+"நவம்பர் 26",
+"அக்டோபர் 2"
+],
+"o_en": [
+"25 January",
+"26 January",
+"26 November",
+"2 October"
+]
+},
+{
+"id": "P06-GK-18",
+"subject": "Physics",
+"q_ta": "முப்பட்டகம் வழியே வெள்ளொளி செல்லும்போது மிகக் குறைவாக விலகும் நிறம் எது?",
+"q_en": "When white light passes through a prism, which colour deviates the least?",
+"o_ta": [
+"ஊதா",
+"நீலம்",
+"பச்சை",
+"சிவப்பு"
+],
+"o_en": [
+"Violet",
+"Blue",
+"Green",
+"Red"
+]
+},
+{
+"id": "P06-GK-19",
+"subject": "Diet & Nutrition",
+"q_ta": "பெல்லாக்ரா (Pellagra) எந்த வைட்டமின் குறைபாட்டால் ஏற்படுகிறது?",
+"q_en": "Pellagra is caused by the deficiency of which vitamin?",
+"o_ta": [
+"தயமின் (B1)",
+"ரைபோஃபிளேவின் (B2)",
+"நியாசின் (B3)",
+"கோபாலமின் (B12)"
+],
+"o_en": [
+"Thiamine (B1)",
+"Riboflavin (B2)",
+"Niacin (B3)",
+"Cobalamin (B12)"
+]
+},
+{
+"id": "P06-GK-20",
+"subject": "Environment",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. மாண்ட்ரியல் உடன்படிக்கை (1987) ஓசோன் படலத்தைச் சிதைக்கும் பொருட்களைக் கட்டுப்படுத்துவது தொடர்பானது.\nII. ஓசோன் படலம் பெரும்பாலும் அடிவளிமண்டலத்தில் (troposphere) உள்ளது.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. The Montreal Protocol (1987) deals with controlling ozone-depleting substances.\nII. The ozone layer lies mainly in the troposphere.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-21",
+"subject": "Physics",
+"q_ta": "வளைவு ஆரம் 30 cm உள்ள ஒரு குழி ஆடியின் முன் 20 cm தொலைவில் ஒரு பொருள் வைக்கப்படுகிறது. பிம்பம் எங்கு தோன்றும்?",
+"q_en": "An object is placed 20 cm in front of a concave mirror of radius of curvature 30 cm. Where is the image formed?",
+"o_ta": [
+"ஆடியின் முன் 12 cm",
+"ஆடியின் முன் 60 cm",
+"ஆடியின் பின் 60 cm",
+"ஆடியின் முன் 30 cm"
+],
+"o_en": [
+"12 cm in front of the mirror",
+"60 cm in front of the mirror",
+"60 cm behind the mirror",
+"30 cm in front of the mirror"
+]
+},
+{
+"id": "P06-GK-22",
+"subject": "Geography",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. தமிழ்நாடு தனது ஆண்டு மழையின் பெரும்பகுதியைத் தென்மேற்குப் பருவக்காற்றிலிருந்து பெறுகிறது.\nII. சோழமண்டலக் கடற்கரை அக்டோபர்–டிசம்பரில் வடகிழக்குப் பருவக்காற்றால் மழை பெறுகிறது.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. Tamil Nadu gets most of its annual rainfall from the south-west monsoon.\nII. The Coromandel coast receives rain from the north-east monsoon during October–December.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-23",
+"subject": "History",
+"q_ta": "பொருத்துக:\na. முகமது பின் துக்ளக்\nb. பால்பன்\nc. ஃபிரோஸ் ஷா துக்ளக்\nd. இப்ராஹிம் லோடி\n1. முதல் பானிபட் போர்\n2. தலைநகரைத் தௌலதாபாத்துக்கு மாற்றியது\n3. 'சிஜ்தா', 'பைபோஸ்' வழக்கம்\n4. பாசனக் கால்வாய்கள் அமைத்தது",
+"q_en": "Match:\na. Muhammad bin Tughlaq\nb. Balban\nc. Firoz Shah Tughlaq\nd. Ibrahim Lodi\n1. First Battle of Panipat\n2. Shifting the capital to Daulatabad\n3. 'Sijda' and 'Paibos' at court\n4. Building irrigation canals",
+"o_ta": [
+"a-2, b-3, c-4, d-1",
+"a-3, b-2, c-1, d-4",
+"a-2, b-4, c-3, d-1",
+"a-4, b-3, c-2, d-1"
+],
+"o_en": [
+"a-2, b-3, c-4, d-1",
+"a-3, b-2, c-1, d-4",
+"a-2, b-4, c-3, d-1",
+"a-4, b-3, c-2, d-1"
+]
+},
+{
+"id": "P06-GK-24",
+"subject": "Chemistry",
+"q_ta": "அமிலக் கரைசலில் மெத்தில் ஆரஞ்சு நிறங்காட்டி என்ன நிறம் காட்டும்?",
+"q_en": "What colour does methyl orange indicator show in an acidic solution?",
+"o_ta": [
+"மஞ்சள்",
+"நிறமற்றது",
+"இளஞ்சிவப்பு",
+"சிவப்பு"
+],
+"o_en": [
+"Yellow",
+"Colourless",
+"Pink",
+"Red"
+]
+},
+{
+"id": "P06-GK-25",
+"subject": "Polity",
+"q_ta": "உச்ச நீதிமன்ற நீதிபதிகள் எந்த வயது வரை பதவி வகிக்கலாம்?",
+"q_en": "Up to what age can a judge of the Supreme Court of India hold office?",
+"o_ta": [
+"60 வயது",
+"62 வயது",
+"65 வயது",
+"70 வயது"
+],
+"o_en": [
+"60 years",
+"62 years",
+"65 years",
+"70 years"
+]
+},
+{
+"id": "P06-GK-26",
+"subject": "Biology",
+"q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது? (நோய் – கடத்தி)",
+"q_en": "Which pair is wrongly matched? (Disease – Vector)",
+"o_ta": [
+"மலேரியா – பெண் அனோபிலிஸ் கொசு",
+"டெங்கு – ஏடிஸ் கொசு",
+"யானைக்கால் நோய் – கியூலெக்ஸ் கொசு",
+"காலா-அசார் – செட்சி ஈ"
+],
+"o_en": [
+"Malaria – female Anopheles mosquito",
+"Dengue – Aedes mosquito",
+"Filariasis – Culex mosquito",
+"Kala-azar – Tsetse fly"
+]
+},
+{
+"id": "P06-GK-27",
+"subject": "Geography",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. அதிக வெப்பமும் அதிக மழையும் உள்ள பகுதிகளில் தீவிரக் கழுவுதல் (leaching) மூலம் சரளை மண் உருவாகிறது.\nII. சரளை மண்ணில் நைட்ரஜனும் கால்சியமும் மிகுதியாக உள்ளன.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. Laterite soil develops through intense leaching in areas of high temperature and heavy rainfall.\nII. Laterite soil is rich in nitrogen and calcium.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-28",
+"subject": "Current Affairs",
+"q_ta": "2026 ஆகஸ்டில் நாடாளுமன்றம் 'கேரளா' மாநிலத்தின் பெயரைக் 'கேரளம்' (Keralam) என மாற்றும் சட்டத்தை நிறைவேற்றியது. மாநிலங்களின் பெயரை மாற்ற நாடாளுமன்றத்திற்கு அதிகாரம் அளிக்கும் அரசியலமைப்பு உறுப்பு எது?",
+"q_en": "In August 2026 Parliament passed the law renaming the state of Kerala as 'Keralam'. Which Article of the Constitution empowers Parliament to alter the name of a state?",
+"o_ta": [
+"உறுப்பு 1",
+"உறுப்பு 2",
+"உறுப்பு 3",
+"உறுப்பு 368"
+],
+"o_en": [
+"Article 1",
+"Article 2",
+"Article 3",
+"Article 368"
+]
+},
+{
+"id": "P06-GK-29",
+"subject": "Physics",
+"q_ta": "கிட்டப்பார்வை (Myopia) குறைபாட்டைச் சரிசெய்ய எந்த லென்ஸ் பயன்படுகிறது?",
+"q_en": "Which lens is used to correct myopia (short-sightedness)?",
+"o_ta": [
+"குழி லென்ஸ்",
+"குவி லென்ஸ்",
+"உருளை லென்ஸ்",
+"இருகுவிய (bifocal) லென்ஸ்"
+],
+"o_en": [
+"Concave lens",
+"Convex lens",
+"Cylindrical lens",
+"Bifocal lens"
+]
+},
+{
+"id": "P06-GK-30",
+"subject": "Economy",
+"q_ta": "அந்தியோதயா அன்ன யோஜனா (AAY) திட்டத்தின் கீழ் ஒரு குடும்பத்திற்கு மாதம் எத்தனை கிலோ உணவு தானியம் வழங்கப்படுகிறது?",
+"q_en": "Under the Antyodaya Anna Yojana (AAY), how many kilograms of foodgrains are given per family per month?",
+"o_ta": [
+"5 கிலோ",
+"20 கிலோ",
+"25 கிலோ",
+"35 கிலோ"
+],
+"o_en": [
+"5 kg",
+"20 kg",
+"25 kg",
+"35 kg"
+]
+},
+{
+"id": "P06-GK-31",
+"subject": "History",
+"q_ta": "கிருஷ்ணதேவராயர் எழுதிய 'ஆமுக்தமால்யதா' எந்த மொழியில் இயற்றப்பட்டது?",
+"q_en": "In which language did Krishnadevaraya write 'Amuktamalyada'?",
+"o_ta": [
+"கன்னடம்",
+"தெலுங்கு",
+"சமஸ்கிருதம்",
+"தமிழ்"
+],
+"o_en": [
+"Kannada",
+"Telugu",
+"Sanskrit",
+"Tamil"
+]
+},
+{
+"id": "P06-GK-32",
+"subject": "Misc",
+"q_ta": "பன்னாட்டு நீதிமன்றத்தின் (International Court of Justice) தலைமையகம் எங்குள்ளது?",
+"q_en": "Where is the headquarters of the International Court of Justice?",
+"o_ta": [
+"ஜெனீவா",
+"நியூயார்க்",
+"தி ஹேக்",
+"வியன்னா"
+],
+"o_en": [
+"Geneva",
+"New York",
+"The Hague",
+"Vienna"
+]
+},
+{
+"id": "P06-GK-33",
+"subject": "Physics",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. காற்று மூலக்கூறுகளால் ஒளி சிதறடிக்கப்படுவதால் வானம் நீலமாகத் தெரிகிறது.\nII. சிவப்பு ஒளி மிக அதிகமாகச் சிதறடிக்கப்படுவதால் அபாய அறிவிப்புகள் சிவப்பு நிறத்தில் உள்ளன.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. The sky looks blue because air molecules scatter light.\nII. Danger signals are red because red light is scattered the most.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-34",
+"subject": "Chemistry",
+"q_ta": "பாரிஸ் சாந்தின் (Plaster of Paris) வேதி வாய்பாடு எது?",
+"q_en": "What is the chemical formula of Plaster of Paris?",
+"o_ta": [
+"CaSO₄·2H₂O",
+"CaSO₄·½H₂O",
+"CaCO₃",
+"Ca(OH)₂"
+],
+"o_en": [
+"CaSO₄·2H₂O",
+"CaSO₄·½H₂O",
+"CaCO₃",
+"Ca(OH)₂"
+]
+},
+{
+"id": "P06-GK-35",
+"subject": "Biology",
+"q_ta": "தாயிடமிருந்து நஞ்சுக்கொடி (placenta) வழியாகக் கருவுக்குச் செல்லக்கூடிய எதிர்ப்பொருள் (immunoglobulin) எது?",
+"q_en": "Which immunoglobulin can cross the placenta from the mother to the foetus?",
+"o_ta": [
+"IgA",
+"IgM",
+"IgG",
+"IgE"
+],
+"o_en": [
+"IgA",
+"IgM",
+"IgG",
+"IgE"
+]
+},
+{
+"id": "P06-GK-36",
+"subject": "Geography",
+"q_ta": "மேற்குத் தொடர்ச்சி மலையின் மழைமறைவுப் பகுதியில் அமைந்துள்ளது எது?",
+"q_en": "Which region lies in the rain-shadow of the Western Ghats?",
+"o_ta": [
+"கொங்கண் கடற்கரை",
+"மலபார் கடற்கரை",
+"கனரா கடற்கரை",
+"உள்தக்காணப் பீடபூமி (மராத்வாடா)"
+],
+"o_en": [
+"Konkan coast",
+"Malabar coast",
+"Kanara coast",
+"Interior Deccan plateau (Marathwada)"
+]
+},
+{
+"id": "P06-GK-37",
+"subject": "Polity",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. உறுப்பு 226-இன் கீழ் உயர் நீதிமன்றம் அடிப்படை உரிமைகளுக்காக மட்டுமின்றி 'பிற எந்த நோக்கத்திற்காகவும்' நீதிப்பேராணைகளைப் பிறப்பிக்கலாம்.\nII. 'தகுதிமுறை வினவும் நீதிப்பேராணை' (Quo Warranto) தனியார் நிறுவனப் பதவிகளுக்கு எதிராகவும் பிறப்பிக்கப்படலாம்.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. Under Article 226, a High Court can issue writs not only for Fundamental Rights but also 'for any other purpose'.\nII. The writ of Quo Warranto can be issued against offices in private organisations too.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-38",
+"subject": "Environment",
+"q_ta": "ஒரு நீர்நிலையில் உயிர்வேதி ஆக்சிஜன் தேவை (BOD) அதிகமாக இருப்பது எதைக் குறிக்கிறது?",
+"q_en": "A high Biochemical Oxygen Demand (BOD) in a water body indicates:",
+"o_ta": [
+"தூய்மையான நீர்",
+"அதிகக் கரிமக் கழிவு மாசு",
+"அதிகக் கரைந்த ஆக்சிஜன்",
+"குறைந்த பாக்டீரியா எண்ணிக்கை"
+],
+"o_en": [
+"Clean water",
+"Heavy organic pollution",
+"High dissolved oxygen",
+"Low bacterial load"
+]
+},
+{
+"id": "P06-GK-39",
+"subject": "History",
+"q_ta": "குதுப்மினார் கட்டுமானத்தைக் குதுபுதீன் ஐபக் தொடங்கினார். அதை நிறைவு செய்தவர் யார்?",
+"q_en": "Qutbuddin Aibak began building the Qutb Minar. Who completed it?",
+"o_ta": [
+"அலாவுதீன் கில்ஜி",
+"குதுபுதீன் ஐபக்",
+"பால்பன்",
+"இல்துத்மிஷ்"
+],
+"o_en": [
+"Alauddin Khalji",
+"Qutbuddin Aibak",
+"Balban",
+"Iltutmish"
+]
+},
+{
+"id": "P06-GK-40",
+"subject": "Current Affairs",
+"q_ta": "செப்டம்பர் 2026-இல் 18-ஆவது BRICS உச்சி மாநாடு எந்த நகரில் நடைபெற்றது?",
+"q_en": "Which city hosted the 18th BRICS Summit in September 2026?",
+"o_ta": [
+"புது தில்லி",
+"ரியோ டி ஜெனிரோ",
+"கசான்",
+"ஜோகன்னஸ்பர்க்"
+],
+"o_en": [
+"New Delhi",
+"Rio de Janeiro",
+"Kazan",
+"Johannesburg"
+]
+},
+{
+"id": "P06-GK-41",
+"subject": "Physics",
+"q_ta": "விண்மீன்கள் மின்னுவதற்கு (twinkling) காரணமான நிகழ்வு எது?",
+"q_en": "Which phenomenon causes the twinkling of stars?",
+"o_ta": [
+"எதிரொளிப்பு",
+"நிறப்பிரிகை",
+"வளிமண்டல ஒளிவிலகல்",
+"விளிம்பு விளைவு"
+],
+"o_en": [
+"Reflection",
+"Dispersion",
+"Atmospheric refraction",
+"Diffraction"
+]
+},
+{
+"id": "P06-GK-42",
+"subject": "Chemistry",
+"q_ta": "பின்வருவனவற்றை pH மதிப்பின் ஏறுவரிசையில் அமைக்க:\nஇரைப்பை நீர், எலுமிச்சைச் சாறு, தூய நீர், மெக்னீசியா பால்மம்",
+"q_en": "Arrange in increasing order of pH:\ngastric juice, lemon juice, pure water, milk of magnesia",
+"o_ta": [
+"இரைப்பை நீர் < எலுமிச்சைச் சாறு < தூய நீர் < மெக்னீசியா பால்மம்",
+"எலுமிச்சைச் சாறு < இரைப்பை நீர் < மெக்னீசியா பால்மம் < தூய நீர்",
+"தூய நீர் < எலுமிச்சைச் சாறு < இரைப்பை நீர் < மெக்னீசியா பால்மம்",
+"இரைப்பை நீர் < தூய நீர் < எலுமிச்சைச் சாறு < மெக்னீசியா பால்மம்"
+],
+"o_en": [
+"gastric juice < lemon juice < pure water < milk of magnesia",
+"lemon juice < gastric juice < milk of magnesia < pure water",
+"pure water < lemon juice < gastric juice < milk of magnesia",
+"gastric juice < pure water < lemon juice < milk of magnesia"
+]
+},
+{
+"id": "P06-GK-43",
+"subject": "Geography",
+"q_ta": "'சுந்தரி' மரம் எந்த வகைக் காடுகளின் சிறப்பு மரம்?",
+"q_en": "The 'Sundari' tree is characteristic of which type of forest?",
+"o_ta": [
+"சதுப்புநில (ஓதக்) காடுகள்",
+"அயனமண்டல இலையுதிர் காடுகள்",
+"மலைக் காடுகள்",
+"முட்புதர்க் காடுகள்"
+],
+"o_en": [
+"Mangrove (tidal) forests",
+"Tropical deciduous forests",
+"Montane forests",
+"Thorn forests"
+]
+},
+{
+"id": "P06-GK-44",
+"subject": "History",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. பாரசீகப் பயணி அப்துர் ரசாக் இரண்டாம் தேவராயர் ஆட்சியில் விஜயநகருக்கு வந்தார்.\nII. போர்த்துகீசியப் பயணி டொமிங்கோ பயஸ் கிருஷ்ணதேவராயர் ஆட்சியில் விஜயநகருக்கு வந்தார்.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. The Persian traveller Abdur Razzaq visited Vijayanagar during the reign of Deva Raya II.\nII. The Portuguese traveller Domingo Paes visited Vijayanagar during the reign of Krishnadevaraya.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-45",
+"subject": "Biology",
+"q_ta": "BCG தடுப்பூசி எந்த நோய்க்கு எதிராக வழங்கப்படுகிறது?",
+"q_en": "The BCG vaccine is given against which disease?",
+"o_ta": [
+"போலியோ",
+"தட்டம்மை",
+"இரணஜன்னி (டெட்டனஸ்)",
+"காசநோய்"
+],
+"o_en": [
+"Polio",
+"Measles",
+"Tetanus",
+"Tuberculosis"
+]
+},
+{
+"id": "P06-GK-46",
+"subject": "Polity",
+"q_ta": "உச்ச நீதிமன்றத்தை 'பதிவுரு நீதிமன்றம்' (Court of Record) என அறிவிக்கும் உறுப்பு எது?",
+"q_en": "Which Article declares the Supreme Court to be a 'Court of Record'?",
+"o_ta": [
+"உறுப்பு 124",
+"உறுப்பு 129",
+"உறுப்பு 136",
+"உறுப்பு 143"
+],
+"o_en": [
+"Article 124",
+"Article 129",
+"Article 136",
+"Article 143"
+]
+},
+{
+"id": "P06-GK-47",
+"subject": "Physics",
+"q_ta": "பொருத்துக:\na. வாகனங்களின் பின்காட்சி ஆடி\nb. பல் மருத்துவர் ஆடி\nc. உருப்பெருக்கும் கண்ணாடி\nd. பெரிஸ்கோப்\n1. சமதள ஆடிகள்\n2. குவி ஆடி\n3. குழி ஆடி\n4. குவி லென்ஸ்",
+"q_en": "Match:\na. Rear-view mirror of vehicles\nb. Dentist's mirror\nc. Magnifying glass\nd. Periscope\n1. Plane mirrors\n2. Convex mirror\n3. Concave mirror\n4. Convex lens",
+"o_ta": [
+"a-3, b-2, c-4, d-1",
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-4, d-1",
+"a-4, b-3, c-2, d-1"
+],
+"o_en": [
+"a-3, b-2, c-4, d-1",
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-4, d-1",
+"a-4, b-3, c-2, d-1"
+]
+},
+{
+"id": "P06-GK-48",
+"subject": "Economy",
+"q_ta": "பிரதமரின் வேலைவாய்ப்பு உருவாக்கத் திட்டத்தின் (PMEGP) தேசிய அளவிலான முகமை (nodal agency) எது?",
+"q_en": "Which is the national-level nodal agency for the Prime Minister's Employment Generation Programme (PMEGP)?",
+"o_ta": [
+"காதி மற்றும் கிராமத் தொழில்கள் ஆணையம் (KVIC)",
+"NABARD",
+"SIDBI",
+"இந்திய ரிசர்வ் வங்கி"
+],
+"o_en": [
+"Khadi and Village Industries Commission (KVIC)",
+"NABARD",
+"SIDBI",
+"Reserve Bank of India"
+]
+},
+{
+"id": "P06-GK-49",
+"subject": "Geography",
+"q_ta": "பஞ்சாப், ஹரியானா பகுதிகளில் ரபி பயிர்களுக்கு உதவும் குளிர்கால மழைக்கு முக்கியக் காரணம் எது?",
+"q_en": "Winter rainfall in Punjab and Haryana, which helps rabi crops, is mainly due to:",
+"o_ta": [
+"பின்னடையும் பருவக்காற்று",
+"மேற்கத்திய இடையூறுகள்",
+"அயனமண்டலச் சூறாவளிகள்",
+"'லூ' காற்று"
+],
+"o_en": [
+"Retreating monsoon",
+"Western disturbances",
+"Tropical cyclones",
+"The 'Loo'"
+]
+},
+{
+"id": "P06-GK-50",
+"subject": "Current Affairs",
+"q_ta": "'விக்சித் பாரத் – வேலைவாய்ப்பு மற்றும் வாழ்வாதார உத்தரவாத இயக்கம் (கிராமின்)' (VB-G RAM G) சட்டம், 2025 குறித்த கூற்றுகளைக் கவனி:\nI. இது ஒவ்வொரு ஊரகக் குடும்பத்திற்கும் ஒரு நிதியாண்டில் குறைந்தது 125 நாட்கள் ஊதிய வேலைக்கு உத்தரவாதம் அளிக்கிறது.\nII. இச்சட்டத்துடன் 2005 MGNREGA சட்டமும் தொடர்ந்து நடைமுறையில் உள்ளது.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements on the Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G) Act, 2025:\nI. It guarantees at least 125 days of wage employment per rural household in a financial year.\nII. The MGNREGA of 2005 continues in force alongside it.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-51",
+"subject": "Diet & Nutrition",
+"q_ta": "மலச்சிக்கலைத் தடுக்க உதவும் உணவுக் கூறு எது?",
+"q_en": "Which food component helps prevent constipation?",
+"o_ta": [
+"நார்ச்சத்து (Roughage)",
+"புரதம்",
+"கொழுப்பு",
+"வைட்டமின்கள்"
+],
+"o_en": [
+"Roughage (dietary fibre)",
+"Proteins",
+"Fats",
+"Vitamins"
+]
+},
+{
+"id": "P06-GK-52",
+"subject": "Misc",
+"q_ta": "கன்னியாகுமரியில் உள்ள திருவள்ளுவர் சிலையின் மொத்த உயரம் எவ்வளவு?",
+"q_en": "What is the total height of the Thiruvalluvar statue at Kanniyakumari?",
+"o_ta": [
+"95 அடி",
+"108 அடி",
+"150 அடி",
+"133 அடி"
+],
+"o_en": [
+"95 feet",
+"108 feet",
+"150 feet",
+"133 feet"
+]
+},
+{
+"id": "P06-GK-53",
+"subject": "Chemistry",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. அமிலங்கள் நீல லிட்மஸைச் சிவப்பாக மாற்றும்.\nII. நீரில் கரையும் காரங்கள் 'அல்கலிகள்' (alkalis) எனப்படும்.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. Acids turn blue litmus red.\nII. Bases that dissolve in water are called alkalis.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-54",
+"subject": "Physics",
+"q_ta": "வெற்றிடத்தில் ஒளியின் வேகம் தோராயமாக எவ்வளவு?",
+"q_en": "What is the approximate speed of light in vacuum?",
+"o_ta": [
+"3 × 10⁶ m/s",
+"3 × 10⁸ m/s",
+"3 × 10¹⁰ m/s",
+"3 × 10⁵ m/s"
+],
+"o_en": [
+"3 × 10⁶ m/s",
+"3 × 10⁸ m/s",
+"3 × 10¹⁰ m/s",
+"3 × 10⁵ m/s"
+]
+},
+{
+"id": "P06-GK-55",
+"subject": "History",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. முகமது பின் துக்ளக் செம்பு/பித்தளையில் அடையாள நாணயத்தை (token currency) அறிமுகப்படுத்தினார்.\nII. மொராக்கோ பயணி இபின் பதூதா அவரது ஆட்சிக் காலத்தில் இந்தியா வந்தார்.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. Muhammad bin Tughlaq introduced token currency in copper/brass.\nII. The Moroccan traveller Ibn Battuta came to India during his reign.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-56",
+"subject": "Biology",
+"q_ta": "பின்வருவனவற்றுள் பாக்டீரியாவால் ஏற்படும் நோய் எது?",
+"q_en": "Which of the following is a bacterial disease?",
+"o_ta": [
+"சின்னம்மை",
+"டெங்கு",
+"வெறிநாய்க்கடி நோய் (ரேபிஸ்)",
+"டைபாய்டு"
+],
+"o_en": [
+"Chickenpox",
+"Dengue",
+"Rabies",
+"Typhoid"
+]
+},
+{
+"id": "P06-GK-57",
+"subject": "Geography",
+"q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது? (மண் – பண்பு)",
+"q_en": "Which pair is wrongly matched? (Soil – Feature)",
+"o_ta": [
+"பாலைவன மண் – மட்கு (humus) மிகுந்தது",
+"வண்டல் மண் – இந்தியாவில் மிகப் பரவலானது",
+"கரிசல் மண் – ஈரத்தை நன்கு தக்கவைக்கும்",
+"செம்மண் – இரும்பு ஆக்சைடால் சிவப்பு நிறம்"
+],
+"o_en": [
+"Desert soil – rich in humus",
+"Alluvial soil – most widespread in India",
+"Black soil – high moisture retention",
+"Red soil – red colour due to iron oxide"
+]
+},
+{
+"id": "P06-GK-58",
+"subject": "Polity",
+"q_ta": "இந்தியத் தலைமை நீதிபதியை நியமிப்பவர் யார்?",
+"q_en": "Who appoints the Chief Justice of India?",
+"o_ta": [
+"பிரதமர்",
+"குடியரசுத் தலைவர்",
+"நாடாளுமன்றம்",
+"சட்ட அமைச்சர்"
+],
+"o_en": [
+"The Prime Minister",
+"The President",
+"Parliament",
+"The Law Minister"
+]
+},
+{
+"id": "P06-GK-59",
+"subject": "Environment",
+"q_ta": "பின்வருவனவற்றுள் மக்கும் கழிவு எது?",
+"q_en": "Which of the following is biodegradable waste?",
+"o_ta": [
+"நெகிழிப் புட்டி",
+"கண்ணாடி",
+"அலுமினியக் குவளை",
+"காய்கறித் தோல்"
+],
+"o_en": [
+"Plastic bottle",
+"Glass",
+"Aluminium can",
+"Vegetable peels"
+]
+},
+{
+"id": "P06-GK-60",
+"subject": "Current Affairs",
+"q_ta": "இந்தியா 85 பதக்கங்களுடன் (21 தங்கம்) 4-ஆம் இடம் பெற்ற 2026 ஆசிய விளையாட்டுப் போட்டிகள் எங்கு நடைபெற்றன?",
+"q_en": "Where were the 2026 Asian Games held, at which India finished fourth with 85 medals (21 gold)?",
+"o_ta": [
+"ஹாங்சோ (சீனா)",
+"ஐச்சி–நகோயா (ஜப்பான்)",
+"ஜகார்த்தா–பாலெம்பாங் (இந்தோனேசியா)",
+"தோஹா (கத்தார்)"
+],
+"o_en": [
+"Hangzhou (China)",
+"Aichi–Nagoya (Japan)",
+"Jakarta–Palembang (Indonesia)",
+"Doha (Qatar)"
+]
+},
+{
+"id": "P06-GK-61",
+"subject": "Geography",
+"q_ta": "பொருத்துக (காடு வகை – சிறப்பு மரம்):\na. அயனமண்டலப் பசுமைமாறாக் காடுகள்\nb. அயனமண்டல இலையுதிர் காடுகள்\nc. முட்புதர்க் காடுகள்\nd. மலைக் (மிதவெப்ப) காடுகள்\n1. தேவதாரு\n2. தேக்கு\n3. கருங்காலி (எபனி)\n4. கருவேலம் (பபூல்)",
+"q_en": "Match (Forest type – Typical tree):\na. Tropical evergreen\nb. Tropical deciduous\nc. Thorn forest\nd. Montane (temperate) forest\n1. Deodar\n2. Teak\n3. Ebony\n4. Babool (Acacia)",
+"o_ta": [
+"a-2, b-3, c-4, d-1",
+"a-3, b-2, c-4, d-1",
+"a-3, b-4, c-2, d-1",
+"a-1, b-2, c-4, d-3"
+],
+"o_en": [
+"a-2, b-3, c-4, d-1",
+"a-3, b-2, c-4, d-1",
+"a-3, b-4, c-2, d-1",
+"a-1, b-2, c-4, d-3"
+]
+},
+{
+"id": "P06-GK-62",
+"subject": "Geography",
+"q_ta": "மே–ஜூன் மாதங்களில் வட இந்தியச் சமவெளிகளில் வீசும் வெப்பமான, வறண்ட காற்று எது?",
+"q_en": "Which hot, dry wind blows over the plains of north India in May–June?",
+"o_ta": [
+"மிஸ்ட்ரல்",
+"ஃபான்",
+"லூ",
+"சினூக்"
+],
+"o_en": [
+"Mistral",
+"Foehn",
+"Loo",
+"Chinook"
+]
+},
+{
+"id": "P06-GK-63",
+"subject": "Geography",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. 'காதர்' (Khadar) என்பது பழைய வண்டல் மண்.\nII. 'பாங்கர்' (Bhangar) மண்ணில் 'கங்கர்' (kankar) எனும் சுண்ணாம்புக் கட்டிகள் காணப்படும்.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. 'Khadar' is the older alluvium.\nII. 'Bhangar' soil contains calcareous nodules called 'kankar'.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-64",
+"subject": "Geography",
+"q_ta": "இந்திய வன நிலை அறிக்கையின்படி (ISFR), பரப்பளவு அடிப்படையில் அதிக வனப்பரப்பைக் கொண்ட மாநிலம் எது?",
+"q_en": "According to the India State of Forest Report (ISFR), which state has the largest forest cover by area?",
+"o_ta": [
+"அருணாச்சலப் பிரதேசம்",
+"சத்தீஸ்கர்",
+"ஒடிசா",
+"மத்தியப் பிரதேசம்"
+],
+"o_en": [
+"Arunachal Pradesh",
+"Chhattisgarh",
+"Odisha",
+"Madhya Pradesh"
+]
+},
+{
+"id": "P06-GK-65",
+"subject": "Geography",
+"q_ta": "'அக்டோபர் வெப்பம்' (October heat) எந்தக் காலத்துடன் தொடர்புடையது?",
+"q_en": "'October heat' is associated with which season?",
+"o_ta": [
+"பின்னடையும் பருவக்காற்றுக் காலம்",
+"முன்னேறும் பருவக்காற்றுக் காலம்",
+"குளிர்காலம்",
+"பருவமழைக்கு முந்தைய கோடை"
+],
+"o_en": [
+"Retreating monsoon season",
+"Advancing monsoon season",
+"Winter season",
+"Pre-monsoon summer"
+]
+},
+{
+"id": "P06-GK-66",
+"subject": "History",
+"q_ta": "விஜயநகரப் பேரரசின் தலைநகரான ஹம்பி எந்த ஆற்றின் கரையில் அமைந்துள்ளது?",
+"q_en": "Hampi, the capital of the Vijayanagar Empire, lies on the banks of which river?",
+"o_ta": [
+"கிருஷ்ணா",
+"காவிரி",
+"துங்கபத்திரை",
+"கோதாவரி"
+],
+"o_en": [
+"Krishna",
+"Kaveri",
+"Tungabhadra",
+"Godavari"
+]
+},
+{
+"id": "P06-GK-67",
+"subject": "History",
+"q_ta": "டெல்லியில் கில்ஜி மரபைத் தோற்றுவித்தவர் யார்?",
+"q_en": "Who founded the Khalji dynasty at Delhi?",
+"o_ta": [
+"ஜலாலுதீன் கில்ஜி",
+"அலாவுதீன் கில்ஜி",
+"கியாசுதீன் துக்ளக்",
+"கிசர் கான்"
+],
+"o_en": [
+"Jalaluddin Khalji",
+"Alauddin Khalji",
+"Ghiyasuddin Tughlaq",
+"Khizr Khan"
+]
+},
+{
+"id": "P06-GK-68",
+"subject": "Polity",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. மத்திய அரசுக்கும் மாநிலங்களுக்கும் இடையிலான பிணக்குகள் உறுப்பு 131-இன் கீழ் உச்ச நீதிமன்றத்தின் தொடக்க அதிகார வரம்பில் வருகின்றன.\nII. உறுப்பு 143-இன் கீழ் உச்ச நீதிமன்றம் வழங்கும் ஆலோசனை குடியரசுத் தலைவரைக் கட்டுப்படுத்தும்.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. Disputes between the Centre and the States fall under the original jurisdiction of the Supreme Court under Article 131.\nII. The advice given by the Supreme Court under Article 143 is binding on the President.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-69",
+"subject": "Polity",
+"q_ta": "இந்தியாவில் பொதுநல வழக்கு (PIL) என்ற கருத்தை வளர்த்ததில் முக்கியப் பங்கு வகித்த நீதிபதி யார்?",
+"q_en": "Which judge is chiefly associated with developing Public Interest Litigation (PIL) in India?",
+"o_ta": [
+"நீதிபதி எச்.ஜே. கனியா",
+"நீதிபதி எம். பாத்திமா பீவி",
+"நீதிபதி ஒய்.வி. சந்திரசூட்",
+"நீதிபதி பி.என். பகவதி"
+],
+"o_en": [
+"Justice H.J. Kania",
+"Justice M. Fathima Beevi",
+"Justice Y.V. Chandrachud",
+"Justice P.N. Bhagwati"
+]
+},
+{
+"id": "P06-GK-70",
+"subject": "Economy",
+"q_ta": "2011-இல் தொடங்கப்பட்ட தேசிய ஊரக வாழ்வாதார இயக்கம் (DAY-NRLM / 'ஆஜீவிகா') முதன்மையாக எதன் வழியாகச் செயல்படுகிறது?",
+"q_en": "The National Rural Livelihoods Mission (DAY-NRLM / 'Aajeevika'), launched in 2011, mainly works through:",
+"o_ta": [
+"ஏழைப் பெண்களின் சுய உதவிக் குழுக்கள்",
+"கூட்டுறவு வங்கிகள் மட்டும்",
+"பன்னாட்டு நிறுவனங்கள்",
+"ஊராட்சி அளவிலான ஒப்பந்ததாரர்கள்"
+],
+"o_en": [
+"Self-Help Groups of poor women",
+"Cooperative banks only",
+"Multinational companies",
+"Panchayat-level contractors"
+]
+},
+{
+"id": "P06-GK-71",
+"subject": "Economy",
+"q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. 'கரிபி ஹடாவோ' (வறுமையை ஒழிப்போம்) முழக்கம் ஐந்தாம் ஐந்தாண்டுத் திட்டக் காலத்துடன் தொடர்புடையது.\nII. உலகளாவிய பல்பரிமாண வறுமைக் குறியீட்டை (Global MPI) UNDP-யும் ஆக்ஸ்போர்டு OPHI-யும் இணைந்து வெளியிடுகின்றன.\nஇவற்றில் சரியானது எது?",
+"q_en": "Consider the statements:\nI. The slogan 'Garibi Hatao' is associated with the period of the Fifth Five-Year Plan.\nII. The Global Multidimensional Poverty Index (MPI) is published jointly by UNDP and Oxford's OPHI.\nWhich is/are correct?",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I, II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-GK-72",
+"subject": "Physics",
+"q_ta": "ஒளிவிலகல் எண் 1.5 உள்ள கண்ணாடி–காற்று இடைமுகத்திற்கான மாறுநிலைக் கோணம் (critical angle) ஏறத்தாழ எவ்வளவு?",
+"q_en": "What is the approximate critical angle for a glass–air interface if the refractive index of glass is 1.5?",
+"o_ta": [
+"30°",
+"41.8°",
+"48.6°",
+"60°"
+],
+"o_en": [
+"30°",
+"41.8°",
+"48.6°",
+"60°"
+]
+},
+{
+"id": "P06-GK-73",
+"subject": "Chemistry",
+"q_ta": "25 °C-இல் ஒரு கரைசலின் ஹைட்ராக்சைடு அயனிச் செறிவு [OH⁻] = 10⁻⁴ M எனில் அதன் pH என்ன?",
+"q_en": "At 25 °C, a solution has a hydroxide ion concentration [OH⁻] = 10⁻⁴ M. What is its pH?",
+"o_ta": [
+"4",
+"14",
+"10",
+"7"
+],
+"o_en": [
+"4",
+"14",
+"10",
+"7"
+]
+},
+{
+"id": "P06-GK-74",
+"subject": "Biology",
+"q_ta": "பெரியம்மைக்கு எதிரான முதல் தடுப்பூசியை உருவாக்கியவர் யார்?",
+"q_en": "Who developed the first vaccine, against smallpox?",
+"o_ta": [
+"லூயி பாஸ்டர்",
+"எட்வர்ட் ஜென்னர்",
+"ராபர்ட் கோச்",
+"அலெக்சாண்டர் ஃபிளெமிங்"
+],
+"o_en": [
+"Louis Pasteur",
+"Edward Jenner",
+"Robert Koch",
+"Alexander Fleming"
+]
+},
+{
+"id": "P06-GK-75",
+"subject": "Diet & Nutrition",
+"q_ta": "குடிநீரில் ஃபுளூரைடு அளவுக்கு மிகுதியாக இருந்தால் ஏற்படும் நோய் எது?",
+"q_en": "Excess fluoride in drinking water causes:",
+"o_ta": [
+"ஃபுளூரோசிஸ்",
+"முன்கழுத்துக் கழலை (காய்டர்)",
+"இரத்தசோகை",
+"ஸ்கர்வி"
+],
+"o_en": [
+"Fluorosis",
+"Goitre",
+"Anaemia",
+"Scurvy"
+]
+},
+{
+"id": "P06-GK-76",
+"subject": "Environment",
+"q_ta": "நீர் தேங்கிய நெல் வயல்களும் கால்நடைகளும் எந்தப் பசுமைக்குடில் வாயுவின் முக்கிய மூலங்கள்?",
+"q_en": "Waterlogged paddy fields and cattle are major sources of which greenhouse gas?",
+"o_ta": [
+"கார்பன் டை ஆக்சைடு",
+"நைட்ரஸ் ஆக்சைடு",
+"குளோரோஃபுளூரோ கார்பன்",
+"மீத்தேன்"
+],
+"o_en": [
+"Carbon dioxide",
+"Nitrous oxide",
+"Chlorofluorocarbons",
+"Methane"
+]
+},
+{
+"id": "P06-GK-77",
+"subject": "Current Affairs",
+"q_ta": "2026 காமன்வெல்த் விளையாட்டுப் போட்டிகள் (இந்தியா 39 பதக்கங்களுடன் 4-ஆம் இடம்) எந்த நகரில் நடைபெற்றன?",
+"q_en": "Which city hosted the 2026 Commonwealth Games, where India finished fourth with 39 medals?",
+"o_ta": [
+"பர்மிங்ஹாம்",
+"கிளாஸ்கோ",
+"கோல்ட் கோஸ்ட்",
+"விக்டோரியா"
+],
+"o_en": [
+"Birmingham",
+"Glasgow",
+"Gold Coast",
+"Victoria"
+]
+},
+{
+"id": "P06-GK-78",
+"subject": "Misc",
+"q_ta": "அவசர உதவிக்கான ஒருங்கிணைந்த நாடுதழுவிய எண் (ERSS) எது?",
+"q_en": "What is the single pan-India emergency number under the Emergency Response Support System (ERSS)?",
+"o_ta": [
+"100",
+"108",
+"112",
+"101"
+],
+"o_en": [
+"100",
+"108",
+"112",
+"101"
+]
+},
+{
+"id": "P06-GK-79",
+"subject": "Misc",
+"q_ta": "பொருத்துக (நூல் – ஆசிரியர்):\na. அக்னிச் சிறகுகள் (Wings of Fire)\nb. இந்தியாவின் கண்டுபிடிப்பு (The Discovery of India)\nc. சத்திய சோதனை (The Story of My Experiments with Truth)\nd. கீதாஞ்சலி\n1. ரவீந்திரநாத் தாகூர்\n2. மகாத்மா காந்தி\n3. ஏ.பி.ஜே. அப்துல் கலாம்\n4. ஜவஹர்லால் நேரு",
+"q_en": "Match (Book – Author):\na. Wings of Fire\nb. The Discovery of India\nc. The Story of My Experiments with Truth\nd. Gitanjali\n1. Rabindranath Tagore\n2. Mahatma Gandhi\n3. A.P.J. Abdul Kalam\n4. Jawaharlal Nehru",
+"o_ta": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-2, c-4, d-1",
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-2, d-1"
+],
+"o_en": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-2, c-4, d-1",
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-2, d-1"
+]
+},
+{
+"id": "P06-GK-80",
+"subject": "Misc",
+"q_ta": "'டுராண்ட் கோப்பை' (Durand Cup) எந்த விளையாட்டுடன் தொடர்புடையது?",
+"q_en": "The Durand Cup is associated with which sport?",
+"o_ta": [
+"கிரிக்கெட்",
+"ஹாக்கி",
+"பூப்பந்து",
+"கால்பந்து"
+],
+"o_en": [
+"Cricket",
+"Hockey",
+"Badminton",
+"Football"
+]
+},
+{
+"id": "P06-PSY-81",
+"subject": "English",
+"q_en": "Choose the correct indirect speech:\nHe said, \"I am tired.\"",
+"o_en": [
+"He said that he is tired.",
+"He said that he was tired.",
+"He said that I was tired.",
+"He told that he was tired."
+]
+},
+{
+"id": "P06-PSY-82",
+"subject": "English",
+"q_en": "Choose the correct indirect speech:\nShe said to me, \"Where do you live?\"",
+"o_en": [
+"She asked me where did I live.",
+"She asked me where do I live.",
+"She asked me where I lived.",
+"She told me where I lived."
+]
+},
+{
+"id": "P06-PSY-83",
+"subject": "English",
+"q_en": "Choose the correct indirect speech:\nThe officer said to the constable, \"Close the gate at once.\"",
+"o_en": [
+"The officer ordered the constable to close the gate at once.",
+"The officer said the constable to close the gate at once.",
+"The officer ordered that the constable closes the gate at once.",
+"The officer told the constable that close the gate at once."
+]
+},
+{
+"id": "P06-PSY-84",
+"subject": "English",
+"q_en": "Choose the correct indirect speech:\nHe said, \"What a beautiful sunrise!\"",
+"o_en": [
+"He said that what a beautiful sunrise it was.",
+"He exclaimed what a beautiful sunrise is it.",
+"He asked that it was a beautiful sunrise.",
+"He exclaimed that it was a very beautiful sunrise."
+]
+},
+{
+"id": "P06-PSY-85",
+"subject": "English",
+"q_en": "Fill in the blank:\nThe teacher said, \"The earth revolves around the sun.\"\n→ The teacher said that the earth ______ around the sun.",
+"o_en": [
+"revolved",
+"revolves",
+"had revolved",
+"was revolving"
+]
+},
+{
+"id": "P06-PSY-86",
+"subject": "English",
+"q_en": "Choose the correct indirect speech:\nHe said to her, \"Will you come tomorrow?\"",
+"o_en": [
+"He asked her will she come tomorrow.",
+"He told her if she will come the next day.",
+"He asked her that would she come the next day.",
+"He asked her if she would come the next day."
+]
+},
+{
+"id": "P06-PSY-87",
+"subject": "English",
+"q_en": "Choose the correct direct speech:\nShe told me that she had finished her work.",
+"o_en": [
+"She said to me, \"I have finished my work.\"",
+"She said to me, \"I had finished my work.\"",
+"She said to me, \"She has finished her work.\"",
+"She said to me, \"I finished your work.\""
+]
+},
+{
+"id": "P06-PSY-88",
+"subject": "English",
+"q_en": "Choose the correct indirect speech:\nHe said to the clerk, \"Please give me a form.\"",
+"o_en": [
+"He said the clerk please to give him a form.",
+"He ordered the clerk to give me a form.",
+"He requested the clerk to give him a form.",
+"He requested the clerk that please give him a form."
+]
+},
+{
+"id": "P06-PSY-89",
+"subject": "English",
+"q_en": "Choose the correct indirect speech:\nThey said, \"Let us go for a walk.\"",
+"o_en": [
+"They said let them go for a walk.",
+"They ordered to go for a walk.",
+"They told that let us go for a walk.",
+"They proposed that they should go for a walk."
+]
+},
+{
+"id": "P06-PSY-90",
+"subject": "English",
+"q_en": "Fill in the blank with the correct article:\n______ honest officer is respected by all.",
+"o_en": [
+"A",
+"An",
+"The",
+"No article"
+]
+},
+{
+"id": "P06-PSY-91",
+"subject": "English",
+"q_en": "Fill in the blank with the correct preposition:\nThe suspect was charged ______ theft.",
+"o_en": [
+"of",
+"for",
+"with",
+"on"
+]
+},
+{
+"id": "P06-PSY-92",
+"subject": "English",
+"q_en": "Fill in the blank:\nTen kilometres ______ a long distance to walk in the hot sun.",
+"o_en": [
+"are",
+"is",
+"were",
+"have been"
+]
+},
+{
+"id": "P06-PSY-93",
+"subject": "English",
+"q_en": "Choose the meaning of the idiom:\n'to turn a blind eye'",
+"o_en": [
+"to pretend not to notice",
+"to become blind",
+"to look carefully",
+"to lose hope"
+]
+},
+{
+"id": "P06-PSY-94",
+"subject": "English",
+"q_en": "One word for: a person who can speak two languages",
+"o_en": [
+"Polyglot",
+"Linguist",
+"Monolingual",
+"Bilingual"
+]
+},
+{
+"id": "P06-PSY-95",
+"subject": "Tamil",
+"q_ta": "'பெருங்கடல்' – பிரித்து எழுதுக.",
+"o_ta": [
+"பெரு + கடல்",
+"பெருங் + கடல்",
+"பெருமை + கடல்",
+"பெரிய + கடல்"
+]
+},
+{
+"id": "P06-PSY-96",
+"subject": "Tamil",
+"q_ta": "'மரம் + வேர்' – சேர்த்து எழுதுக.",
+"o_ta": [
+"மரம்வேர்",
+"மரவேர்",
+"மரவ்வேர்",
+"மரத்துவேர்"
+]
+},
+{
+"id": "P06-PSY-97",
+"subject": "Tamil",
+"q_ta": "'CHARGE SHEET' – என்பதற்கு இணையான தமிழ்ச் சொல்:",
+"o_ta": [
+"முதல் தகவல் அறிக்கை",
+"பிடியாணை",
+"அழைப்பாணை",
+"குற்றப்பத்திரிகை"
+]
+},
+{
+"id": "P06-PSY-98",
+"subject": "Tamil",
+"q_ta": "'இன்பம்' – என்பதன் எதிர்ச்சொல்:",
+"o_ta": [
+"துன்பம்",
+"மகிழ்ச்சி",
+"உவகை",
+"களிப்பு"
+]
+},
+{
+"id": "P06-PSY-99",
+"subject": "Tamil",
+"q_ta": "'காவல் நிலையம் ஊரின் கிழக்கே உள்ளது.' – இவ்விடைக்கு ஏற்ற வினா எது?",
+"o_ta": [
+"காவல் நிலையம் எப்போது திறக்கப்பட்டது?",
+"காவல் நிலையம் ஊரின் எத்திசையில் உள்ளது?",
+"காவல் நிலையத்தில் யார் உள்ளனர்?",
+"ஊரில் எத்தனை காவல் நிலையங்கள் உள்ளன?"
+]
+},
+{
+"id": "P06-PSY-100",
+"subject": "Tamil",
+"q_ta": "'நாளைக்கு நான் ஊருக்குப் போறேன்.' – இதன் சரியான எழுத்துவழக்கு வடிவம் எது?",
+"o_ta": [
+"நாளைக்கு நான் ஊருக்குப் போறேன்.",
+"நாளை நான் ஊருக்கு போவேன்கிறேன்.",
+"நாளை நான் ஊருக்குச் செல்கிறேன்.",
+"நாளைக்கு நான் ஊர்க்கு போறன்."
+]
+},
+{
+"id": "P06-PSY-101",
+"subject": "Tamil",
+"q_ta": "'செங்கதிர்' – இலக்கணக் குறிப்புத் தருக.",
+"o_ta": [
+"பண்புத்தொகை",
+"வினைத்தொகை",
+"உவமைத்தொகை",
+"உம்மைத்தொகை"
+]
+},
+{
+"id": "P06-PSY-102",
+"subject": "Tamil",
+"q_ta": "'எவ்வளவு அழகான காட்சி!' – இது எவ்வகை வாக்கியம்?",
+"o_ta": [
+"செய்தி வாக்கியம்",
+"வினா வாக்கியம்",
+"விழைவு வாக்கியம்",
+"உணர்ச்சி வாக்கியம்"
+]
+},
+{
+"id": "P06-PSY-103",
+"subject": "Tamil",
+"q_ta": "'படித்தான்' – இதன் பிறவினை வடிவம் எது?",
+"o_ta": [
+"படித்தான்",
+"படிக்கப்பட்டான்",
+"படிப்பித்தான்",
+"படிக்கிறான்"
+]
+},
+{
+"id": "P06-PSY-104",
+"subject": "Tamil",
+"q_ta": "'காவலர் திருடனைப் பிடித்தார்.' – இதன் செயப்பாட்டுவினை வாக்கியம் எது?",
+"o_ta": [
+"காவலர் திருடனால் பிடிக்கப்பட்டார்.",
+"திருடன் காவலரைப் பிடித்தான்.",
+"காவலர் திருடனைப் பிடிப்பித்தார்.",
+"காவலரால் திருடன் பிடிக்கப்பட்டான்."
+]
+},
+{
+"id": "P06-PSY-105",
+"subject": "Tamil",
+"q_ta": "'கை கொடுத்தல்' – என்ற மரபுத்தொடரின் பொருள்:",
+"o_ta": [
+"அடித்தல்",
+"உதவி செய்தல்",
+"ஏமாற்றுதல்",
+"கைவிடுதல்"
+]
+},
+{
+"id": "P06-PSY-106",
+"subject": "Tamil",
+"q_ta": "பிழையற்ற தொடரைத் தேர்ந்தெடு.",
+"o_ta": [
+"மாணவர்கள் விளையாடினர்.",
+"மாணவர்கள் விளையாடினான்.",
+"மாணவன் விளையாடினர்.",
+"மாணவர்கள் விளையாடியது."
+]
+},
+{
+"id": "P06-PSY-107",
+"subject": "Numerical Analysis",
+"q_ta": "₹7,500-க்கு ஆண்டுக்கு 6% தனிவட்டி வீதத்தில் 4 ஆண்டுகளுக்கான வட்டி எவ்வளவு?",
+"q_en": "What is the simple interest on ₹7,500 at 6% per annum for 4 years?",
+"o_ta": [
+"₹1,500",
+"₹1,650",
+"₹1,800",
+"₹2,000"
+],
+"o_en": [
+"₹1,500",
+"₹1,650",
+"₹1,800",
+"₹2,000"
+]
+},
+{
+"id": "P06-PSY-108",
+"subject": "Logical Analysis",
+"q_ta": "கூற்றுகள்: எல்லாக் காவலர்களும் பயிற்சி பெற்றவர்கள். சில பயிற்சி பெற்றவர்கள் ஓட்டுநர்கள்.\nமுடிவுகள்:\nI. சில காவலர்கள் ஓட்டுநர்கள்.\nII. சில ஓட்டுநர்கள் பயிற்சி பெற்றவர்கள்.",
+"q_en": "Statements: All constables are trained. Some trained persons are drivers.\nConclusions:\nI. Some constables are drivers.\nII. Some drivers are trained.",
+"o_ta": [
+"முடிவு I மட்டும் பின்பற்றுகிறது",
+"முடிவு II மட்டும் பின்பற்றுகிறது",
+"I, II இரண்டும் பின்பற்றுகின்றன",
+"I, II இரண்டுமே பின்பற்றவில்லை"
+],
+"o_en": [
+"Only I follows",
+"Only II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+]
+},
+{
+"id": "P06-PSY-109",
+"subject": "Mental Ability",
+"q_ta": "ஒரு வகுப்பில் அருண் மேலிருந்து 9-ஆவது இடத்திலும் கீழிருந்து 16-ஆவது இடத்திலும் உள்ளான். வகுப்பில் மொத்தம் எத்தனை மாணவர்கள்?",
+"q_en": "In a class, Arun is 9th from the top and 16th from the bottom. How many students are in the class?",
+"o_ta": [
+"24",
+"25",
+"23",
+"26"
+],
+"o_en": [
+"24",
+"25",
+"23",
+"26"
+]
+},
+{
+"id": "P06-PSY-110",
+"subject": "Numerical Analysis",
+"q_ta": "₹10,000-க்கு ஆண்டுக்கு 10% கூட்டுவட்டி (ஆண்டுதோறும் கூட்டப்படும்) வீதத்தில் 2 ஆண்டுகளுக்கான கூட்டுவட்டி எவ்வளவு?",
+"q_en": "What is the compound interest on ₹10,000 at 10% per annum for 2 years, compounded annually?",
+"o_ta": [
+"₹2,000",
+"₹2,200",
+"₹2,010",
+"₹2,100"
+],
+"o_en": [
+"₹2,000",
+"₹2,200",
+"₹2,010",
+"₹2,100"
+]
+},
+{
+"id": "P06-PSY-111",
+"subject": "Information Handling",
+"q_ta": "R-க்கும் P-க்கும் இடையில் அமர்ந்திருப்பவர் யார்?\nP, Q, R, S, T, U என்ற ஆறு அலுவலர்கள் வடக்கு நோக்கி ஒரே வரிசையில் அமர்ந்துள்ளனர். Q இடது கோடியில் உள்ளார். R, Q-க்கு வலப்புறம் இரண்டாவது இடத்தில் உள்ளார். S வலது கோடியில் உள்ளார். P, S-க்கு உடனடி இடப்புறம் உள்ளார். U, Q-க்கு அடுத்து அமரவில்லை.",
+"q_en": "Who sits between R and P?\nSix officers P, Q, R, S, T and U sit in a row facing north. Q sits at the left end. R sits second to the right of Q. S sits at the right end. P sits immediately to the left of S. U does not sit next to Q.",
+"o_ta": [
+"T",
+"P",
+"U",
+"S"
+],
+"o_en": [
+"T",
+"P",
+"U",
+"S"
+]
+},
+{
+"id": "P06-PSY-112",
+"subject": "Information Handling",
+"q_ta": "S-க்கு இடப்புறம் மூன்றாவது இடத்தில் இருப்பவர் யார்?\nP, Q, R, S, T, U என்ற ஆறு அலுவலர்கள் வடக்கு நோக்கி ஒரே வரிசையில் அமர்ந்துள்ளனர். Q இடது கோடியில் உள்ளார். R, Q-க்கு வலப்புறம் இரண்டாவது இடத்தில் உள்ளார். S வலது கோடியில் உள்ளார். P, S-க்கு உடனடி இடப்புறம் உள்ளார். U, Q-க்கு அடுத்து அமரவில்லை.",
+"q_en": "Who sits third to the left of S?\nSix officers P, Q, R, S, T and U sit in a row facing north. Q sits at the left end. R sits second to the right of Q. S sits at the right end. P sits immediately to the left of S. U does not sit next to Q.",
+"o_ta": [
+"R",
+"T",
+"U",
+"Q"
+],
+"o_en": [
+"R",
+"T",
+"U",
+"Q"
+]
+},
+{
+"id": "P06-PSY-113",
+"subject": "Information Handling",
+"q_ta": "Q-க்கும் S-க்கும் இடையில் எத்தனை பேர் அமர்ந்துள்ளனர்?\nP, Q, R, S, T, U என்ற ஆறு அலுவலர்கள் வடக்கு நோக்கி ஒரே வரிசையில் அமர்ந்துள்ளனர். Q இடது கோடியில் உள்ளார். R, Q-க்கு வலப்புறம் இரண்டாவது இடத்தில் உள்ளார். S வலது கோடியில் உள்ளார். P, S-க்கு உடனடி இடப்புறம் உள்ளார். U, Q-க்கு அடுத்து அமரவில்லை.",
+"q_en": "How many persons sit between Q and S?\nSix officers P, Q, R, S, T and U sit in a row facing north. Q sits at the left end. R sits second to the right of Q. S sits at the right end. P sits immediately to the left of S. U does not sit next to Q.",
+"o_ta": [
+"3",
+"5",
+"2",
+"4"
+],
+"o_en": [
+"3",
+"5",
+"2",
+"4"
+]
+},
+{
+"id": "P06-PSY-114",
+"subject": "Mental Ability",
+"q_ta": "30 பேர் கொண்ட ஒரு வரிசையில் மீனா இடமிருந்து 12-ஆவது இடத்தில் உள்ளாள். வலமிருந்து அவளது இடம் என்ன?",
+"q_en": "In a row of 30 people, Meena is 12th from the left. What is her position from the right?",
+"o_ta": [
+"18",
+"19",
+"20",
+"17"
+],
+"o_en": [
+"18",
+"19",
+"20",
+"17"
+]
+},
+{
+"id": "P06-PSY-115",
+"subject": "Logical Analysis",
+"q_ta": "கூற்றுகள்: எந்தக் கோப்பும் பேனா அல்ல. எல்லாப் பேனாக்களும் கிளிப்புகள்.\nமுடிவுகள்:\nI. சில கிளிப்புகள் கோப்புகள் அல்ல.\nII. எந்தக் கிளிப்பும் கோப்பு அல்ல.",
+"q_en": "Statements: No file is a pen. All pens are clips.\nConclusions:\nI. Some clips are not files.\nII. No clip is a file.",
+"o_ta": [
+"முடிவு I மட்டும் பின்பற்றுகிறது",
+"முடிவு II மட்டும் பின்பற்றுகிறது",
+"I, II இரண்டும் பின்பற்றுகின்றன",
+"I, II இரண்டுமே பின்பற்றவில்லை"
+],
+"o_en": [
+"Only I follows",
+"Only II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+]
+},
+{
+"id": "P06-PSY-116",
+"subject": "Numerical Analysis",
+"q_ta": "₹8,000-க்கு ஆண்டுக்கு 5% வீதத்தில் 2 ஆண்டுகளுக்கான கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வேறுபாடு எவ்வளவு?",
+"q_en": "What is the difference between compound interest and simple interest on ₹8,000 at 5% per annum for 2 years?",
+"o_ta": [
+"₹10",
+"₹40",
+"₹20",
+"₹25"
+],
+"o_en": [
+"₹10",
+"₹40",
+"₹20",
+"₹25"
+]
+},
+{
+"id": "P06-PSY-117",
+"subject": "Mental Ability",
+"q_ta": "ஐந்து பேர் வடக்கு நோக்கி ஒரு வரிசையில் உள்ளனர். நிலா இடது கோடியில் உள்ளாள். கவி, லதாவுக்கு வலப்புறமும் மோகனுக்கு இடப்புறமும் உள்ளான். ஓவியா, நிலாவுக்கும் லதாவுக்கும் இடையில் உள்ளாள். நடுவில் இருப்பவர் யார்?",
+"q_en": "Five persons stand in a row facing north. Nila is at the left end. Kavi is to the right of Lata and to the left of Mohan. Oviya is between Nila and Lata. Who is in the middle?",
+"o_ta": [
+"ஓவியா",
+"கவி",
+"மோகன்",
+"லதா"
+],
+"o_en": [
+"Oviya",
+"Kavi",
+"Mohan",
+"Lata"
+]
+},
+{
+"id": "P06-PSY-118",
+"subject": "Logical Analysis",
+"q_ta": "கூற்றுகள்: ரவி, குமாரை விட உயரமானவன். குமார், பாலாவை விட உயரமானவன்.\nமுடிவுகள்:\nI. ரவி, பாலாவை விட உயரமானவன்.\nII. மூவரில் பாலா மிகக் குட்டையானவன்.",
+"q_en": "Statements: Ravi is taller than Kumar. Kumar is taller than Bala.\nConclusions:\nI. Ravi is taller than Bala.\nII. Bala is the shortest of the three.",
+"o_ta": [
+"முடிவு I மட்டும் பின்பற்றுகிறது",
+"முடிவு II மட்டும் பின்பற்றுகிறது",
+"I, II இரண்டும் பின்பற்றுகின்றன",
+"I, II இரண்டுமே பின்பற்றவில்லை"
+],
+"o_en": [
+"Only I follows",
+"Only II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+]
+},
+{
+"id": "P06-PSY-119",
+"subject": "Numerical Analysis",
+"q_ta": "ஒரு தொகை தனிவட்டியில் 8 ஆண்டுகளில் இருமடங்காகிறது. ஆண்டு வட்டி வீதம் என்ன?",
+"q_en": "A sum doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+"o_ta": [
+"10%",
+"12.5%",
+"8%",
+"15%"
+],
+"o_en": [
+"10%",
+"12.5%",
+"8%",
+"15%"
+]
+},
+{
+"id": "P06-PSY-120",
+"subject": "Information Handling",
+"q_ta": "2024-இல் நான்கு நிலையங்களிலும் பதிவான மொத்த வழக்குகள் எத்தனை?\nநான்கு காவல் நிலையங்களில் பதிவான வழக்குகள்:\nநிலையம் | 2023 | 2024 | 2025\nவடக்கு | 120 | 150 | 180\nதெற்கு | 180 | 180 | 210\nகிழக்கு | 90 | 120 | 150\nமேற்கு | 160 | 160 | 140",
+"q_en": "What is the total number of cases registered in all four stations in 2024?\nCases registered in four police stations:\nStation | 2023 | 2024 | 2025\nNorth | 120 | 150 | 180\nSouth | 180 | 180 | 210\nEast | 90 | 120 | 150\nWest | 160 | 160 | 140",
+"o_ta": [
+"600",
+"620",
+"610",
+"590"
+],
+"o_en": [
+"600",
+"620",
+"610",
+"590"
+]
+},
+{
+"id": "P06-PSY-121",
+"subject": "Information Handling",
+"q_ta": "2023 முதல் 2025 வரை வழக்குகள் அதிக சதவீதம் உயர்ந்த நிலையம் எது?\nநிலையம் | 2023 | 2024 | 2025\nவடக்கு | 120 | 150 | 180\nதெற்கு | 180 | 180 | 210\nகிழக்கு | 90 | 120 | 150\nமேற்கு | 160 | 160 | 140",
+"q_en": "Which station shows the highest percentage increase in cases from 2023 to 2025?\nStation | 2023 | 2024 | 2025\nNorth | 120 | 150 | 180\nSouth | 180 | 180 | 210\nEast | 90 | 120 | 150\nWest | 160 | 160 | 140",
+"o_ta": [
+"வடக்கு",
+"கிழக்கு",
+"தெற்கு",
+"மேற்கு"
+],
+"o_en": [
+"North",
+"East",
+"South",
+"West"
+]
+},
+{
+"id": "P06-PSY-122",
+"subject": "Information Handling",
+"q_ta": "மூன்று ஆண்டுகளில் தெற்கு நிலையத்தின் சராசரி ஆண்டு வழக்குகள் எவ்வளவு?\nநிலையம் | 2023 | 2024 | 2025\nவடக்கு | 120 | 150 | 180\nதெற்கு | 180 | 180 | 210\nகிழக்கு | 90 | 120 | 150\nமேற்கு | 160 | 160 | 140",
+"q_en": "What is the average number of cases per year at the South station over the three years?\nStation | 2023 | 2024 | 2025\nNorth | 120 | 150 | 180\nSouth | 180 | 180 | 210\nEast | 90 | 120 | 150\nWest | 160 | 160 | 140",
+"o_ta": [
+"190",
+"180",
+"200",
+"195"
+],
+"o_en": [
+"190",
+"180",
+"200",
+"195"
+]
+},
+{
+"id": "P06-PSY-123",
+"subject": "Information Handling",
+"q_ta": "மூன்று ஆண்டுகளின் மொத்த வழக்குகளில் வடக்கு : மேற்கு விகிதம் என்ன?\nநிலையம் | 2023 | 2024 | 2025\nவடக்கு | 120 | 150 | 180\nதெற்கு | 180 | 180 | 210\nகிழக்கு | 90 | 120 | 150\nமேற்கு | 160 | 160 | 140",
+"q_en": "What is the ratio of total cases (all three years) of North to West?\nStation | 2023 | 2024 | 2025\nNorth | 120 | 150 | 180\nSouth | 180 | 180 | 210\nEast | 90 | 120 | 150\nWest | 160 | 160 | 140",
+"o_ta": [
+"46 : 45",
+"9 : 10",
+"45 : 46",
+"15 : 16"
+],
+"o_en": [
+"46 : 45",
+"9 : 10",
+"45 : 46",
+"15 : 16"
+]
+},
+{
+"id": "P06-PSY-124",
+"subject": "Mental Ability",
+"q_ta": "ஒரு வரிசையில் ராஜ் முன்னிருந்து 14-ஆவது இடத்திலும், சாம் பின்னிருந்து 20-ஆவது இடத்திலும் உள்ளனர். இருவருக்கும் இடையில் 5 பேர் உள்ளனர். வரிசையில் குறைந்தபட்சம் எத்தனை பேர் இருக்கலாம்?",
+"q_en": "In a queue, Raj is 14th from the front and Sam is 20th from the back. There are 5 persons between them. What is the minimum number of persons in the queue?",
+"o_ta": [
+"39",
+"33",
+"25",
+"27"
+],
+"o_en": [
+"39",
+"33",
+"25",
+"27"
+]
+},
+{
+"id": "P06-PSY-125",
+"subject": "Numerical Analysis",
+"q_ta": "ஆண்டுக்கு 5% கூட்டுவட்டியில் (ஆண்டுதோறும்) ஒரு தொகை 2 ஆண்டுகளில் ₹8,820 ஆகிறது. அசல் எவ்வளவு?",
+"q_en": "A sum amounts to ₹8,820 in 2 years at 5% per annum compound interest (compounded annually). Find the principal.",
+"o_ta": [
+"₹8,000",
+"₹8,400",
+"₹7,800",
+"₹8,200"
+],
+"o_en": [
+"₹8,000",
+"₹8,400",
+"₹7,800",
+"₹8,200"
+]
+},
+{
+"id": "P06-PSY-126",
+"subject": "Logical Analysis",
+"q_ta": "கூற்றுகள்: A, B-ஐ விட அதிக மதிப்பெண் பெற்றான். C, B-ஐ விட அதிக மதிப்பெண் பெற்றான். D, C-ஐ விடக் குறைவான மதிப்பெண் பெற்றான்.\nமுடிவுகள்:\nI. A, D-ஐ விட அதிக மதிப்பெண் பெற்றான்.\nII. B, C-ஐ விடக் குறைவான மதிப்பெண் பெற்றான்.",
+"q_en": "Statements: A scored more than B. C scored more than B. D scored less than C.\nConclusions:\nI. A scored more than D.\nII. B scored less than C.",
+"o_ta": [
+"முடிவு I மட்டும் பின்பற்றுகிறது",
+"முடிவு II மட்டும் பின்பற்றுகிறது",
+"I, II இரண்டும் பின்பற்றுகின்றன",
+"I, II இரண்டுமே பின்பற்றவில்லை"
+],
+"o_en": [
+"Only I follows",
+"Only II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+]
+},
+{
+"id": "P06-PSY-127",
+"subject": "Mental Ability",
+"q_ta": "ஐந்து பேரில் P, Q-வை விட உயரமானவன்; ஆனால் R-ஐ விடக் குட்டையானவன். S மிக உயரமானவன். T, Q-வை விடக் குட்டையானவன். உயர வரிசையில் நடுவில் இருப்பவர் யார்?",
+"q_en": "Among five persons, P is taller than Q but shorter than R. S is the tallest. T is shorter than Q. Who is in the middle by height?",
+"o_ta": [
+"Q",
+"R",
+"T",
+"P"
+],
+"o_en": [
+"Q",
+"R",
+"T",
+"P"
+]
+},
+{
+"id": "P06-PSY-128",
+"subject": "Numerical Analysis",
+"q_ta": "எந்தத் தனிவட்டி வீதத்தில் ₹2,400 ஆனது 5 ஆண்டுகளில் ₹3,000 ஆகும்?",
+"q_en": "At what rate of simple interest will ₹2,400 amount to ₹3,000 in 5 years?",
+"o_ta": [
+"4%",
+"6%",
+"5%",
+"7.5%"
+],
+"o_en": [
+"4%",
+"6%",
+"5%",
+"7.5%"
+]
+},
+{
+"id": "P06-PSY-129",
+"subject": "Logical Analysis",
+"q_ta": "இரவு நேரத்தில் ஒருவர் தனது குழந்தை காணாமல் போனதாகக் காவல் நிலையத்தில் புகார் அளிக்கிறார். பணியிலுள்ள அலுவலர் முதலில் செய்ய வேண்டியது:",
+"q_en": "Late at night, a person reports to the police station that his child is missing. The duty officer should first:",
+"o_ta": [
+"புகாரைப் பதிவு செய்து உடனே தேடுதலைத் தொடங்குதல்",
+"24 மணி நேரம் காத்திருக்கச் சொல்லுதல்",
+"மறுநாள் காலை வரச் சொல்லுதல்",
+"வேறு காவல் நிலையத்திற்கு அனுப்புதல்"
+],
+"o_en": [
+"Register the complaint and start the search immediately",
+"Ask him to wait for 24 hours",
+"Ask him to come the next morning",
+"Send him to another police station"
+]
+},
+{
+"id": "P06-PSY-130",
+"subject": "Mental Ability",
+"q_ta": "ஒரு குறியீட்டு முறையில் POLICE என்பது QPMJDF என எழுதப்படுகிறது. அதே முறையில் CRIME எவ்வாறு எழுதப்படும்?",
+"q_en": "In a code, POLICE is written as QPMJDF. How is CRIME written in that code?",
+"o_ta": [
+"DSKNF",
+"DSJNF",
+"BQHLD",
+"DTJNF"
+],
+"o_en": [
+"DSKNF",
+"DSJNF",
+"BQHLD",
+"DTJNF"
+]
+},
+{
+"id": "P06-PSY-131",
+"subject": "Numerical Analysis",
+"q_ta": "கூட்டுவட்டியில் ஒரு தொகை 5 ஆண்டுகளில் இருமடங்காகிறது. அதே வீதத்தில் அது எத்தனை ஆண்டுகளில் 8 மடங்காகும்?",
+"q_en": "At compound interest, a sum doubles in 5 years. In how many years will it become 8 times at the same rate?",
+"o_ta": [
+"10",
+"20",
+"25",
+"15"
+],
+"o_en": [
+"10",
+"20",
+"25",
+"15"
+]
+},
+{
+"id": "P06-PSY-132",
+"subject": "Logical Analysis",
+"q_ta": "கூற்று: 'தலைக்கவசம் அணியுங்கள் – உயிரைக் காக்கும்' என்று போக்குவரத்துக் காவல்துறை அறிவிப்புப் பலகை வைத்துள்ளது.\nஊகங்கள்:\nI. மக்கள் அறிவிப்புப் பலகைகளைப் படிப்பார்கள்.\nII. விபத்துகளில் தலைக்கவசம் தலைக்காயங்களைக் குறைக்கும்.\nஎந்த ஊகம்/ஊகங்கள் மறைமுகமாக உள்ளன?",
+"q_en": "Statement: A traffic police board says, 'Wear a helmet – it saves lives.'\nAssumptions:\nI. People read such boards.\nII. Helmets reduce head injuries in accidents.\nWhich assumption(s) is/are implicit?",
+"o_ta": [
+"I மட்டும்",
+"II மட்டும்",
+"I, II இரண்டும்",
+"எதுவும் இல்லை"
+],
+"o_en": [
+"Only I",
+"Only II",
+"Both I and II",
+"Neither I nor II"
+]
+},
+{
+"id": "P06-PSY-133",
+"subject": "Mental Ability",
+"q_ta": "3 : 27 :: 5 : ?",
+"q_en": "3 : 27 :: 5 : ?",
+"o_ta": [
+"25",
+"125",
+"15",
+"81"
+],
+"o_en": [
+"25",
+"125",
+"15",
+"81"
+]
+},
+{
+"id": "P06-PSY-134",
+"subject": "Numerical Analysis",
+"q_ta": "500-இன் 40%-இல் 15% எவ்வளவு?",
+"q_en": "What is 15% of 40% of 500?",
+"o_ta": [
+"60",
+"20",
+"45",
+"30"
+],
+"o_en": [
+"60",
+"20",
+"45",
+"30"
+]
+},
+{
+"id": "P06-PSY-135",
+"subject": "Mental Ability",
+"q_ta": "பொருந்தாத எண்ணைக் கண்டறிக: 121, 144, 190, 169",
+"q_en": "Find the odd one out: 121, 144, 190, 169",
+"o_ta": [
+"121",
+"144",
+"190",
+"169"
+],
+"o_en": [
+"121",
+"144",
+"190",
+"169"
+]
+},
+{
+"id": "P06-PSY-136",
+"subject": "Numerical Analysis",
+"q_ta": "12, 18, 20, 30 ஆகிய எண்களின் சராசரி என்ன?",
+"q_en": "What is the average of 12, 18, 20 and 30?",
+"o_ta": [
+"20",
+"18",
+"22",
+"25"
+],
+"o_en": [
+"20",
+"18",
+"22",
+"25"
+]
+},
+{
+"id": "P06-PSY-137",
+"subject": "Logical Analysis",
+"q_ta": "கூற்று: ஒரு வரிசையில் மணிக்கு முன் நிற்கும் ஒவ்வொருவரும் மணியை விட வயதில் மூத்தவர். மணி முன்னிருந்து 5-ஆவது இடத்தில் உள்ளான்.\nமுடிவுகள்:\nI. குறைந்தது நால்வர் மணியை விட மூத்தவர்.\nII. வரிசையில் மணியே மிக இளையவன்.",
+"q_en": "Statement: In a queue, every person standing ahead of Mani is older than Mani. Mani is 5th from the front.\nConclusions:\nI. At least four persons are older than Mani.\nII. Mani is the youngest in the queue.",
+"o_ta": [
+"முடிவு I மட்டும் பின்பற்றுகிறது",
+"முடிவு II மட்டும் பின்பற்றுகிறது",
+"I, II இரண்டும் பின்பற்றுகின்றன",
+"I, II இரண்டுமே பின்பற்றவில்லை"
+],
+"o_en": [
+"Only I follows",
+"Only II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+]
+},
+{
+"id": "P06-PSY-138",
+"subject": "Mental Ability",
+"q_ta": "A, B, C, D நால்வர் வடக்கு நோக்கி ஒரு வரிசையில் அமர்ந்துள்ளனர். C இடது கோடியில் உள்ளார். B, D-க்கு வலப்புறம் உள்ளார். A, B-க்கு வலப்புறம் உள்ளார். வலது கோடியில் இருப்பவர் யார்?",
+"q_en": "A, B, C and D sit in a row facing north. C is at the left end. B is to the right of D. A is to the right of B. Who is at the right end?",
+"o_ta": [
+"D",
+"B",
+"C",
+"A"
+],
+"o_en": [
+"D",
+"B",
+"C",
+"A"
+]
+},
+{
+"id": "P06-PSY-139",
+"subject": "Numerical Analysis",
+"q_ta": "ஒரு பொருள் ₹400-க்கு வாங்கப்பட்டு ₹460-க்கு விற்கப்படுகிறது. இலாப சதவீதம் என்ன?",
+"q_en": "An article is bought for ₹400 and sold for ₹460. What is the profit percentage?",
+"o_ta": [
+"12%",
+"15%",
+"60%",
+"13%"
+],
+"o_en": [
+"12%",
+"15%",
+"60%",
+"13%"
+]
+},
+{
+"id": "P06-PSY-140",
+"subject": "Numerical Analysis",
+"q_ta": "A ஒரு வேலையை 12 நாட்களிலும், B அதே வேலையை 18 நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து எத்தனை நாட்களில் முடிப்பர்?",
+"q_en": "A can finish a work in 12 days and B in 18 days. In how many days can they finish it together?",
+"o_ta": [
+"6",
+"7.5",
+"7.2",
+"15"
+],
+"o_en": [
+"6",
+"7.5",
+"7.2",
+"15"
+]
+}
+]

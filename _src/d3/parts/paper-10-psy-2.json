@@ -1,0 +1,482 @@
+[
+ {
+  "n": 101,
+  "subject": "Information Handling",
+  "topic": "Data interpretation – table",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "மார்ச் மாதத்தில் பதிவான மொத்த வழக்குகள் எத்தனை?\nஒரு காவல் நிலையத்தில் ஜனவரி–மே மாதங்களில் பதிவான வழக்குகள்:\nமாதம் | திருட்டு | இணையக் குற்றம்\nஜன | 40 | 20\nபிப் | 35 | 25\nமார் | 50 | 30\nஏப் | 45 | 35\nமே | 30 | 40",
+  "q_en": "What is the total number of cases registered in March?\nCases registered at a police station, January–May:\nMonth | Theft | Cyber crime\nJan | 40 | 20\nFeb | 35 | 25\nMar | 50 | 30\nApr | 45 | 35\nMay | 30 | 40",
+  "o_ta": [
+   "70",
+   "75",
+   "80",
+   "85"
+  ],
+  "o_en": [
+   "70",
+   "75",
+   "80",
+   "85"
+  ],
+  "ans": "C",
+  "exp_en": "March: 50 theft + 30 cyber = 80.",
+  "exp_ta": "மார்ச்: 50 + 30 = 80."
+ },
+ {
+  "n": 102,
+  "subject": "Information Handling",
+  "topic": "Data interpretation – percentage change",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஜனவரி முதல் மே வரை இணையக் குற்ற வழக்குகள் எத்தனை சதவீதம் அதிகரித்தன?\nஒரு காவல் நிலையத்தில் ஜனவரி–மே மாதங்களில் பதிவான வழக்குகள்:\nமாதம் | திருட்டு | இணையக் குற்றம்\nஜன | 40 | 20\nபிப் | 35 | 25\nமார் | 50 | 30\nஏப் | 45 | 35\nமே | 30 | 40",
+  "q_en": "By what percentage did cyber-crime cases increase from January to May?\nCases registered at a police station, January–May:\nMonth | Theft | Cyber crime\nJan | 40 | 20\nFeb | 35 | 25\nMar | 50 | 30\nApr | 45 | 35\nMay | 30 | 40",
+  "o_ta": [
+   "50%",
+   "100%",
+   "200%",
+   "80%"
+  ],
+  "o_en": [
+   "50%",
+   "100%",
+   "200%",
+   "80%"
+  ],
+  "ans": "B",
+  "exp_en": "Increase = 40 − 20 = 20; 20/20 × 100 = 100%. 200% wrongly divides 40 by 20 and multiplies by 100.",
+  "exp_ta": "அதிகரிப்பு = 40 − 20 = 20; 20/20 × 100 = 100%."
+ },
+ {
+  "n": 103,
+  "subject": "Information Handling",
+  "topic": "Data interpretation – average",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஐந்து மாதங்களில் மாதத்திற்குச் சராசரித் திருட்டு வழக்குகள் எத்தனை?\nஒரு காவல் நிலையத்தில் ஜனவரி–மே மாதங்களில் பதிவான வழக்குகள்:\nமாதம் | திருட்டு | இணையக் குற்றம்\nஜன | 40 | 20\nபிப் | 35 | 25\nமார் | 50 | 30\nஏப் | 45 | 35\nமே | 30 | 40",
+  "q_en": "What is the average number of theft cases per month over the five months?\nCases registered at a police station, January–May:\nMonth | Theft | Cyber crime\nJan | 40 | 20\nFeb | 35 | 25\nMar | 50 | 30\nApr | 45 | 35\nMay | 30 | 40",
+  "o_ta": [
+   "36",
+   "38",
+   "42",
+   "40"
+  ],
+  "o_en": [
+   "36",
+   "38",
+   "42",
+   "40"
+  ],
+  "ans": "D",
+  "exp_en": "(40 + 35 + 50 + 45 + 30) / 5 = 200 / 5 = 40.",
+  "exp_ta": "(40 + 35 + 50 + 45 + 30) / 5 = 200 / 5 = 40."
+ },
+ {
+  "n": 104,
+  "subject": "Information Handling",
+  "topic": "Data interpretation – share",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "எந்த மாதத்தில் அம்மாத மொத்த வழக்குகளில் இணையக் குற்றங்களின் சதவீதம் அதிகம்?\nஒரு காவல் நிலையத்தில் ஜனவரி–மே மாதங்களில் பதிவான வழக்குகள்:\nமாதம் | திருட்டு | இணையக் குற்றம்\nஜன | 40 | 20\nபிப் | 35 | 25\nமார் | 50 | 30\nஏப் | 45 | 35\nமே | 30 | 40",
+  "q_en": "In which month did cyber-crime cases form the highest percentage of that month's total cases?\nCases registered at a police station, January–May:\nMonth | Theft | Cyber crime\nJan | 40 | 20\nFeb | 35 | 25\nMar | 50 | 30\nApr | 45 | 35\nMay | 30 | 40",
+  "o_ta": [
+   "மே",
+   "ஏப்ரல்",
+   "பிப்ரவரி",
+   "மார்ச்"
+  ],
+  "o_en": [
+   "May",
+   "April",
+   "February",
+   "March"
+  ],
+  "ans": "A",
+  "exp_en": "Shares: Jan 20/60 = 33.3%, Feb 25/60 = 41.7%, Mar 30/80 = 37.5%, Apr 35/80 = 43.8%, May 40/70 = 57.1%. May is highest.",
+  "exp_ta": "சதவீதங்கள்: ஜன 33.3%, பிப் 41.7%, மார் 37.5%, ஏப் 43.8%, மே 57.1%. மே அதிகம்."
+ },
+ {
+  "n": 105,
+  "subject": "Numerical Analysis",
+  "topic": "LCM – application",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "மூன்று மணிகள் முறையே 12, 15, 20 நிமிட இடைவெளியில் ஒலிக்கின்றன. காலை 8:00 மணிக்கு ஒன்றாக ஒலித்தால், மீண்டும் எப்போது ஒன்றாக ஒலிக்கும்?",
+  "q_en": "Three bells ring at intervals of 12, 15 and 20 minutes. If they ring together at 8:00 a.m., when will they next ring together?",
+  "o_ta": [
+   "காலை 8:30",
+   "காலை 9:00",
+   "காலை 9:20",
+   "காலை 10:00"
+  ],
+  "o_en": [
+   "8:30 a.m.",
+   "9:00 a.m.",
+   "9:20 a.m.",
+   "10:00 a.m."
+  ],
+  "ans": "B",
+  "exp_en": "LCM of 12, 15 and 20 = 60 minutes, so they ring together again at 9:00 a.m.",
+  "exp_ta": "12, 15, 20 இன் மீ.சி.ம. = 60 நிமிடம்; எனவே காலை 9:00 மணி."
+ },
+ {
+  "n": 106,
+  "subject": "Mental Ability",
+  "topic": "Letter series",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "அடுத்த எழுத்தைக் காண்க: Z, X, U, Q, L, ?",
+  "q_en": "Find the next letter: Z, X, U, Q, L, ?",
+  "o_ta": [
+   "G",
+   "E",
+   "F",
+   "H"
+  ],
+  "o_en": [
+   "G",
+   "E",
+   "F",
+   "H"
+  ],
+  "ans": "C",
+  "exp_en": "Positions 26, 24, 21, 17, 12 fall by 2, 3, 4, 5; next −6 gives 6 = F.",
+  "exp_ta": "இடங்கள் 26, 24, 21, 17, 12 – குறைவு 2, 3, 4, 5; அடுத்தது −6 = 6 = F."
+ },
+ {
+  "n": 107,
+  "subject": "Logical Analysis",
+  "topic": "Statement – assumptions",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கூற்று: \"நகரில் சங்கிலிப் பறிப்பைக் குறைக்க அனைத்து முக்கியச் சந்திப்புகளிலும் CCTV கேமராக்கள் பொருத்துக.\"\nஅனுமானங்கள்:\nI. CCTV பதிவுகள் குற்றவாளிகளைத் தடுக்கவும் அடையாளம் காணவும் உதவும்.\nII. சங்கிலிப் பறிப்பு சாலைச் சந்திப்புகளில் மட்டுமே நிகழ்கிறது.",
+  "q_en": "Statement: \"Install CCTV cameras at all major junctions to reduce chain-snatching in the city.\"\nAssumptions:\nI. CCTV footage helps to deter and identify offenders.\nII. Chain-snatching happens only at road junctions.",
+  "o_ta": [
+   "அனுமானம் I மட்டும் உள்ளார்ந்தது",
+   "அனுமானம் II மட்டும் உள்ளார்ந்தது",
+   "I, II இரண்டும் உள்ளார்ந்தவை",
+   "I, II இரண்டுமே உள்ளார்ந்தவை அல்ல"
+  ],
+  "o_en": [
+   "Only assumption I is implicit",
+   "Only assumption II is implicit",
+   "Both I and II are implicit",
+   "Neither I nor II is implicit"
+  ],
+  "ans": "A",
+  "exp_en": "The advice assumes cameras deter or identify offenders (I). It does not assume crimes happen only at junctions – 'only' makes II too extreme.",
+  "exp_ta": "கேமராக்கள் குற்றத்தைத் தடுக்கும்/அடையாளம் காட்டும் என்பதே அடிப்படை (I). 'மட்டுமே' என்ற மிகைச் சொல்லால் II உள்ளார்ந்தது அல்ல."
+ },
+ {
+  "n": 108,
+  "subject": "Numerical Analysis",
+  "topic": "HCF and LCM – product rule",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "இரு எண்களின் பெருக்கற்பலன் 2160; அவற்றின் மீ.பொ.வ. 12. மீ.சி.ம. என்ன?",
+  "q_en": "The product of two numbers is 2160 and their HCF is 12. What is their LCM?",
+  "o_ta": [
+   "120",
+   "180",
+   "216",
+   "360"
+  ],
+  "o_en": [
+   "120",
+   "180",
+   "216",
+   "360"
+  ],
+  "ans": "B",
+  "exp_en": "HCF × LCM = product of the numbers, so LCM = 2160 / 12 = 180.",
+  "exp_ta": "மீ.பொ.வ. × மீ.சி.ம. = பெருக்கற்பலன்; மீ.சி.ம. = 2160 / 12 = 180."
+ },
+ {
+  "n": 109,
+  "subject": "Mental Ability",
+  "topic": "Direction sense",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ரவி வடக்கே 10 கி.மீ. நடந்து, வலப்புறம் திரும்பி 6 கி.மீ., மீண்டும் வலப்புறம் திரும்பி 18 கி.மீ. நடக்கிறார். தொடக்கப் புள்ளியிலிருந்து அவர் எவ்வளவு தொலைவில் உள்ளார்?",
+  "q_en": "Ravi walks 10 km north, turns right and walks 6 km, then turns right again and walks 18 km. How far is he from the starting point?",
+  "o_ta": [
+   "8 கி.மீ.",
+   "14 கி.மீ.",
+   "24 கி.மீ.",
+   "10 கி.மீ."
+  ],
+  "o_en": [
+   "8 km",
+   "14 km",
+   "24 km",
+   "10 km"
+  ],
+  "ans": "D",
+  "exp_en": "He ends 6 km east and 18 − 10 = 8 km south of the start. Distance = √(6² + 8²) = 10 km (south-east).",
+  "exp_ta": "அவர் தொடக்கத்திலிருந்து கிழக்கே 6 கி.மீ., தெற்கே 8 கி.மீ.; தொலைவு = √(36 + 64) = 10 கி.மீ."
+ },
+ {
+  "n": 110,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "வினா: ரவியின் தற்போதைய வயது என்ன?\nகூற்று I: ரவி குமாரை விட 4 வயது மூத்தவர்.\nகூற்று II: குமாரின் தற்போதைய வயது 26.",
+  "q_en": "Question: What is Ravi's present age?\nStatement I: Ravi is 4 years older than Kumar.\nStatement II: Kumar's present age is 26 years.",
+  "o_ta": [
+   "கூற்று I மட்டும் போதுமானது",
+   "கூற்று II மட்டும் போதுமானது",
+   "I, II இரண்டும் சேர்ந்து தேவை",
+   "I, II இரண்டும் சேர்ந்தாலும் போதாது"
+  ],
+  "o_en": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both I and II together are needed",
+   "Both I and II together are not sufficient"
+  ],
+  "ans": "C",
+  "exp_en": "Neither statement alone gives Ravi's age; together, Ravi = 26 + 4 = 30 years.",
+  "exp_ta": "தனித்தனியாக எந்தக் கூற்றும் போதாது; இரண்டும் சேர்ந்தால் ரவி = 26 + 4 = 30."
+ },
+ {
+  "n": 111,
+  "subject": "Mental Ability",
+  "topic": "Clocks – angle",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "9:35 மணிக்குக் கடிகாரத்தின் மணி முள்ளுக்கும் நிமிட முள்ளுக்கும் இடையிலான கோணம் என்ன?",
+  "q_en": "What is the angle between the hour hand and the minute hand of a clock at 9:35?",
+  "o_ta": [
+   "77.5°",
+   "82.5°",
+   "72.5°",
+   "87.5°"
+  ],
+  "o_en": [
+   "77.5°",
+   "82.5°",
+   "72.5°",
+   "87.5°"
+  ],
+  "ans": "A",
+  "exp_en": "Angle = |30H − 5.5M| = |270 − 192.5| = 77.5°.",
+  "exp_ta": "கோணம் = |30H − 5.5M| = |270 − 192.5| = 77.5°."
+ },
+ {
+  "n": 112,
+  "subject": "Numerical Analysis",
+  "topic": "Percentage – successive change",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு பொருளின் விலை முதலில் 20% உயர்த்தப்பட்டுப் பின்னர் 20% குறைக்கப்படுகிறது. விலையில் நிகர மாற்றம் என்ன?",
+  "q_en": "The price of an article is first increased by 20% and then decreased by 20%. What is the net change in price?",
+  "o_ta": [
+   "மாற்றமில்லை",
+   "4% குறைவு",
+   "4% அதிகரிப்பு",
+   "2% குறைவு"
+  ],
+  "o_en": [
+   "No change",
+   "4% decrease",
+   "4% increase",
+   "2% decrease"
+  ],
+  "ans": "B",
+  "exp_en": "Net = 20 − 20 − (20 × 20)/100 = −4%, i.e. 1.2 × 0.8 = 0.96 of the original price.",
+  "exp_ta": "நிகர மாற்றம் = 20 − 20 − 400/100 = −4%; 1.2 × 0.8 = 0.96."
+ },
+ {
+  "n": 113,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எந்தப் புத்தகமும் பென்சில் அல்ல. சில புத்தகங்கள் நாட்குறிப்புகள்.\nமுடிவுகள்:\nI. சில நாட்குறிப்புகள் பென்சில்கள் அல்ல.\nII. சில பென்சில்கள் நாட்குறிப்புகள்.",
+  "q_en": "Statements: No book is a pencil. Some books are diaries.\nConclusions:\nI. Some diaries are not pencils.\nII. Some pencils are diaries.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டுமே பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "A",
+  "exp_en": "The diaries that are books cannot be pencils, so some diaries are not pencils (I follows). Nothing links pencils with diaries positively, so II does not follow.",
+  "exp_ta": "புத்தகங்களாக உள்ள நாட்குறிப்புகள் பென்சில்களாக இருக்க முடியாது; எனவே I சரி. பென்சில்களையும் நாட்குறிப்புகளையும் உடன்பாடாக இணைக்கும் தகவல் இல்லை; II பின்பற்றாது."
+ },
+ {
+  "n": 114,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding – letter shift",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "POLICE என்பது QPMJDF எனக் குறியிடப்பட்டால், அதே முறையில் CRIME எவ்வாறு குறியிடப்படும்?",
+  "q_en": "If POLICE is coded as QPMJDF, how is CRIME coded in the same code?",
+  "o_ta": [
+   "DSHNF",
+   "BQHLD",
+   "DSJNF",
+   "ESJNF"
+  ],
+  "o_en": [
+   "DSHNF",
+   "BQHLD",
+   "DSJNF",
+   "ESJNF"
+  ],
+  "ans": "C",
+  "exp_en": "Each letter moves one step forward: C→D, R→S, I→J, M→N, E→F, giving DSJNF.",
+  "exp_ta": "ஒவ்வொரு எழுத்தும் ஒரு படி முன்னேறும்: C→D, R→S, I→J, M→N, E→F = DSJNF."
+ },
+ {
+  "n": 115,
+  "subject": "Information Handling",
+  "topic": "Venn diagram – numbers",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "60 காவலர்கள் கொண்ட குழுவில் 35 பேர் நீச்சல் தெரிந்தவர்கள், 30 பேர் வாகனம் ஓட்டத் தெரிந்தவர்கள், 10 பேருக்கு இரண்டும் தெரியும். இரண்டுமே தெரியாதவர் எத்தனை பேர்?",
+  "q_en": "In a group of 60 constables, 35 can swim, 30 can drive and 10 can do both. How many can do neither?",
+  "o_ta": [
+   "10",
+   "15",
+   "25",
+   "5"
+  ],
+  "o_en": [
+   "10",
+   "15",
+   "25",
+   "5"
+  ],
+  "ans": "D",
+  "exp_en": "At least one skill = 35 + 30 − 10 = 55; neither = 60 − 55 = 5.",
+  "exp_ta": "குறைந்தது ஒன்று தெரிந்தவர் = 35 + 30 − 10 = 55; இரண்டுமே தெரியாதவர் = 60 − 55 = 5."
+ },
+ {
+  "n": 116,
+  "subject": "Numerical Analysis",
+  "topic": "HCF – remainders",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "245, 1029 ஆகியவற்றை வகுக்கும்போது ஒவ்வொன்றிலும் மீதி 5 தரும் மிகப்பெரிய எண் எது?",
+  "q_en": "What is the largest number that divides 245 and 1029 leaving a remainder of 5 in each case?",
+  "o_ta": [
+   "8",
+   "16",
+   "32",
+   "4"
+  ],
+  "o_en": [
+   "8",
+   "16",
+   "32",
+   "4"
+  ],
+  "ans": "B",
+  "exp_en": "Required number = HCF(245 − 5, 1029 − 5) = HCF(240, 1024) = 16.",
+  "exp_ta": "தேவையான எண் = மீ.பொ.வ.(240, 1024) = 16."
+ },
+ {
+  "n": 117,
+  "subject": "Mental Ability",
+  "topic": "Puzzle – linear seating",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "P, Q, R, S, T ஆகிய ஐவர் வடக்கு நோக்கி ஒரு வரிசையில் அமர்ந்துள்ளனர். P இடது ஓரத்தில் உள்ளார். R சரியாக நடுவில் உள்ளார். Q, R இன் உடனடி வலப்புறம் உள்ளார். S, P இன் அருகில் இல்லை. வலது ஓரத்தில் அமர்ந்திருப்பவர் யார்?",
+  "q_en": "Five persons P, Q, R, S and T sit in a row facing north. P sits at the extreme left end. R sits exactly in the middle. Q sits immediately to the right of R. S does not sit next to P. Who sits at the extreme right end?",
+  "o_ta": [
+   "T",
+   "Q",
+   "R",
+   "S"
+  ],
+  "o_en": [
+   "T",
+   "Q",
+   "R",
+   "S"
+  ],
+  "ans": "D",
+  "exp_en": "Seats 1–5 from left: P = 1, R = 3, Q = 4. S cannot be at 2 (next to P), so S = 5 and T = 2. S is at the right end.",
+  "exp_ta": "இடமிருந்து 1–5: P = 1, R = 3, Q = 4. S இடம் 2 இல் இருக்க முடியாது; எனவே S = 5, T = 2. வலது ஓரம் S."
+ },
+ {
+  "n": 118,
+  "subject": "Logical Analysis",
+  "topic": "Statement – conclusions",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கூற்று: ஒரு நெடுஞ்சாலையில் நடந்த பெரும்பாலான விபத்துகள் இரவு 11 மணி முதல் அதிகாலை 4 மணி வரை நிகழ்ந்தன.\nமுடிவுகள்:\nI. அந்த நெடுஞ்சாலையில் சிறந்த விளக்கு வசதியும் இரவு ரோந்தும் விபத்துகளைக் குறைக்க உதவலாம்.\nII. அந்த நெடுஞ்சாலையில் பகலில் விபத்தே நிகழ்வதில்லை.",
+  "q_en": "Statement: Most of the road accidents on a certain highway took place between 11 p.m. and 4 a.m.\nConclusions:\nI. Better lighting and night patrolling on that highway may help reduce accidents.\nII. No accident ever happens on that highway during the day.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டுமே பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "A",
+  "exp_en": "'Most' accidents at night makes I a reasonable conclusion. 'Most' also means some happen at other times, so II contradicts the statement.",
+  "exp_ta": "'பெரும்பாலான' விபத்துகள் இரவில் என்பதால் I ஏற்கத்தக்கது. 'பெரும்பாலான' என்றால் சில பகலிலும் நிகழலாம்; II பின்பற்றாது."
+ },
+ {
+  "n": 119,
+  "subject": "Mental Ability",
+  "topic": "Missing number",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "விடுபட்ட எண்ணைக் காண்க:\nவரிசை 1: 2, 3, 13\nவரிசை 2: 4, 1, 17\nவரிசை 3: 5, 2, ?",
+  "q_en": "Find the missing number:\nRow 1: 2, 3, 13\nRow 2: 4, 1, 17\nRow 3: 5, 2, ?",
+  "o_ta": [
+   "27",
+   "29",
+   "25",
+   "31"
+  ],
+  "o_en": [
+   "27",
+   "29",
+   "25",
+   "31"
+  ],
+  "ans": "B",
+  "exp_en": "Third number = square of first + square of second: 4 + 9 = 13, 16 + 1 = 17, 25 + 4 = 29.",
+  "exp_ta": "மூன்றாம் எண் = முதல் எண்ணின் வர்க்கம் + இரண்டாம் எண்ணின் வர்க்கம்: 25 + 4 = 29."
+ },
+ {
+  "n": 120,
+  "subject": "Numerical Analysis",
+  "topic": "Number series",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "அடுத்த எண்ணைக் காண்க: 1, 2, 6, 24, 120, ?",
+  "q_en": "Find the next number: 1, 2, 6, 24, 120, ?",
+  "o_ta": [
+   "600",
+   "840",
+   "720",
+   "960"
+  ],
+  "o_en": [
+   "600",
+   "840",
+   "720",
+   "960"
+  ],
+  "ans": "C",
+  "exp_en": "Each term is multiplied by 2, 3, 4, 5 in turn; next ×6: 120 × 6 = 720 (the terms are factorials).",
+  "exp_ta": "முறையே ×2, ×3, ×4, ×5; அடுத்தது ×6: 120 × 6 = 720 (காரணீயங்கள்)."
+ }
+]

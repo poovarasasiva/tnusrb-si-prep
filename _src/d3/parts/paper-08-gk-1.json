@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Physics",
+  "topic": "Electromagnetic induction",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. தூண்டப்பட்ட மின்னியக்கு விசை, காந்தப் பாய மாற்ற வீதத்திற்கு நேர்விகிதத்தில் இருக்கும் (ஃபாரடே விதி).\nII. லென்ஸ் விதி ஆற்றல் அழிவின்மை விதியின் விளைவாகும்.\nIII. AC மின்னியற்றியில் நழுவு வளையங்களும், DC மின்னியற்றியில் பிளவு வளையத் திசைமாற்றியும் பயன்படுகின்றன.\nஇவற்றுள் சரியானவை எவை?",
+  "q_en": "Consider the following statements:\nI. The induced emf is proportional to the rate of change of magnetic flux (Faraday's law).\nII. Lenz's law is a consequence of the law of conservation of energy.\nIII. An AC generator uses slip rings, while a DC generator uses a split-ring commutator.\nWhich of these are correct?",
+  "o_ta": [
+   "I, II மட்டும்",
+   "II, III மட்டும்",
+   "I, III மட்டும்",
+   "I, II, III அனைத்தும்"
+  ],
+  "o_en": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "ans": "D",
+  "exp_en": "All three are correct. Lenz's law (the induced current opposes its cause) follows from energy conservation; otherwise energy would be created. Slip rings keep the output alternating; a split ring reverses connections every half-turn to give DC.",
+  "exp_ta": "மூன்றும் சரி. தூண்டப்பட்ட மின்னோட்டம் தன்னை உருவாக்கிய காரணத்தை எதிர்க்கும் என்ற லென்ஸ் விதி ஆற்றல் அழிவின்மையின் விளைவு. நழுவு வளையங்கள் AC தரும்; பிளவு வளையம் ஒவ்வொரு அரைச் சுற்றிலும் இணைப்பை மாற்றி DC தரும்."
+ },
+ {
+  "n": 2,
+  "subject": "Geography",
+  "topic": "Tamil Nadu dams",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "அணைகளையும் அவை அமைந்துள்ள மாவட்டங்களையும் பொருத்துக:\na. பவானிசாகர் அணை – 1. திருவண்ணாமலை\nb. வைகை அணை – 2. சேலம்\nc. சாத்தனூர் அணை – 3. ஈரோடு\nd. மேட்டூர் அணை – 4. தேனி",
+  "q_en": "Match the dams with the districts in which they are located:\na. Bhavanisagar Dam – 1. Tiruvannamalai\nb. Vaigai Dam – 2. Salem\nc. Sathanur Dam – 3. Erode\nd. Mettur Dam – 4. Theni",
+  "o_ta": [
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-4, c-1, d-3",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "o_en": [
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-4, c-1, d-3",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "ans": "A",
+  "exp_en": "Bhavanisagar (on the Bhavani) – Erode; Vaigai Dam (near Andipatti) – Theni; Sathanur (on the Thenpennai) – Tiruvannamalai; Mettur (Stanley Reservoir on the Kaveri) – Salem.",
+  "exp_ta": "பவானிசாகர் – ஈரோடு; வைகை அணை (ஆண்டிப்பட்டி அருகே) – தேனி; சாத்தனூர் (தென்பெண்ணை) – திருவண்ணாமலை; மேட்டூர் (காவிரி, ஸ்டான்லி நீர்த்தேக்கம்) – சேலம்."
+ },
+ {
+  "n": 3,
+  "subject": "History",
+  "topic": "Doctrine of Lapse & annexations",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. அவத் (Awadh) 1856-ல் ‘வாரிசு இழப்புக் கொள்கை’யின் கீழ் அல்லாமல், ‘தவறான ஆட்சி’ என்ற காரணத்தின் கீழ் இணைக்கப்பட்டது.\nII. வாரிசு இழப்புக் கொள்கையின் கீழ் முதலில் இணைக்கப்பட்ட அரசு சதாரா (1848).",
+  "q_en": "Consider the following statements:\nI. Awadh was annexed in 1856 on the ground of misgovernance and not under the Doctrine of Lapse.\nII. Satara (1848) was the first state annexed under the Doctrine of Lapse.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Dalhousie annexed Satara (1848), Jaitpur and Sambalpur (1849), Jhansi (1853) and Nagpur (1854) by lapse; Awadh (1856) was annexed citing misrule, since its Nawab had heirs.",
+  "exp_ta": "இரண்டும் சரி. டல்ஹௌசி சதாரா (1848), ஜான்சி (1853), நாக்பூர் (1854) போன்றவற்றை வாரிசு இழப்புக் கொள்கையால் இணைத்தார்; அவத் (1856) தவறான ஆட்சி எனக் கூறி இணைக்கப்பட்டது."
+ },
+ {
+  "n": 4,
+  "subject": "Polity",
+  "topic": "73rd & 74th Amendments – Schedules",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. பதினொன்றாவது அட்டவணையில் ஊராட்சிகளுக்கான 29 பொருள்கள் உள்ளன.\nII. நகராட்சிகளுக்கான 18 பொருள்கள் கொண்ட பன்னிரண்டாவது அட்டவணை 73-வது திருத்தத்தால் சேர்க்கப்பட்டது.",
+  "q_en": "Consider the following statements:\nI. The Eleventh Schedule lists 29 subjects for Panchayats.\nII. The Twelfth Schedule, listing 18 subjects for Municipalities, was added by the 73rd Amendment.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct (73rd Amendment, 1992: Part IX + Eleventh Schedule, 29 subjects). II is wrong: the Twelfth Schedule (18 subjects) and Part IX-A came from the 74th Amendment.",
+  "exp_ta": "I சரி (73-வது திருத்தம்: பகுதி IX, 11-வது அட்டவணை, 29 பொருள்கள்). II தவறு: 12-வது அட்டவணையும் (18 பொருள்கள்) பகுதி IX-A-வும் 74-வது திருத்தத்தால் வந்தவை."
+ },
+ {
+  "n": 5,
+  "subject": "Chemistry",
+  "topic": "Soaps and detergents",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. டிடர்ஜென்ட்கள் நீண்ட சங்கிலி கார்பாக்சிலிக் அமிலங்களின் சோடிய உப்புகள் ஆகும்.\nII. கடின நீரில் சோப்பு ‘ஸ்கம்’ (கசடு) உருவாக்கக் காரணம், சோப்பின் கால்சியம், மெக்னீசிய உப்புகள் நீரில் கரையாதவை என்பதே.",
+  "q_en": "Consider the following statements:\nI. Detergents are sodium salts of long-chain carboxylic acids.\nII. Soap forms scum in hard water because the calcium and magnesium salts of soap are insoluble in water.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "B",
+  "exp_en": "I describes soaps, not detergents; detergents are sodium salts of long-chain sulphonic acids or alkyl hydrogen sulphates. II is correct: Ca²⁺/Mg²⁺ salts of soap precipitate as scum, whereas those of detergents are soluble.",
+  "exp_ta": "I சோப்பை விவரிக்கிறது; டிடர்ஜென்ட்கள் நீண்ட சங்கிலி சல்போனிக் அமிலங்களின் சோடிய உப்புகள். II சரி: சோப்பின் Ca²⁺/Mg²⁺ உப்புகள் கரையாமல் கசடாகும்; டிடர்ஜென்ட் உப்புகள் கரையும்."
+ },
+ {
+  "n": 6,
+  "subject": "Biology",
+  "topic": "Microbes and their products",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வருவனவற்றுள் தவறாகப் பொருத்தப்பட்ட இணை எது?",
+  "q_en": "Which of the following pairs is wrongly matched?",
+  "o_ta": [
+   "லாக்டோபேசில்லஸ் – தயிர்",
+   "சாக்கரோமைசஸ் செரிவிசியே – ரொட்டி / எத்தனால்",
+   "ஆஸ்பெர்ஜில்லஸ் நைஜர் – சிட்ரிக் அமிலம்",
+   "பெனிசிலியம் நொட்டேட்டம் – ஸ்ட்ரெப்டோமைசின்"
+  ],
+  "o_en": [
+   "Lactobacillus – curd",
+   "Saccharomyces cerevisiae – bread / ethanol",
+   "Aspergillus niger – citric acid",
+   "Penicillium notatum – streptomycin"
+  ],
+  "ans": "D",
+  "exp_en": "Penicillium notatum gives penicillin; streptomycin comes from the bacterium Streptomyces griseus. The other three pairs are correct.",
+  "exp_ta": "பெனிசிலியம் நொட்டேட்டம் பெனிசிலினைத் தரும்; ஸ்ட்ரெப்டோமைசின் ஸ்ட்ரெப்டோமைசஸ் கிரைசியஸ் என்ற பாக்டீரியத்திலிருந்து கிடைக்கிறது."
+ },
+ {
+  "n": 7,
+  "subject": "Physics",
+  "topic": "Combination of resistors",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "6 Ω மின்தடை கொண்ட இரண்டு மின்தடையங்கள் பக்க இணைப்பில் இணைக்கப்பட்டு, அந்தத் தொகுப்பு மற்றொரு 6 Ω மின்தடையத்துடன் தொடர் இணைப்பில் 18 V மின்கலத்துடன் இணைக்கப்பட்டுள்ளது. பக்க இணைப்பிலுள்ள ஒவ்வொரு மின்தடையம் வழியாகவும் பாயும் மின்னோட்டம் எவ்வளவு?",
+  "q_en": "Two 6 Ω resistors are connected in parallel, and this combination is connected in series with another 6 Ω resistor across an 18 V battery. What current flows through each of the parallel resistors?",
+  "o_ta": [
+   "0.5 A",
+   "1 A",
+   "2 A",
+   "3 A"
+  ],
+  "o_en": [
+   "0.5 A",
+   "1 A",
+   "2 A",
+   "3 A"
+  ],
+  "ans": "B",
+  "exp_en": "Parallel part = 6×6/(6+6) = 3 Ω; total = 3 + 6 = 9 Ω; I = 18/9 = 2 A. This 2 A splits equally between the two equal resistors, so 1 A each. (2 A is the total current – the trap.)",
+  "exp_ta": "பக்க இணைப்பு = 3 Ω; மொத்தம் = 9 Ω; I = 18/9 = 2 A. இது இரு சம மின்தடையங்களில் சமமாகப் பிரிவதால் ஒவ்வொன்றிலும் 1 A."
+ },
+ {
+  "n": 8,
+  "subject": "Economy",
+  "topic": "Industrial policy",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ‘மேக் இன் இந்தியா’ திட்டம் செப்டம்பர் 2014-ல் தொடங்கப்பட்டது.\nII. 1956-ஆம் ஆண்டு தொழிற்கொள்கைத் தீர்மானம் ‘இந்தியாவின் பொருளாதார அரசியலமைப்பு’ என அழைக்கப்படுகிறது.",
+  "q_en": "Consider the following statements:\nI. The 'Make in India' initiative was launched in September 2014.\nII. The Industrial Policy Resolution of 1956 is often called the 'Economic Constitution of India'.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Make in India was launched on 25 September 2014. The IPR 1956 classified industries into three schedules and gave the public sector the lead role, earning the name 'Economic Constitution of India'.",
+  "exp_ta": "இரண்டும் சரி. மேக் இன் இந்தியா 25 செப்டம்பர் 2014-ல் தொடங்கியது. 1956 தொழிற்கொள்கைத் தீர்மானம் தொழில்களை மூன்று அட்டவணைகளாகப் பிரித்துப் பொதுத்துறைக்கு முதன்மை தந்ததால் அவ்வாறு அழைக்கப்படுகிறது."
+ },
+ {
+  "n": 9,
+  "subject": "Current Affairs",
+  "topic": "Chief of Defence Staff (2026)",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மே 2026-ல் இந்தியாவின் மூன்றாவது முப்படைத் தலைமைத் தளபதியாக (CDS) அறிவிக்கப்பட்டவர் யார்?",
+  "q_en": "Who was named India's third Chief of Defence Staff (CDS) in May 2026?",
+  "o_ta": [
+   "லெப். ஜெனரல் என்.எஸ். ராஜா சுப்ரமணி (ஓய்வு)",
+   "ஜெனரல் அனில் சௌகான்",
+   "ஜெனரல் உபேந்திர திவேதி",
+   "அட்மிரல் தினேஷ் கே. திரிபாதி"
+  ],
+  "o_en": [
+   "Lt Gen N.S. Raja Subramani (Retd)",
+   "Gen Anil Chauhan",
+   "Gen Upendra Dwivedi",
+   "Adm Dinesh K. Tripathi"
+  ],
+  "ans": "A",
+  "exp_en": "Lt Gen N.S. Raja Subramani (Retd) succeeded Gen Anil Chauhan, the 2nd CDS; Gen Bipin Rawat was the first (2020). In the same announcement Vice Adm Krishna Swaminathan was named Chief of the Naval Staff, succeeding Adm Dinesh K. Tripathi. Gen Upendra Dwivedi is the Army chief.",
+  "exp_ta": "லெப். ஜெனரல் என்.எஸ். ராஜா சுப்ரமணி, 2-வது CDS ஜெனரல் அனில் சௌகானுக்குப் பின் பொறுப்பேற்றார்; முதல் CDS ஜெனரல் பிபின் ராவத் (2020). அதே அறிவிப்பில் வைஸ் அட்மிரல் கிருஷ்ணா சுவாமிநாதன் கடற்படைத் தலைமைத் தளபதியாக (அட்மிரல் திரிபாதிக்குப் பின்) அறிவிக்கப்பட்டார். உபேந்திர திவேதி – இராணுவத் தளபதி."
+ },
+ {
+  "n": 10,
+  "subject": "Misc",
+  "topic": "International organisations – headquarters",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "அமைப்புகளையும் அவற்றின் தலைமையகங்களையும் பொருத்துக:\na. இன்டர்போல் – 1. ஜெனீவா\nb. சர்வதேச அணுசக்தி முகமை (IAEA) – 2. தி ஹேக்\nc. உலக வர்த்தக அமைப்பு (WTO) – 3. லியோன்\nd. இரசாயன ஆயுதத் தடை அமைப்பு (OPCW) – 4. வியன்னா",
+  "q_en": "Match the organisations with their headquarters:\na. Interpol – 1. Geneva\nb. International Atomic Energy Agency (IAEA) – 2. The Hague\nc. World Trade Organization (WTO) – 3. Lyon\nd. Organisation for the Prohibition of Chemical Weapons (OPCW) – 4. Vienna",
+  "o_ta": [
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-2, c-1, d-4",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-2, c-1, d-4",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Interpol – Lyon (France); IAEA – Vienna; WTO – Geneva; OPCW – The Hague (Netherlands).",
+  "exp_ta": "இன்டர்போல் – லியோன்; IAEA – வியன்னா; WTO – ஜெனீவா; OPCW – தி ஹேக்."
+ },
+ {
+  "n": 11,
+  "subject": "Geography",
+  "topic": "Thamirabarani river",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. தாமிரபரணி ஆறு மேற்குத் தொடர்ச்சி மலையின் பொதிகை மலையில் தோன்றுகிறது.\nII. தாமிரபரணி பாக் விரிகுடாவில் கலக்கிறது.",
+  "q_en": "Consider the following statements:\nI. The Thamirabarani originates in the Pothigai hills of the Western Ghats.\nII. The Thamirabarani drains into Palk Bay.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct. II is wrong: the Thamirabarani flows through Tirunelveli and Thoothukudi districts and enters the Gulf of Mannar near Punnakayal, not Palk Bay.",
+  "exp_ta": "I சரி. II தவறு: தாமிரபரணி திருநெல்வேலி, தூத்துக்குடி மாவட்டங்கள் வழியாகப் பாய்ந்து புன்னக்காயல் அருகே மன்னார் வளைகுடாவில் கலக்கிறது."
+ },
+ {
+  "n": 12,
+  "subject": "Diet & Nutrition",
+  "topic": "Vitamin B12 and Vitamin K",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. வைட்டமின் B12 கோபால்ட் தனிமத்தைக் கொண்டுள்ளது.\nII. வைட்டமின் K மனித குடலில் உள்ள பாக்டீரியங்களால் தயாரிக்கப்படுகிறது.",
+  "q_en": "Consider the following statements:\nI. Vitamin B12 contains the element cobalt.\nII. Vitamin K is synthesised by bacteria in the human intestine.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Vitamin B12 is cyanocobalamin (cobalt-containing). Gut bacteria such as E. coli synthesise vitamin K, which is needed for blood clotting.",
+  "exp_ta": "இரண்டும் சரி. B12 = சயனோகோபாலமின் (கோபால்ட் உடையது). E. coli போன்ற குடல் பாக்டீரியங்கள் இரத்த உறைதலுக்குத் தேவையான வைட்டமின் K-ஐத் தயாரிக்கின்றன."
+ },
+ {
+  "n": 13,
+  "subject": "Physics",
+  "topic": "Magnetic materials",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் டயா காந்தப் பொருள் எது?",
+  "q_en": "Which of the following is a diamagnetic substance?",
+  "o_ta": [
+   "அலுமினியம்",
+   "பிஸ்மத்",
+   "திரவ ஆக்சிஜன்",
+   "நிக்கல்"
+  ],
+  "o_en": [
+   "Aluminium",
+   "Bismuth",
+   "Liquid oxygen",
+   "Nickel"
+  ],
+  "ans": "B",
+  "exp_en": "Bismuth is weakly repelled by a magnet (diamagnetic). Aluminium and liquid oxygen are paramagnetic (weakly attracted); nickel is ferromagnetic.",
+  "exp_ta": "பிஸ்மத் காந்தத்தால் மெலிதாக விலக்கப்படும் (டயா காந்தம்). அலுமினியம், திரவ ஆக்சிஜன் – பாரா காந்தம்; நிக்கல் – ஃபெர்ரோ காந்தம்."
+ },
+ {
+  "n": 14,
+  "subject": "Environment",
+  "topic": "Bioremediation – oil-eating 'superbug'",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "எண்ணெய்க் கசிவுகளைச் சிதைக்க ஆனந்த மோகன் சக்கரவர்த்தி மரபணு மாற்றம் செய்து உருவாக்கிய ‘சூப்பர் பக்’ பாக்டீரியம் எந்தப் பேரினத்தைச் சேர்ந்தது?",
+  "q_en": "The oil-degrading 'superbug' genetically engineered by Ananda Mohan Chakrabarty belongs to which genus?",
+  "o_ta": [
+   "சூடோமோனாஸ்",
+   "ரைசோபியம்",
+   "நாஸ்டாக்",
+   "டிரைக்கோடெர்மா"
+  ],
+  "o_en": [
+   "Pseudomonas",
+   "Rhizobium",
+   "Nostoc",
+   "Trichoderma"
+  ],
+  "ans": "A",
+  "exp_en": "Chakrabarty engineered a Pseudomonas strain able to break down several hydrocarbons in crude oil; it became the subject of the landmark US patent case Diamond v. Chakrabarty (1980). Rhizobium and Nostoc fix nitrogen; Trichoderma is a biocontrol fungus.",
+  "exp_ta": "சக்கரவர்த்தி உருவாக்கிய சூடோமோனாஸ் பாக்டீரியம் கச்சா எண்ணெயின் ஹைட்ரோகார்பன்களைச் சிதைக்கும்; இது புகழ்பெற்ற காப்புரிமை வழக்குக்கு (1980) உள்ளானது. ரைசோபியம், நாஸ்டாக் – நைட்ரஜன் நிலைநிறுத்திகள்; டிரைக்கோடெர்மா – உயிரியல் கட்டுப்பாட்டுப் பூஞ்சை."
+ },
+ {
+  "n": 15,
+  "subject": "History",
+  "topic": "Governors-General and their measures",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na. வெல்லஸ்லி – 1. நிலையான நிலவரித் திட்டம்\nb. டல்ஹௌசி – 2. வாரிசு இழப்புக் கொள்கை\nc. காரன்வாலிஸ் – 3. முதல் வைஸ்ராய்\nd. கானிங் – 4. துணைப்படைத் திட்டம்",
+  "q_en": "Match the following:\na. Wellesley – 1. Permanent Settlement\nb. Dalhousie – 2. Doctrine of Lapse\nc. Cornwallis – 3. First Viceroy\nd. Canning – 4. Subsidiary Alliance",
+  "o_ta": [
+   "a-2, b-4, c-1, d-3",
+   "a-4, b-2, c-3, d-1",
+   "a-4, b-2, c-1, d-3",
+   "a-1, b-2, c-4, d-3"
+  ],
+  "o_en": [
+   "a-2, b-4, c-1, d-3",
+   "a-4, b-2, c-3, d-1",
+   "a-4, b-2, c-1, d-3",
+   "a-1, b-2, c-4, d-3"
+  ],
+  "ans": "C",
+  "exp_en": "Wellesley – Subsidiary Alliance (1798); Dalhousie – Doctrine of Lapse; Cornwallis – Permanent Settlement of Bengal (1793); Canning – last Governor-General and first Viceroy (1858).",
+  "exp_ta": "வெல்லஸ்லி – துணைப்படைத் திட்டம் (1798); டல்ஹௌசி – வாரிசு இழப்புக் கொள்கை; காரன்வாலிஸ் – நிலையான நிலவரித் திட்டம் (1793); கானிங் – முதல் வைஸ்ராய் (1858)."
+ },
+ {
+  "n": 16,
+  "subject": "Polity",
+  "topic": "State Finance Commission",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "ஊராட்சிகளின் நிதிநிலையை ஆய்வு செய்ய ஐந்தாண்டுக்கு ஒருமுறை மாநில நிதி ஆணையம் அமைக்க வகை செய்யும் அரசியலமைப்பு உறுப்பு எது?",
+  "q_en": "Which Article of the Constitution provides for a State Finance Commission, every five years, to review the financial position of Panchayats?",
+  "o_ta": [
+   "உறுப்பு 243G",
+   "உறுப்பு 243I",
+   "உறுப்பு 243K",
+   "உறுப்பு 243Y"
+  ],
+  "o_en": [
+   "Article 243G",
+   "Article 243I",
+   "Article 243K",
+   "Article 243Y"
+  ],
+  "ans": "B",
+  "exp_en": "Article 243I – State Finance Commission for Panchayats. 243G deals with powers and functions of Panchayats, 243K with the State Election Commission, and 243Y applies the Finance Commission provision to Municipalities.",
+  "exp_ta": "உறுப்பு 243I – ஊராட்சிகளுக்கான மாநில நிதி ஆணையம். 243G – ஊராட்சிகளின் அதிகாரங்கள்; 243K – மாநிலத் தேர்தல் ஆணையம்; 243Y – நகராட்சிகளுக்கான நிதி ஆணைய ஏற்பாடு."
+ },
+ {
+  "n": 17,
+  "subject": "Chemistry",
+  "topic": "Polymers",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் குறுக்க (condensation) பலபடி எது?",
+  "q_en": "Which of the following is a condensation polymer?",
+  "o_ta": [
+   "பாலித்தீன்",
+   "PVC",
+   "டெஃப்லான்",
+   "நைலான்-6,6"
+  ],
+  "o_en": [
+   "Polythene",
+   "PVC",
+   "Teflon",
+   "Nylon-6,6"
+  ],
+  "ans": "D",
+  "exp_en": "Nylon-6,6 forms from hexamethylenediamine and adipic acid with the loss of water molecules – condensation polymerisation. Polythene, PVC and Teflon are addition polymers of alkene monomers.",
+  "exp_ta": "நைலான்-6,6 ஹெக்சாமெத்திலீன் டைஅமீன், அடிபிக் அமிலம் இணைந்து நீர் மூலக்கூறுகளை இழந்து உருவாகிறது – குறுக்கப் பலபடியாக்கம். மற்றவை சேர்க்கைப் பலபடிகள்."
+ },
+ {
+  "n": 18,
+  "subject": "Biology",
+  "topic": "Tools of biotechnology",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மரபணுப் பொறியியலில் ‘மூலக்கூறுப் பசை’ (molecular glue) என அழைக்கப்படும் நொதி எது?",
+  "q_en": "Which enzyme is called the 'molecular glue' in genetic engineering?",
+  "o_ta": [
+   "கட்டுப்பாட்டு எண்டோநியூக்ளியேஸ்",
+   "DNA லைகேஸ்",
+   "DNA பாலிமரேஸ்",
+   "ஹெலிகேஸ்"
+  ],
+  "o_en": [
+   "Restriction endonuclease",
+   "DNA ligase",
+   "DNA polymerase",
+   "Helicase"
+  ],
+  "ans": "B",
+  "exp_en": "DNA ligase joins DNA fragments by forming phosphodiester bonds. Restriction endonucleases are the 'molecular scissors'.",
+  "exp_ta": "DNA லைகேஸ் பாஸ்போடைஎஸ்டர் பிணைப்புகளை உருவாக்கி DNA துண்டுகளை இணைக்கும். கட்டுப்பாட்டு நொதிகள் ‘மூலக்கூறுக் கத்தரிக்கோல்’."
+ },
+ {
+  "n": 19,
+  "subject": "Geography",
+  "topic": "Peaks of Tamil Nadu",
+  "diff": "E",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. தொட்டபெட்டா தமிழ்நாட்டின் மிக உயர்ந்த சிகரம்.\nII. தென்னிந்தியாவின் மிக உயர்ந்த சிகரமான ஆனைமுடி தமிழ்நாட்டில் உள்ளது.",
+  "q_en": "Consider the following statements:\nI. Doddabetta is the highest peak in Tamil Nadu.\nII. Anamudi, the highest peak of South India, lies in Tamil Nadu.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "Doddabetta (about 2,637 m, Nilgiris) is TN's highest peak. Anamudi (about 2,695 m) is in Idukki district, Kerala, so II is wrong.",
+  "exp_ta": "தொட்டபெட்டா (சுமார் 2,637 மீ, நீலகிரி) தமிழ்நாட்டின் உயர்ந்த சிகரம். ஆனைமுடி கேரளாவின் இடுக்கி மாவட்டத்தில் உள்ளது; எனவே II தவறு."
+ },
+ {
+  "n": 20,
+  "subject": "Physics",
+  "topic": "Electrical energy – units",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "100 W மின்விளக்கு ஒன்று நாள்தோறும் 5 மணி நேரம் வீதம் 30 நாள்கள் எரிகிறது. நுகரப்பட்ட மின் ஆற்றல் எத்தனை அலகுகள் (units)?",
+  "q_en": "A 100 W bulb is used for 5 hours a day for 30 days. How many units (kWh) of electrical energy does it consume?",
+  "o_ta": [
+   "1.5",
+   "15",
+   "150",
+   "50"
+  ],
+  "o_en": [
+   "1.5",
+   "15",
+   "150",
+   "50"
+  ],
+  "ans": "B",
+  "exp_en": "Energy = 0.1 kW × 5 h × 30 = 15 kWh = 15 units (1 unit = 1 kWh).",
+  "exp_ta": "ஆற்றல் = 0.1 kW × 5 மணி × 30 = 15 kWh = 15 அலகுகள்."
+ }
+]

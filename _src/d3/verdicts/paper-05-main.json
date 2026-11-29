@@ -1,0 +1,842 @@
+[
+{
+"id": "P05-GK-1",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-2",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-3",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-4",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-5",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-6",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-7",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-8",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-9",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-10",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-11",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-12",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-13",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-14",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-15",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-16",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-17",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-18",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-19",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-20",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-21",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-22",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-23",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-24",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-25",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-26",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-27",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-28",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-29",
+"pick": "D",
+"conf": "medium",
+"note": "Montreal Protocol targets ozone-depleting substances (HFCs only via Kigali); I wrong anyway, II wrong; D"
+},
+{
+"id": "P05-GK-30",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-31",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-32",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-33",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-34",
+"pick": "A",
+"conf": "high",
+"note": "Doddabetta is highest of Nilgiris, not peninsular India (Anamudi)"
+},
+{
+"id": "P05-GK-35",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-36",
+"pick": "B",
+"conf": "high",
+"note": "Lesser Himalaya is Himachal, not Shiwalik"
+},
+{
+"id": "P05-GK-37",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-38",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-39",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-40",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-41",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-42",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-43",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-44",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-45",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-46",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-47",
+"pick": "A",
+"conf": "medium",
+"note": "Vijayalaya captured Thanjavur; Aditya I also credited as founder/consolidator; Q wording 'Imperial' ambiguous"
+},
+{
+"id": "P05-GK-48",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-49",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-50",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-51",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-52",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-53",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-54",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-55",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-56",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-57",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-58",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-59",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-60",
+"pick": "B",
+"conf": "medium",
+"note": "Adjournment motion and no-confidence both need 50 members/Lok Sabha only; match is acceptable but loosely worded"
+},
+{
+"id": "P05-GK-61",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-62",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-63",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-64",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-65",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-66",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-67",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-68",
+"pick": "D",
+"conf": "high",
+"note": "WPI published by Office of Economic Adviser, not RBI"
+},
+{
+"id": "P05-GK-69",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-70",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-71",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-72",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-73",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-74",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-75",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-76",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-77",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-78",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-79",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-GK-80",
+"pick": "B",
+"conf": "high",
+"note": "First nuclear power station was Tarapur, not Kalpakkam"
+},
+{
+"id": "P05-PSY-81",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-82",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-83",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-84",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-85",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-86",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-87",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-88",
+"pick": "A",
+"conf": "medium",
+"note": "Causative Tamil form 'படிப்பித்தார்' acceptable; option wording awkward"
+},
+{
+"id": "P05-PSY-89",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-90",
+"pick": "B",
+"conf": "medium",
+"note": "Tamil sentence-type classification (thodar vs kalavai) debatable; two clauses with conjunction"
+},
+{
+"id": "P05-PSY-91",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-92",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-93",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-94",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-95",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-96",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-97",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-98",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-99",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-100",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-101",
+"pick": "C",
+"conf": "medium",
+"note": "II relies on conversion with existential import"
+},
+{
+"id": "P05-PSY-102",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-103",
+"pick": "D",
+"conf": "medium",
+"note": "II relies on existence of buses"
+},
+{
+"id": "P05-PSY-104",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-105",
+"pick": "A",
+"conf": "medium",
+"note": "I is an inference/plausible; II clearly false"
+},
+{
+"id": "P05-PSY-106",
+"pick": "C",
+"conf": "medium",
+"note": "II plausible; I not implied"
+},
+{
+"id": "P05-PSY-107",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-108",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-109",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-110",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-111",
+"pick": "B",
+"conf": "medium",
+"note": "II plausible implicit assumption; III clearly not"
+},
+{
+"id": "P05-PSY-112",
+"pick": "D",
+"conf": "medium",
+"note": "II is a possibility statement; standard reading true but conclusion wording unusual"
+},
+{
+"id": "P05-PSY-113",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-114",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-115",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-116",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-117",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-118",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-119",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-120",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-121",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-122",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-123",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-124",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-125",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-126",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-127",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-128",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-129",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-130",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-131",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-132",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-133",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-134",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-135",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-136",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-137",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-138",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-139",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P05-PSY-140",
+"pick": "B",
+"conf": "high",
+"note": ""
+}
+]

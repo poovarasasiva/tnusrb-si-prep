@@ -1,0 +1,842 @@
+[
+{
+"id": "P04-GK-1",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-2",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-3",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-4",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-5",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-6",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-7",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-8",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-9",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-10",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-11",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-12",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-13",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-14",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-15",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-16",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-17",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-18",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-19",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-20",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-21",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-22",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-23",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-24",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-25",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-26",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-27",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-28",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-29",
+"pick": "A",
+"conf": "high",
+"note": "Mattavilasa is by Mahendravarman I, so II false; check key."
+},
+{
+"id": "P04-GK-30",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-31",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-32",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-33",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-34",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-35",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-36",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-37",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-38",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-39",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-40",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-41",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-42",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-43",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-44",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-45",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-46",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-47",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-48",
+"pick": "D",
+"conf": "high",
+"note": "Art 61 ground is violation of the Constitution; option A (misbehaviour) applies to judges, a distractor."
+},
+{
+"id": "P04-GK-49",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-50",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-51",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-52",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-53",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-54",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-55",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-56",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-57",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-58",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-59",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-60",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-61",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-62",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-63",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-64",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-65",
+"pick": "A",
+"conf": "medium",
+"note": "Kapadapuram true; Tolkappiyam traditionally Second Sangam, so II false; tradition-dependent."
+},
+{
+"id": "P04-GK-66",
+"pick": "A",
+"conf": "high",
+"note": "Option D oddly worded (STT is a tax on transactions); A still clearly correct."
+},
+{
+"id": "P04-GK-67",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-68",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-69",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-70",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-71",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-72",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-73",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-74",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-75",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-76",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-77",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-78",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-GK-79",
+"pick": "B",
+"conf": "medium",
+"note": "Both Godavari and Kaveri are called Dakshina Ganga; Godavari is the usual key. Ambiguous."
+},
+{
+"id": "P04-GK-80",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-81",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-82",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-83",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-84",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-85",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-86",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-87",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-88",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-89",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-90",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-91",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-92",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-93",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-94",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-95",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-96",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-97",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-98",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-99",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-100",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-101",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-102",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-103",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-104",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-105",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-106",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-107",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-108",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-109",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-110",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-111",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-112",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-113",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-114",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-115",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-116",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-117",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-118",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-119",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-120",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-121",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-122",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-123",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-124",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-125",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-126",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-127",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-128",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-129",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-130",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-131",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-132",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-133",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-134",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-135",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-136",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-137",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-138",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-139",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-PSY-140",
+"pick": "C",
+"conf": "medium",
+"note": "Square pattern (8->64, 11->121) chosen; alternative patterns possible, wording ambiguous."
+}
+]

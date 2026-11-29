@@ -1,0 +1,482 @@
+[
+{
+"n": 1,
+"subject": "Tamil Grammar",
+"topic": "எழுத்து – உயிர்மெய் நெடில்",
+"diff": "E",
+"type": "factual",
+"q_ta": "தமிழில் உள்ள உயிர்மெய் நெடில் எழுத்துகளின் எண்ணிக்கை யாது?",
+"q_en": "How many uyirmei nedil (long vowel-consonant) letters are there in Tamil?",
+"o_ta": [
+"90",
+"126",
+"216",
+"108"
+],
+"o_en": [
+"90",
+"126",
+"216",
+"108"
+],
+"ans": "B",
+"exp_en": "7 long vowels (நெடில்) × 18 consonants = 126. The 5 short vowels × 18 give 90 uyirmei kuril; all uyirmei letters total 216.",
+"exp_ta": "7 நெடில் உயிர் × 18 மெய் = 126 உயிர்மெய் நெடில். 5 குறில் × 18 = 90 உயிர்மெய்க் குறில்; மொத்த உயிர்மெய் 216."
+},
+{
+"n": 2,
+"subject": "Tamil Grammar",
+"topic": "எழுத்து – மாத்திரை",
+"diff": "E",
+"type": "conceptual",
+"q_ta": "மாத்திரை அளவில் பொருந்தாத இணை எது?",
+"q_en": "Which letter type – duration (mathirai) pair is wrong?",
+"o_ta": [
+"குறில் – 1 மாத்திரை",
+"மெய் – 1 மாத்திரை",
+"நெடில் – 2 மாத்திரை",
+"ஆய்தம் – அரை மாத்திரை"
+],
+"o_en": [
+"Short vowel – 1",
+"Consonant – 1",
+"Long vowel – 2",
+"Aaytham – ½"
+],
+"ans": "B",
+"exp_en": "A pure consonant (மெய்) has only half a mathirai, not one. The other three pairs are correct.",
+"exp_ta": "மெய்யெழுத்துக்கு அரை மாத்திரையே; ஒரு மாத்திரை அன்று. மற்ற மூன்றும் சரி."
+},
+{
+"n": 3,
+"subject": "Tamil Grammar",
+"topic": "எழுத்து – இன எழுத்து",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "இன எழுத்து இணைகளில் தவறானது எது?",
+"q_en": "Which pair of ‘ina ezhuthu’ (allied letters) is wrong?",
+"o_ta": [
+"ங் – க",
+"ஞ் – ச",
+"ந் – ற",
+"ண் – ட"
+],
+"o_en": [
+"ங் – க",
+"ஞ் – ச",
+"ந் – ற",
+"ண் – ட"
+],
+"ans": "C",
+"exp_en": "The allied pairs are ங்-க, ஞ்-ச, ண்-ட, ந்-த, ம்-ப, ன்-ற. ற pairs with ன், not ந்.",
+"exp_ta": "இன எழுத்துகள்: ங்-க, ஞ்-ச, ண்-ட, ந்-த, ம்-ப, ன்-ற. ‘ற’வுக்கு இனம் ‘ன்’; ‘ந்’ அன்று."
+},
+{
+"n": 4,
+"subject": "Tamil Grammar",
+"topic": "எழுத்து – குற்றியலுகரம்",
+"diff": "M",
+"type": "application",
+"q_ta": "‘மார்பு’ – இச்சொல்லில் வரும் குற்றியலுகர வகை எது?",
+"q_en": "‘மார்பு’ – which type of kutriyalugaram is it?",
+"o_ta": [
+"மென்தொடர்க் குற்றியலுகரம்",
+"இடைத்தொடர்க் குற்றியலுகரம்",
+"வன்தொடர்க் குற்றியலுகரம்",
+"உயிர்த்தொடர்க் குற்றியலுகரம்"
+],
+"o_en": [
+"Menthodar",
+"Idaithodar",
+"Vanthodar",
+"Uyirthodar"
+],
+"ans": "B",
+"exp_en": "The letter before ‘பு’ is ர், an idaiyinam consonant, so it is idaithodar. Menthodar needs a mellinam (e.g. பந்து); vanthodar needs a vallinam (e.g. பாக்கு).",
+"exp_ta": "‘பு’வுக்கு முன் உள்ள ‘ர்’ இடையின மெய்; எனவே இடைத்தொடர்க் குற்றியலுகரம். பந்து – மென்தொடர்; பாக்கு – வன்தொடர்."
+},
+{
+"n": 5,
+"subject": "Tamil Grammar",
+"topic": "எழுத்து – சார்பெழுத்து",
+"diff": "M",
+"type": "factual",
+"q_ta": "சார்பெழுத்துகள் எத்தனை வகைப்படும்?",
+"q_en": "How many kinds of saarbezhuthu (dependent letters) are there?",
+"o_ta": [
+"10",
+"8",
+"12",
+"6"
+],
+"o_en": [
+"10",
+"8",
+"12",
+"6"
+],
+"ans": "A",
+"exp_en": "Ten kinds: uyirmei, aaytham, uyiralabedai, otralabedai, kutriyalugaram, kutriyaligaram, aigaarakkurukkam, augaarakkurukkam, magarakkurukkam, aaythakkurukkam.",
+"exp_ta": "உயிர்மெய், ஆய்தம், உயிரளபெடை, ஒற்றளபெடை, குற்றியலுகரம், குற்றியலிகரம், ஐகாரக்குறுக்கம், ஔகாரக்குறுக்கம், மகரக்குறுக்கம், ஆய்தக்குறுக்கம் – என்பன பத்து."
+},
+{
+"n": 6,
+"subject": "Tamil Grammar",
+"topic": "எழுத்து – பிறப்பு",
+"diff": "E",
+"type": "factual",
+"q_ta": "மெல்லின எழுத்துகள் பிறக்கும் இடம் எது?",
+"q_en": "Where are the mellinam (soft) consonants produced?",
+"o_ta": [
+"மார்பு",
+"மூக்கு",
+"கழுத்து",
+"தலை"
+],
+"o_en": [
+"Chest",
+"Nose",
+"Neck",
+"Head"
+],
+"ans": "B",
+"exp_en": "Mellinam letters arise from the nose; vallinam from the chest; idaiyinam from the neck.",
+"exp_ta": "மெல்லினம் மூக்கையும், வல்லினம் மார்பையும், இடையினம் கழுத்தையும் இடமாகக் கொண்டு பிறக்கும்."
+},
+{
+"n": 7,
+"subject": "Tamil Grammar",
+"topic": "சொல் – பகுபத உறுப்பிலக்கணம்",
+"diff": "M",
+"type": "application",
+"q_ta": "‘எழுதினான்’ – இச்சொல்லில் உள்ள இறந்தகால இடைநிலை எது?",
+"q_en": "‘எழுதினான்’ – which is the past-tense middle element (idainilai)?",
+"o_ta": [
+"எழுது",
+"ஆன்",
+"இன்",
+"ன்"
+],
+"o_en": [
+"எழுது (root)",
+"ஆன் (suffix)",
+"இன்",
+"ன்"
+],
+"ans": "C",
+"exp_en": "எழுது (root) + இன் (past-tense idainilai) + ஆன் (masculine suffix).",
+"exp_ta": "எழுது – பகுதி; இன் – இறந்தகால இடைநிலை; ஆன் – ஆண்பால் வினைமுற்று விகுதி."
+},
+{
+"n": 8,
+"subject": "Tamil Grammar",
+"topic": "சொல் – வேற்றுமை",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘ஆல்’ என்னும் உருபு எந்த வேற்றுமைக்கு உரியது?",
+"q_en": "The case marker ‘ஆல்’ belongs to which case?",
+"o_ta": [
+"இரண்டாம் வேற்றுமை",
+"நான்காம் வேற்றுமை",
+"மூன்றாம் வேற்றுமை",
+"ஐந்தாம் வேற்றுமை"
+],
+"o_en": [
+"Second case",
+"Fourth case",
+"Third case",
+"Fifth case"
+],
+"ans": "C",
+"exp_en": "ஆல் (with ஆன், ஒடு, ஓடு) is the third-case marker. ஐ is second, கு is fourth, இன்/இல் is fifth.",
+"exp_ta": "ஆல், ஆன், ஒடு, ஓடு – மூன்றாம் வேற்றுமை உருபுகள். ஐ – இரண்டாம்; கு – நான்காம்; இல், இன் – ஐந்தாம்."
+},
+{
+"n": 9,
+"subject": "Tamil Grammar",
+"topic": "சொல் – ஆகுபெயர்",
+"diff": "M",
+"type": "application",
+"q_ta": "‘இந்தியா வென்றது’ – இத்தொடரில் வரும் ஆகுபெயர் எது?",
+"q_en": "‘India won’ – which aagupeyar is used here?",
+"o_ta": [
+"இடவாகுபெயர்",
+"பொருளாகுபெயர்",
+"காலவாகுபெயர்",
+"சினையாகுபெயர்"
+],
+"o_en": [
+"Place-based",
+"Object-based",
+"Time-based",
+"Part-based"
+],
+"ans": "A",
+"exp_en": "The place name ‘India’ stands for the team/people of that place, so it is idavaagupeyar.",
+"exp_ta": "‘இந்தியா’ என்னும் இடப்பெயர் அங்குள்ள அணியைக் குறிப்பதால் இடவாகுபெயர்."
+},
+{
+"n": 10,
+"subject": "Tamil Grammar",
+"topic": "சொல் – வினையாலணையும் பெயர்",
+"diff": "M",
+"type": "application",
+"q_ta": "‘படித்தவன் பரிசு பெற்றான்’ – இதில் ‘படித்தவன்’ என்பது",
+"q_en": "In ‘படித்தவன் பரிசு பெற்றான்’, the word ‘படித்தவன்’ is a",
+"o_ta": [
+"வினையாலணையும் பெயர்",
+"தொழிற்பெயர்",
+"பெயரெச்சம்",
+"வினைமுற்று"
+],
+"o_en": [
+"Vinaiyalanaiyum peyar",
+"Thozhirpeyar (verbal noun)",
+"Peyarechcham",
+"Finite verb"
+],
+"ans": "A",
+"exp_en": "It is a verb form functioning as a noun (the one who studied), so it is vinaiyalanaiyum peyar. A thozhirpeyar names the action itself (e.g. படித்தல்).",
+"exp_ta": "வினையைக் குறித்து, செய்தவனைப் பெயராக உணர்த்துவதால் வினையாலணையும் பெயர். ‘படித்தல்’ போன்றது தொழிற்பெயர்."
+},
+{
+"n": 11,
+"subject": "Tamil Grammar",
+"topic": "சொல் – எச்சம்",
+"diff": "E",
+"type": "application",
+"q_ta": "‘வந்து போனான்’ – இதில் ‘வந்து’ என்பது",
+"q_en": "In ‘வந்து போனான்’, the word ‘வந்து’ is a",
+"o_ta": [
+"பெயரெச்சம்",
+"வினையெச்சம்",
+"வினைமுற்று",
+"தொழிற்பெயர்"
+],
+"o_en": [
+"Peyarechcham",
+"Vinaiyechcham",
+"Finite verb",
+"Verbal noun"
+],
+"ans": "B",
+"exp_en": "‘வந்து’ is incomplete and completes with a verb (போனான்), so it is a vinaiyechcham. A peyarechcham completes with a noun (e.g. வந்த பையன்).",
+"exp_ta": "‘வந்து’ வினையைக் கொண்டு முடிவதால் வினையெச்சம். ‘வந்த பையன்’ – பெயரெச்சம்."
+},
+{
+"n": 12,
+"subject": "Tamil Grammar",
+"topic": "சொல் – வழக்கு",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "‘இறந்தார்’ என்பதை ‘இயற்கை எய்தினார்’ என்று கூறுவது",
+"q_en": "Saying ‘இயற்கை எய்தினார்’ instead of ‘இறந்தார்’ (died) is",
+"o_ta": [
+"இடக்கரடக்கல்",
+"குழூஉக்குறி",
+"மரூஉ",
+"மங்கலம்"
+],
+"o_en": [
+"Idakkaradakkal (euphemism for indecent words)",
+"Kuzhooukkuri (group jargon)",
+"Marooo (corrupted form)",
+"Mangalam (auspicious usage)"
+],
+"ans": "D",
+"exp_en": "Replacing an inauspicious word with an auspicious one is mangalam. Idakkaradakkal hides words unfit to say in company.",
+"exp_ta": "அமங்கலச் சொல்லை மங்கலமாகக் கூறுவது மங்கலம். அவையில் சொல்லத் தகாததை மறைத்துக் கூறுவது இடக்கரடக்கல்."
+},
+{
+"n": 13,
+"subject": "Tamil Grammar",
+"topic": "சொல் – தொகைநிலைத் தொடர்",
+"diff": "H",
+"type": "application",
+"q_ta": "‘மலர்க்கை’ – இத்தொடர் எவ்வகைத் தொகை?",
+"q_en": "‘மலர்க்கை’ (flower-hand) is which kind of thogai?",
+"o_ta": [
+"பண்புத்தொகை",
+"உம்மைத்தொகை",
+"வினைத்தொகை",
+"உவமைத்தொகை"
+],
+"o_en": [
+"Panbuth thogai",
+"Ummaith thogai",
+"Vinaith thogai",
+"Uvamaith thogai (simile compound)"
+],
+"ans": "D",
+"exp_en": "It means ‘மலர் போன்ற கை’ – the simile marker போன்ற is hidden, so it is uvamaith thogai. (Reversed, ‘கைமலர்’ would be உருவகம், which is not an option.) Panbuth thogai hides ‘ஆகிய/மை’ (e.g. செந்தாமரை).",
+"exp_ta": "‘மலர் போன்ற கை’ – ‘போன்ற’ என்னும் உவம உருபு மறைந்ததால் உவமைத்தொகை. (‘கைமலர்’ என்றால் உருவகம் – அது விடைகளில் இல்லை.) செந்தாமரை – பண்புத்தொகை."
+},
+{
+"n": 14,
+"subject": "Tamil Grammar",
+"topic": "பிரித்து எழுதுதல்",
+"diff": "E",
+"type": "application",
+"q_ta": "‘பூங்கொடி’ – பிரித்து எழுதுக.",
+"q_en": "Split ‘பூங்கொடி’.",
+"o_ta": [
+"பூம் + கொடி",
+"பூங் + கொடி",
+"பூ + கொடி",
+"பூங்கு + ஒடி"
+],
+"o_en": [
+"பூம் + கொடி",
+"பூங் + கொடி",
+"பூ + கொடி",
+"பூங்கு + ஒடி"
+],
+"ans": "C",
+"exp_en": "பூ + கொடி; on joining, ங் (the nasal of the க class) is added (மெல்லினம் மிகுதல்).",
+"exp_ta": "பூ + கொடி; புணரும்போது ‘க’வுக்கு இனமான ‘ங்’ மிகுந்து பூங்கொடி ஆயிற்று."
+},
+{
+"n": 15,
+"subject": "Tamil Grammar",
+"topic": "சேர்த்து எழுதுதல்",
+"diff": "E",
+"type": "application",
+"q_ta": "‘தமிழ் + இனிது’ – சேர்த்து எழுதுக.",
+"q_en": "Join ‘தமிழ் + இனிது’.",
+"o_ta": [
+"தமிழினிது",
+"தமிழ்இனிது",
+"தமிழ்ழினிது",
+"தமிழீனிது"
+],
+"o_en": [
+"தமிழினிது",
+"தமிழ்இனிது",
+"தமிழ்ழினிது",
+"தமிழீனிது"
+],
+"ans": "A",
+"exp_en": "Consonant + vowel join: ழ் + இ = ழி, giving தமிழினிது (உடல்மேல் உயிர் வந்து ஒன்றுவது இயல்பே).",
+"exp_ta": "மெய்யீற்றின் முன் உயிர் வந்தால் ஒன்றிவிடும்: ழ் + இ = ழி; தமிழினிது."
+},
+{
+"n": 16,
+"subject": "Tamil Grammar",
+"topic": "புணர்ச்சி – விகாரம்",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "‘மரம் + வேர் = மரவேர்’ – இதில் நிகழ்ந்த புணர்ச்சி விகாரம் எது?",
+"q_en": "‘மரம் + வேர் = மரவேர்’ – which change (vigaaram) occurred?",
+"o_ta": [
+"தோன்றல்",
+"திரிதல்",
+"இயல்பு",
+"கெடுதல்"
+],
+"o_en": [
+"Insertion",
+"Substitution",
+"No change",
+"Deletion"
+],
+"ans": "D",
+"exp_en": "The final ம் of மரம் is dropped, so it is keduthal (deletion).",
+"exp_ta": "நிலைமொழி ஈற்று ‘ம்’ கெட்டதால் கெடுதல் விகாரம்."
+},
+{
+"n": 17,
+"subject": "Tamil Grammar",
+"topic": "புணர்ச்சி – விகாரம்",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "‘கல் + சிலை = கற்சிலை’ – இதில் நிகழ்ந்த விகாரம் எது?",
+"q_en": "‘கல் + சிலை = கற்சிலை’ – which change occurred?",
+"o_ta": [
+"தோன்றல்",
+"கெடுதல்",
+"திரிதல்",
+"இயல்பு"
+],
+"o_en": [
+"Insertion",
+"Deletion",
+"Substitution",
+"No change"
+],
+"ans": "C",
+"exp_en": "ல் changes into ற், so it is thirithal (substitution). Nothing is added or dropped.",
+"exp_ta": "‘ல்’ ‘ற்’ ஆகத் திரிந்ததால் திரிதல் விகாரம்."
+},
+{
+"n": 18,
+"subject": "Tamil Grammar",
+"topic": "பிரித்து எழுதுதல்",
+"diff": "M",
+"type": "application",
+"q_ta": "‘நிலவொளி’ – பிரித்து எழுதுக.",
+"q_en": "Split ‘நிலவொளி’.",
+"o_ta": [
+"நிலா + ஒளி",
+"நில + வொளி",
+"நிலவ் + ஒளி",
+"நிலவு + ஒளி"
+],
+"o_en": [
+"நிலா + ஒளி",
+"நில + வொளி",
+"நிலவ் + ஒளி",
+"நிலவு + ஒளி"
+],
+"ans": "D",
+"exp_en": "நிலவு + ஒளி: the final உ drops before a vowel and வ் + ஒ = வொ. நிலா + ஒளி would give நிலாவொளி.",
+"exp_ta": "நிலவு + ஒளி: உயிர் வர உகரம் கெட்டு வ் + ஒ = வொ. ‘நிலா + ஒளி’ எனின் ‘நிலாவொளி’ ஆகும்."
+},
+{
+"n": 19,
+"subject": "Tamil Grammar",
+"topic": "யாப்பு – பா ஓசை",
+"diff": "M",
+"type": "factual",
+"q_ta": "துள்ளல் ஓசை உடைய பா எது?",
+"q_en": "Which paa has the ‘thullal’ rhythm?",
+"o_ta": [
+"கலிப்பா",
+"வெண்பா",
+"ஆசிரியப்பா",
+"வஞ்சிப்பா"
+],
+"o_en": [
+"Kalippaa",
+"Venbaa",
+"Aasiriyappaa",
+"Vanjippaa"
+],
+"ans": "A",
+"exp_en": "Venbaa – seppal; aasiriyappaa – agaval; kalippaa – thullal; vanjippaa – thoongal.",
+"exp_ta": "வெண்பா – செப்பல்; ஆசிரியப்பா – அகவல்; கலிப்பா – துள்ளல்; வஞ்சிப்பா – தூங்கல்."
+},
+{
+"n": 20,
+"subject": "Tamil Grammar",
+"topic": "யாப்பு – அசை",
+"diff": "H",
+"type": "application",
+"q_ta": "‘படம்’ – இச்சொல்லுக்குரிய அசை எது?",
+"q_en": "What is the asai of the word ‘படம்’?",
+"o_ta": [
+"நேர்",
+"நேர்நேர்",
+"நிரை",
+"நிரைநேர்"
+],
+"o_en": [
+"Ner",
+"Ner-ner",
+"Nirai",
+"Nirai-ner"
+],
+"ans": "C",
+"exp_en": "Two short letters followed by a consonant (ப-ட-ம்) form a single nirai asai. It is one asai, not two.",
+"exp_ta": "இரு குறில் ஒற்றுடன் வருவது (ப + டம்) நிரை அசை; இது ஓரசையே."
+}
+]

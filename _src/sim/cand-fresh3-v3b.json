@@ -1,0 +1,842 @@
+[
+ {
+  "id": "GK-1",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Projectile: time of flight T = 2u sinθ/g; maximum height H = u² sin²θ/2g; range R = u² sin2θ/g"
+ },
+ {
+  "id": "GK-2",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Escape velocity of the Earth ≈ 11.2 km/s; orbital velocity near the surface ≈ 7.9 km/s. Escape velocity does not depend on the mass of the escaping body."
+ },
+ {
+  "id": "GK-3",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "KE = hf − φ = 5 − 2 = 3 eV."
+ },
+ {
+  "id": "GK-4",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Myopia (short sight): concave lens; hypermetropia (long sight): convex lens; presbyopia: bifocal; astigmatism: cylindrical lens"
+ },
+ {
+  "id": "GK-5",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Carnot efficiency η = 1 − T₂/T₁ (temperatures in kelvin); no engine between the same temperatures is more efficient"
+ },
+ {
+  "id": "GK-6",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "GK-7",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Beats: beat frequency = |f₁ − f₂|"
+ },
+ {
+  "id": "GK-8",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Lift: accelerating up → N = m(g + a); down → N = m(g − a); free fall → N = 0 (weightlessness)"
+ },
+ {
+  "id": "GK-9",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "64 g of a radioisotope with half-life 3 days: after 9 days (3 half-lives) → 64/8 = 8 g left."
+ },
+ {
+  "id": "GK-10",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Magnetic flux: SI unit weber (Wb); CGS unit maxwell. Magnetic field (flux density) B: SI unit tesla (T = Wb m⁻²); CGS unit gauss; 1 T = 10⁴ G. (📊"
+ },
+ {
+  "id": "GK-11",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Fringe width β = λD/d"
+ },
+ {
+  "id": "GK-12",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "pH = −log₁₀[H⁺] · pH + pOH = 14 (25 °C) · pH 3 has 10² = 100 times more H⁺ than pH 5"
+ },
+ {
+  "id": "GK-13",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Le Chatelier (1884). Adding reactant → shifts forward. Raising temperature favours the endothermic direction. Raising pressure favours the side with fewer gas moles."
+ },
+ {
+  "id": "GK-14",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Copper | Copper pyrites CuFeS₂ (main); cuprite Cu₂O; copper glance Cu₂S; malachite |"
+ },
+ {
+  "id": "GK-15",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "sp² | Trigonal planar | 120° | BF₃, C₂H₄ (ethene), graphite |"
+ },
+ {
+  "id": "GK-16",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "IUPAC: HCHO methanal; CH₃CHO ethanal; CH₃COCH₃ propanone; HCOOH methanoic acid; CH₃COOH ethanoic acid; CH₃COOC₂H₅ ethyl ethanoate"
+ },
+ {
+  "id": "GK-17",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Baking soda / சமையல் சோடா | Sodium hydrogen carbonate (bicarbonate) | NaHCO₃ | Baking powder (with tartaric acid), antacid, soda-acid fire extinguisher |"
+ },
+ {
+  "id": "GK-18",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Neutrons = A − Z · max electrons in shell n = 2n² · moles = mass ÷ molar mass · particles = moles × 6.022 × 10²³ · 1"
+ },
+ {
+  "id": "GK-19",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "ABO blood group: three alleles Iᴬ, Iᴮ, i; Iᴬ and Iᴮ are codominant, both dominant over i; group O is ii"
+ },
+ {
+  "id": "GK-20",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Chromosomal disorders: Down syndrome – trisomy 21 (47 chromosomes); Turner syndrome – 45, XO (female); Klinefelter syndrome – 47, XXY (male)."
+ },
+ {
+  "id": "GK-21",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "C₃ plants (wheat, rice): first product 3-carbon PGA. C₄ plants (maize, sugarcane, sorghum): first product 4-carbon oxaloacetate, Kranz anatomy, efficient in hot dry climates, little photorespiration (Hatch–Slack pathway). CAM plants"
+ },
+ {
+  "id": "GK-22",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Light reaction (thylakoid/grana): ATP and NADPH made. Dark (Calvin) reaction (stroma): CO₂ fixed into sugar – Melvin Calvin (Nobel 1961). RuBisCO is the most abundant enzyme on Earth."
+ },
+ {
+  "id": "GK-23",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-24",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Amoebic dysentery | Entamoeba histolytica | Large intestine | Contaminated food/water (houseflies carry cysts) | — |"
+ },
+ {
+  "id": "GK-25",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Memory trick\"Energy pyramid never bows\" (always upright). \"Tree = Top-heavy numbers, Pond = Top-heavy biomass\". 10% law: just move one decimal place left at each step."
+ },
+ {
+  "id": "GK-26",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "B12 | Water | Cyanocobalamin (contains cobalt) | Milk, egg, meat, fish (animal foods) | Pernicious anaemia | Fatigue, nerve damage |"
+ },
+ {
+  "id": "GK-27",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Memory trickFat-soluble \"KEDA\" (K, E, D, A – \"KEDA sleeps in fat\"). Chemical names in order A-B1-B2-B3-C-D-E-K: \"Ret-Thi-Ribo-Nia, Ascor-Calci-Toco-Phyllo\". Diseases: \"Night Bed Pellagra Scurvy Rickets Sterile Klotting\" – A night"
+ },
+ {
+  "id": "GK-28",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Kwashiorkor – protein deficiency (swollen belly, oedema, discoloured hair). Marasmus – deficiency of both protein and calories (severe wasting, \"skin and bones\")."
+ },
+ {
+  "id": "GK-29",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Montreal Protocol | 1987 | Phase out ozone-depleting substances (CFCs); Kigali Amendment (2016) – phase down HFCs |"
+ },
+ {
+  "id": "GK-30",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Hotspot concept – Norman Myers (1988). 36 hotspots worldwide (Conservation International). India has 4: Himalaya, Indo-Burma, Western Ghats & Sri Lanka, Sundaland (Nicobar Islands)."
+ },
+ {
+  "id": "GK-31",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Eutrophication: excess nitrates/phosphates (fertilisers, sewage) → algal bloom → oxygen depletion → fish die."
+ },
+ {
+  "id": "GK-32",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Project Tiger – 1973; Project Elephant – 1992. National Tiger Conservation Authority (NTCA) – 2006."
+ },
+ {
+  "id": "GK-33",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Bering Strait | Russia (Asia) – Alaska (N. America) | Arctic Ocean – Pacific Ocean |"
+ },
+ {
+  "id": "GK-34",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-35",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Warm currents: Gulf Stream (N. Atlantic – keeps NW European ports ice-free), Kuroshio (Japan), North & South Equatorial. Cold currents: Labrador, Humboldt/Peru, Benguela, California, Canary, Oyashio, Falkland."
+ },
+ {
+  "id": "GK-36",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-37",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Tropic of Cancer | 23½° N | கடகரேகை | Passes through 8 Indian states |"
+ },
+ {
+  "id": "GK-38",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Ganga / கங்கை | Bhagirathi from Gangotri glacier (Gaumukh); joins Alaknanda at Devprayag | Longest in India (~2,525 km) | Left: Ramganga, Gomti, Ghaghara, Gandak, Kosi, Mahananda. Right: Yamuna, Son"
+ },
+ {
+  "id": "GK-39",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Lakes: Chilika (Odisha) – largest brackish-water lagoon; Pulicat (AP–TN) – second largest; Wular (J&K) – largest freshwater; Sambhar (Rajasthan) – largest inland salt lake; Loktak (Manipur) – floating phumdis, Keibul"
+ },
+ {
+  "id": "GK-40",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Western disturbances (from the Mediterranean) give winter rain to Punjab, Haryana – good for the rabi (wheat) crop."
+ },
+ {
+  "id": "GK-41",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "How it's askedWrong pair: \"Hirakud – Mahanadi / Sardar Sarovar – Narmada / Nagarjuna Sagar – Krishna / Bhakra – Godavari\" → last wrong."
+ },
+ {
+  "id": "GK-42",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Highest peak of TN: Doddabetta (2,637 m, Nilgiris)."
+ },
+ {
+  "id": "GK-43",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Lakes: Chilika (Odisha) – largest brackish-water lagoon; Pulicat (AP–TN) – second largest; Wular (J&K) – largest freshwater; Sambhar (Rajasthan) – largest inland salt lake; Loktak (Manipur) – floating phumdis, Keibul"
+ },
+ {
+  "id": "GK-44",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Ariyalur | Limestone and cement, Gangaikonda Cholapuram (Rajendra Chola I), Karaivetti bird sanctuary, Ariyalur fossils (Cretaceous) |"
+ },
+ {
+  "id": "GK-45",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Thamirabarani | Pothigai hills (Agasthiyarkoodam) | Tirunelveli → Thoothukudi → Gulf of Mannar; perennial | Papanasam, Manimuthar |"
+ },
+ {
+  "id": "GK-46",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Delta districts: Thanjavur, Tiruvarur, Nagapattinam, Mayiladuthurai (and parts of Tiruchi, Cuddalore, Ariyalur, Pudukkottai)."
+ },
+ {
+  "id": "GK-47",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Scripts: mostly Brahmi; Kharosthi in the north-west; Greek and Aramaic at Kandahar. First deciphered by James Prinsep (1837)."
+ },
+ {
+  "id": "GK-48",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Samudragupta: Allahabad Pillar inscription (Prayaga Prashasti) by court poet Harisena; defeated Vishnugopa of Kanchi (Pallava) in his southern campaign; coins show him playing the veena; V.A. Smith called him the"
+ },
+ {
+  "id": "GK-49",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Alauddin Khalji – market/price control (Shahna-i-Mandi); dagh (branding horses) and chehra (soldier descriptive roll); Alai Darwaza; Siri fort; Malik Kafur's southern campaigns (Devagiri, Warangal, Dwarasamudra, Madurai 1311). Court poet Amir"
+ },
+ {
+  "id": "GK-50",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Battle of Talikota (Rakshasi-Tangadi), 1565: Bijapur, Ahmadnagar, Golconda and Bidar defeated Vijayanagar; regent Rama Raya killed; Hampi ruined (UNESCO site 1986)."
+ },
+ {
+  "id": "GK-51",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Irwin | 1926–31 | Simon Commission; Dandi March (1930); First RTC; Gandhi–Irwin Pact (1931) |"
+ },
+ {
+  "id": "GK-52",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "How it's asked\"Which RTC did Gandhi attend?\" → Second. \"Poona Pact was signed between?\" → Gandhi (through Malaviya and others) and Ambedkar."
+ },
+ {
+  "id": "GK-53",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Uttaramerur (Kanchipuram district) inscriptions of Parantaka I: election by Kudavolai (palm-leaf tickets in a pot); committees (variyams): Samvatsara (annual), Eri (tanks), Thotta (gardens), Pon (gold)."
+ },
+ {
+  "id": "GK-54",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Narasimhavarman II (c. 695–722) | Rajasimha | Structural temples: Shore Temple (Mamallapuram), Kailasanatha (Kanchi) |"
+ },
+ {
+  "id": "GK-55",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Art 21A (86th Amdt, 2002). Art 45 now covers early childhood care below 6; 51A(k) is the related duty."
+ },
+ {
+  "id": "GK-56",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Part III = FRs (12–35); Part IV = DPSP (36–51); Part IVA = FDs (51A); Part XV = Elections (324); Part XVIII = Emergency (352–360); Part XX = Amendment (368)."
+ },
+ {
+  "id": "GK-57",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "10th | Anti-defection (disqualification on ground of defection) | Added by 52nd Amdt, 1985 |"
+ },
+ {
+  "id": "GK-58",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Money Bill (Art 110) – only in Lok Sabha, with President's recommendation; Speaker certifies (final); Rajya Sabha can only recommend within 14 days. No joint sitting."
+ },
+ {
+  "id": "GK-59",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "IX | Panchayats (73rd Amdt) | 243–243O |"
+ },
+ {
+  "id": "GK-60",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "ConceptParliament (Art 79) = President + Rajya Sabha (Council of States) + Lok Sabha (House of the People). Lok Sabha is directly elected for 5 years; Rajya Sabha is a"
+ },
+ {
+  "id": "GK-61",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Grounds | War, external aggression or armed rebellion (\"internal disturbance\" replaced by 44th Amdt) | Failure of constitutional machinery in a State (Governor's report or otherwise) | Threat to financial"
+ },
+ {
+  "id": "GK-62",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Art 280 – Finance Commission every 5 years: shares central taxes with States. 15th FC – N.K. Singh (2021–26); 16th FC – Arvind Panagariya (award period 2026–31)."
+ },
+ {
+  "id": "GK-63",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "GDP at market price = GDP at factor cost + indirect taxes − subsidies."
+ },
+ {
+  "id": "GK-64",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "\"Which rate does RBI use to control inflation?\" → repo rate. \"Raise repo\" = tight (anti-inflation) policy."
+ },
+ {
+  "id": "GK-65",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Fiscal deficit | Total expenditure − (Revenue receipts + non-debt capital receipts) = total borrowing need |"
+ },
+ {
+  "id": "GK-66",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Primary | முதன்மைத் துறை | Agriculture, forestry, fishing, mining |"
+ },
+ {
+  "id": "GK-67",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "101st (2016) | Goods and Services Tax – Arts 246A, 269A, 279A (GST Council); GST rolled out 1 July 2017 |"
+ },
+ {
+  "id": "GK-68",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "12 Dec 2024 | World Championship match, Singapore | D. Gukesh beat Ding Liren 7.5–6.5 (14-game match); crowned the 18th FIDE World Champion, the youngest ever (age 18) |"
+ },
+ {
+  "id": "GK-69",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "ConceptThree colonial-era criminal laws were replaced by new laws passed by Parliament in December 2023 and in force from 1 July 2024: the Bharatiya Nyaya Sanhita (BNS), 2023 replaced the"
+ },
+ {
+  "id": "GK-70",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "25 Jun 2025 | Group Captain Shubhanshu Shukla flew on Axiom-4 – first Indian to visit the International Space Station. | Space \"first\"; Gaganyaan astronaut-designate |"
+ },
+ {
+  "id": "GK-71",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "The new Pamban rail bridge connecting Rameswaram island with the mainland."
+ },
+ {
+  "id": "GK-72",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "9 Mar 2025 | Champions Trophy final, Dubai | India beat New Zealand by 4 wickets (NZ 251/7; India 254/6); Rohit Sharma 76 – Player of the Match; India's 3rd"
+ },
+ {
+  "id": "GK-73",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Olympic motto \"Citius, Altius, Fortius\"; five rings; Paris 2024 – India won 6 medals; next Summer Olympics: Los Angeles 2028."
+ },
+ {
+  "id": "GK-74",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "28 Feb | National Science Day (Raman Effect) | 5 Sep | Teachers' Day |"
+ },
+ {
+  "id": "GK-75",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Must-memorise factsClassical dances (8): Bharatanatyam (TN), Kathak (UP), Kathakali (Kerala), Mohiniyattam (Kerala), Kuchipudi (AP), Odissi (Odisha), Manipuri (Manipur), Sattriya (Assam; recognised 2000)."
+ },
+ {
+  "id": "GK-76",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Chess Olympiad 2022 – Mamallapuram, Tamil Nadu (44th)."
+ },
+ {
+  "id": "GK-77",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-78",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Platforms: Tejas (HAL light combat aircraft); Arjun main battle tank; INS Vikrant (first indigenous aircraft carrier, built at Cochin Shipyard, commissioned 2 September 2022); INS Vikramaditya; INS Arihant (first indigenous"
+ },
+ {
+  "id": "GK-79",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Banabhatta, Harsha's court poet. Kalhana wrote Rajatarangini (Kashmir, 12th c.)."
+ },
+ {
+  "id": "GK-80",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "ConceptInstitutions that served Tamil, the classical-language status (Tamil was the first Indian language declared classical, in 2004), and the World Tamil Conferences."
+ },
+ {
+  "id": "PSY-81",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-82",
+  "pick": "B",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-83",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Often misspelt | separate, definite, desperate, privilege, conscience, conscientious, mischievous, necessary, pronunciation, queue, schedule, sergeant, lieutenant, vacuum, Wednesday, February, library, parliament, guarantee, guard, handkerchief, exaggerate, excellent, fascinate, grammar, hierarchy, hypocrisy,"
+ },
+ {
+  "id": "PSY-84",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-85",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "an – vowel sound | an hour, an honest man, an heir, an FIR, an SI, an MLA, an X-ray, an umbrella |"
+ },
+ {
+  "id": "PSY-86",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Past perfect | had + V3 | The thief had escaped before the police arrived. | before, after, by the time (earlier of two past actions) |"
+ },
+ {
+  "id": "PSY-87",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Present continuous | The SI is writing the report. | The report is being written by the SI. |"
+ },
+ {
+  "id": "PSY-88",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "6 | each / every / either / neither → singular | Each of them have a pass. | Each of them has a pass. |"
+ },
+ {
+  "id": "PSY-89",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "bite the bullet | face something unpleasant bravely | bring to book | punish or call to account |"
+ },
+ {
+  "id": "PSY-90",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "One who walks in sleep | somnambulist | Inability to sleep | insomnia |"
+ },
+ {
+  "id": "PSY-91",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-92",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-93",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-94",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-95",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-96",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-97",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-98",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-99",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-100",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-101",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-102",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-103",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-104",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-105",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-106",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-107",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-108",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-109",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-110",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-111",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-112",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-113",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-114",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-115",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-116",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-117",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-118",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-119",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-120",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-121",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-122",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-123",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-124",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-125",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-126",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-127",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-128",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Instruments: Barometer – pressure; Anemometer – wind speed; Wind vane – wind direction; Hygrometer – humidity; Rain gauge – rainfall; Thermometer – temperature."
+ },
+ {
+  "id": "PSY-129",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-130",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-131",
+  "pick": "C",
+  "basis": "M",
+  "evidence": "Worked example 2 – Calendar1 Jan 2025 = Wednesday; 2025 is not leap (1 odd day) ⇒ 1 Jan 2026 = Thursday."
+ },
+ {
+  "id": "PSY-132",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-133",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-134",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-135",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Earthquake: origin point inside = focus/hypocentre; point on surface above it = epicentre. Measured on the Richter scale; recorded by a seismograph."
+ },
+ {
+  "id": "PSY-136",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-137",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-138",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Hands coincide 11 times in 12 h, 22 times a day; at right angles 44 times a day; opposite (180°) 22 times a day."
+ },
+ {
+  "id": "PSY-139",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-140",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ }
+]

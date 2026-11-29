@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Physics",
+  "topic": "Sound – characteristics",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the characteristic of sound with what it depends on:\n(a) Pitch – (1) Waveform (overtones)\n(b) Loudness – (2) Amplitude\n(c) Quality (timbre) – (3) Frequency\n(d) Speed – (4) Nature and temperature of the medium",
+  "q_ta": "ஒலியின் பண்பை அது சார்ந்துள்ளதுடன் பொருத்துக:\n(a) சுருதி – (1) அலை வடிவம் (மேற்சுரங்கள்)\n(b) உரப்பு – (2) வீச்சு\n(c) தரம் (ஒலிநயம்) – (3) அதிர்வெண்\n(d) வேகம் – (4) ஊடகத்தின் தன்மையும் வெப்பநிலையும்",
+  "o_en": [
+   "a-2, b-3, c-1, d-4",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-2, c-1, d-4"
+  ],
+  "o_ta": [
+   "a-2, b-3, c-1, d-4",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-2, c-1, d-4"
+  ],
+  "ans": "D",
+  "exp_en": "Pitch depends on frequency, loudness on amplitude, quality on the waveform, and speed on the medium (its elasticity, density and temperature).",
+  "exp_ta": "சுருதி – அதிர்வெண்; உரப்பு – வீச்சு; தரம் – அலை வடிவம்; வேகம் – ஊடகத்தின் மீட்சித்தன்மை, அடர்த்தி, வெப்பநிலை."
+ },
+ {
+  "n": 22,
+  "subject": "Current Affairs",
+  "topic": "Sports – FIDE Chess World Cup 2025",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "The FIDE Chess World Cup 2025, won by Uzbekistan's Javokhir Sindarov on 26 November 2025, was held in which Indian State?",
+  "q_ta": "26 நவம்பர் 2025 அன்று உஸ்பெகிஸ்தானின் ஜவோகிர் சிந்தரோவ் வென்ற FIDE சதுரங்க உலகக் கோப்பை 2025 இந்தியாவின் எந்த மாநிலத்தில் நடைபெற்றது?",
+  "o_en": [
+   "Goa",
+   "Tamil Nadu",
+   "West Bengal",
+   "Kerala"
+  ],
+  "o_ta": [
+   "கோவா",
+   "தமிழ்நாடு",
+   "மேற்கு வங்காளம்",
+   "கேரளா"
+  ],
+  "ans": "A",
+  "exp_en": "The 2025 FIDE World Cup was held in Goa. 19-year-old Javokhir Sindarov beat China's Wei Yi in the tiebreaks and became the youngest World Cup winner; the event also gave out spots in the 2026 Candidates Tournament.",
+  "exp_ta": "2025 FIDE உலகக் கோப்பை கோவாவில் நடைபெற்றது. 19 வயது ஜவோகிர் சிந்தரோவ் சீனாவின் வெய் யியைச் சமநிலை முறிப்பு ஆட்டங்களில் வென்று இளம் வயதில் உலகக் கோப்பை வென்றவரானார்."
+ },
+ {
+  "n": 23,
+  "subject": "Biology",
+  "topic": "Genetics – human chromosomes and sex determination",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. A normal human body cell has 23 pairs of autosomes.\nII. The sex of a child is determined by the sex chromosome contributed by the mother.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. இயல்பான மனித உடல் செல்லில் 23 இணை உடல் குரோமோசோம்கள் (ஆட்டோசோம்கள்) உள்ளன.\nII. குழந்தையின் பாலினம் தாய் வழங்கும் பால் குரோமோசோமால் தீர்மானிக்கப்படுகிறது.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "D",
+  "exp_en": "Humans have 23 pairs in all: 22 pairs of autosomes + 1 pair of sex chromosomes, so I is wrong. The mother always gives X; the father gives X or Y, so the father's sperm decides the sex. Both statements are wrong.",
+  "exp_ta": "மொத்தம் 23 இணை: 22 இணை ஆட்டோசோம்கள் + 1 இணை பால் குரோமோசோம்; எனவே I தவறு. தாய் எப்போதும் X தருகிறார்; தந்தை X அல்லது Y தருவதால் பாலினத்தைத் தீர்மானிப்பது தந்தையே. இரண்டும் தவறு."
+ },
+ {
+  "n": 24,
+  "subject": "Geography",
+  "topic": "India – mineral sites",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Which of the following (site – mineral – State) is NOT correctly matched?",
+  "q_ta": "பின்வருவனவற்றுள் (இடம் – கனிமம் – மாநிலம்) தவறாகப் பொருத்தப்பட்டுள்ளது எது?",
+  "o_en": [
+   "Kolar – Gold – Karnataka",
+   "Neyveli – Bauxite – Tamil Nadu",
+   "Jharia – Coal – Jharkhand",
+   "Khetri – Copper – Rajasthan"
+  ],
+  "o_ta": [
+   "கோலார் – தங்கம் – கர்நாடகா",
+   "நெய்வேலி – பாக்சைட் – தமிழ்நாடு",
+   "ஜாரியா – நிலக்கரி – ஜார்க்கண்ட்",
+   "கேத்ரி – தாமிரம் – ராஜஸ்தான்"
+  ],
+  "ans": "B",
+  "exp_en": "Neyveli (Cuddalore district) is famous for lignite (brown coal), not bauxite. The other three pairs are correct.",
+  "exp_ta": "நெய்வேலி (கடலூர் மாவட்டம்) பழுப்பு நிலக்கரிக்கு (லிக்னைட்) புகழ்பெற்றது; பாக்சைட்டுக்கு அல்ல. பிற மூன்றும் சரி."
+ },
+ {
+  "n": 25,
+  "subject": "History",
+  "topic": "Marathas – Ashtapradhan",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "In Shivaji's council of eight ministers (Ashtapradhan), the minister in charge of foreign affairs was the",
+  "q_ta": "சிவாஜியின் எட்டு அமைச்சர் குழுவில் (அஷ்டப் பிரதான்) வெளியுறவுத் துறைக்குப் பொறுப்பானவர்",
+  "o_en": [
+   "Peshwa",
+   "Amatya",
+   "Sumant",
+   "Nyayadhish"
+  ],
+  "o_ta": [
+   "பேஷ்வா",
+   "அமாத்யா",
+   "சுமந்த்",
+   "நியாயாதீஷ்"
+  ],
+  "ans": "C",
+  "exp_en": "The Sumant (Dabir) handled foreign affairs. The Peshwa was the prime minister, the Amatya handled finance/revenue and the Nyayadhish was the chief justice.",
+  "exp_ta": "சுமந்த் (தபீர்) வெளியுறவைக் கவனித்தார். பேஷ்வா – தலைமை அமைச்சர்; அமாத்யா – நிதி/வருவாய்; நியாயாதீஷ் – தலைமை நீதிபதி."
+ },
+ {
+  "n": 26,
+  "subject": "Diet & Nutrition",
+  "topic": "Vitamins – niacin",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Deficiency of Vitamin B₃ (niacin) causes",
+  "q_ta": "வைட்டமின் B₃ (நியாசின்) குறைபாட்டால் ஏற்படும் நோய்",
+  "o_en": [
+   "Pellagra",
+   "Beriberi",
+   "Scurvy",
+   "Rickets"
+  ],
+  "o_ta": [
+   "பெல்லாக்ரா",
+   "பெரிபெரி",
+   "ஸ்கர்வி",
+   "ரிக்கெட்ஸ்"
+  ],
+  "ans": "A",
+  "exp_en": "Niacin deficiency causes pellagra (the 3 Ds: dermatitis, diarrhoea, dementia). Beriberi = B₁, scurvy = C, rickets = D.",
+  "exp_ta": "நியாசின் குறைபாடு பெல்லாக்ரா (தோல் அழற்சி, வயிற்றுப்போக்கு, நினைவுக் குழப்பம்). பெரிபெரி – B₁; ஸ்கர்வி – C; ரிக்கெட்ஸ் – D."
+ },
+ {
+  "n": 27,
+  "subject": "Physics",
+  "topic": "Waves – wave equation (numerical)",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "A tuning fork of frequency 500 Hz produces sound in air, where the speed of sound is 340 m/s. The wavelength of the sound is",
+  "q_ta": "500 Hz அதிர்வெண் கொண்ட இசைக்கவை காற்றில் ஒலி எழுப்புகிறது; காற்றில் ஒலியின் வேகம் 340 மீ/வி. ஒலியின் அலைநீளம்",
+  "o_en": [
+   "1.47 m",
+   "0.68 m",
+   "6.8 m",
+   "0.34 m"
+  ],
+  "o_ta": [
+   "1.47 மீ",
+   "0.68 மீ",
+   "6.8 மீ",
+   "0.34 மீ"
+  ],
+  "ans": "B",
+  "exp_en": "v = fλ, so λ = v/f = 340/500 = 0.68 m. 1.47 m comes from wrongly dividing f by v and scaling.",
+  "exp_ta": "v = fλ; λ = v/f = 340/500 = 0.68 மீ."
+ },
+ {
+  "n": 28,
+  "subject": "Polity",
+  "topic": "Governor – legislative and pardoning powers",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements about the Governor of a State:\nI. Under Article 213, the Governor can promulgate ordinances when the State Legislature is not in session.\nII. Under Article 161, the Governor can grant pardons for offences against laws on matters to which the State's executive power extends.\nWhich of the statements given above is/are correct?",
+  "q_ta": "மாநில ஆளுநர் குறித்த பின்வரும் கூற்றுகளைக் கவனி:\nI. சரத்து 213-இன்படி மாநிலச் சட்டமன்றம் கூடாதபோது ஆளுநர் அவசரச் சட்டம் பிறப்பிக்கலாம்.\nII. சரத்து 161-இன்படி மாநில நிர்வாக அதிகாரத்துக்கு உட்பட்ட சட்டங்களுக்கு எதிரான குற்றங்களுக்கு ஆளுநர் மன்னிப்பு வழங்கலாம்.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Art. 213 gives the Governor's ordinance power; Art. 161 gives the pardoning power (the President's equivalents are Arts. 123 and 72). Unlike the President, the Governor cannot pardon a death sentence.",
+  "exp_ta": "இரண்டும் சரி. சரத்து 213 – அவசரச் சட்ட அதிகாரம்; சரத்து 161 – மன்னிப்பு அதிகாரம் (குடியரசுத் தலைவருக்கு 123, 72). ஆனால் மரண தண்டனைக்கு ஆளுநர் மன்னிப்பு வழங்க இயலாது."
+ },
+ {
+  "n": 29,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – dams",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "The Mettur Dam (Stanley Reservoir) in Tamil Nadu is built across the river",
+  "q_ta": "தமிழ்நாட்டின் மேட்டூர் அணை (ஸ்டான்லி நீர்த்தேக்கம்) எந்த ஆற்றின் குறுக்கே கட்டப்பட்டுள்ளது?",
+  "o_en": [
+   "Vaigai",
+   "Thamirabarani",
+   "Bhavani",
+   "Kaveri"
+  ],
+  "o_ta": [
+   "வைகை",
+   "தாமிரபரணி",
+   "பவானி",
+   "காவிரி"
+  ],
+  "ans": "D",
+  "exp_en": "Mettur Dam (Salem district, completed 1934) is on the Kaveri. Bhavani Sagar is on the Bhavani; Vaigai Dam is on the Vaigai.",
+  "exp_ta": "மேட்டூர் அணை (சேலம் மாவட்டம், 1934) காவிரியின் குறுக்கே உள்ளது. பவானிசாகர் – பவானி; வைகை அணை – வைகை."
+ },
+ {
+  "n": 30,
+  "subject": "Chemistry",
+  "topic": "Organic – functional groups",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the class of compound with its functional group:\n(a) Aldehyde – (1) –COOH\n(b) Ketone – (2) –OH\n(c) Carboxylic acid – (3) –CHO\n(d) Alcohol – (4) >C=O",
+  "q_ta": "சேர்மத்தின் வகையை அதன் வினைச்செயல் தொகுதியுடன் பொருத்துக:\n(a) ஆல்டிஹைடு – (1) –COOH\n(b) கீட்டோன் – (2) –OH\n(c) கார்பாக்சிலிக் அமிலம் – (3) –CHO\n(d) ஆல்கஹால் – (4) >C=O",
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-1, b-4, c-3, d-2"
+  ],
+  "o_ta": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-1, b-4, c-3, d-2"
+  ],
+  "ans": "B",
+  "exp_en": "Aldehyde –CHO (e.g. methanal), ketone >C=O within the chain (e.g. propanone), carboxylic acid –COOH (e.g. ethanoic acid), alcohol –OH (e.g. ethanol).",
+  "exp_ta": "ஆல்டிஹைடு –CHO (மெத்தனால்), கீட்டோன் >C=O (புரொப்பனோன்), கார்பாக்சிலிக் அமிலம் –COOH (எத்தனாயிக் அமிலம்), ஆல்கஹால் –OH (எத்தனால்)."
+ },
+ {
+  "n": 31,
+  "subject": "Misc",
+  "topic": "Books and authors",
+  "diff": "E",
+  "type": "match",
+  "q_en": "Match the book with its author:\n(a) Wings of Fire – (1) Kalki\n(b) The Discovery of India – (2) Rabindranath Tagore\n(c) Gitanjali – (3) Jawaharlal Nehru\n(d) Ponniyin Selvan – (4) A.P.J. Abdul Kalam",
+  "q_ta": "நூலை அதன் ஆசிரியருடன் பொருத்துக:\n(a) அக்னிச் சிறகுகள் (Wings of Fire) – (1) கல்கி\n(b) இந்தியாவின் கண்டுபிடிப்பு – (2) இரவீந்திரநாத் தாகூர்\n(c) கீதாஞ்சலி – (3) ஜவஹர்லால் நேரு\n(d) பொன்னியின் செல்வன் – (4) ஏ.பி.ஜே. அப்துல் கலாம்",
+  "o_en": [
+   "a-4, b-3, c-2, d-1",
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "o_ta": [
+   "a-4, b-3, c-2, d-1",
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "Wings of Fire – Abdul Kalam (autobiography, with Arun Tiwari); The Discovery of India – Nehru (written in Ahmednagar Fort jail); Gitanjali – Tagore (Nobel 1913); Ponniyin Selvan – Kalki R. Krishnamurthy.",
+  "exp_ta": "அக்னிச் சிறகுகள் – அப்துல் கலாம்; இந்தியாவின் கண்டுபிடிப்பு – நேரு (அகமத்நகர் கோட்டைச் சிறையில் எழுதியது); கீதாஞ்சலி – தாகூர் (1913 நோபல்); பொன்னியின் செல்வன் – கல்கி."
+ },
+ {
+  "n": 32,
+  "subject": "Environment",
+  "topic": "International conventions",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The Ramsar Convention (1971), signed at Ramsar in Iran, deals with the conservation of wetlands.\nII. The Montreal Protocol (1987) aims to phase out ozone-depleting substances such as CFCs.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஈரானின் ராம்சாரில் கையெழுத்தான ராம்சார் உடன்படிக்கை (1971) ஈரநிலப் பாதுகாப்பு தொடர்பானது.\nII. மாண்ட்ரியல் நெறிமுறை (1987) CFC போன்ற ஓசோன் சிதைக்கும் பொருள்களைப் படிப்படியாக ஒழிப்பதை நோக்கமாகக் கொண்டது.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Do not confuse the Montreal Protocol (ozone layer) with the Kyoto Protocol (greenhouse-gas emissions).",
+  "exp_ta": "இரண்டும் சரி. மாண்ட்ரியல் நெறிமுறை (ஓசோன்) – கியோட்டோ நெறிமுறை (பசுமைக்குடில் வாயு உமிழ்வு) இரண்டையும் குழப்பக் கூடாது."
+ },
+ {
+  "n": 33,
+  "subject": "Physics",
+  "topic": "Sound – factors affecting speed",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The speed of sound in air decreases as the temperature of the air rises.\nII. At the same temperature, sound travels faster in humid air than in dry air.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. காற்றின் வெப்பநிலை உயர உயர அதில் ஒலியின் வேகம் குறைகிறது.\nII. ஒரே வெப்பநிலையில் உலர்ந்த காற்றைவிட ஈரப்பதமுள்ள காற்றில் ஒலி வேகமாகப் பரவும்.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "B",
+  "exp_en": "Speed of sound in air increases with temperature (about 0.6 m/s per °C), so I is wrong. Humid air is less dense than dry air at the same temperature, so sound travels faster in it; II is correct.",
+  "exp_ta": "வெப்பநிலை உயர ஒலியின் வேகம் கூடும் (ஒவ்வொரு °C-க்கும் சுமார் 0.6 மீ/வி); எனவே I தவறு. ஈரக்காற்றின் அடர்த்தி குறைவு; அதில் ஒலி வேகமாகப் பரவும்; II சரி."
+ },
+ {
+  "n": 34,
+  "subject": "Geography",
+  "topic": "India – industries",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. India's first successful modern cotton textile mill was set up in Mumbai in 1854.\nII. The Tata Iron and Steel Company (TISCO) was established at Jamshedpur in 1907.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. இந்தியாவின் முதல் வெற்றிகரமான நவீனப் பருத்தி நெசவாலை 1854-இல் மும்பையில் தொடங்கப்பட்டது.\nII. டாடா இரும்பு எஃகு நிறுவனம் (TISCO) 1907-இல் ஜம்ஷெட்பூரில் நிறுவப்பட்டது.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. The 1854 Bombay mill (C.N. Davar) was the first successful one (an earlier 1818 mill near Kolkata failed). TISCO was founded in 1907 and began producing steel in 1912.",
+  "exp_ta": "இரண்டும் சரி. 1854 மும்பை ஆலையே முதல் வெற்றிகரமான ஆலை (1818 கொல்கத்தா அருகிலான ஆலை தோல்வி). TISCO 1907-இல் நிறுவப்பட்டு 1912-இல் எஃகு உற்பத்தியைத் தொடங்கியது."
+ },
+ {
+  "n": 35,
+  "subject": "History",
+  "topic": "Bhakti movement – philosophers",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. Madhvacharya propounded the philosophy of Advaita (non-dualism).\nII. Ramanuja propounded the philosophy of Vishishtadvaita (qualified non-dualism).\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. மத்வாச்சாரியார் அத்வைதக் கொள்கையை முன்வைத்தார்.\nII. இராமானுஜர் விசிஷ்டாத்வைதக் கொள்கையை முன்வைத்தார்.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "B",
+  "exp_en": "Advaita is Adi Shankara's philosophy; Madhvacharya taught Dvaita (dualism). Ramanuja (Sriperumbudur) taught Vishishtadvaita, so only II is correct.",
+  "exp_ta": "அத்வைதம் ஆதி சங்கரருடையது; மத்வாச்சாரியார் துவைதத்தைப் போதித்தார். ஸ்ரீபெரும்புதூர் இராமானுஜர் விசிஷ்டாத்வைதம் போதித்தார்; எனவே II மட்டும் சரி."
+ },
+ {
+  "n": 36,
+  "subject": "Biology",
+  "topic": "Genetics – DNA base pairing (Chargaff)",
+  "diff": "H",
+  "type": "numerical",
+  "q_en": "In a double-stranded DNA molecule, adenine makes up 30% of the bases. What percentage of the bases is guanine?",
+  "q_ta": "ஒரு இரட்டை இழை DNA மூலக்கூறில் அடினைன் 30% காரங்களாக உள்ளது. குவானைன் எத்தனை சதவீதம்?",
+  "o_en": [
+   "20%",
+   "30%",
+   "40%",
+   "70%"
+  ],
+  "o_ta": [
+   "20%",
+   "30%",
+   "40%",
+   "70%"
+  ],
+  "ans": "A",
+  "exp_en": "A pairs with T and G with C, so A = T = 30%, giving A + T = 60%. G + C = 40%, so G = C = 20%.",
+  "exp_ta": "A–T, G–C இணைகின்றன. A = T = 30% → A + T = 60%. மீதி G + C = 40%; எனவே G = 20%."
+ },
+ {
+  "n": 37,
+  "subject": "Economy",
+  "topic": "Agricultural credit – NABARD",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "The National Bank for Agriculture and Rural Development (NABARD) was established in",
+  "q_ta": "தேசிய வேளாண்மை மற்றும் ஊரக வளர்ச்சி வங்கி (நபார்டு) நிறுவப்பட்ட ஆண்டு",
+  "o_en": [
+   "1969",
+   "1975",
+   "1991",
+   "1982"
+  ],
+  "o_ta": [
+   "1969",
+   "1975",
+   "1991",
+   "1982"
+  ],
+  "ans": "D",
+  "exp_en": "NABARD was set up on 12 July 1982 on the recommendation of the Shivaraman Committee as the apex bank for rural credit. 1969 = bank nationalisation; 1975 = Regional Rural Banks.",
+  "exp_ta": "சிவராமன் குழுப் பரிந்துரைப்படி 12 ஜூலை 1982-இல் நபார்டு தொடங்கப்பட்டது. 1969 – வங்கி நாட்டுடைமை; 1975 – மண்டல ஊரக வங்கிகள்."
+ },
+ {
+  "n": 38,
+  "subject": "Physics",
+  "topic": "Sound – applications of ultrasound and infrasound",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Which of the following pairs (application – type of sound) is NOT correctly matched?",
+  "q_ta": "பின்வருவனவற்றுள் (பயன்பாடு – ஒலி வகை) தவறாகப் பொருத்தப்பட்டுள்ள இணை எது?",
+  "o_en": [
+   "SONAR – Ultrasound",
+   "Echocardiography – Ultrasound",
+   "Long-distance communication by elephants – Ultrasound",
+   "Bats locating prey – Ultrasound"
+  ],
+  "o_ta": [
+   "சோனார் – மீயொலி",
+   "எக்கோகார்டியோகிராஃபி – மீயொலி",
+   "யானைகளின் நீண்ட தொலைவுத் தொடர்பு – மீயொலி",
+   "வௌவால்கள் இரையைக் கண்டறிதல் – மீயொலி"
+  ],
+  "ans": "C",
+  "exp_en": "Elephants communicate over long distances using infrasound (below 20 Hz), not ultrasound. SONAR, echocardiography and bat echolocation all use ultrasound.",
+  "exp_ta": "யானைகள் நீண்ட தொலைவுத் தொடர்புக்குக் குற்றொலியை (20 Hz-க்குக் கீழ்) பயன்படுத்துகின்றன. சோனார், எக்கோகார்டியோகிராஃபி, வௌவால் எதிரொலி இடமறிதல் ஆகியவை மீயொலியைப் பயன்படுத்துகின்றன."
+ },
+ {
+  "n": 39,
+  "subject": "Geography",
+  "topic": "India – steel plants",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the integrated steel plant with its State:\n(a) Bhilai – (1) Jharkhand\n(b) Rourkela – (2) West Bengal\n(c) Durgapur – (3) Odisha\n(d) Bokaro – (4) Chhattisgarh",
+  "q_ta": "ஒருங்கிணைந்த எஃகு ஆலையை அது அமைந்துள்ள மாநிலத்துடன் பொருத்துக:\n(a) பிலாய் – (1) ஜார்க்கண்ட்\n(b) ரூர்கேலா – (2) மேற்கு வங்காளம்\n(c) துர்காபூர் – (3) ஒடிசா\n(d) பொகாரோ – (4) சத்தீஸ்கர்",
+  "o_en": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-2, c-3, d-1",
+   "a-1, b-3, c-2, d-4"
+  ],
+  "o_ta": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-2, c-3, d-1",
+   "a-1, b-3, c-2, d-4"
+  ],
+  "ans": "A",
+  "exp_en": "Bhilai – Chhattisgarh (Soviet help), Rourkela – Odisha (West German help), Durgapur – West Bengal (British help), Bokaro – Jharkhand (Soviet help).",
+  "exp_ta": "பிலாய் – சத்தீஸ்கர் (சோவியத் உதவி); ரூர்கேலா – ஒடிசா (மேற்கு ஜெர்மனி); துர்காபூர் – மேற்கு வங்காளம் (பிரிட்டன்); பொகாரோ – ஜார்க்கண்ட் (சோவியத்)."
+ },
+ {
+  "n": 40,
+  "subject": "Misc",
+  "topic": "Emergency helplines",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Under the Emergency Response Support System (ERSS), the single pan-India number for police, fire and ambulance emergencies is",
+  "q_ta": "அவசரகால உதவி அமைப்பின் (ERSS) கீழ் காவல், தீயணைப்பு, ஆம்புலன்ஸ் ஆகிய அவசர உதவிகளுக்கான அகில இந்திய ஒற்றை எண்",
+  "o_en": [
+   "100",
+   "108",
+   "1098",
+   "112"
+  ],
+  "o_ta": [
+   "100",
+   "108",
+   "1098",
+   "112"
+  ],
+  "ans": "D",
+  "exp_en": "112 is the single emergency number under ERSS. 108 is the ambulance service number and 1098 is the child helpline.",
+  "exp_ta": "ERSS-இன் ஒற்றை அவசர எண் 112. 108 – ஆம்புலன்ஸ்; 1098 – குழந்தைகள் உதவி எண்."
+ }
+]

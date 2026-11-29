@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Chemistry",
+  "topic": "Fuels – calorific value",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "பின்வரும் எரிபொருள்களுள் அதிக கலோரி மதிப்பு (kJ/g) கொண்டது எது?",
+  "q_en": "Which of the following fuels has the highest calorific value (kJ/g)?",
+  "o_ta": [
+   "LPG",
+   "ஹைட்ரஜன்",
+   "CNG",
+   "பெட்ரோல்"
+  ],
+  "o_en": [
+   "LPG",
+   "Hydrogen",
+   "CNG",
+   "Petrol"
+  ],
+  "ans": "B",
+  "exp_en": "Hydrogen ≈ 150 kJ/g, far above LPG (≈ 55), CNG/methane (≈ 50) and petrol (≈ 45). Its storage and handling difficulties limit its use.",
+  "exp_ta": "ஹைட்ரஜன் ≈ 150 kJ/g; LPG ≈ 55, CNG ≈ 50, பெட்ரோல் ≈ 45. சேமிப்புச் சிரமங்களால் இதன் பயன்பாடு குறைவு."
+ },
+ {
+  "n": 42,
+  "subject": "Physics",
+  "topic": "Earth's magnetism",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. காந்த நிலநடுக்கோட்டில் காந்தச் சரிவுக் கோணம் (dip) 0° ஆகும்.\nII. புவியியல் நெடுவரைக்கும் காந்த நெடுவரைக்கும் இடையிலான கோணம் சரிவுக் கோணம் (inclination) எனப்படும்.",
+  "q_en": "Consider the following statements:\nI. The angle of dip is 0° at the magnetic equator.\nII. The angle between the geographic meridian and the magnetic meridian is called the angle of inclination (dip).",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct (dip is 0° at the magnetic equator and 90° at the magnetic poles). II describes declination, not dip; dip is the angle the Earth's field makes with the horizontal.",
+  "exp_ta": "I சரி (காந்த நிலநடுக்கோட்டில் 0°, காந்தத் துருவங்களில் 90°). II விவரிப்பது விலகுகோணம் (declination); சரிவுக் கோணம் என்பது புவிக் காந்தப்புலம் கிடைமட்டத்துடன் ஏற்படுத்தும் கோணம்."
+ },
+ {
+  "n": 43,
+  "subject": "Diet & Nutrition",
+  "topic": "Vitamin D deficiency",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "குழந்தைகளில் ரிக்கெட்ஸ் நோயும் பெரியவர்களில் ஆஸ்டியோமலேசியா நோயும் எந்த வைட்டமின் குறைபாட்டால் ஏற்படுகின்றன?",
+  "q_en": "Rickets in children and osteomalacia in adults are caused by a deficiency of which vitamin?",
+  "o_ta": [
+   "வைட்டமின் A",
+   "வைட்டமின் K",
+   "வைட்டமின் D",
+   "வைட்டமின் E"
+  ],
+  "o_en": [
+   "Vitamin A",
+   "Vitamin K",
+   "Vitamin D",
+   "Vitamin E"
+  ],
+  "ans": "C",
+  "exp_en": "Vitamin D (calciferol) is needed to absorb calcium and phosphorus; without it bones soften – rickets in children, osteomalacia in adults. Vitamin K deficiency causes delayed blood clotting; vitamin A deficiency causes night blindness.",
+  "exp_ta": "கால்சியம், பாஸ்பரஸ் உறிஞ்சுதலுக்கு வைட்டமின் D (கால்சிஃபெரால்) தேவை; குறைந்தால் எலும்புகள் மென்மையாகும் – குழந்தைகளில் ரிக்கெட்ஸ், பெரியவர்களில் ஆஸ்டியோமலேசியா. வைட்டமின் K குறைபாடு – இரத்தம் உறையாமை; A குறைபாடு – மாலைக்கண் நோய்."
+ },
+ {
+  "n": 44,
+  "subject": "Geography",
+  "topic": "Kaveri tributaries",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் காவிரியின் துணையாறு அல்லாதது எது?",
+  "q_en": "Which of the following is NOT a tributary of the Kaveri?",
+  "o_ta": [
+   "பவானி",
+   "நொய்யல்",
+   "அமராவதி",
+   "மணிமுத்தாறு"
+  ],
+  "o_en": [
+   "Bhavani",
+   "Noyyal",
+   "Amaravathi",
+   "Manimuthar"
+  ],
+  "ans": "D",
+  "exp_en": "The Manimuthar is a tributary of the Thamirabarani (Tirunelveli district). The Bhavani, Noyyal and Amaravathi all join the Kaveri.",
+  "exp_ta": "மணிமுத்தாறு திருநெல்வேலி மாவட்டத்தில் தாமிரபரணியில் கலக்கும் துணையாறு. பவானி, நொய்யல், அமராவதி காவிரியில் கலக்கின்றன."
+ },
+ {
+  "n": 45,
+  "subject": "History",
+  "topic": "Anglo-Mysore Wars",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. இரண்டாம் ஆங்கில–மைசூர்ப் போர் மங்களூர் உடன்படிக்கையுடன் (1784) முடிவுற்றது.\nII. திப்பு சுல்தான் மூன்றாம் ஆங்கில–மைசூர்ப் போரில் உயிரிழந்தார்.",
+  "q_en": "Consider the following statements:\nI. The Second Anglo-Mysore War ended with the Treaty of Mangalore (1784).\nII. Tipu Sultan died in the Third Anglo-Mysore War.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct. II is wrong: the Third War ended with the Treaty of Seringapatam (1792), in which Tipu lost half his territory; he died defending Srirangapatna in the Fourth War (1799) under Wellesley.",
+  "exp_ta": "I சரி. II தவறு: மூன்றாம் போர் ஸ்ரீரங்கப்பட்டண உடன்படிக்கையுடன் (1792) முடிந்தது; திப்பு நான்காம் போரில் (1799) உயிரிழந்தார்."
+ },
+ {
+  "n": 46,
+  "subject": "Polity",
+  "topic": "National Panchayati Raj Day",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஏப்ரல் 24 அன்று ‘தேசிய பஞ்சாயத்து ராஜ் தினம்’ கொண்டாடப்படுவதன் காரணம்:",
+  "q_en": "National Panchayati Raj Day is celebrated on 24 April because on that date:",
+  "o_ta": [
+   "ராஜஸ்தானின் நாகௌரில் முதல் பஞ்சாயத்து ராஜ் தொடங்கப்பட்டது",
+   "73-வது அரசியலமைப்புத் திருத்தச் சட்டம் நடைமுறைக்கு வந்தது",
+   "பல்வந்த்ராய் மேத்தா குழு அறிக்கை சமர்ப்பிக்கப்பட்டது",
+   "74-வது திருத்தச் சட்டம் நாடாளுமன்றத்தில் நிறைவேற்றப்பட்டது"
+  ],
+  "o_en": [
+   "Panchayati Raj was first inaugurated at Nagaur, Rajasthan",
+   "The 73rd Constitutional Amendment Act came into force",
+   "The Balwantrai Mehta Committee submitted its report",
+   "The 74th Amendment Act was passed by Parliament"
+  ],
+  "ans": "B",
+  "exp_en": "The 73rd Amendment Act came into force on 24 April 1993. Nagaur's inauguration was on 2 October 1959; the Mehta Committee reported in 1957.",
+  "exp_ta": "73-வது திருத்தச் சட்டம் 24 ஏப்ரல் 1993 அன்று நடைமுறைக்கு வந்தது. நாகௌர் தொடக்கம் – 2 அக்டோபர் 1959; மேத்தா குழு அறிக்கை – 1957."
+ },
+ {
+  "n": 47,
+  "subject": "Biology",
+  "topic": "Viroids and prions",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. வைராய்டுகள் புரத உறை இல்லாத தனித்த RNA மூலக்கூறுகள்; உருளைக்கிழங்கு ‘ஸ்பிண்டில் டியூபர்’ நோயை உண்டாக்குகின்றன.\nII. பிரியான்கள் தவறாக மடிந்த நோய்த்தொற்றுப் புரதங்கள்; மாட்டுப் பித்து நோயுடன் (BSE) தொடர்புடையவை.",
+  "q_en": "Consider the following statements:\nI. Viroids are free RNA molecules without a protein coat; they cause potato spindle tuber disease.\nII. Prions are misfolded infectious proteins linked to mad cow disease (BSE).",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. T.O. Diener discovered viroids (1971), smaller than viruses and lacking a capsid. Prions contain no nucleic acid and cause BSE in cattle and Creutzfeldt–Jakob disease in humans.",
+  "exp_ta": "இரண்டும் சரி. வைராய்டுகளை டி.ஓ. டைனர் (1971) கண்டறிந்தார். பிரியான்களில் நியூக்ளிக் அமிலம் இல்லை; மாடுகளில் BSE, மனிதரில் CJD நோய்களை உண்டாக்கும்."
+ },
+ {
+  "n": 48,
+  "subject": "Physics",
+  "topic": "Resistivity",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "ஒரு கம்பியின் மின்தடை எண் (resistivity) பின்வருவனவற்றுள் எவற்றைச் சார்ந்தது?\nI. கம்பியின் நீளம்\nII. கம்பி செய்யப்பட்ட பொருள்\nIII. வெப்பநிலை",
+  "q_en": "The resistivity of a wire depends on which of the following?\nI. Length of the wire\nII. Material of the wire\nIII. Temperature",
+  "o_ta": [
+   "I, II மட்டும்",
+   "II, III மட்டும்",
+   "I, III மட்டும்",
+   "I, II, III அனைத்தும்"
+  ],
+  "o_en": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "ans": "B",
+  "exp_en": "Resistivity (ρ) is a property of the material and changes with temperature. Length and area change the resistance R = ρL/A, not ρ – the classic trap.",
+  "exp_ta": "மின்தடை எண் (ρ) பொருளின் பண்பு; வெப்பநிலையுடன் மாறும். நீளமும் பரப்பும் R = ρL/A என்ற மின்தடையை மாற்றும்; ρ-ஐ அல்ல."
+ },
+ {
+  "n": 49,
+  "subject": "Environment",
+  "topic": "Montreal Protocol – Kigali Amendment",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. மாண்ட்ரீல் நெறிமுறையின் கிகாலி திருத்தம் (2016) ஹைட்ரோஃப்ளூரோகார்பன்களை (HFC) படிப்படியாகக் குறைக்க இலக்கு வைக்கிறது.\nII. HFC-கள் ஓசோன் படலத்தை மிகக் கடுமையாகச் சிதைக்கும் வாயுக்கள்.",
+  "q_en": "Consider the following statements:\nI. The Kigali Amendment (2016) to the Montreal Protocol targets the phase-down of hydrofluorocarbons (HFCs).\nII. HFCs are strong ozone-depleting gases.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct. II is wrong: HFCs contain no chlorine or bromine and do not deplete ozone; they were brought under the Montreal Protocol because they are powerful greenhouse gases.",
+  "exp_ta": "I சரி. II தவறு: HFC-களில் குளோரின்/புரோமின் இல்லை; ஓசோனைச் சிதைப்பதில்லை. அவை வலிமையான பசுமைக்குடில் வாயுக்கள் என்பதால் கட்டுப்படுத்தப்படுகின்றன."
+ },
+ {
+  "n": 50,
+  "subject": "Misc",
+  "topic": "Sports trophies",
+  "diff": "E",
+  "type": "match",
+  "q_ta": "கோப்பைகளையும் விளையாட்டுகளையும் பொருத்துக:\na. டியூரண்ட் கோப்பை – 1. டென்னிஸ்\nb. ரஞ்சி கோப்பை – 2. கால்பந்து\nc. தாமஸ் கோப்பை – 3. பேட்மிண்டன்\nd. டேவிஸ் கோப்பை – 4. கிரிக்கெட்",
+  "q_en": "Match the trophies with the sports:\na. Durand Cup – 1. Tennis\nb. Ranji Trophy – 2. Football\nc. Thomas Cup – 3. Badminton\nd. Davis Cup – 4. Cricket",
+  "o_ta": [
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-1, d-3",
+   "a-3, b-4, c-2, d-1",
+   "a-2, b-4, c-3, d-1"
+  ],
+  "o_en": [
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-1, d-3",
+   "a-3, b-4, c-2, d-1",
+   "a-2, b-4, c-3, d-1"
+  ],
+  "ans": "D",
+  "exp_en": "Durand Cup – football; Ranji Trophy – cricket; Thomas Cup – badminton (men's team); Davis Cup – tennis (men's team).",
+  "exp_ta": "டியூரண்ட் – கால்பந்து; ரஞ்சி – கிரிக்கெட்; தாமஸ் – பேட்மிண்டன்; டேவிஸ் – டென்னிஸ்."
+ },
+ {
+  "n": 51,
+  "subject": "Current Affairs",
+  "topic": "COP31 (2026)",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஐ.நா. காலநிலை மாநாடு COP31, நவம்பர் 2026-ல் துருக்கியின் அன்டால்யாவில் நடைபெற்றது.\nII. COP31-ல் ‘பேச்சுவார்த்தைத் தலைவர்’ (President of Negotiations) பொறுப்பை ஆஸ்திரேலியா வகித்தது.",
+  "q_en": "Consider the following statements:\nI. The UN climate conference COP31 was held at Antalya, Türkiye, in November 2026.\nII. At COP31, Australia held the role of 'President of Negotiations'.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Under an unusual arrangement, Türkiye hosted and presided over COP31 (9–20 November 2026, Antalya; COP President Murat Kurum), while Australia's Chris Bowen led the negotiations.",
+  "exp_ta": "இரண்டும் சரி. துருக்கி COP31-ஐ நடத்தித் தலைமை தாங்கியது (9–20 நவம்பர் 2026, அன்டால்யா; தலைவர் முராத் குரும்); ஆஸ்திரேலியாவின் கிறிஸ் போவன் பேச்சுவார்த்தைகளை வழிநடத்தினார்."
+ },
+ {
+  "n": 52,
+  "subject": "Geography",
+  "topic": "Waterfalls of Tamil Nadu",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் தமிழ்நாட்டில் அமையாத நீர்வீழ்ச்சி எது?",
+  "q_en": "Which of the following waterfalls is NOT in Tamil Nadu?",
+  "o_ta": [
+   "ஒகேனக்கல்",
+   "ஜோக் நீர்வீழ்ச்சி",
+   "குற்றாலம்",
+   "சுருளி"
+  ],
+  "o_en": [
+   "Hogenakkal",
+   "Jog Falls",
+   "Courtallam",
+   "Suruli"
+  ],
+  "ans": "B",
+  "exp_en": "Jog Falls is on the Sharavathi river in Shivamogga district, Karnataka. Hogenakkal (Dharmapuri, on the Kaveri), Courtallam (Tenkasi) and Suruli (Theni) are in Tamil Nadu.",
+  "exp_ta": "ஜோக் நீர்வீழ்ச்சி கர்நாடகாவின் சிவமொக்கா மாவட்டத்தில் சராவதி ஆற்றில் உள்ளது. ஒகேனக்கல் (தர்மபுரி), குற்றாலம் (தென்காசி), சுருளி (தேனி) – தமிழ்நாடு."
+ },
+ {
+  "n": 53,
+  "subject": "Chemistry",
+  "topic": "Antacids",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "அமில அஜீரணத்தைக் குறைக்க ‘மில்க் ஆஃப் மெக்னீசியா’ எனப் பயன்படுத்தப்படும் சேர்மம் எது?",
+  "q_en": "Which compound is used as an antacid under the name 'milk of magnesia'?",
+  "o_ta": [
+   "சோடியம் ஹைட்ராக்சைடு",
+   "கால்சியம் ஹைட்ராக்சைடு",
+   "பொட்டாசியம் ஹைட்ராக்சைடு",
+   "மெக்னீசியம் ஹைட்ராக்சைடு"
+  ],
+  "o_en": [
+   "Sodium hydroxide",
+   "Calcium hydroxide",
+   "Potassium hydroxide",
+   "Magnesium hydroxide"
+  ],
+  "ans": "D",
+  "exp_en": "Mg(OH)₂ is a mild, poorly soluble base that neutralises excess HCl in the stomach. NaOH and KOH are strong, corrosive alkalis; Ca(OH)₂ is slaked lime.",
+  "exp_ta": "Mg(OH)₂ மென்மையான காரம்; இரைப்பையின் அதிக HCl-ஐ நடுநிலையாக்கும். NaOH, KOH அரிக்கும் வலிய காரங்கள்; Ca(OH)₂ நீற்றுச் சுண்ணாம்பு."
+ },
+ {
+  "n": 54,
+  "subject": "Physics",
+  "topic": "Energy conversion in devices",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "கருவிகளையும் ஆற்றல் மாற்றத்தையும் பொருத்துக:\na. மின் மோட்டார் – 1. ஒலி → மின் ஆற்றல்\nb. மின்னியற்றி – 2. மின் → இயந்திர ஆற்றல்\nc. ஒலிபெருக்கி – 3. இயந்திர → மின் ஆற்றல்\nd. ஒலிவாங்கி (மைக்ரோஃபோன்) – 4. மின் → ஒலி ஆற்றல்",
+  "q_en": "Match the devices with the energy conversion:\na. Electric motor – 1. Sound → electrical\nb. Generator – 2. Electrical → mechanical\nc. Loudspeaker – 3. Mechanical → electrical\nd. Microphone – 4. Electrical → sound",
+  "o_ta": [
+   "a-2, b-3, c-4, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-3, c-1, d-4",
+   "a-3, b-2, c-1, d-4"
+  ],
+  "o_en": [
+   "a-2, b-3, c-4, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-3, c-1, d-4",
+   "a-3, b-2, c-1, d-4"
+  ],
+  "ans": "A",
+  "exp_en": "Motor: electrical → mechanical; generator: mechanical → electrical; loudspeaker: electrical → sound; microphone: sound → electrical.",
+  "exp_ta": "மோட்டார்: மின் → இயந்திரம்; மின்னியற்றி: இயந்திரம் → மின்; ஒலிபெருக்கி: மின் → ஒலி; ஒலிவாங்கி: ஒலி → மின்."
+ },
+ {
+  "n": 55,
+  "subject": "History",
+  "topic": "Regulating Act and Pitt's India Act",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. 1773 ஒழுங்குமுறைச் சட்டப்படி வங்காள ஆளுநர் ‘வங்காள தலைமை ஆளுநர்’ ஆனார்; கல்கத்தாவில் உச்ச நீதிமன்றம் அமைக்கப்பட்டது.\nII. 1784 பிட் இந்தியச் சட்டம் ‘கட்டுப்பாட்டு வாரியம்’ (Board of Control) என்ற அமைப்பை உருவாக்கியது.",
+  "q_en": "Consider the following statements:\nI. Under the Regulating Act of 1773 the Governor of Bengal became the Governor-General of Bengal, and a Supreme Court was set up at Calcutta.\nII. Pitt's India Act of 1784 created the Board of Control.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Warren Hastings became the first Governor-General of Bengal; the Supreme Court at Calcutta was established in 1774. Pitt's India Act set up the Board of Control, creating a 'dual system' of control with the Court of Directors.",
+  "exp_ta": "இரண்டும் சரி. வாரன் ஹேஸ்டிங்ஸ் முதல் வங்காள தலைமை ஆளுநர்; கல்கத்தா உச்ச நீதிமன்றம் 1774. பிட் இந்தியச் சட்டம் கட்டுப்பாட்டு வாரியத்தை அமைத்து ‘இரட்டை ஆட்சி முறை’யை உருவாக்கியது."
+ },
+ {
+  "n": 56,
+  "subject": "Polity",
+  "topic": "State Election Commission",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. உறுப்பு 243K-ன்படி ஊராட்சித் தேர்தல்களை நடத்தும் பொறுப்பு மாநிலத் தேர்தல் ஆணையத்திடம் உள்ளது.\nII. மாநிலத் தேர்தல் ஆணையர் இந்தியத் தலைமைத் தேர்தல் ஆணையரால் நியமிக்கப்படுகிறார்.",
+  "q_en": "Consider the following statements:\nI. Under Article 243K, the conduct of Panchayat elections is vested in the State Election Commission.\nII. The State Election Commissioner is appointed by the Chief Election Commissioner of India.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct. II is wrong: the State Election Commissioner is appointed by the Governor and can be removed only like a High Court judge. The SEC is independent of the Election Commission of India.",
+  "exp_ta": "I சரி. II தவறு: மாநிலத் தேர்தல் ஆணையரை ஆளுநர் நியமிக்கிறார்; உயர் நீதிமன்ற நீதிபதியை நீக்கும் முறையிலேயே நீக்க முடியும். இது இந்தியத் தேர்தல் ஆணையத்திலிருந்து தனித்தது."
+ },
+ {
+  "n": 57,
+  "subject": "Biology",
+  "topic": "Golden rice",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மரபணு மாற்றப்பட்ட ‘கோல்டன் ரைஸ்’ எதில் செறிந்தது?",
+  "q_en": "Genetically modified 'Golden Rice' is enriched with:",
+  "o_ta": [
+   "இரும்பு",
+   "β-கரோட்டின் (வைட்டமின் A முன்னோடி)",
+   "வைட்டமின் C",
+   "லைசின்"
+  ],
+  "o_en": [
+   "Iron",
+   "β-carotene (provitamin A)",
+   "Vitamin C",
+   "Lysine"
+  ],
+  "ans": "B",
+  "exp_en": "Golden rice makes β-carotene in its grain (hence the golden colour) to fight vitamin A deficiency.",
+  "exp_ta": "கோல்டன் ரைஸ் தானியத்தில் β-கரோட்டின் உருவாகிறது (அதனால் பொன்னிறம்); வைட்டமின் A குறைபாட்டைக் குறைக்க உருவாக்கப்பட்டது."
+ },
+ {
+  "n": 58,
+  "subject": "Geography",
+  "topic": "Ports of Tamil Nadu",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் தமிழ்நாட்டின் பெரிய (major) துறைமுகம் அல்லாதது எது?",
+  "q_en": "Which of the following is NOT a major port of Tamil Nadu?",
+  "o_ta": [
+   "சென்னை",
+   "காமராஜர் (எண்ணூர்)",
+   "கடலூர்",
+   "வ.உ.சிதம்பரனார் (தூத்துக்குடி)"
+  ],
+  "o_en": [
+   "Chennai",
+   "Kamarajar (Ennore)",
+   "Cuddalore",
+   "V.O. Chidambaranar (Thoothukudi)"
+  ],
+  "ans": "C",
+  "exp_en": "TN has three major ports – Chennai, Kamarajar (Ennore) and V.O. Chidambaranar (Thoothukudi). Cuddalore is a minor port under the State's maritime board.",
+  "exp_ta": "தமிழ்நாட்டின் பெரிய துறைமுகங்கள் மூன்று: சென்னை, காமராஜர் (எண்ணூர்), வ.உ.சி (தூத்துக்குடி). கடலூர் ஒரு சிறிய துறைமுகம்."
+ },
+ {
+  "n": 59,
+  "subject": "Economy",
+  "topic": "Balance of payments",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "செலுத்துநிலைச் சமநிலையில் (BoP) பின்வருவனவற்றுள் மூலதனக் கணக்கில் (capital account) பதிவு செய்யப்படுவது எது?",
+  "q_en": "In the Balance of Payments, which of the following is recorded in the capital account?",
+  "o_ta": [
+   "மென்பொருள் சேவை ஏற்றுமதி",
+   "வெளிநாடு வாழ் இந்தியர்களின் பணம் அனுப்புதல்",
+   "வெளிநாட்டுக் கடனுக்குச் செலுத்தும் வட்டி",
+   "அந்நிய நேரடி முதலீடு (FDI)"
+  ],
+  "o_en": [
+   "Export of software services",
+   "Remittances from Indians abroad",
+   "Interest paid on foreign loans",
+   "Foreign Direct Investment (FDI)"
+  ],
+  "ans": "D",
+  "exp_en": "FDI creates foreign claims on Indian assets – a capital account item. Services exports, remittances (transfers) and interest (primary income) all go into the current account.",
+  "exp_ta": "FDI சொத்துரிமை மாற்றம் என்பதால் மூலதனக் கணக்கு. சேவை ஏற்றுமதி, பணம் அனுப்புதல், வட்டி ஆகியவை நடப்புக் கணக்கில் வரும்."
+ },
+ {
+  "n": 60,
+  "subject": "Misc",
+  "topic": "Interpol notices",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "இன்டர்போல் அறிவிப்புகளையும் நோக்கங்களையும் பொருத்துக:\na. சிவப்பு அறிவிப்பு – 1. ஒருவரின் அடையாளம்/இருப்பிடம் பற்றிய கூடுதல் தகவல் சேகரிப்பு\nb. நீல அறிவிப்பு – 2. அடையாளம் தெரியாத உடல்கள் பற்றிய தகவல்\nc. மஞ்சள் அறிவிப்பு – 3. காணாமல் போனவர்களைக் கண்டறிதல்\nd. கருப்பு அறிவிப்பு – 4. தேடப்படும் நபரைக் கண்டறிந்து தற்காலிகமாகக் கைது செய்தல்",
+  "q_en": "Match the Interpol notices with their purpose:\na. Red Notice – 1. Collect additional information on a person's identity/location\nb. Blue Notice – 2. Information on unidentified bodies\nc. Yellow Notice – 3. Locate missing persons\nd. Black Notice – 4. Locate and provisionally arrest a wanted person",
+  "o_ta": [
+   "a-4, b-3, c-1, d-2",
+   "a-4, b-1, c-3, d-2",
+   "a-1, b-4, c-3, d-2",
+   "a-4, b-1, c-2, d-3"
+  ],
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-4, b-1, c-3, d-2",
+   "a-1, b-4, c-3, d-2",
+   "a-4, b-1, c-2, d-3"
+  ],
+  "ans": "B",
+  "exp_en": "Red – wanted person (arrest pending extradition); Blue – more information about a person; Yellow – missing persons, often minors; Black – unidentified bodies.",
+  "exp_ta": "சிவப்பு – தேடப்படுபவர் கைது; நீலம் – கூடுதல் தகவல்; மஞ்சள் – காணாமல் போனவர்கள்; கருப்பு – அடையாளம் தெரியாத உடல்கள்."
+ }
+]

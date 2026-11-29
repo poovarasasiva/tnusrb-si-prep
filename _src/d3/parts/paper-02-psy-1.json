@@ -1,0 +1,377 @@
+[
+{
+"n": 81,
+"subject": "English",
+"topic": "Tenses – past perfect",
+"diff": "E",
+"type": "factual",
+"q_en": "Choose the correct option:\nBy the time we reached the station, the train ______.",
+"o_en": [
+"has left",
+"had left",
+"left",
+"was leaving"
+],
+"ans": "B",
+"exp_en": "Of two past actions, the earlier one (the train leaving) takes the past perfect: 'had left'. 'Has left' is present perfect and cannot go with a past-time clause.",
+"exp_ta": "கடந்த காலத்தில் நடந்த இரண்டு செயல்களில் முந்தையதற்கு past perfect ('had left') வரும்."
+},
+{
+"n": 82,
+"subject": "English",
+"topic": "Tenses – present perfect continuous",
+"diff": "E",
+"type": "factual",
+"q_en": "Choose the correct option:\nShe ______ in this police station since 2019.",
+"o_en": [
+"works",
+"is working",
+"has been working",
+"worked"
+],
+"ans": "C",
+"exp_en": "An action that began in the past and is still continuing, with 'since + point of time', takes the present perfect continuous: 'has been working'.",
+"exp_ta": "கடந்த காலத்தில் தொடங்கி இன்னும் தொடரும் செயல் + 'since' → present perfect continuous."
+},
+{
+"n": 83,
+"subject": "English",
+"topic": "Tenses – first conditional",
+"diff": "M",
+"type": "factual",
+"q_en": "Choose the correct option:\nIf it rains tomorrow, we ______ the match.",
+"o_en": [
+"will cancel",
+"would cancel",
+"would have cancelled",
+"cancelled"
+],
+"ans": "A",
+"exp_en": "A real/possible future condition uses 'If + simple present, will + verb' (first conditional). 'Would cancel' belongs to the second (imaginary) conditional.",
+"exp_ta": "நடக்கக்கூடிய எதிர்கால நிபந்தனை: If + simple present, will + verb."
+},
+{
+"n": 84,
+"subject": "English",
+"topic": "Tenses – simple past",
+"diff": "E",
+"type": "factual",
+"q_en": "Choose the correct option:\nI ______ to Ooty last year.",
+"o_en": [
+"have gone",
+"went",
+"had been going",
+"go"
+],
+"ans": "B",
+"exp_en": "A finished action at a definite past time ('last year') takes the simple past 'went'. The present perfect cannot be used with a definite past time expression.",
+"exp_ta": "குறிப்பிட்ட கடந்த காலம் ('last year') → simple past 'went'; present perfect பொருந்தாது."
+},
+{
+"n": 85,
+"subject": "English",
+"topic": "Error spotting – stative verbs",
+"diff": "M",
+"type": "factual",
+"q_en": "Find the part of the sentence that has an error:\nHe is knowing (A) / the answer (B) / to this question (C) / No error (D)",
+"o_en": [
+"He is knowing",
+"the answer",
+"to this question",
+"No error"
+],
+"ans": "A",
+"exp_en": "'Know' is a stative verb and is not normally used in the continuous form. Correct: 'He knows the answer to this question.'",
+"exp_ta": "'know' என்பது நிலை வினை (stative verb); continuous வடிவில் வராது. சரி: He knows the answer."
+},
+{
+"n": 86,
+"subject": "English",
+"topic": "Tenses – present continuous",
+"diff": "E",
+"type": "factual",
+"q_en": "Choose the correct option:\nLook! The children ______ in the rain.",
+"o_en": [
+"play",
+"played",
+"are playing",
+"have played"
+],
+"ans": "C",
+"exp_en": "'Look!' shows an action happening at the moment of speaking, so the present continuous 'are playing' is used.",
+"exp_ta": "'Look!' – பேசும் நேரத்தில் நடக்கும் செயல் → present continuous."
+},
+{
+"n": 87,
+"subject": "English",
+"topic": "Tenses – future perfect",
+"diff": "M",
+"type": "factual",
+"q_en": "Choose the correct option:\nBy next June, I ______ my degree.",
+"o_en": [
+"complete",
+"completed",
+"have completed",
+"will have completed"
+],
+"ans": "D",
+"exp_en": "An action that will be finished before a stated future time ('by next June') takes the future perfect: 'will have completed'.",
+"exp_ta": "எதிர்காலக் குறிப்பிட்ட நேரத்துக்குள் முடிந்திருக்கும் செயல் → future perfect 'will have completed'."
+},
+{
+"n": 88,
+"subject": "English",
+"topic": "Question tags",
+"diff": "H",
+"type": "factual",
+"q_en": "Choose the correct question tag:\nLet's go for a walk, ______?",
+"o_en": [
+"shall we",
+"will we",
+"don't we",
+"won't you"
+],
+"ans": "A",
+"exp_en": "A sentence beginning with 'Let's' (a suggestion including the speaker) always takes the tag 'shall we?'.",
+"exp_ta": "'Let's' எனத் தொடங்கும் பரிந்துரை வாக்கியத்துக்கு எப்போதும் 'shall we?' என்ற tag."
+},
+{
+"n": 89,
+"subject": "English",
+"topic": "Idioms",
+"diff": "M",
+"type": "factual",
+"q_en": "Choose the meaning of the idiom 'to burn the midnight oil':",
+"o_en": [
+"to waste resources",
+"to work or study late into the night",
+"to start a quarrel",
+"to celebrate a festival"
+],
+"ans": "B",
+"exp_en": "'Burn the midnight oil' means to work or study late into the night.",
+"exp_ta": "'burn the midnight oil' – இரவு நெடுநேரம் கண்விழித்து உழைத்தல்/படித்தல்."
+},
+{
+"n": 90,
+"subject": "English",
+"topic": "Subject–verb agreement",
+"diff": "H",
+"type": "factual",
+"q_en": "Choose the correct option:\nThe police ______ arrested the thief.",
+"o_en": [
+"has",
+"is",
+"was",
+"have"
+],
+"ans": "D",
+"exp_en": "'Police' is a plural noun (like 'cattle', 'people') and always takes a plural verb: 'The police have arrested the thief.'",
+"exp_ta": "'police' எப்போதும் பன்மைப் பெயர்; எனவே பன்மை வினை 'have'."
+},
+{
+"n": 91,
+"subject": "Tamil",
+"topic": "பிரித்து எழுதுதல்",
+"diff": "E",
+"type": "factual",
+"q_ta": "'மரக்கிளை' – பிரித்து எழுதுக.",
+"o_ta": [
+"மரக் + கிளை",
+"மர + க்கிளை",
+"மரம் + கிளை",
+"மரு + கிளை"
+],
+"ans": "C",
+"exp_en": "மரம் + கிளை: the final ம் drops and the hard consonant க் is doubled (மகர ஈறு கெட்டு வல்லினம் மிகுதல்) → மரக்கிளை.",
+"exp_ta": "மரம் + கிளை – மகர ஈறு கெட்டு வல்லினம் மிகுந்து 'மரக்கிளை' ஆனது."
+},
+{
+"n": 92,
+"subject": "Tamil",
+"topic": "கலைச்சொல்",
+"diff": "E",
+"type": "factual",
+"q_ta": "'Constitution' என்ற ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+"o_ta": [
+"சட்டமன்றம்",
+"அரசியலமைப்பு",
+"நாடாளுமன்றம்",
+"ஆட்சிமொழி"
+],
+"ans": "B",
+"exp_en": "Constitution = அரசியலமைப்பு. சட்டமன்றம் = Legislative Assembly; நாடாளுமன்றம் = Parliament; ஆட்சிமொழி = official language.",
+"exp_ta": "Constitution – அரசியலமைப்பு; Legislative Assembly – சட்டமன்றம்; Parliament – நாடாளுமன்றம்; Official language – ஆட்சிமொழி."
+},
+{
+"n": 93,
+"subject": "Tamil",
+"topic": "வாக்கிய வகை",
+"diff": "M",
+"type": "factual",
+"q_ta": "'அடடா! எவ்வளவு அழகான காட்சி!' – இது எவ்வகை வாக்கியம்?",
+"o_ta": [
+"செய்தி வாக்கியம்",
+"வினா வாக்கியம்",
+"கட்டளை வாக்கியம்",
+"உணர்ச்சி வாக்கியம்"
+],
+"ans": "D",
+"exp_en": "The sentence expresses wonder with 'அடடா!' and an exclamation mark, so it is an உணர்ச்சி வாக்கியம் (exclamatory sentence).",
+"exp_ta": "வியப்பு உணர்வை 'அடடா!' எனும் சொல்லாலும் வியப்புக்குறியாலும் வெளிப்படுத்துவதால் இது உணர்ச்சி வாக்கியம்."
+},
+{
+"n": 94,
+"subject": "Tamil",
+"topic": "எதிர்ச்சொல்",
+"diff": "E",
+"type": "factual",
+"q_ta": "'உயர்வு' – இச்சொல்லின் எதிர்ச்சொல்",
+"o_ta": [
+"மேன்மை",
+"தாழ்வு",
+"சிறப்பு",
+"பெருமை"
+],
+"ans": "B",
+"exp_en": "The opposite of உயர்வு (rise/high) is தாழ்வு (low). The others are near-synonyms of உயர்வு.",
+"exp_ta": "உயர்வு × தாழ்வு. மற்றவை உயர்வின் பொருள் ஒத்த சொற்கள்."
+},
+{
+"n": 95,
+"subject": "Tamil",
+"topic": "பிழை திருத்தம் – ஒருமை பன்மை",
+"diff": "H",
+"type": "factual",
+"q_ta": "பிழையற்ற தொடரைத் தேர்ந்தெடு.",
+"o_ta": [
+"ஒவ்வொரு மாணவனும் தேர்வு எழுதினான்.",
+"ஒவ்வொரு மாணவர்களும் தேர்வு எழுதினர்.",
+"ஒவ்வொரு மாணவனும் தேர்வு எழுதினார்கள்.",
+"ஒவ்வொரு மாணவர்களும் தேர்வு எழுதினான்."
+],
+"ans": "A",
+"exp_en": "'ஒவ்வொரு' takes a singular noun and a singular verb: ஒவ்வொரு மாணவனும் … எழுதினான். The others mix singular and plural forms.",
+"exp_ta": "'ஒவ்வொரு' என்பதைத் தொடர்ந்து ஒருமைப் பெயரும் ஒருமை வினைமுற்றும் வர வேண்டும். மற்றவை ஒருமை–பன்மை மயக்கம்."
+},
+{
+"n": 96,
+"subject": "Numerical Analysis",
+"topic": "Percentage – basic",
+"diff": "E",
+"type": "numerical",
+"q_ta": "480-இன் 25% என்ன?",
+"q_en": "What is 25% of 480?",
+"o_ta": [
+"100",
+"140",
+"160",
+"120"
+],
+"o_en": [
+"100",
+"140",
+"160",
+"120"
+],
+"ans": "D",
+"exp_en": "25% = 1/4; 480 ÷ 4 = 120.",
+"exp_ta": "25% = 1/4; 480 ÷ 4 = 120."
+},
+{
+"n": 97,
+"subject": "Mental Ability",
+"topic": "Number series",
+"diff": "E",
+"type": "analytical",
+"q_ta": "தொடரில் அடுத்த எண்: 3, 7, 15, 31, 63, ?",
+"q_en": "Find the next number: 3, 7, 15, 31, 63, ?",
+"o_ta": [
+"125",
+"126",
+"127",
+"131"
+],
+"o_en": [
+"125",
+"126",
+"127",
+"131"
+],
+"ans": "C",
+"exp_en": "Each term = previous × 2 + 1: 63 × 2 + 1 = 127. (Differences 4, 8, 16, 32, 64 also give 127.)",
+"exp_ta": "ஒவ்வொரு உறுப்பும் = முந்தையது × 2 + 1; 63 × 2 + 1 = 127."
+},
+{
+"n": 98,
+"subject": "Logical Analysis",
+"topic": "Syllogism",
+"diff": "M",
+"type": "analytical",
+"q_ta": "கூற்றுகள்: எல்லாப் பேனாக்களும் புத்தகங்கள். சில புத்தகங்கள் பைகள்.\nமுடிவுகள்: I. சில பேனாக்கள் பைகள். II. சில பைகள் புத்தகங்கள்.",
+"q_en": "Statements: All pens are books. Some books are bags.\nConclusions: I. Some pens are bags. II. Some bags are books.",
+"o_ta": [
+"முடிவு I மட்டும் பொருந்தும்",
+"முடிவு II மட்டும் பொருந்தும்",
+"I, II இரண்டும் பொருந்தும்",
+"இரண்டும் பொருந்தாது"
+],
+"o_en": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+],
+"ans": "B",
+"exp_en": "'Some books are bags' converts to 'Some bags are books', so II follows. The bags that are books need not include any pen, so I is not certain.",
+"exp_ta": "'சில புத்தகங்கள் பைகள்' என்பதை மாற்றினால் 'சில பைகள் புத்தகங்கள்' – II பொருந்தும். பைகளாக உள்ள புத்தகங்களில் பேனா இருக்க வேண்டிய அவசியமில்லை – I உறுதியில்லை."
+},
+{
+"n": 99,
+"subject": "Numerical Analysis",
+"topic": "Percentage – fraction conversion",
+"diff": "M",
+"type": "numerical",
+"q_ta": "3/8 ஐ சதவீதமாக மாற்றுக.",
+"q_en": "Express 3/8 as a percentage.",
+"o_ta": [
+"37.5%",
+"33.3%",
+"38%",
+"35.5%"
+],
+"o_en": [
+"37.5%",
+"33.3%",
+"38%",
+"35.5%"
+],
+"ans": "A",
+"exp_en": "3/8 × 100 = 300/8 = 37.5%.",
+"exp_ta": "3/8 × 100 = 37.5%."
+},
+{
+"n": 100,
+"subject": "Mental Ability",
+"topic": "Number series – division",
+"diff": "E",
+"type": "analytical",
+"q_ta": "தொடரில் அடுத்த எண்: 243, 81, 27, 9, 3, ?",
+"q_en": "Find the next number: 243, 81, 27, 9, 3, ?",
+"o_ta": [
+"0",
+"2",
+"1/3",
+"1"
+],
+"o_en": [
+"0",
+"2",
+"1/3",
+"1"
+],
+"ans": "D",
+"exp_en": "Each term is divided by 3: 3 ÷ 3 = 1.",
+"exp_ta": "ஒவ்வொரு உறுப்பும் 3-ஆல் வகுக்கப்படுகிறது: 3 ÷ 3 = 1."
+}
+]

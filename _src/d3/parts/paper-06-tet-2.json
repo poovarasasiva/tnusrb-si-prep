@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – தொடை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "அடிதோறும் இரண்டாம் எழுத்து ஒன்றி வருவது எத்தொடை?",
+  "q_en": "Which thodai has the same second letter in every line?",
+  "o_ta": [
+   "மோனை",
+   "இயைபு",
+   "எதுகை",
+   "முரண்"
+  ],
+  "o_en": [
+   "Monai",
+   "Iyaipu",
+   "Ethukai",
+   "Muran"
+  ],
+  "ans": "C",
+  "exp_en": "Ethukai = same second letter; monai = same first letter; iyaipu = same ending.",
+  "exp_ta": "இரண்டாம் எழுத்து ஒன்றுவது எதுகை; முதல் எழுத்து ஒன்றுவது மோனை; இறுதி ஒன்றுவது இயைபு."
+ },
+ {
+  "n": 22,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – தீவக அணி",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "செய்யுளின் ஓரிடத்தில் நின்ற ஒரு சொல் பல இடங்களிலும் சென்று பொருள் தருவது எவ்வணி?",
+  "q_en": "Figure in which one word placed at one spot gives meaning at several places in the verse?",
+  "o_ta": [
+   "தீவக அணி",
+   "நிரல்நிறை அணி",
+   "பின்வருநிலை அணி",
+   "தற்குறிப்பேற்ற அணி"
+  ],
+  "o_en": [
+   "Theevakam",
+   "Niralnirai",
+   "Pinvarunilai",
+   "Tharkurippetram"
+  ],
+  "ans": "A",
+  "exp_en": "Theevakam (lamp) lights up several places from one spot, as one word serves many lines.",
+  "exp_ta": "விளக்கு ஓரிடத்தில் இருந்து பல இடங்களுக்கு ஒளி தருவது போல, ஒரு சொல் பல இடங்களுக்கும் பொருள் தருவது தீவக அணி."
+ },
+ {
+  "n": 23,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – இரட்டுறமொழிதல்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "ஒரு சொல் அல்லது தொடர் இரு பொருள் தரும்படி அமைவது எவ்வணி?",
+  "q_en": "Figure in which a word or phrase carries two meanings?",
+  "o_ta": [
+   "உவமை அணி",
+   "உருவக அணி",
+   "வஞ்சப்புகழ்ச்சி அணி",
+   "இரட்டுறமொழிதல் அணி"
+  ],
+  "o_en": [
+   "Simile",
+   "Metaphor",
+   "Vanjappukazhchi",
+   "Irattura mozhithal (pun)"
+  ],
+  "ans": "D",
+  "exp_en": "Irattura mozhithal, also called siledai, gives two meanings with the same words.",
+  "exp_ta": "ஒரே சொல் / தொடர் இரு பொருள் தருவது இரட்டுறமொழிதல் (சிலேடை) அணி."
+ },
+ {
+  "n": 24,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – நிரல்நிறை",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "‘அன்பும் அறனும் உடைத்தாயின் இல்வாழ்க்கை\nபண்பும் பயனும் அது’ – இக்குறளில் பயின்று வரும் அணி எது?",
+  "q_en": "Which figure of speech occurs in the Kural 'Anbum aranum udaithaayin...'?",
+  "o_ta": [
+   "உவமை அணி",
+   "நிரல்நிறை அணி",
+   "ஏகதேச உருவக அணி",
+   "தீவக அணி"
+  ],
+  "o_en": [
+   "Simile",
+   "Niralnirai",
+   "Ekadesa uruvakam",
+   "Theevakam"
+  ],
+  "ans": "B",
+  "exp_en": "Anbu → panbu and aran → payan: words in the first line are matched in the same order in the second, which is niralnirai.",
+  "exp_ta": "அன்பு – பண்பு, அறன் – பயன் என முறைப்படி பொருள் கொள்வதால் நிரல்நிறை அணி."
+ },
+ {
+  "n": 25,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் – உரிப்பொருள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "குறிஞ்சித் திணைக்குரிய உரிப்பொருள் எது?",
+  "q_en": "Uripporul (theme) of Kurinji thinai?",
+  "o_ta": [
+   "இருத்தல்",
+   "ஊடல்",
+   "புணர்தல்",
+   "இரங்கல்"
+  ],
+  "o_en": [
+   "Waiting",
+   "Sulking",
+   "Union",
+   "Lamenting"
+  ],
+  "ans": "C",
+  "exp_en": "Kurinji – union; Mullai – waiting; Marutham – sulking; Neithal – lamenting; Paalai – separation.",
+  "exp_ta": "குறிஞ்சி – புணர்தல்; முல்லை – இருத்தல்; மருதம் – ஊடல்; நெய்தல் – இரங்கல்; பாலை – பிரிதல்."
+ },
+ {
+  "n": 26,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் – சிறுபொழுது",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "திணையைச் சிறுபொழுதுடன் பொருத்துக:\na) குறிஞ்சி – 1) வைகறை\nb) முல்லை – 2) எற்பாடு\nc) மருதம் – 3) யாமம்\nd) நெய்தல் – 4) மாலை",
+  "q_en": "Match thinai with sirupozhuthu:\na) Kurinji 1) Vaikarai\nb) Mullai 2) Erpaadu\nc) Marutham 3) Yaamam\nd) Neithal 4) Maalai",
+  "o_ta": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Kurinji – yaamam (midnight), Mullai – maalai (evening), Marutham – vaikarai (pre-dawn), Neithal – erpaadu (afternoon/sunset).",
+  "exp_ta": "குறிஞ்சி – யாமம், முல்லை – மாலை, மருதம் – வைகறை, நெய்தல் – எற்பாடு."
+ },
+ {
+  "n": 27,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் – புறத்திணை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பகைவரின் மதிலை முற்றுகையிடுதலைக் கூறும் புறத்திணை எது?",
+  "q_en": "Which puraththinai describes besieging the enemy's fort?",
+  "o_ta": [
+   "வெட்சி",
+   "உழிஞை",
+   "வஞ்சி",
+   "தும்பை"
+  ],
+  "o_en": [
+   "Vetchi",
+   "Uzhinjai",
+   "Vanji",
+   "Thumbai"
+  ],
+  "ans": "B",
+  "exp_en": "Uzhinjai = laying siege; vetchi = cattle raid; vanji = marching to invade; thumbai = battle.",
+  "exp_ta": "உழிஞை – மதில் முற்றுகை; வெட்சி – ஆநிரை கவர்தல்; வஞ்சி – மண்ணாசைப் போர்; தும்பை – போர்க்களம்."
+ },
+ {
+  "n": 28,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘அண்மை’ – எதிர்ச்சொல் தருக.",
+  "q_en": "Antonym of 'anmai' (nearness).",
+  "o_ta": [
+   "சேய்மை",
+   "அருகு",
+   "நெருக்கம்",
+   "பக்கம்"
+  ],
+  "o_en": [
+   "Distance",
+   "Near",
+   "Closeness",
+   "Side"
+  ],
+  "ans": "A",
+  "exp_en": "Anmai (near) ↔ seymai (far). The other three are synonyms of nearness.",
+  "exp_ta": "அண்மை × சேய்மை. மற்ற மூன்றும் அண்மையின் பொருளுடையவை."
+ },
+ {
+  "n": 29,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘முன்னோர்’ – எதிர்ச்சொல் தருக.",
+  "q_en": "Antonym of 'munnor' (ancestors).",
+  "o_ta": [
+   "மூத்தோர்",
+   "சான்றோர்",
+   "பின்னோர்",
+   "பெரியோர்"
+  ],
+  "o_en": [
+   "Elders",
+   "Noble ones",
+   "Descendants",
+   "Great ones"
+  ],
+  "ans": "C",
+  "exp_en": "Munnor (those before) ↔ pinnor (those after).",
+  "exp_ta": "முன்னோர் × பின்னோர்."
+ },
+ {
+  "n": 30,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக.",
+  "q_en": "Find the odd word: vembu, kuvalai, thaamarai, neithal.",
+  "o_ta": [
+   "வேம்பு",
+   "குவளை",
+   "தாமரை",
+   "நெய்தல்"
+  ],
+  "o_en": [
+   "Neem",
+   "Kuvalai",
+   "Lotus",
+   "Neithal (water lily)"
+  ],
+  "ans": "A",
+  "exp_en": "Kuvalai, thaamarai and neithal are water flowers; vembu is a tree.",
+  "exp_ta": "குவளை, தாமரை, நெய்தல் நீர்ப்பூக்கள்; வேம்பு மரம்."
+ },
+ {
+  "n": 31,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘வேழம்’ என்னும் சொல்லின் பொருள் யாது?",
+  "q_en": "Meaning of 'vezham'?",
+  "o_ta": [
+   "குதிரை",
+   "மான்",
+   "புலி",
+   "யானை"
+  ],
+  "o_en": [
+   "Horse",
+   "Deer",
+   "Tiger",
+   "Elephant"
+  ],
+  "ans": "D",
+  "exp_en": "Vezham means elephant (like kaliru, kari).",
+  "exp_ta": "வேழம் – யானை (களிறு, கரி என்பனவும் யானையைக் குறிக்கும்)."
+ },
+ {
+  "n": 32,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "‘தமர்’ என்னும் சொல்லின் பொருள் யாது?",
+  "q_en": "Meaning of 'thamar'?",
+  "o_ta": [
+   "பகைவர்",
+   "உறவினர்",
+   "புலவர்",
+   "அரசர்"
+  ],
+  "o_en": [
+   "Enemies",
+   "Kinsmen",
+   "Poets",
+   "Kings"
+  ],
+  "ans": "B",
+  "exp_en": "Thamar = one's own people / relatives; its opposite is pirar (others).",
+  "exp_ta": "தமர் – தம்மைச் சேர்ந்தவர், உறவினர்; எதிர் – பிறர்."
+ },
+ {
+  "n": 33,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘ஞாலம்’ என்னும் சொல்லின் பொருள் யாது?",
+  "q_en": "Meaning of 'gnaalam'?",
+  "o_ta": [
+   "வானம்",
+   "கடல்",
+   "உலகம்",
+   "மலை"
+  ],
+  "o_en": [
+   "Sky",
+   "Sea",
+   "World",
+   "Mountain"
+  ],
+  "ans": "C",
+  "exp_en": "Gnaalam means the world / earth.",
+  "exp_ta": "ஞாலம் – உலகம்."
+ },
+ {
+  "n": 34,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – சந்திப்பிழை",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "சந்திப்பிழை இல்லாத தொடரைத் தேர்க.",
+  "q_en": "Choose the phrase without a sandhi error (studied the lesson).",
+  "o_ta": [
+   "பாடத்தை படித்தான்",
+   "பாடத்தைப் படித்தான்",
+   "பாடத்தைப் படிதான்",
+   "பாடதை படித்தான்"
+  ],
+  "o_en": [
+   "paadathai padithaan",
+   "paadathaip padithaan",
+   "paadathaip padithaan (misspelt)",
+   "paadathai (misspelt) padithaan"
+  ],
+  "ans": "B",
+  "exp_en": "After the 2nd-case marker ஐ, a following vallinam doubles: பாடத்தைப் படித்தான்.",
+  "exp_ta": "இரண்டாம் வேற்றுமை உருபு ‘ஐ’க்குப் பின் வல்லினம் மிகும்: பாடத்தைப் படித்தான்."
+ },
+ {
+  "n": 35,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – வல்லினம் மிகா இடம்",
+  "diff": "H",
+  "type": "application",
+  "q_ta": "வல்லினம் மிகாமல் சரியாக எழுதப்பட்ட தொடர் எது?",
+  "q_en": "Which phrase is correctly written WITHOUT doubling the vallinam?",
+  "o_ta": [
+   "அந்த பையன்",
+   "இந்த செடி",
+   "அது பறந்தது",
+   "எந்த கடை"
+  ],
+  "o_en": [
+   "antha paiyan",
+   "intha sedi",
+   "athu paranthathu",
+   "entha kadai"
+  ],
+  "ans": "C",
+  "exp_en": "After the pronouns athu/ithu the vallinam does not double. After the adjectives antha/intha/entha it must double (அந்தப் பையன், இந்தச் செடி, எந்தக் கடை).",
+  "exp_ta": "அது, இது என்னும் சுட்டுப்பெயர்களின் பின் வல்லினம் மிகாது. அந்த, இந்த, எந்த என்பவற்றின் பின் மிகும்."
+ },
+ {
+  "n": 36,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – ஒருமை பன்மை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "ஒருமை-பன்மைப் பிழையற்ற தொடரைத் தேர்க.",
+  "q_en": "Choose the sentence free of number-agreement error (students played).",
+  "o_ta": [
+   "மாணவர்கள் மைதானத்தில் விளையாடினான்",
+   "மாணவர்கள் மைதானத்தில் விளையாடினர்",
+   "மாணவர்கள் மைதானத்தில் விளையாடியது",
+   "மாணவர்கள் மைதானத்தில் விளையாடினாள்"
+  ],
+  "o_en": [
+   "...vilaiyaadinaan",
+   "...vilaiyaadinar",
+   "...vilaiyaadiyathu",
+   "...vilaiyaadinaal"
+  ],
+  "ans": "B",
+  "exp_en": "The plural human subject 'maanavarkal' needs the plural verb ending -அர்: விளையாடினர்.",
+  "exp_ta": "பலர்பால் எழுவாய் ‘மாணவர்கள்’ என்பதற்குப் பலர்பால் வினை ‘விளையாடினர்’ வேண்டும்."
+ },
+ {
+  "n": 37,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – எழுத்துப்பிழை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "எழுத்துப்பிழை இல்லாத தொடரைத் தேர்க.",
+  "q_en": "Choose the sentence without a spelling (ல/ள/ழ) error (the fruit ripened and fell).",
+  "o_ta": [
+   "பழம் பழுத்துக் கீழே விழுந்தது",
+   "பலம் பழுத்துக் கீழே விழுந்தது",
+   "பழம் பழுத்துக் கீலே விழுந்தது",
+   "பழம் பளுத்துக் கீழே விழுந்தது"
+  ],
+  "o_en": [
+   "Correct",
+   "பலம் error",
+   "கீலே error",
+   "பளுத்து error"
+  ],
+  "ans": "A",
+  "exp_en": "Pazham, pazhuthu, keezhe and vizhunthathu all take ழ. Each other option has one ல/ள error.",
+  "exp_ta": "பழம், பழுத்து, கீழே, விழுந்தது – அனைத்திலும் ‘ழ’. பிற விடைகளில் ல/ள பிழை உள்ளது."
+ },
+ {
+  "n": 38,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – கால வழு",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "கால வழு இல்லாத தொடர் எது?",
+  "q_en": "Which sentence has no tense error?",
+  "o_ta": [
+   "நேற்று மழை பெய்யும்",
+   "நாளை விழா நடந்தது",
+   "நாளை அவன் வந்தான்",
+   "நேற்று அவன் ஊருக்குச் சென்றான்"
+  ],
+  "o_en": [
+   "Yesterday it will rain",
+   "Tomorrow the function happened",
+   "Tomorrow he came",
+   "Yesterday he went to his town"
+  ],
+  "ans": "D",
+  "exp_en": "'Netru' (yesterday) agrees with the past tense 'sendraan'. The others mix time words and tenses.",
+  "exp_ta": "‘நேற்று’ என்பதற்கு இறந்தகால வினை ‘சென்றான்’ பொருந்துகிறது; பிறவற்றில் கால வழு உள்ளது."
+ },
+ {
+  "n": 39,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘Laboratory’ – இணையான தமிழ்ச்சொல் எது?",
+  "q_en": "Tamil equivalent of 'Laboratory'.",
+  "o_ta": [
+   "நூலகம்",
+   "ஆய்வகம்",
+   "அருங்காட்சியகம்",
+   "மருந்தகம்"
+  ],
+  "o_en": [
+   "Library",
+   "Aaivagam",
+   "Museum",
+   "Pharmacy"
+  ],
+  "ans": "B",
+  "exp_en": "Laboratory = ஆய்வகம்; library = நூலகம்; museum = அருங்காட்சியகம்; pharmacy = மருந்தகம்.",
+  "exp_ta": "Laboratory – ஆய்வகம்."
+ },
+ {
+  "n": 40,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச்சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘Archaeology’ – இணையான தமிழ்ச்சொல் எது?",
+  "q_en": "Tamil equivalent of 'Archaeology'.",
+  "o_ta": [
+   "தொல்லியல்",
+   "மானுடவியல்",
+   "புவியியல்",
+   "கல்வெட்டியல்"
+  ],
+  "o_en": [
+   "Tholliyal",
+   "Anthropology",
+   "Geography",
+   "Epigraphy"
+  ],
+  "ans": "A",
+  "exp_en": "Archaeology = தொல்லியல்; anthropology = மானுடவியல்; epigraphy = கல்வெட்டியல்.",
+  "exp_ta": "Archaeology – தொல்லியல்; Anthropology – மானுடவியல்; Epigraphy – கல்வெட்டியல்."
+ }
+]

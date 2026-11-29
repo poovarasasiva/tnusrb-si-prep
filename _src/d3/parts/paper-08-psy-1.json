@@ -1,0 +1,377 @@
+[
+ {
+  "n": 81,
+  "subject": "Communication – English",
+  "topic": "Synonyms",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Choose the word nearest in meaning to ALACRITY.",
+  "o_en": [
+   "Lethargy",
+   "Eagerness",
+   "Anxiety",
+   "Sorrow"
+  ],
+  "ans": "B",
+  "exp_en": "Alacrity means brisk, cheerful readiness – eagerness. Lethargy is its opposite.",
+  "exp_ta": "Alacrity = ஆர்வத்துடன் கூடிய விரைவு (eagerness). Lethargy அதன் எதிர்ச்சொல்."
+ },
+ {
+  "n": 82,
+  "subject": "Communication – English",
+  "topic": "Antonyms",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Choose the word opposite in meaning to EPHEMERAL.",
+  "o_en": [
+   "Transient",
+   "Fleeting",
+   "Permanent",
+   "Brief"
+  ],
+  "ans": "C",
+  "exp_en": "Ephemeral means lasting a very short time; its antonym is permanent. Transient, fleeting and brief are synonyms.",
+  "exp_ta": "Ephemeral = குறுகிய காலம் நீடிப்பது; எதிர்ச்சொல் permanent (நிலையான). மற்றவை ஒத்த பொருள் சொற்கள்."
+ },
+ {
+  "n": 83,
+  "subject": "Communication – English",
+  "topic": "Synonyms",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "Choose the word nearest in meaning to OBDURATE.",
+  "o_en": [
+   "Pliant",
+   "Obscure",
+   "Transparent",
+   "Stubborn"
+  ],
+  "ans": "D",
+  "exp_en": "Obdurate means stubbornly refusing to change one's opinion. Pliant (easily bent) is its opposite; obscure is a look-alike trap.",
+  "exp_ta": "Obdurate = பிடிவாதமான (stubborn). Pliant அதன் எதிர்ச்சொல்; obscure ஒலி ஒற்றுமையால் வரும் கண்ணி."
+ },
+ {
+  "n": 84,
+  "subject": "Communication – English",
+  "topic": "Antonyms",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Choose the word opposite in meaning to MAGNANIMOUS.",
+  "o_en": [
+   "Generous",
+   "Noble",
+   "Petty",
+   "Lofty"
+  ],
+  "ans": "C",
+  "exp_en": "Magnanimous means generous and forgiving, especially towards a rival; its opposite is petty (mean-spirited).",
+  "exp_ta": "Magnanimous = பெருந்தன்மையுள்ள; எதிர்ச்சொல் petty (அற்பமான)."
+ },
+ {
+  "n": 85,
+  "subject": "Communication – English",
+  "topic": "Synonyms",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "Choose the word nearest in meaning to PROBITY.",
+  "o_en": [
+   "Integrity",
+   "Probability",
+   "Inquiry",
+   "Poverty"
+  ],
+  "ans": "A",
+  "exp_en": "Probity means strong moral principles, honesty – integrity. 'Probability' and 'probe/inquiry' are sound-alike traps.",
+  "exp_ta": "Probity = நேர்மை, ஒழுக்க உறுதி (integrity). Probability, inquiry ஆகியவை ஒலி ஒற்றுமைக் கண்ணிகள்."
+ },
+ {
+  "n": 86,
+  "subject": "Communication – English",
+  "topic": "Antonyms",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "Choose the word opposite in meaning to PROLIX.",
+  "o_en": [
+   "Verbose",
+   "Tedious",
+   "Lengthy",
+   "Concise"
+  ],
+  "ans": "D",
+  "exp_en": "Prolix means using too many words; its antonym is concise. Verbose and lengthy are synonyms.",
+  "exp_ta": "Prolix = தேவைக்கு மேல் நீளமான சொற்பெருக்கு; எதிர்ச்சொல் concise (சுருக்கமான)."
+ },
+ {
+  "n": 87,
+  "subject": "Communication – English",
+  "topic": "Subject–verb agreement",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Fill in the blank: Fifty kilometres ______ too long a distance to patrol on foot.",
+  "o_en": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "ans": "A",
+  "exp_en": "A plural quantity of distance, time or money treated as a single amount takes a singular verb: 'Fifty kilometres is…'.",
+  "exp_ta": "தொலைவு, காலம், பணம் ஆகியவற்றின் பன்மை அளவு ஒரே தொகையாகக் கருதப்படும்போது ஒருமை வினை வரும்: is."
+ },
+ {
+  "n": 88,
+  "subject": "Communication – English",
+  "topic": "Idioms",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Choose the meaning of the idiom 'to bell the cat'.",
+  "o_en": [
+   "To make a loud noise",
+   "To undertake a dangerous task for the benefit of a group",
+   "To catch a criminal red-handed",
+   "To keep a secret"
+  ],
+  "ans": "B",
+  "exp_en": "From the fable of the mice: to bell the cat is to take on a risky task that benefits everyone but that nobody wants to do.",
+  "exp_ta": "எலிகள் கதையிலிருந்து: எல்லோருக்கும் நன்மை தரும் ஆனால் யாரும் துணியாத ஆபத்தான செயலை ஏற்றல்."
+ },
+ {
+  "n": 89,
+  "subject": "Communication – English",
+  "topic": "Narration",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Change into indirect speech: He said, \"I have been working here since 2020.\"",
+  "o_en": [
+   "He said that I had been working here since 2020.",
+   "He said that he had been working there since 2020.",
+   "He said that he has been working there since 2020.",
+   "He said that he was working here since 2020."
+  ],
+  "ans": "B",
+  "exp_en": "With a past reporting verb, present perfect continuous becomes past perfect continuous; 'I' → 'he', 'here' → 'there'. The date stays.",
+  "exp_ta": "Reporting verb இறந்த காலம் என்பதால் have been working → had been working; I → he; here → there."
+ },
+ {
+  "n": 90,
+  "subject": "Communication – English",
+  "topic": "Prepositions",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Fill in the blank: The officer was accused ______ negligence of duty.",
+  "o_en": [
+   "for",
+   "with",
+   "of",
+   "about"
+  ],
+  "ans": "C",
+  "exp_en": "'Accuse' takes 'of': accused of negligence. ('Charged with' takes 'with'.)",
+  "exp_ta": "accuse என்ற வினையுடன் of வரும்: accused of. (charged with என்பதில் with.)"
+ },
+ {
+  "n": 91,
+  "subject": "Communication – Tamil",
+  "topic": "திணை–எண் வழு",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "பிழையற்ற வாக்கியத்தைத் தேர்ந்தெடு:",
+  "o_ta": [
+   "மாணவர்கள் தேர்வு எழுதினான்.",
+   "அவர்கள் நேற்று வருவார்கள்.",
+   "குழந்தைகள் பூங்காவில் விளையாடினர்.",
+   "அவள் நேற்று ஊருக்கு வந்தான்."
+  ],
+  "ans": "C",
+  "exp_en": "Option C agrees in number and tense. A has a number error (எழுதினர் is needed), B a tense error (நேற்று with a future verb), and D a gender error (அவள் needs வந்தாள்).",
+  "exp_ta": "C சரி. A – எண் வழு (எழுதினர்); B – கால வழு (நேற்று + எதிர்காலம்); D – பால் வழு (அவள் … வந்தாள் என வர வேண்டும்)."
+ },
+ {
+  "n": 92,
+  "subject": "Communication – Tamil",
+  "topic": "தன்வினை – பிறவினை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "‘கண்ணன் பாடம் படித்தான்’ – இதன் பிறவினை வாக்கியம் எது?",
+  "o_ta": [
+   "பாடம் கண்ணனால் படிக்கப்பட்டது.",
+   "கண்ணன் பாடம் படிப்பான்.",
+   "கண்ணன் பாடம் படித்தானா?",
+   "ஆசிரியர் கண்ணனுக்குப் பாடம் படிப்பித்தார்."
+  ],
+  "ans": "D",
+  "exp_en": "In a பிறவினை sentence the subject makes someone else do the action (படி → படிப்பி). A is passive voice (செயப்பாட்டுவினை), B changes only the tense, C is a question.",
+  "exp_ta": "பிறவினையில் எழுவாய் பிறரைச் செயல்படச் செய்கிறது (படி → படிப்பி). A – செயப்பாட்டுவினை; B – கால மாற்றம்; C – வினா வாக்கியம்."
+ },
+ {
+  "n": 93,
+  "subject": "Communication – Tamil",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "‘Affidavit’ என்ற ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்:",
+  "o_ta": [
+   "பிணைப் பத்திரம்",
+   "உறுதிமொழிப் பத்திரம்",
+   "குற்றப்பத்திரிகை",
+   "அழைப்பாணை"
+  ],
+  "ans": "B",
+  "exp_en": "Affidavit – உறுதிமொழிப் பத்திரம் (a sworn written statement). Bond – பிணைப் பத்திரம்; charge sheet – குற்றப்பத்திரிகை; summons – அழைப்பாணை.",
+  "exp_ta": "Affidavit – உறுதிமொழிப் பத்திரம். Bond – பிணைப் பத்திரம்; Charge sheet – குற்றப்பத்திரிகை; Summons – அழைப்பாணை."
+ },
+ {
+  "n": 94,
+  "subject": "Communication – Tamil",
+  "topic": "விடைக்கேற்ற வினா அமைத்தல்",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "தடித்த எழுத்தில் உள்ள சொல் விடையாக அமையும் வினாவைத் தேர்ந்தெடு:\nகரிகால் சோழன் **கல்லணையைக்** கட்டினான்.",
+  "o_ta": [
+   "கரிகால் சோழன் எதைக் கட்டினான்?",
+   "கல்லணையைக் கட்டியவர் யார்?",
+   "கரிகால் சோழன் கல்லணையை எப்போது கட்டினான்?",
+   "கரிகால் சோழன் கல்லணையை ஏன் கட்டினான்?"
+  ],
+  "ans": "A",
+  "exp_en": "The bold word is the object (what was built), so the question word is எதை. B asks for the subject; C and D ask for time and reason.",
+  "exp_ta": "தடித்த சொல் செயப்படுபொருள்; எனவே ‘எதை’ என்ற வினா. B எழுவாயைக் கேட்கிறது; C, D காலம், காரணம் கேட்கின்றன."
+ },
+ {
+  "n": 95,
+  "subject": "Communication – Tamil",
+  "topic": "வாக்கிய வகைகள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘பெரியோரை மதித்து நட.’ – இது எவ்வகை வாக்கியம்?",
+  "o_ta": [
+   "செய்தி வாக்கியம்",
+   "வினா வாக்கியம்",
+   "விழைவு (கட்டளை) வாக்கியம்",
+   "உணர்ச்சி வாக்கியம்"
+  ],
+  "ans": "C",
+  "exp_en": "A sentence that commands, requests or wishes is a விழைவு வாக்கியம்; 'நட' is an imperative.",
+  "exp_ta": "கட்டளை, வேண்டுகோள், வாழ்த்து ஆகியவற்றைத் தெரிவிப்பது விழைவு வாக்கியம்; ‘நட’ ஏவல் வினை."
+ },
+ {
+  "n": 96,
+  "subject": "Numerical Analysis",
+  "topic": "Trains – crossing a platform",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "300 மீ நீளமுள்ள ஒரு தொடர்வண்டி 200 மீ நீளமுள்ள நடைமேடையை 25 வினாடிகளில் கடக்கிறது. அதன் வேகம் (கி.மீ/மணி) என்ன?",
+  "q_en": "A 300 m long train crosses a 200 m long platform in 25 seconds. What is its speed in km/h?",
+  "o_ta": [
+   "72",
+   "43.2",
+   "64.8",
+   "80"
+  ],
+  "o_en": [
+   "72",
+   "43.2",
+   "64.8",
+   "80"
+  ],
+  "ans": "A",
+  "exp_en": "Distance = 300 + 200 = 500 m; speed = 500/25 = 20 m/s = 20 × 18/5 = 72 km/h. (43.2 uses only the train length.)",
+  "exp_ta": "தொலைவு = 300 + 200 = 500 மீ; வேகம் = 20 மீ/வி = 72 கி.மீ/மணி. (43.2 – தொடர்வண்டி நீளம் மட்டும் எடுத்தால் வரும் தவறு.)"
+ },
+ {
+  "n": 97,
+  "subject": "Mental Ability",
+  "topic": "Clock – angle between hands",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "மணி 7:35 ஆகும்போது கடிகாரத்தின் மணி முள்ளுக்கும் நிமிட முள்ளுக்கும் இடையிலான கோணம்:",
+  "q_en": "What is the angle between the hour hand and the minute hand of a clock at 7:35?",
+  "o_ta": [
+   "15°",
+   "20°",
+   "22.5°",
+   "17.5°"
+  ],
+  "o_en": [
+   "15°",
+   "20°",
+   "22.5°",
+   "17.5°"
+  ],
+  "ans": "D",
+  "exp_en": "Angle = |30H − 5.5M| = |210 − 192.5| = 17.5°. The hour hand has moved 17.5° past the 7, so the hands are not at the same place.",
+  "exp_ta": "கோணம் = |30H − 5.5M| = |210 − 192.5| = 17.5°. மணி முள் 7-ஐத் தாண்டி 17.5° நகர்ந்திருக்கும்."
+ },
+ {
+  "n": 98,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – three statements",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: சில காவலர்கள் ஓட்டுநர்கள். எல்லா ஓட்டுநர்களும் பயிற்சி பெற்றவர்கள். பயிற்சி பெற்ற எவரும் அலட்சியமானவர் அல்லர்.\nமுடிவுகள்:\nI. சில காவலர்கள் பயிற்சி பெற்றவர்கள்.\nII. எந்த ஓட்டுநரும் அலட்சியமானவர் அல்லர்.\nIII. சில காவலர்கள் அலட்சியமானவர்கள் அல்லர்.\nIV. பயிற்சி பெற்ற அனைவரும் ஓட்டுநர்கள்.",
+  "q_en": "Statements: Some constables are drivers. All drivers are trained. No trained person is careless.\nConclusions:\nI. Some constables are trained.\nII. No driver is careless.\nIII. Some constables are not careless.\nIV. All trained persons are drivers.",
+  "o_ta": [
+   "I, II மட்டும்",
+   "I, II, III மட்டும்",
+   "II, IV மட்டும்",
+   "அனைத்தும்"
+  ],
+  "o_en": [
+   "Only I and II follow",
+   "Only I, II and III follow",
+   "Only II and IV follow",
+   "All follow"
+  ],
+  "ans": "B",
+  "exp_en": "The constables who are drivers are trained (I) and hence not careless (III). Drivers ⊂ trained, and trained ∩ careless = ∅, so II follows. IV reverses 'All drivers are trained' and does not follow.",
+  "exp_ta": "ஓட்டுநர்களாக உள்ள காவலர்கள் பயிற்சி பெற்றவர்கள் (I), எனவே அலட்சியமற்றவர்கள் (III). ஓட்டுநர் ⊂ பயிற்சி பெற்றோர் என்பதால் II பொருந்தும். IV தலைகீழ் முடிவு – பொருந்தாது."
+ },
+ {
+  "n": 99,
+  "subject": "Numerical Analysis",
+  "topic": "Trains – opposite directions",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "150 மீ, 250 மீ நீளமுள்ள இரு தொடர்வண்டிகள் எதிரெதிர்த் திசைகளில் முறையே 54 கி.மீ/மணி, 90 கி.மீ/மணி வேகத்தில் செல்கின்றன. ஒன்றையொன்று கடக்க ஆகும் நேரம்:",
+  "q_en": "Two trains, 150 m and 250 m long, run in opposite directions at 54 km/h and 90 km/h. How long do they take to cross each other?",
+  "o_ta": [
+   "8 வினாடி",
+   "12 வினாடி",
+   "10 வினாடி",
+   "40 வினாடி"
+  ],
+  "o_en": [
+   "8 s",
+   "12 s",
+   "10 s",
+   "40 s"
+  ],
+  "ans": "C",
+  "exp_en": "Relative speed = 54 + 90 = 144 km/h = 40 m/s; total length = 400 m; time = 400/40 = 10 s.",
+  "exp_ta": "சார்பு வேகம் = 144 கி.மீ/மணி = 40 மீ/வி; மொத்த நீளம் 400 மீ; நேரம் = 10 வினாடி."
+ },
+ {
+  "n": 100,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding – alternate shift",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டு மொழியில் POLICE என்பது QNMHDD என எழுதப்படுகிறது. அதே மொழியில் JUSTICE என்பது:",
+  "q_en": "In a certain code, POLICE is written as QNMHDD. How is JUSTICE written in that code?",
+  "o_ta": [
+   "KTTSJBF",
+   "KTTSHBF",
+   "ITTSJBF",
+   "KVTSJDF"
+  ],
+  "o_en": [
+   "KTTSJBF",
+   "KTTSHBF",
+   "ITTSJBF",
+   "KVTSJDF"
+  ],
+  "ans": "A",
+  "exp_en": "Letters are shifted +1, −1 alternately: P+1=Q, O−1=N, L+1=M, I−1=H, C+1=D, E−1=D. JUSTICE → K T T S J B F.",
+  "exp_ta": "எழுத்துகள் மாறி மாறி +1, −1 நகர்கின்றன. JUSTICE → J+1=K, U−1=T, S+1=T, T−1=S, I+1=J, C−1=B, E+1=F."
+ }
+]

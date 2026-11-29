@@ -1,0 +1,602 @@
+[
+{
+"id": "P06-TET-1",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-2",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-3",
+"pick": "D",
+"conf": "medium",
+"note": "ல்+பு is idaithodar; textbook classing of 'saalpu' assumed."
+},
+{
+"id": "P06-TET-4",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-5",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-6",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-7",
+"pick": "C",
+"conf": "medium",
+"note": "Options ந் (sandhi) vs த் (tense); த் is tense idainilai, ந் is sandhi."
+},
+{
+"id": "P06-TET-8",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-9",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-10",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-11",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-12",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-13",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-14",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-15",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-16",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-17",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-18",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-19",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-20",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-21",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-22",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-23",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-24",
+"pick": "B",
+"conf": "high",
+"note": "Kural 45 is niralnirai (anbu-panbu, aram-payan)."
+},
+{
+"id": "P06-TET-25",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-26",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-27",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-28",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-29",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-30",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-31",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-32",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-33",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-34",
+"pick": "B",
+"conf": "high",
+"note": "Option C is misspelt; English gloss for C/D is awkward."
+},
+{
+"id": "P06-TET-35",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-36",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-37",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-38",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-39",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-40",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-41",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-42",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-43",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-44",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-45",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-46",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-47",
+"pick": "B",
+"conf": "medium",
+"note": "Original line is 'உலகளவு'; option 'உலகு' chosen."
+},
+{
+"id": "P06-TET-48",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-49",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-50",
+"pick": "A",
+"conf": "medium",
+"note": "கணை also has other senses; arrow most common."
+},
+{
+"id": "P06-TET-51",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-52",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-53",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-54",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-55",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-56",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-57",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-58",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-59",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-60",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-61",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-62",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-63",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-64",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-65",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-66",
+"pick": "A",
+"conf": "medium",
+"note": "Mullaippattu (103 lines) assumed shortest."
+},
+{
+"id": "P06-TET-67",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-68",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-69",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-70",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-71",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-72",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-73",
+"pick": "A",
+"conf": "high",
+"note": "Kambaramayanam has six kandams; statement 2 false."
+},
+{
+"id": "P06-TET-74",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-75",
+"pick": "D",
+"conf": "medium",
+"note": "Ulaa pervai stages: seven."
+},
+{
+"id": "P06-TET-76",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-77",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-78",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-79",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-80",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-81",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-82",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-83",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-84",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-85",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-86",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-87",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-88",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-89",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-90",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-91",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-92",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-93",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-94",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-95",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-96",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-97",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-98",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-99",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-TET-100",
+"pick": "B",
+"conf": "high",
+"note": ""
+}
+]

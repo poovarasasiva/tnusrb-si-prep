@@ -1,0 +1,842 @@
+[
+{
+"id": "P02-GK-1",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-2",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-3",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-4",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-5",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-6",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-7",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-8",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-9",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-10",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-11",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-12",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-13",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-14",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-15",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-16",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-17",
+"pick": "D",
+"conf": "high",
+"note": "Art 22 covers arrest/detention, not Art 20."
+},
+{
+"id": "P02-GK-18",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-19",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-20",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-21",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-22",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-23",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-24",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-25",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-26",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-27",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-28",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-29",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-30",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-31",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-32",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-33",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-34",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-35",
+"pick": "A",
+"conf": "high",
+"note": "Second plan Mahalanobis; Gadgil formula is 4th plan."
+},
+{
+"id": "P02-GK-36",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-37",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-38",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-39",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-40",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-41",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-42",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-43",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-44",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-45",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-46",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-47",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-48",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-49",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-50",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-51",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-52",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-53",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-54",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-55",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-56",
+"pick": "A",
+"conf": "high",
+"note": "Doctrine of Lapse was Dalhousie, not Lytton."
+},
+{
+"id": "P02-GK-57",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-58",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-59",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-60",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-61",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-62",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-63",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-64",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-65",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-66",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-67",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-68",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-69",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-70",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-71",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-72",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-73",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-74",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-75",
+"pick": "B",
+"conf": "high",
+"note": "Stmt I wrong: Vellore Mutiny 1806 was not under Dalhousie (Barlow/Minto era)."
+},
+{
+"id": "P02-GK-76",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-77",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-78",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-79",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-GK-80",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-81",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-82",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-83",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-84",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-85",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-86",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-87",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-88",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-89",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-90",
+"pick": "D",
+"conf": "high",
+"note": "Police takes plural verb 'have'."
+},
+{
+"id": "P02-PSY-91",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-92",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-93",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-94",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-95",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-96",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-97",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-98",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-99",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-100",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-101",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-102",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-103",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-104",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-105",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-106",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-107",
+"pick": "C",
+"conf": "medium",
+"note": "Existential import assumed for II (some graduates are officers); strictly debatable."
+},
+{
+"id": "P02-PSY-108",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-109",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-110",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-111",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-112",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-113",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-114",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-115",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-116",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-117",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-118",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-119",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-120",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-121",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-122",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-123",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-124",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-125",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-126",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-127",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-128",
+"pick": "C",
+"conf": "medium",
+"note": "Assumption II about compliance is typical but arguable."
+},
+{
+"id": "P02-PSY-129",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-130",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-131",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-132",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-133",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-134",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-135",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-136",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-137",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-138",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-139",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-PSY-140",
+"pick": "C",
+"conf": "high",
+"note": ""
+}
+]

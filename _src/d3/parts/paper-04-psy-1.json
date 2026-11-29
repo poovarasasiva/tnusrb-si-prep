@@ -1,0 +1,398 @@
+[
+ {
+  "n": 81,
+  "subject": "Communication – English",
+  "topic": "Prepositions",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Choose the correct preposition: She is very good ____ mathematics.",
+  "o_en": [
+   "in",
+   "on",
+   "with",
+   "at"
+  ],
+  "ans": "D",
+  "exp_en": "'Good at' is the fixed collocation for skill in a subject or activity (good at mathematics, good at swimming).",
+  "exp_ta": "ஒரு பாடம் அல்லது செயலில் திறமையைக் குறிக்க 'good at' என்பதே சரியான இணைச்சொல்."
+ },
+ {
+  "n": 82,
+  "subject": "Communication – English",
+  "topic": "Prepositions",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Choose the correct preposition: The report is divided ____ five sections.",
+  "o_en": [
+   "in",
+   "among",
+   "into",
+   "between"
+  ],
+  "ans": "C",
+  "exp_en": "'Divide into' is used for splitting something into parts. 'Among/between' are used for sharing among people.",
+  "exp_ta": "ஒன்றைப் பகுதிகளாகப் பிரிக்கும்போது 'divide into' பயன்படும்; 'among/between' பகிர்வுக்குப் பயன்படும்."
+ },
+ {
+  "n": 83,
+  "subject": "Communication – English",
+  "topic": "Prepositions with verbs",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Fill in the blank: The suspect was accused ____ stealing a motorcycle.",
+  "o_en": [
+   "for",
+   "of",
+   "with",
+   "about"
+  ],
+  "ans": "B",
+  "exp_en": "The verb 'accuse' takes 'of' (accused of theft). 'Charged with' is the similar phrase that takes 'with' – a common confusion.",
+  "exp_ta": "'accuse' என்ற வினைக்கு 'of' வரும் (accused of theft). 'charged with' என்பதில்தான் 'with' வரும்."
+ },
+ {
+  "n": 84,
+  "subject": "Communication – English",
+  "topic": "Error spotting – gerund after preposition",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Choose the grammatically correct sentence.",
+  "o_en": [
+   "He insisted to go to the station himself.",
+   "He insisted on going to the station himself.",
+   "He insisted on to go to the station himself.",
+   "He insisted for going to the station himself."
+  ],
+  "ans": "B",
+  "exp_en": "'Insist' is followed by 'on' + gerund (-ing form): insisted on going. A preposition is never followed by 'to + verb'.",
+  "exp_ta": "'insist' என்பதற்குப் பின் 'on' + -ing வடிவம் வரும்: insisted on going. முன்னிடைச்சொல்லுக்குப் பின் 'to + வினை' வராது."
+ },
+ {
+  "n": 85,
+  "subject": "Communication – English",
+  "topic": "Articles",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Choose the correct article: He is ____ honest officer.",
+  "o_en": [
+   "a",
+   "the",
+   "no article",
+   "an"
+  ],
+  "ans": "D",
+  "exp_en": "The 'h' in 'honest' is silent, so the word begins with a vowel sound; use 'an'. The choice depends on sound, not spelling (a university, an hour).",
+  "exp_ta": "'honest'-இல் 'h' ஒலிக்காததால் உயிர் ஒலியில் தொடங்குகிறது; எனவே 'an'. எழுத்தை அல்ல, ஒலியைப் பொறுத்தே article தேர்வு."
+ },
+ {
+  "n": 86,
+  "subject": "Communication – English",
+  "topic": "Synonyms",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Choose the word nearest in meaning to CANDID.",
+  "o_en": [
+   "Frank",
+   "Secretive",
+   "Polite",
+   "Careful"
+  ],
+  "ans": "A",
+  "exp_en": "Candid means open and honest in speech – frank. 'Secretive' is nearly its opposite.",
+  "exp_ta": "Candid = மனம் திறந்த, வெளிப்படையான (frank). 'Secretive' அதற்கு எதிர்ப்பொருள் போன்றது."
+ },
+ {
+  "n": 87,
+  "subject": "Communication – English",
+  "topic": "Idioms",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "The idiom 'to bell the cat' means",
+  "o_en": [
+   "to make a loud noise",
+   "to warn someone of a trap",
+   "to take on a risky task for the common good",
+   "to praise someone falsely"
+  ],
+  "ans": "C",
+  "exp_en": "From the fable of the mice: someone must volunteer to do the dangerous job of putting a bell on the cat. Example: Who will bell the cat and complain to the boss?",
+  "exp_ta": "எலிகள் கதையிலிருந்து வந்த மரபுத்தொடர்: பொது நலனுக்காக ஆபத்தான பணியை ஏற்பது."
+ },
+ {
+  "n": 88,
+  "subject": "Communication – English",
+  "topic": "Subject–verb agreement",
+  "diff": "H",
+  "type": "application",
+  "q_en": "Fill in the blank: The quality of these mangoes ____ not up to the mark.",
+  "o_en": [
+   "are",
+   "were",
+   "have been",
+   "is"
+  ],
+  "ans": "D",
+  "exp_en": "The subject is 'quality' (singular); 'of these mangoes' is only a prepositional phrase. So the verb is singular: 'is'. Trap: the nearer plural noun 'mangoes'.",
+  "exp_ta": "எழுவாய் 'quality' (ஒருமை); 'of these mangoes' ஒரு முன்னிடைச் சொற்றொடர் மட்டுமே. எனவே ஒருமை வினை 'is'."
+ },
+ {
+  "n": 89,
+  "subject": "Communication – Tamil",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'இன்பம்' என்ற சொல்லின் எதிர்ச்சொல்",
+  "o_ta": [
+   "மகிழ்ச்சி",
+   "களிப்பு",
+   "துன்பம்",
+   "உவகை"
+  ],
+  "ans": "C",
+  "exp_en": "The antonym of இன்பம் (joy) is துன்பம் (sorrow); the other three are synonyms of joy.",
+  "exp_ta": "இன்பம் × துன்பம். மகிழ்ச்சி, களிப்பு, உவகை ஆகியவை இன்பத்தின் ஒருபொருட் சொற்கள்."
+ },
+ {
+  "n": 90,
+  "subject": "Communication – Tamil",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'INVESTIGATION' என்ற ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "o_ta": [
+   "புலன் விசாரணை",
+   "குற்றப்பத்திரிகை",
+   "பிணை",
+   "சான்றாவணம்"
+  ],
+  "ans": "A",
+  "exp_en": "Investigation = புலன் விசாரணை. Charge sheet = குற்றப்பத்திரிகை, Bail = பிணை, Evidence document = சான்றாவணம்.",
+  "exp_ta": "Investigation – புலன் விசாரணை; Charge sheet – குற்றப்பத்திரிகை; Bail – பிணை; Document – ஆவணம்."
+ },
+ {
+  "n": 91,
+  "subject": "Communication – Tamil",
+  "topic": "வாக்கிய வகை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'என்னே இம்மலையின் அழகு!' – இது எவ்வகை வாக்கியம்?",
+  "o_ta": [
+   "செய்தி வாக்கியம்",
+   "உணர்ச்சி வாக்கியம்",
+   "வினா வாக்கியம்",
+   "கட்டளை வாக்கியம்"
+  ],
+  "ans": "B",
+  "exp_en": "It expresses wonder and ends with an exclamation mark, so it is an exclamatory sentence (உணர்ச்சி வாக்கியம்).",
+  "exp_ta": "வியப்பை வெளிப்படுத்தி வியப்புக்குறியுடன் முடிவதால் இது உணர்ச்சி வாக்கியம்."
+ },
+ {
+  "n": 92,
+  "subject": "Communication – Tamil",
+  "topic": "பிழை திருத்தம் – ஒருமை பன்மை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "பிழையற்ற வாக்கியத்தைத் தேர்ந்தெடு.",
+  "o_ta": [
+   "மாணவர்கள் பள்ளிக்குச் சென்றான்.",
+   "மாணவர்கள் பள்ளிக்குச் சென்றது.",
+   "மாணவர்கள் பள்ளிக்குச் சென்றனர்.",
+   "மாணவர்கள் பள்ளிக்குச் சென்றாள்."
+  ],
+  "ans": "C",
+  "exp_en": "The plural subject மாணவர்கள் needs the plural (பலர்பால்) verb ending 'சென்றனர்'.",
+  "exp_ta": "'மாணவர்கள்' பலர்பால் எழுவாய்; எனவே பலர்பால் வினைமுற்று 'சென்றனர்' வர வேண்டும். சென்றான் – ஆண்பால், சென்றாள் – பெண்பால், சென்றது – ஒன்றன்பால்."
+ },
+ {
+  "n": 93,
+  "subject": "Numerical Analysis",
+  "topic": "Simplification – percentage of a number",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "480-இன் 25% + 0.5 × 64 இன் மதிப்பைக் காண்க.",
+  "q_en": "Find the value of 25% of 480 + 0.5 × 64.",
+  "o_ta": [
+   "152",
+   "124",
+   "182",
+   "144"
+  ],
+  "o_en": [
+   "152",
+   "124",
+   "182",
+   "144"
+  ],
+  "ans": "A",
+  "exp_en": "Shortcut: 25% = ¼, so ¼ × 480 = 120; 0.5 × 64 = 32. Total = 120 + 32 = 152.",
+  "exp_ta": "குறுக்கு வழி: 25% = ¼; ¼ × 480 = 120; 0.5 × 64 = 32. மொத்தம் = 152."
+ },
+ {
+  "n": 94,
+  "subject": "Numerical Analysis",
+  "topic": "Unit digit of a power",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "7⁹⁵-இன் ஒன்றாம் இட இலக்கம் என்ன?",
+  "q_en": "What is the unit digit of 7⁹⁵?",
+  "o_ta": [
+   "7",
+   "9",
+   "1",
+   "3"
+  ],
+  "o_en": [
+   "7",
+   "9",
+   "1",
+   "3"
+  ],
+  "ans": "D",
+  "exp_en": "Unit digits of powers of 7 repeat in a cycle of 4: 7, 9, 3, 1. 95 ÷ 4 leaves remainder 3, so the unit digit is the 3rd in the cycle = 3.",
+  "exp_ta": "7-இன் அடுக்குகளின் ஒன்றாம் இலக்கம் 4 சுழற்சியில் வரும்: 7, 9, 3, 1. 95 ÷ 4 மீதி 3; எனவே மூன்றாவது = 3."
+ },
+ {
+  "n": 95,
+  "subject": "Numerical Analysis",
+  "topic": "Square roots of decimals",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "√0.0169 = ?",
+  "q_en": "√0.0169 = ?",
+  "o_ta": [
+   "0.013",
+   "0.13",
+   "1.3",
+   "0.0013"
+  ],
+  "o_en": [
+   "0.013",
+   "0.13",
+   "1.3",
+   "0.0013"
+  ],
+  "ans": "B",
+  "exp_en": "0.0169 = 169 / 10000, so √ = 13 / 100 = 0.13. Rule: the square root has half as many decimal places (4 → 2).",
+  "exp_ta": "0.0169 = 169 / 10000; √ = 13 / 100 = 0.13. விதி: வர்க்கமூலத்தில் தசம இடங்கள் பாதியாகும் (4 → 2)."
+ },
+ {
+  "n": 96,
+  "subject": "Numerical Analysis",
+  "topic": "Percentage",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "ஓர் எண்ணின் 40% = 120 எனில், அந்த எண்ணின் 75% என்ன?",
+  "q_en": "If 40% of a number is 120, what is 75% of that number?",
+  "o_ta": [
+   "300",
+   "225",
+   "180",
+   "250"
+  ],
+  "o_en": [
+   "300",
+   "225",
+   "180",
+   "250"
+  ],
+  "ans": "B",
+  "exp_en": "Number = 120 / 0.4 = 300; 75% of 300 = 225. Shortcut: 120 × 75/40 = 225 directly.",
+  "exp_ta": "எண் = 120 / 0.4 = 300; 300-இன் 75% = 225. குறுக்கு வழி: 120 × 75/40 = 225."
+ },
+ {
+  "n": 97,
+  "subject": "Numerical Analysis",
+  "topic": "Percentage – price and consumption",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "சர்க்கரையின் விலை 25% உயர்கிறது. செலவு மாறாமல் இருக்க ஒரு குடும்பம் தனது பயன்பாட்டை எத்தனை சதவீதம் குறைக்க வேண்டும்?",
+  "q_en": "The price of sugar rises by 25%. By what percentage must a family reduce its consumption so that its expenditure on sugar stays the same?",
+  "o_ta": [
+   "20%",
+   "25%",
+   "15%",
+   "30%"
+  ],
+  "o_en": [
+   "20%",
+   "25%",
+   "15%",
+   "30%"
+  ],
+  "ans": "A",
+  "exp_en": "Formula: reduction = r / (100 + r) × 100 = 25 / 125 × 100 = 20%. Check: price 100 → 125, quantity 1 → 0.8, spend 100 either way.",
+  "exp_ta": "சூத்திரம்: குறைப்பு = r / (100 + r) × 100 = 25 / 125 × 100 = 20%. சரிபார்ப்பு: 125 × 0.8 = 100."
+ },
+ {
+  "n": 98,
+  "subject": "Numerical Analysis",
+  "topic": "Compound ratio",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "A : B = 2 : 3, B : C = 4 : 5 எனில் A : B : C =",
+  "q_en": "If A : B = 2 : 3 and B : C = 4 : 5, then A : B : C is",
+  "o_ta": [
+   "2 : 3 : 5",
+   "8 : 12 : 10",
+   "8 : 12 : 15",
+   "6 : 9 : 15"
+  ],
+  "o_en": [
+   "2 : 3 : 5",
+   "8 : 12 : 10",
+   "8 : 12 : 15",
+   "6 : 9 : 15"
+  ],
+  "ans": "C",
+  "exp_en": "Make B common: multiply the first ratio by 4 and the second by 3 → A : B = 8 : 12 and B : C = 12 : 15, so A : B : C = 8 : 12 : 15.",
+  "exp_ta": "B-ஐப் பொதுவாக்குக: முதல் விகிதத்தை 4-ஆலும் இரண்டாவதை 3-ஆலும் பெருக்கினால் 8 : 12, 12 : 15; எனவே 8 : 12 : 15."
+ },
+ {
+  "n": 99,
+  "subject": "Numerical Analysis",
+  "topic": "Partnership",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு தொழிலில் A ₹12,000-ஐ 12 மாதங்களுக்கும் B ₹18,000-ஐ 8 மாதங்களுக்கும் முதலீடு செய்கின்றனர். மொத்த லாபம் ₹9,000-இல் B-இன் பங்கு என்ன?",
+  "q_en": "A invests ₹12,000 for 12 months and B invests ₹18,000 for 8 months in a business. Out of a total profit of ₹9,000, what is B's share?",
+  "o_ta": [
+   "₹5,400",
+   "₹3,600",
+   "₹6,000",
+   "₹4,500"
+  ],
+  "o_en": [
+   "₹5,400",
+   "₹3,600",
+   "₹6,000",
+   "₹4,500"
+  ],
+  "ans": "D",
+  "exp_en": "Profit ratio = capital × time: A = 12000 × 12 = 1,44,000; B = 18000 × 8 = 1,44,000. Ratio 1 : 1, so B gets 9000 / 2 = ₹4,500. Trap: using capital alone (2 : 3) gives ₹5,400.",
+  "exp_ta": "லாப விகிதம் = முதலீடு × காலம்: A = 1,44,000; B = 1,44,000; விகிதம் 1 : 1; B-க்கு ₹4,500. காலத்தை மறந்தால் 2 : 3 என ₹5,400 தவறாக வரும்."
+ },
+ {
+  "n": 100,
+  "subject": "Numerical Analysis",
+  "topic": "Average – removed value",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஐந்து எண்களின் சராசரி 40. ஓர் எண்ணை நீக்கியதும் மீதமுள்ள நான்கின் சராசரி 38. நீக்கப்பட்ட எண்",
+  "q_en": "The average of five numbers is 40. When one number is removed, the average of the remaining four becomes 38. The number removed is",
+  "o_ta": [
+   "48",
+   "42",
+   "38",
+   "50"
+  ],
+  "o_en": [
+   "48",
+   "42",
+   "38",
+   "50"
+  ],
+  "ans": "A",
+  "exp_en": "Total of 5 = 5 × 40 = 200; total of 4 = 4 × 38 = 152; removed = 200 − 152 = 48. Shortcut: 40 + 4 × (40 − 38) = 48.",
+  "exp_ta": "5 எண்களின் கூடுதல் = 200; 4 எண்களின் கூடுதல் = 152; நீக்கியது = 48. குறுக்கு வழி: 40 + 4 × 2 = 48."
+ }
+]

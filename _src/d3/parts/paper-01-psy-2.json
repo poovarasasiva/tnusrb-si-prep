@@ -1,0 +1,482 @@
+[
+ {
+  "n": 101,
+  "subject": "Information Handling",
+  "topic": "Data table – percentage increase",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கீழே உள்ள அட்டவணையின்படி, ஜனவரியிலிருந்து ஏப்ரலுக்கு FIR எண்ணிக்கையில் ஏற்பட்ட சதவீத உயர்வு என்ன?\nஜனவரி – 40, பிப்ரவரி – 55, மார்ச் – 45, ஏப்ரல் – 65, மே – 50",
+  "q_en": "From the table below, what is the percentage increase in FIRs from January to April?\nJanuary – 40, February – 55, March – 45, April – 65, May – 50",
+  "o_ta": [
+   "25%",
+   "50%",
+   "62.5%",
+   "65%"
+  ],
+  "o_en": [
+   "25%",
+   "50%",
+   "62.5%",
+   "65%"
+  ],
+  "ans": "C",
+  "exp_en": "Increase = 65 − 40 = 25; % increase = 25/40 × 100 = 62.5%. Always divide by the starting (January) value, not the final value.",
+  "exp_ta": "உயர்வு = 65 − 40 = 25; சதவீதம் = 25/40 × 100 = 62.5%. தொடக்க மதிப்பால் (ஜனவரி) வகுக்க வேண்டும்."
+ },
+ {
+  "n": 102,
+  "subject": "Information Handling",
+  "topic": "Data table – ratio",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கீழே உள்ள அட்டவணையின்படி, மார்ச் மற்றும் ஏப்ரல் மாத FIR எண்ணிக்கைகளின் விகிதம் என்ன?\nஜனவரி – 40, பிப்ரவரி – 55, மார்ச் – 45, ஏப்ரல் – 65, மே – 50",
+  "q_en": "From the table below, what is the ratio of FIRs in March to those in April?\nJanuary – 40, February – 55, March – 45, April – 65, May – 50",
+  "o_ta": [
+   "9 : 13",
+   "13 : 9",
+   "9 : 11",
+   "11 : 13"
+  ],
+  "o_en": [
+   "9 : 13",
+   "13 : 9",
+   "9 : 11",
+   "11 : 13"
+  ],
+  "ans": "A",
+  "exp_en": "March : April = 45 : 65; divide both by 5 = 9 : 13. Keep the order asked (March first), so 13 : 9 is wrong.",
+  "exp_ta": "மார்ச் : ஏப்ரல் = 45 : 65; 5-ஆல் வகுக்க 9 : 13. கேட்ட வரிசையைப் பின்பற்ற வேண்டும் (மார்ச் முதலில்)."
+ },
+ {
+  "n": 103,
+  "subject": "Mental Ability",
+  "topic": "Number analogy – cubes",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "3 : 27 :: 5 : ?",
+  "q_en": "3 : 27 :: 5 : ?",
+  "o_ta": [
+   "25",
+   "75",
+   "100",
+   "125"
+  ],
+  "o_en": [
+   "25",
+   "75",
+   "100",
+   "125"
+  ],
+  "ans": "D",
+  "exp_en": "27 = 3³, so the rule is 'cube of the number'. 5³ = 125.",
+  "exp_ta": "27 = 3³; விதி: எண்ணின் கனம். 5³ = 125."
+ },
+ {
+  "n": 104,
+  "subject": "Numerical Analysis",
+  "topic": "Sum of natural numbers",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "முதல் 20 இயல் எண்களின் கூடுதல் என்ன?",
+  "q_en": "What is the sum of the first 20 natural numbers?",
+  "o_ta": [
+   "200",
+   "210",
+   "220",
+   "190"
+  ],
+  "o_en": [
+   "200",
+   "210",
+   "220",
+   "190"
+  ],
+  "ans": "B",
+  "exp_en": "Sum = n(n + 1)/2 = 20 × 21 / 2 = 210.",
+  "exp_ta": "கூடுதல் = n(n + 1)/2 = 20 × 21 / 2 = 210."
+ },
+ {
+  "n": 105,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – universal negative",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லா நாய்களும் விலங்குகள். எந்த விலங்கும் தாவரம் அல்ல.\nமுடிவுகள்: I. எந்த நாயும் தாவரம் அல்ல. II. சில தாவரங்கள் நாய்கள்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது?",
+  "q_en": "Statements: All dogs are animals. No animal is a plant.\nConclusions: I. No dog is a plant. II. Some plants are dogs.\nWhich conclusion(s) follow?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "எதுவும் இல்லை"
+  ],
+  "o_en": [
+   "Only I",
+   "Only II",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "The 'dogs' circle lies inside 'animals', and 'animals' is fully separate from 'plants'. So no dog can be a plant: I follows and II is impossible.",
+  "exp_ta": "'நாய்கள்' வட்டம் 'விலங்குகள்' வட்டத்துக்குள்; 'விலங்குகள்' 'தாவரங்கள்' வட்டத்திலிருந்து முழுவதும் தனி. எனவே I பின்பற்றும்; II சாத்தியமில்லை."
+ },
+ {
+  "n": 106,
+  "subject": "Mental Ability",
+  "topic": "Letter analogy",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "ACE : BDF :: GIK : ?",
+  "q_en": "ACE : BDF :: GIK : ?",
+  "o_ta": [
+   "HIJ",
+   "GHI",
+   "HJL",
+   "IKM"
+  ],
+  "o_en": [
+   "HIJ",
+   "GHI",
+   "HJL",
+   "IKM"
+  ],
+  "ans": "C",
+  "exp_en": "Each letter moves forward by 1: A→B, C→D, E→F. So G→H, I→J, K→L = HJL.",
+  "exp_ta": "ஒவ்வோர் எழுத்தும் ஒரு இடம் முன்னேறுகிறது: A→B, C→D, E→F. எனவே G→H, I→J, K→L = HJL."
+ },
+ {
+  "n": 107,
+  "subject": "Numerical Analysis",
+  "topic": "Number system – multiples",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "7-ஆல் வகுபடும் மிகச் சிறிய மூன்றிலக்க எண் எது?",
+  "q_en": "What is the smallest three-digit number divisible by 7?",
+  "o_ta": [
+   "100",
+   "101",
+   "102",
+   "105"
+  ],
+  "o_en": [
+   "100",
+   "101",
+   "102",
+   "105"
+  ],
+  "ans": "D",
+  "exp_en": "100 ÷ 7 leaves remainder 2, so add 7 − 2 = 5: 100 + 5 = 105 (= 7 × 15).",
+  "exp_ta": "100 ÷ 7 மீதி 2; எனவே 7 − 2 = 5 கூட்ட: 105 (= 7 × 15)."
+ },
+ {
+  "n": 108,
+  "subject": "Mental Ability",
+  "topic": "Classification – odd one out",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "பொருந்தாததைக் கண்டறிக:",
+  "q_en": "Find the odd one out:",
+  "o_ta": [
+   "புதன்",
+   "சந்திரன்",
+   "வெள்ளி",
+   "செவ்வாய்"
+  ],
+  "o_en": [
+   "Mercury",
+   "Moon",
+   "Venus",
+   "Mars"
+  ],
+  "ans": "B",
+  "exp_en": "Mercury, Venus and Mars are planets; the Moon is a natural satellite of the Earth.",
+  "exp_ta": "புதன், வெள்ளி, செவ்வாய் – கோள்கள்; சந்திரன் பூமியின் இயற்கைத் துணைக்கோள்."
+ },
+ {
+  "n": 109,
+  "subject": "Information Handling",
+  "topic": "Venn diagram – neither",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "60 பேர் கொண்ட குழுவில் 35 பேர் தமிழ் பேசுவர், 30 பேர் ஆங்கிலம் பேசுவர், 10 பேர் இரண்டு மொழிகளும் பேசுவர். இரண்டு மொழிகளையும் பேசாதவர் எத்தனை பேர்?",
+  "q_en": "In a group of 60 people, 35 speak Tamil, 30 speak English and 10 speak both. How many speak neither language?",
+  "o_ta": [
+   "5",
+   "0",
+   "10",
+   "15"
+  ],
+  "o_en": [
+   "5",
+   "0",
+   "10",
+   "15"
+  ],
+  "ans": "A",
+  "exp_en": "At least one language = 35 + 30 − 10 = 55. Neither = 60 − 55 = 5. (Forgetting to subtract 'both' gives 65, more than the group – a sign of error.)",
+  "exp_ta": "குறைந்தது ஒரு மொழி = 35 + 30 − 10 = 55. இரண்டும் பேசாதவர் = 60 − 55 = 5."
+ },
+ {
+  "n": 110,
+  "subject": "Information Handling",
+  "topic": "Venn diagram – only one set",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "அதே குழுவில் (60 பேர்; தமிழ் 35, ஆங்கிலம் 30, இரண்டும் 10) தமிழ் மட்டும் பேசுபவர் எத்தனை பேர்?",
+  "q_en": "In the same group (60 people; Tamil 35, English 30, both 10), how many speak only Tamil?",
+  "o_ta": [
+   "35",
+   "20",
+   "25",
+   "30"
+  ],
+  "o_en": [
+   "35",
+   "20",
+   "25",
+   "30"
+  ],
+  "ans": "C",
+  "exp_en": "Only Tamil = Tamil − both = 35 − 10 = 25. (Only English = 30 − 10 = 20, which is the distractor.)",
+  "exp_ta": "தமிழ் மட்டும் = 35 − 10 = 25. (ஆங்கிலம் மட்டும் = 20.)"
+ },
+ {
+  "n": 111,
+  "subject": "Logical Analysis",
+  "topic": "Statement and assumptions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: போக்குவரத்துக் காவல் அறிவிப்பு – \"இருசக்கர வாகனம் ஓட்டும்போது தலைக்கவசம் அணியுங்கள்.\"\nஅனுமானங்கள்: I. தலைக்கவசம் அணிவது விபத்தில் தலைக்காயத்தைக் குறைக்கும். II. மக்களுக்குப் போக்குவரத்து விதிகள் எதுவுமே தெரியாது.\nஎந்த அனுமானம்(கள்) மறைமுகமாக உள்ளது?",
+  "q_en": "Statement: A traffic police notice – \"Wear a helmet while riding a two-wheeler.\"\nAssumptions: I. Wearing a helmet reduces head injuries in accidents. II. People do not know any traffic rules.\nWhich assumption(s) is/are implicit?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "எதுவும் இல்லை"
+  ],
+  "o_en": [
+   "Only I",
+   "Only II",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "The notice is issued only because helmets are believed to protect riders, so I is implicit. II is an extreme assumption ('any') not needed for the notice.",
+  "exp_ta": "தலைக்கவசம் பாதுகாக்கும் என்ற நம்பிக்கையால்தான் அறிவிப்பு; எனவே I மறைமுகமாக உள்ளது. II ('எதுவுமே') மிகைப்படுத்தப்பட்டது; தேவையில்லை."
+ },
+ {
+  "n": 112,
+  "subject": "Numerical Analysis",
+  "topic": "Square roots of decimals",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "√0.0049 = ?",
+  "q_en": "√0.0049 = ?",
+  "o_ta": [
+   "0.7",
+   "0.007",
+   "0.49",
+   "0.07"
+  ],
+  "o_en": [
+   "0.7",
+   "0.007",
+   "0.49",
+   "0.07"
+  ],
+  "ans": "D",
+  "exp_en": "0.0049 has 4 decimal places, so its square root has 2: √49 = 7 → 0.07. Check: 0.07 × 0.07 = 0.0049.",
+  "exp_ta": "0.0049-இல் 4 தசம இடங்கள்; வர்க்கமூலத்தில் 2 இடங்கள்: √49 = 7 → 0.07. சரிபார்ப்பு: 0.07 × 0.07 = 0.0049."
+ },
+ {
+  "n": 113,
+  "subject": "Mental Ability",
+  "topic": "Classification – numbers",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "2, 3, 5, 9, 11 – இவற்றுள் பொருந்தாத எண் எது?",
+  "q_en": "Which number is the odd one out in 2, 3, 5, 9, 11?",
+  "o_ta": [
+   "2",
+   "9",
+   "5",
+   "11"
+  ],
+  "o_en": [
+   "2",
+   "9",
+   "5",
+   "11"
+  ],
+  "ans": "B",
+  "exp_en": "2, 3, 5 and 11 are prime numbers; 9 = 3 × 3 is composite. (2 is even but still prime – the trap.)",
+  "exp_ta": "2, 3, 5, 11 – பகா எண்கள்; 9 = 3 × 3 பகு எண். (2 இரட்டை எண் என்றாலும் பகா எண்.)"
+ },
+ {
+  "n": 114,
+  "subject": "Mental Ability",
+  "topic": "Number series",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "தொடரின் அடுத்த எண்: 2, 6, 12, 20, 30, ?",
+  "q_en": "Find the next number: 2, 6, 12, 20, 30, ?",
+  "o_ta": [
+   "40",
+   "36",
+   "42",
+   "44"
+  ],
+  "o_en": [
+   "40",
+   "36",
+   "42",
+   "44"
+  ],
+  "ans": "C",
+  "exp_en": "Differences are 4, 6, 8, 10, so the next is 12: 30 + 12 = 42. Also n(n + 1): 1×2, 2×3, … 6×7 = 42.",
+  "exp_ta": "வேறுபாடுகள் 4, 6, 8, 10; அடுத்தது 12: 30 + 12 = 42. அல்லது n(n + 1): 6 × 7 = 42."
+ },
+ {
+  "n": 115,
+  "subject": "Numerical Analysis",
+  "topic": "Decimals – BODMAS",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "0.25 + 0.75 × 4 = ?",
+  "q_en": "0.25 + 0.75 × 4 = ?",
+  "o_ta": [
+   "4",
+   "1",
+   "3.75",
+   "3.25"
+  ],
+  "o_en": [
+   "4",
+   "1",
+   "3.75",
+   "3.25"
+  ],
+  "ans": "D",
+  "exp_en": "Multiply first: 0.75 × 4 = 3; then 0.25 + 3 = 3.25. Adding first, (0.25 + 0.75) × 4 = 4, is the trap.",
+  "exp_ta": "முதலில் பெருக்கல்: 0.75 × 4 = 3; பின் 0.25 + 3 = 3.25. முதலில் கூட்டினால் 4 – அது தவறு."
+ },
+ {
+  "n": 116,
+  "subject": "Logical Analysis",
+  "topic": "Course of action",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: ஒரு சாலைச் சந்திப்பில் அதிவேகத்தால் அடிக்கடி விபத்துகள் நடக்கின்றன.\nசெயல்முறைகள்: I. அங்கு வேகத்தடைகளும் வேகக் கண்காணிப்புக் கேமராக்களும் அமைக்க வேண்டும். II. அந்தச் சாலையை நிரந்தரமாக மூட வேண்டும்.\nஎந்தச் செயல்முறை(கள்) பின்பற்றத்தக்கது?",
+  "q_en": "Statement: Frequent accidents occur at a road junction due to over-speeding.\nCourses of action: I. Speed breakers and speed cameras should be installed there. II. The road should be closed permanently.\nWhich course(s) of action follow?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "எதுவும் இல்லை"
+  ],
+  "o_en": [
+   "Only I",
+   "Only II",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "I tackles the cause (speeding) practically. II is impractical and extreme – it creates a bigger problem for the public.",
+  "exp_ta": "I காரணத்தை (அதிவேகம்) நடைமுறையில் சரிசெய்கிறது. II நடைமுறைக்கு ஒவ்வாதது, மிகைப்படுத்தப்பட்டது."
+ },
+ {
+  "n": 117,
+  "subject": "Mental Ability",
+  "topic": "Letter series",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "தொடரின் அடுத்த எழுத்து: A, C, F, J, O, ?",
+  "q_en": "Find the next letter: A, C, F, J, O, ?",
+  "o_ta": [
+   "T",
+   "U",
+   "V",
+   "S"
+  ],
+  "o_en": [
+   "T",
+   "U",
+   "V",
+   "S"
+  ],
+  "ans": "B",
+  "exp_en": "Positions 1, 3, 6, 10, 15: gaps +2, +3, +4, +5, so next +6 → 21 = U.",
+  "exp_ta": "இட எண்கள் 1, 3, 6, 10, 15: இடைவெளி +2, +3, +4, +5; அடுத்து +6 → 21 = U."
+ },
+ {
+  "n": 118,
+  "subject": "Numerical Analysis",
+  "topic": "Unit digit of powers",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "7²³ இன் ஒன்றாம் இட இலக்கம் என்ன?",
+  "q_en": "What is the unit digit of 7²³?",
+  "o_ta": [
+   "1",
+   "7",
+   "9",
+   "3"
+  ],
+  "o_en": [
+   "1",
+   "7",
+   "9",
+   "3"
+  ],
+  "ans": "D",
+  "exp_en": "Unit digits of powers of 7 repeat in a cycle of 4: 7, 9, 3, 1. 23 ÷ 4 leaves remainder 3, so the unit digit is the 3rd in the cycle = 3.",
+  "exp_ta": "7-இன் அடுக்குகளின் ஒன்றாம் இலக்கம் 4 சுழற்சி: 7, 9, 3, 1. 23 ÷ 4 மீதி 3; எனவே மூன்றாவது = 3."
+ },
+ {
+  "n": 119,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "வினா: X ஓர் இரட்டை எண்ணா?\nதரவு I: X, 4-ஆல் வகுபடும்.\nதரவு II: X, 3-ஆல் வகுபடும்.",
+  "q_en": "Question: Is X an even number?\nData I: X is divisible by 4.\nData II: X is divisible by 3.",
+  "o_ta": [
+   "தரவு I மட்டும் போதுமானது",
+   "தரவு II மட்டும் போதுமானது",
+   "இரண்டும் சேர்ந்தால்தான் போதும்",
+   "இரண்டும் சேர்ந்தாலும் போதாது"
+  ],
+  "o_en": [
+   "Data I alone is sufficient",
+   "Data II alone is sufficient",
+   "Both together are needed",
+   "Both together are not sufficient"
+  ],
+  "ans": "A",
+  "exp_en": "Any multiple of 4 is even, so I alone answers 'yes'. Multiples of 3 can be odd (9) or even (6), so II alone is not enough.",
+  "exp_ta": "4-இன் எந்த மடங்கும் இரட்டை எண்; எனவே I மட்டும் போதும். 3-இன் மடங்கு ஒற்றையாகவோ (9) இரட்டையாகவோ (6) இருக்கலாம்; II போதாது."
+ },
+ {
+  "n": 120,
+  "subject": "Mental Ability",
+  "topic": "Coding – letter shift",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டு மொழியில் CAT என்பது DBU என எழுதப்பட்டால், DOG எவ்வாறு எழுதப்படும்?",
+  "q_en": "In a certain code, CAT is written as DBU. How is DOG written in that code?",
+  "o_ta": [
+   "EPI",
+   "FPH",
+   "EPH",
+   "DPH"
+  ],
+  "o_en": [
+   "EPI",
+   "FPH",
+   "EPH",
+   "DPH"
+  ],
+  "ans": "C",
+  "exp_en": "Each letter is shifted forward by 1 (C→D, A→B, T→U). So D→E, O→P, G→H = EPH.",
+  "exp_ta": "ஒவ்வோர் எழுத்தும் ஓரிடம் முன்னேறுகிறது (C→D, A→B, T→U). எனவே D→E, O→P, G→H = EPH."
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "P03-TET-1",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-2",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-3",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-4",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-5",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-6",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-7",
+  "pick": "C",
+  "conf": "medium",
+  "note": "Tamil grammar texts treat ந் as sandhi and த் as past marker; some keys differ."
+ },
+ {
+  "id": "P03-TET-8",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-9",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-10",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-11",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-12",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-13",
+  "pick": "A",
+  "conf": "high",
+  "note": "Option D repeats the question word; distractor wording weak."
+ },
+ {
+  "id": "P03-TET-14",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-15",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-16",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-17",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-18",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-19",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-20",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-21",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-22",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-23",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-24",
+  "pick": "B",
+  "conf": "medium",
+  "note": "சொல் vs சொற்பொருள் பின்வருநிலை definitions overlap; textbook-dependent."
+ },
+ {
+  "id": "P03-TET-25",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-26",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-27",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-28",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-29",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-30",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-31",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-32",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-33",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-34",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-35",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-36",
+  "pick": "D",
+  "conf": "high",
+  "note": "Gloss: options B and C both transliterated 'vaalaippazham'; English gloss unclear."
+ },
+ {
+  "id": "P03-TET-37",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-38",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-39",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-40",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-41",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-42",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-43",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-44",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-45",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-46",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-47",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-48",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-49",
+  "pick": "D",
+  "conf": "medium",
+  "note": "Kambar's title: இராமாவதாரம் commonly cited; இராமகாதை also appears in some sources."
+ },
+ {
+  "id": "P03-TET-50",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-51",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-52",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-53",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-54",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-55",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-56",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-57",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-58",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-59",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-60",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-61",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-62",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-63",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-64",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-65",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-66",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-67",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-68",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-69",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-70",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-71",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-72",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-73",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-74",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-75",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-76",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-77",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-78",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-79",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-80",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-81",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-82",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-83",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-84",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-85",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-86",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-87",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-88",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-89",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-90",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-91",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-92",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-93",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-94",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-95",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-96",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-97",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-98",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-99",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P03-TET-100",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ }
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – திருவாசகம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "எந்த நூலுக்கு உருகாதவர் வேறு எந்த வாசகத்துக்கும் உருகமாட்டார் எனப் பழமொழி போற்றுகிறது?",
+  "q_en": "According to a Tamil saying, a person who is not moved by which work will be moved by no other words?",
+  "o_ta": [
+   "திருப்புகழ்",
+   "திருவாசகம்",
+   "தேவாரம்",
+   "திருமந்திரம்"
+  ],
+  "o_en": [
+   "Thiruppugazh",
+   "Thiruvasagam",
+   "Thevaram",
+   "Thirumanthiram"
+  ],
+  "ans": "B",
+  "exp_en": "Manikkavasagar's Thiruvasagam is praised with this saying. Thevaram is by the three Nayanmars, Thiruppugazh by Arunagirinathar.",
+  "exp_ta": "மாணிக்கவாசகர் இயற்றிய திருவாசகம் 'திருவாசகத்துக்கு உருகார் ஒரு வாசகத்துக்கும் உருகார்' எனப் போற்றப்படுகிறது."
+ },
+ {
+  "n": 62,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – வைணவம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'திருவாய்மொழி'யைப் பாடிய ஆழ்வார் யார்?",
+  "q_en": "Which Alvar composed 'Thiruvaimozhi'?",
+  "o_ta": [
+   "திருமங்கையாழ்வார்",
+   "பெரியாழ்வார்",
+   "நம்மாழ்வார்",
+   "தொண்டரடிப்பொடியாழ்வார்"
+  ],
+  "o_en": [
+   "Thirumangai Alvar",
+   "Periyalvar",
+   "Nammalvar",
+   "Thondaradippodi Alvar"
+  ],
+  "ans": "C",
+  "exp_en": "Nammalvar composed Thiruvaimozhi, praised as the 'Dravida Vedam'. Periya Thirumozhi is by Thirumangai Alvar and Thirumaalai by Thondaradippodi Alvar.",
+  "exp_ta": "'திராவிட வேதம்' எனப் போற்றப்படும் திருவாய்மொழியைப் பாடியவர் நம்மாழ்வார். பெரிய திருமொழி – திருமங்கையாழ்வார்; திருமாலை – தொண்டரடிப்பொடியாழ்வார்."
+ },
+ {
+  "n": 63,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – திருமந்திரம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "\"அன்பும் சிவமும் இரண்டென்பர் அறிவிலார்\" என்று பாடியவர் யார்?",
+  "q_en": "Who sang 'only the ignorant say love and Siva are two'?",
+  "o_ta": [
+   "திருநாவுக்கரசர்",
+   "பட்டினத்தார்",
+   "திருமூலர்",
+   "மாணிக்கவாசகர்"
+  ],
+  "o_en": [
+   "Thirunavukkarasar",
+   "Pattinathar",
+   "Thirumoolar",
+   "Manikkavasagar"
+  ],
+  "ans": "C",
+  "exp_en": "The line is from Thirumoolar's Thirumanthiram (the 10th Thirumurai), whose message is 'love is Siva'.",
+  "exp_ta": "இவ்வரி திருமூலரின் திருமந்திரத்தில் உள்ளது; 'அன்பே சிவம்' என்பது இதன் கருத்து. திருமந்திரம் பத்தாம் திருமுறை."
+ },
+ {
+  "n": 64,
+  "subject": "Tamil Literature",
+  "topic": "அற நூல்கள் – பதினெண்கீழ்க்கணக்கு",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "ஒவ்வொரு பாடலிலும் நான்கு கருத்துகளைக் கூறும் பதினெண்கீழ்க்கணக்கு நூல் எது?",
+  "q_en": "Which Pathinenkeezhkanakku work states four ideas in each verse?",
+  "o_ta": [
+   "நான்மணிக்கடிகை",
+   "சிறுபஞ்சமூலம்",
+   "திரிகடுகம்",
+   "ஏலாதி"
+  ],
+  "o_en": [
+   "Naanmanikkadigai",
+   "Sirupanchamoolam",
+   "Thirikadugam",
+   "Elathi"
+  ],
+  "ans": "A",
+  "exp_en": "Naanmanikkadigai (by Vilambinaganar) gives four ideas per verse. Thirikadugam gives three, Sirupanchamoolam five, Elathi six.",
+  "exp_ta": "விளம்பிநாகனார் இயற்றிய நான்மணிக்கடிகை ஒவ்வொரு பாடலிலும் நான்கு கருத்துகளைக் கூறும். திரிகடுகம் – மூன்று, சிறுபஞ்சமூலம் – ஐந்து, ஏலாதி – ஆறு."
+ },
+ {
+  "n": 65,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கவிமணி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'ஆசிய ஜோதி' என்னும் நூலை இயற்றியவர் யார்?",
+  "q_en": "Who wrote 'Asiya Jothi'?",
+  "o_ta": [
+   "பாரதிதாசன்",
+   "வாணிதாசன்",
+   "கவிமணி தேசிக விநாயகம் பிள்ளை",
+   "நாமக்கல் கவிஞர்"
+  ],
+  "o_en": [
+   "Bharathidasan",
+   "Vanidasan",
+   "Kavimani Desika Vinayagam Pillai",
+   "Namakkal Kavignar"
+  ],
+  "ans": "C",
+  "exp_en": "Asiya Jothi, on the Buddha's life (adapted from Edwin Arnold's Light of Asia), is by Kavimani, who also wrote Marumakkal Vazhi Maanmiyam.",
+  "exp_ta": "புத்தரின் வாழ்க்கையைக் கூறும் 'ஆசிய ஜோதி'யை (எட்வின் ஆர்னால்டின் Light of Asia தழுவல்) இயற்றியவர் கவிமணி. 'மருமக்கள்வழி மான்மியம்' நூலும் அவருடையதே."
+ },
+ {
+  "n": 66,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – நாமக்கல் கவிஞர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "\"கத்தியின்றி ரத்தமின்றி யுத்தமொன்று வருகுது\" என்று பாடியவர் யார்?",
+  "q_en": "Who sang 'a war is coming without sword, without blood'?",
+  "o_ta": [
+   "நாமக்கல் கவிஞர் வெ. இராமலிங்கம் பிள்ளை",
+   "கண்ணதாசன்",
+   "பாரதிதாசன்",
+   "பாரதியார்"
+  ],
+  "o_en": [
+   "Namakkal Kavignar V. Ramalingam Pillai",
+   "Kannadasan",
+   "Bharathidasan",
+   "Bharathiyar"
+  ],
+  "ans": "A",
+  "exp_en": "Namakkal Kavignar, the 'Gandhian poet', wrote these lines praising Gandhi's non-violent struggle.",
+  "exp_ta": "காந்தியடிகளின் அறவழிப் போராட்டத்தைப் போற்றி இவ்வரிகளைப் பாடியவர் நாமக்கல் கவிஞர்; அவர் 'காந்தியக் கவிஞர்' எனப்படுகிறார்."
+ },
+ {
+  "n": 67,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதிதாசன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'அழகின் சிரிப்பு' நூலின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote 'Azhagin Sirippu'?",
+  "o_ta": [
+   "சுரதா",
+   "முடியரசன்",
+   "கவிமணி",
+   "பாரதிதாசன்"
+  ],
+  "o_en": [
+   "Suratha",
+   "Mudiyarasan",
+   "Kavimani",
+   "Bharathidasan"
+  ],
+  "ans": "D",
+  "exp_en": "Azhagin Sirippu, a celebration of nature, is Bharathidasan's; he also wrote Kudumba Vilakku and Pandiyan Parisu.",
+  "exp_ta": "இயற்கை அழகைப் பாடும் 'அழகின் சிரிப்பு' பாரதிதாசனின் நூல்; 'குடும்ப விளக்கு', 'பாண்டியன் பரிசு' ஆகியவையும் அவருடையவை."
+ },
+ {
+  "n": 68,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கண்ணதாசன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கவிஞர் கண்ணதாசனின் இயற்பெயர் என்ன?",
+  "q_en": "What was poet Kannadasan's real name?",
+  "o_ta": [
+   "இராசகோபாலன்",
+   "முத்தையா",
+   "கனகசுப்புரத்தினம்",
+   "துரைராசு"
+  ],
+  "o_en": [
+   "Rajagopalan",
+   "Muthaiah",
+   "Kanakasubburathinam",
+   "Durairasu"
+  ],
+  "ans": "B",
+  "exp_en": "Kannadasan was born Muthaiah. Rajagopalan = Suratha, Kanakasubburathinam = Bharathidasan, Durairasu = Mudiyarasan.",
+  "exp_ta": "கண்ணதாசனின் இயற்பெயர் முத்தையா. இராசகோபாலன் – சுரதா; கனகசுப்புரத்தினம் – பாரதிதாசன்; துரைராசு – முடியரசன்."
+ },
+ {
+  "n": 69,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சுரதா",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'தேன்மழை' என்னும் கவிதை நூலை இயற்றியவர் யார்?",
+  "q_en": "Who wrote the poetry collection 'Thenmazhai'?",
+  "o_ta": [
+   "வாணிதாசன்",
+   "முடியரசன்",
+   "கண்ணதாசன்",
+   "சுரதா"
+  ],
+  "o_en": [
+   "Vanidasan",
+   "Mudiyarasan",
+   "Kannadasan",
+   "Suratha"
+  ],
+  "ans": "D",
+  "exp_en": "Thenmazhai is by Suratha (Rajagopalan), the 'Uvamaik Kavignar', a disciple of Bharathidasan. Mudiyarasan wrote Poongodi.",
+  "exp_ta": "'தேன்மழை' நூலை இயற்றியவர் உவமைக் கவிஞர் சுரதா (இராசகோபாலன்); பாரதிதாசனின் மாணவர். 'பூங்கொடி' முடியரசனுடையது."
+ },
+ {
+  "n": 70,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சுரதா",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'உவமைக் கவிஞர்' என்று அழைக்கப்படுபவர் யார்?",
+  "q_en": "Who is called 'Uvamai Kavignar' (poet of similes)?",
+  "o_ta": [
+   "பெருஞ்சித்திரனார்",
+   "முடியரசன்",
+   "வாணிதாசன்",
+   "சுரதா"
+  ],
+  "o_en": [
+   "Perunchithiranar",
+   "Mudiyarasan",
+   "Vanidasan",
+   "Suratha"
+  ],
+  "ans": "D",
+  "exp_en": "Suratha (born Rajagopalan) is called the 'poet of similes' for his novel comparisons.",
+  "exp_ta": "புதுமையான உவமைகளைக் கையாண்டதால் சுரதா (இயற்பெயர் இராசகோபாலன்) 'உவமைக் கவிஞர்' எனப்படுகிறார்."
+ },
+ {
+  "n": 71,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சிறுகதை",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "புதுமைப்பித்தனின் இயற்பெயர் என்ன?",
+  "q_en": "What was Puthumaipithan's real name?",
+  "o_ta": [
+   "ந. பிச்சமூர்த்தி",
+   "ரா. கிருஷ்ணமூர்த்தி",
+   "சொ. விருத்தாசலம்",
+   "கு. பா. ராஜகோபாலன்"
+  ],
+  "o_en": [
+   "N. Pichamurthy",
+   "R. Krishnamurthy",
+   "S. Viruthachalam",
+   "Ku. Pa. Rajagopalan"
+  ],
+  "ans": "C",
+  "exp_en": "Puthumaipithan was born S. Viruthachalam. R. Krishnamurthy is Kalki's real name.",
+  "exp_ta": "புதுமைப்பித்தனின் இயற்பெயர் சொ. விருத்தாசலம். ரா. கிருஷ்ணமூர்த்தி என்பது கல்கியின் இயற்பெயர்."
+ },
+ {
+  "n": 72,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதினங்கள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) சிவகாமியின் சபதம் – 1. அகிலன்\nb) சித்திரப்பாவை – 2. மு. வரதராசன்\nc) குறிஞ்சி மலர் – 3. கல்கி\nd) கரித்துண்டு – 4. நா. பார்த்தசாரதி",
+  "q_en": "Match the novels with authors:\na) Sivagamiyin Sabatham – 1. Akilan\nb) Chithirappavai – 2. Mu. Varadarasan\nc) Kurinji Malar – 3. Kalki\nd) Karithundu – 4. Na. Parthasarathy",
+  "o_ta": [
+   "a-3, b-1, c-2, d-4",
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-3, c-4, d-2"
+  ],
+  "o_en": [
+   "a-3, b-1, c-2, d-4",
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-3, c-4, d-2"
+  ],
+  "ans": "C",
+  "exp_en": "Sivagamiyin Sabatham – Kalki; Chithirappavai – Akilan; Kurinji Malar – Na. Parthasarathy; Karithundu – Mu. Varadarasan.",
+  "exp_ta": "சிவகாமியின் சபதம் – கல்கி; சித்திரப்பாவை – அகிலன்; குறிஞ்சி மலர் – நா. பார்த்தசாரதி; கரித்துண்டு – மு. வரதராசன்."
+ },
+ {
+  "n": 73,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – விருதுகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தமிழில் முதன்முதலில் (1955) சாகித்திய அகாதெமி விருது பெற்ற 'தமிழ் இன்பம்' நூலின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote 'Tamil Inbam', the first Tamil book to win the Sahitya Akademi award (1955)?",
+  "o_ta": [
+   "கல்கி",
+   "மு. வரதராசன்",
+   "ரா.பி. சேதுப்பிள்ளை",
+   "அகிலன்"
+  ],
+  "o_en": [
+   "Kalki",
+   "Mu. Varadarasan",
+   "Ra.Pi. Sethu Pillai",
+   "Akilan"
+  ],
+  "ans": "C",
+  "exp_en": "Ra.Pi. Sethu Pillai's essay collection Tamil Inbam received the first Sahitya Akademi award for Tamil, in 1955. Kalki won it later for Alai Osai.",
+  "exp_ta": "ரா.பி. சேதுப்பிள்ளையின் 'தமிழ் இன்பம்' கட்டுரை நூல் 1955இல் தமிழுக்கான முதல் சாகித்திய அகாதெமி விருதைப் பெற்றது. கல்கி பின்னர் 'அலை ஓசை'க்குப் பெற்றார்."
+ },
+ {
+  "n": 74,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சிறுகதை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தமிழின் முதல் சிறுகதையாகக் கருதப்படும் 'குளத்தங்கரை அரசமரம்' கதையை எழுதியவர் யார்?",
+  "q_en": "Who wrote 'Kulathangarai Arasamaram', regarded as the first Tamil short story?",
+  "o_ta": [
+   "கு.ப. ராஜகோபாலன்",
+   "புதுமைப்பித்தன்",
+   "மௌனி",
+   "வ.வே.சு. ஐயர்"
+  ],
+  "o_en": [
+   "Ku.Pa. Rajagopalan",
+   "Puthumaipithan",
+   "Mouni",
+   "V.V.S. Iyer"
+  ],
+  "ans": "D",
+  "exp_en": "V.V.S. Iyer's Kulathangarai Arasamaram is considered the first Tamil short story; he is called the father of the Tamil short story.",
+  "exp_ta": "வ.வே.சு. ஐயர் எழுதிய 'குளத்தங்கரை அரசமரம்' தமிழின் முதல் சிறுகதையாகக் கருதப்படுகிறது; அவர் 'தமிழ்ச் சிறுகதையின் தந்தை' எனப்படுகிறார்."
+ },
+ {
+  "n": 75,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதினம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தமிழின் முதல் புதினம் எது?",
+  "q_en": "Which is the first Tamil novel?",
+  "o_ta": [
+   "பிரதாப முதலியார் சரித்திரம்",
+   "கமலாம்பாள் சரித்திரம்",
+   "பொன்னியின் செல்வன்",
+   "பத்மாவதி சரித்திரம்"
+  ],
+  "o_en": [
+   "Prathapa Mudaliar Charithram",
+   "Kamalambal Charithram",
+   "Ponniyin Selvan",
+   "Padmavathi Charithram"
+  ],
+  "ans": "A",
+  "exp_en": "Prathapa Mudaliar Charithram (1879) by Mayuram Vedanayagam Pillai is the first Tamil novel. Kamalambal Charithram is by B.R. Rajam Iyer, Padmavathi Charithram by A. Madhaviah.",
+  "exp_ta": "மாயூரம் வேதநாயகம் பிள்ளை எழுதிய 'பிரதாப முதலியார் சரித்திரம்' (1879) தமிழின் முதல் புதினம். கமலாம்பாள் சரித்திரம் – பி.ஆர். இராஜமையர்; பத்மாவதி சரித்திரம் – அ. மாதவையா."
+ },
+ {
+  "n": 76,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதுக்கவிதை",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'புதுக்கவிதையின் தந்தை' என்று அழைக்கப்படுபவர் யார்?",
+  "q_en": "Who is called the 'father of Tamil new poetry (புதுக்கவிதை)'?",
+  "o_ta": [
+   "மு. மேத்தா",
+   "ஈரோடு தமிழன்பன்",
+   "அப்துல் ரகுமான்",
+   "ந. பிச்சமூர்த்தி"
+  ],
+  "o_en": [
+   "Mu. Metha",
+   "Erode Tamilanban",
+   "Abdul Rahman",
+   "N. Pichamurthy"
+  ],
+  "ans": "D",
+  "exp_en": "After Bharathi's prose poems, N. Pichamurthy pioneered புதுக்கவிதை and is called its father; the others are later new-poetry poets.",
+  "exp_ta": "பாரதியின் வசன கவிதைக்குப் பின் புதுக்கவிதையை வளர்த்தெடுத்த ந. பிச்சமூர்த்தி 'புதுக்கவிதையின் தந்தை' எனப்படுகிறார். மற்றவர்கள் பிற்காலப் புதுக்கவிஞர்கள்."
+ },
+ {
+  "n": 77,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதுக்கவிதை",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: 'கண்ணீர்ப் பூக்கள்' – மு. மேத்தாவின் கவிதைத் தொகுப்பு.\nகூற்று 2: 'பால்வீதி' – அப்துல் ரகுமானின் கவிதைத் தொகுப்பு.",
+  "q_en": "Statement 1: 'Kanneer Pookkal' is a collection by Mu. Metha.\nStatement 2: 'Paalveethi' is a collection by Abdul Rahman.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is true",
+   "Only statement 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "C",
+  "exp_en": "Kanneer Pookkal is by Mu. Metha and Paalveethi by Abdul Rahman – both statements are true.",
+  "exp_ta": "'கண்ணீர்ப் பூக்கள்' மு. மேத்தாவுடையது; 'பால்வீதி' அப்துல் ரகுமானுடையது. இரண்டு கூற்றுகளும் சரி."
+ },
+ {
+  "n": 78,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – உ.வே.சா.",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'என் சரித்திரம்' என்னும் தன்வரலாற்று நூலை எழுதியவர் யார்?",
+  "q_en": "Who wrote the autobiography 'En Charithiram'?",
+  "o_ta": [
+   "உ.வே. சாமிநாதையர்",
+   "மு. வரதராசன்",
+   "மறைமலை அடிகள்",
+   "திரு.வி.க."
+  ],
+  "o_en": [
+   "U.V. Swaminatha Iyer",
+   "Mu. Varadarasan",
+   "Maraimalai Adigal",
+   "Thiru.Vi.Ka."
+  ],
+  "ans": "A",
+  "exp_en": "'Tamil Thatha' U.V. Swaminatha Iyer recorded his life and manuscript hunting in En Charithiram.",
+  "exp_ta": "'தமிழ்த் தாத்தா' உ.வே.சா. தம் வாழ்க்கையையும் சுவடி தேடிய அனுபவங்களையும் 'என் சரித்திரம்' நூலில் எழுதினார்."
+ },
+ {
+  "n": 79,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – பரிதிமாற் கலைஞர்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "பரிதிமாற் கலைஞரின் இயற்பெயர் என்ன?",
+  "q_en": "What was Parithimar Kalaignar's original name?",
+  "o_ta": [
+   "தேவநேசன்",
+   "சாமிநாதன்",
+   "வேதாசலம்",
+   "வி.கோ. சூரியநாராயண சாஸ்திரி"
+  ],
+  "o_en": [
+   "Devanesan",
+   "Swaminathan",
+   "Vedachalam",
+   "V.G. Suryanarayana Sastri"
+  ],
+  "ans": "D",
+  "exp_en": "V.G. Suryanarayana Sastri renamed himself Parithimar Kalaignar in pure Tamil and first argued that Tamil is a classical language. Vedachalam was Maraimalai Adigal.",
+  "exp_ta": "வி.கோ. சூரியநாராயண சாஸ்திரி தம் பெயரைப் பரிதிமாற் கலைஞர் எனத் தூய தமிழில் மாற்றிக்கொண்டார்; தமிழ் செம்மொழி என முதலில் வலியுறுத்தியவர். வேதாசலம் – மறைமலை அடிகள்."
+ },
+ {
+  "n": 80,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – பாவாணர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மொழிஞாயிறு' என்று போற்றப்படுபவர் யார்?",
+  "q_en": "Who is honoured as 'Mozhignayiru' (sun of language)?",
+  "o_ta": [
+   "மறைமலை அடிகள்",
+   "கால்டுவெல்",
+   "பாவலரேறு பெருஞ்சித்திரனார்",
+   "தேவநேயப் பாவாணர்"
+  ],
+  "o_en": [
+   "Maraimalai Adigal",
+   "Caldwell",
+   "Perunchithiranar",
+   "Devaneya Pavanar"
+  ],
+  "ans": "D",
+  "exp_en": "Devaneya Pavanar, the etymologist who led the Tamil etymological dictionary project, is called Mozhignayiru. Maraimalai Adigal is the father of the Pure Tamil Movement.",
+  "exp_ta": "சொல்லாராய்ச்சியில் சிறந்து, செந்தமிழ்ச் சொற்பிறப்பியல் அகரமுதலித் திட்டத்தை வழிநடத்திய தேவநேயப் பாவாணர் 'மொழிஞாயிறு' எனப்படுகிறார். மறைமலை அடிகள் தனித்தமிழ் இயக்கத் தந்தை."
+ }
+]

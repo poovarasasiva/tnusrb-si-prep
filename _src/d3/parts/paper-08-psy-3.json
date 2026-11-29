@@ -1,0 +1,482 @@
+[
+ {
+  "n": 121,
+  "subject": "Information Handling",
+  "topic": "DI table – percentage increase",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "2025-லிருந்து 2026-க்குச் சைபர் குற்ற வழக்குகளில் அதிக சதவீத உயர்வு கண்ட காவல் நிலையம் எது?\n\n(வினா 121–125 கீழ்க்காணும் அட்டவணையை அடிப்படையாகக் கொண்டவை: ஐந்து காவல் நிலையங்களில் பதிவான வழக்குகள்)\nநிலையம் | திருட்டு 2025 | திருட்டு 2026 | சைபர் 2025 | சைபர் 2026\nP | 120 | 150 | 40 | 64\nQ | 90 | 81 | 55 | 77\nR | 140 | 126 | 30 | 51\nS | 75 | 105 | 60 | 66\nT | 110 | 99 | 45 | 90",
+  "q_en": "Which police station had the highest percentage increase in cyber-crime cases from 2025 to 2026?\n\n(Questions 121–125 are based on this table of cases registered at five police stations)\nStation | Theft 2025 | Theft 2026 | Cyber 2025 | Cyber 2026\nP | 120 | 150 | 40 | 64\nQ | 90 | 81 | 55 | 77\nR | 140 | 126 | 30 | 51\nS | 75 | 105 | 60 | 66\nT | 110 | 99 | 45 | 90",
+  "o_ta": [
+   "P",
+   "R",
+   "T",
+   "Q"
+  ],
+  "o_en": [
+   "P",
+   "R",
+   "T",
+   "Q"
+  ],
+  "ans": "C",
+  "exp_en": "Increases: P 24/40 = 60%, Q 22/55 = 40%, R 21/30 = 70%, S 6/60 = 10%, T 45/45 = 100%. T is highest.",
+  "exp_ta": "உயர்வு: P 60%, Q 40%, R 70%, S 10%, T 100%. T அதிகம்."
+ },
+ {
+  "n": 122,
+  "subject": "Information Handling",
+  "topic": "DI table – average",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "அட்டவணையின்படி (வினா 121 காண்க), 2026-ல் ஒரு நிலையத்திற்குச் சராசரியாகப் பதிவான திருட்டு வழக்குகள் எத்தனை?",
+  "q_en": "Using the table (see Q121), what was the average number of theft cases per station in 2026?",
+  "o_ta": [
+   "107",
+   "112.2",
+   "115",
+   "110.4"
+  ],
+  "o_en": [
+   "107",
+   "112.2",
+   "115",
+   "110.4"
+  ],
+  "ans": "B",
+  "exp_en": "Theft 2026 total = 150 + 81 + 126 + 105 + 99 = 561; average = 561/5 = 112.2. (107 is the 2025 average: 535/5.)",
+  "exp_ta": "2026 திருட்டு மொத்தம் = 561; சராசரி = 112.2. (107 – 2025 சராசரி.)"
+ },
+ {
+  "n": 123,
+  "subject": "Information Handling",
+  "topic": "DI table – combined condition",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "அட்டவணையின்படி (வினா 121 காண்க), திருட்டு வழக்குகள் குறைந்து, சைபர் வழக்குகள் அதிகரித்த நிலையங்கள் எத்தனை?",
+  "q_en": "Using the table (see Q121), in how many stations did theft cases fall while cyber cases rose from 2025 to 2026?",
+  "o_ta": [
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "o_en": [
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "ans": "D",
+  "exp_en": "Theft fell at Q (90→81), R (140→126) and T (110→99), and cyber cases rose at all three. P and S had rising theft. Answer: 3.",
+  "exp_ta": "Q, R, T ஆகியவற்றில் திருட்டு குறைந்து சைபர் உயர்ந்தது. P, S-ல் திருட்டு உயர்ந்தது. விடை 3."
+ },
+ {
+  "n": 124,
+  "subject": "Information Handling",
+  "topic": "DI table – share of total",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "அட்டவணையின்படி (வினா 121 காண்க), 2026-ல் R நிலையத்தின் மொத்த வழக்குகளில் (திருட்டு + சைபர்) திருட்டு வழக்குகள் தோராயமாக எத்தனை சதவீதம்?",
+  "q_en": "Using the table (see Q121), theft cases at station R in 2026 were approximately what percentage of R's total cases (theft + cyber) that year?",
+  "o_ta": [
+   "65%",
+   "68%",
+   "71%",
+   "74%"
+  ],
+  "o_en": [
+   "65%",
+   "68%",
+   "71%",
+   "74%"
+  ],
+  "ans": "C",
+  "exp_en": "R in 2026: theft 126, cyber 51, total 177. 126/177 ≈ 0.712 ≈ 71%.",
+  "exp_ta": "R 2026: திருட்டு 126, சைபர் 51, மொத்தம் 177. 126/177 ≈ 71%."
+ },
+ {
+  "n": 125,
+  "subject": "Information Handling",
+  "topic": "DI table – projection",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "அட்டவணையின்படி (வினா 121 காண்க), T நிலையத்தில் சைபர் வழக்குகள் 2026-லிருந்து 2027-க்கு, 2025→2026 அதே சதவீதத்தில் உயர்ந்தால் 2027-ல் அவை எத்தனை?",
+  "q_en": "Using the table (see Q121), if cyber cases at station T grow from 2026 to 2027 by the same percentage as from 2025 to 2026, how many will there be in 2027?",
+  "o_ta": [
+   "180",
+   "135",
+   "160",
+   "150"
+  ],
+  "o_en": [
+   "180",
+   "135",
+   "160",
+   "150"
+  ],
+  "ans": "A",
+  "exp_en": "T doubled (45 → 90, a 100% rise). Another 100% rise gives 90 × 2 = 180. (135 adds only the absolute rise of 45.)",
+  "exp_ta": "T 45 → 90 (100% உயர்வு). மீண்டும் 100% → 180. (135 – எண் உயர்வை மட்டும் சேர்த்தால் வரும் தவறு.)"
+ },
+ {
+  "n": 126,
+  "subject": "Mental Ability",
+  "topic": "Clock – hands coinciding",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "மணி 3-க்கும் 4-க்கும் இடையில் எந்த நேரத்தில் கடிகாரத்தின் இரு முட்களும் ஒன்றின் மேல் ஒன்றாக இணையும்?",
+  "q_en": "At what time between 3 and 4 o'clock do the two hands of a clock coincide?",
+  "o_ta": [
+   "3:15",
+   "3 மணி 16 4/11 நிமிடம்",
+   "3 மணி 16 நிமிடம்",
+   "3 மணி 17 3/11 நிமிடம்"
+  ],
+  "o_en": [
+   "3:15",
+   "16 4/11 minutes past 3",
+   "16 minutes past 3",
+   "17 3/11 minutes past 3"
+  ],
+  "ans": "B",
+  "exp_en": "At 3:00 the minute hand is 15 minute-spaces behind; it gains 55/60 space per minute. Time = 15 × 60/55 = 180/11 = 16 4/11 min past 3. At 3:15 the hour hand has already moved ahead by 7.5°.",
+  "exp_ta": "3 மணிக்கு நிமிட முள் 15 இடைவெளி பின்னால்; நிமிடத்திற்கு 55/60 இடைவெளி முந்தும். நேரம் = 15 × 60/55 = 16 4/11 நிமிடம்."
+ },
+ {
+  "n": 127,
+  "subject": "Numerical Analysis",
+  "topic": "Compound vs simple interest",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "₹12,000-க்கு ஆண்டுக்கு 10% வீதம் 2 ஆண்டுகளுக்குக் கூட்டு வட்டிக்கும் தனி வட்டிக்கும் உள்ள வேறுபாடு:",
+  "q_en": "What is the difference between compound interest and simple interest on ₹12,000 at 10% per annum for 2 years?",
+  "o_ta": [
+   "₹100",
+   "₹240",
+   "₹1,200",
+   "₹120"
+  ],
+  "o_en": [
+   "₹100",
+   "₹240",
+   "₹1,200",
+   "₹120"
+  ],
+  "ans": "D",
+  "exp_en": "For 2 years, CI − SI = P(r/100)² = 12000 × 0.01 = ₹120. (CI = 2520, SI = 2400.)",
+  "exp_ta": "2 ஆண்டுகளுக்கு CI − SI = P(r/100)² = 12000 × 0.01 = ₹120. (CI = 2520, SI = 2400.)"
+ },
+ {
+  "n": 128,
+  "subject": "Logical Analysis",
+  "topic": "Course of action",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: ஒரு நெடுஞ்சாலைப் பகுதியில் இரவில் நிகழும் பல விபத்துகளுக்குப் போதிய வெளிச்சமின்மையே காரணம்.\nசெயல்முறைகள்:\nI. அப்பகுதியில் போதுமான தெருவிளக்குகள் அமைக்க வேண்டும்.\nII. இரவில் அந்நெடுஞ்சாலையில் எல்லா வாகனங்களுக்கும் தடை விதிக்க வேண்டும்.",
+  "q_en": "Statement: Many night-time accidents on a stretch of highway are caused by poor lighting.\nCourses of action:\nI. Adequate street lighting should be installed on that stretch.\nII. All vehicles should be banned from that highway at night.",
+  "o_ta": [
+   "I மட்டும் பின்பற்றத்தக்கது",
+   "II மட்டும் பின்பற்றத்தக்கது",
+   "இரண்டும் பின்பற்றத்தக்கவை",
+   "இரண்டும் அல்ல"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Both follow",
+   "Neither follows"
+  ],
+  "ans": "A",
+  "exp_en": "I removes the stated cause. II is an extreme, impractical step that would halt all traffic instead of fixing the problem.",
+  "exp_ta": "I காரணத்தையே நீக்குகிறது. II நடைமுறைக்கு ஒவ்வாத தீவிரச் செயல்; சிக்கலைத் தீர்க்காமல் போக்குவரத்தையே நிறுத்தும்."
+ },
+ {
+  "n": 129,
+  "subject": "Mental Ability",
+  "topic": "Calendar – repeating years",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "2026-ஆம் ஆண்டின் நாள்காட்டி அப்படியே மீண்டும் பொருந்தும் அடுத்த ஆண்டு எது?",
+  "q_en": "In which year will the calendar of 2026 next repeat exactly?",
+  "o_ta": [
+   "2031",
+   "2032",
+   "2037",
+   "2038"
+  ],
+  "o_en": [
+   "2031",
+   "2032",
+   "2037",
+   "2038"
+  ],
+  "ans": "C",
+  "exp_en": "We need a non-leap year that starts on Thursday. Odd days from 2026: 2026 (1), 2027 (1), 2028 (2), 2029–2031 (1 each), 2032 (2), 2033–2036 (1, 1, 1, 2) → total 14 by the end of 2036 ≡ 0, so 2037 starts on Thursday and is not leap. 2032 also starts on Thursday but is a leap year.",
+  "exp_ta": "வியாழனில் தொடங்கும் லீப் அல்லாத ஆண்டு தேவை. 2026–2036 மிகு நாள்கள் மொத்தம் 14 ≡ 0; எனவே 2037. 2032-ம் வியாழனில் தொடங்கும், ஆனால் லீப் ஆண்டு."
+ },
+ {
+  "n": 130,
+  "subject": "Numerical Analysis",
+  "topic": "Compound ratio",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "A : B = 2 : 3, B : C = 4 : 5 எனில் A : B : C = ?",
+  "q_en": "If A : B = 2 : 3 and B : C = 4 : 5, then A : B : C = ?",
+  "o_ta": [
+   "2 : 3 : 5",
+   "8 : 12 : 15",
+   "8 : 15 : 12",
+   "4 : 6 : 5"
+  ],
+  "o_en": [
+   "2 : 3 : 5",
+   "8 : 12 : 15",
+   "8 : 15 : 12",
+   "4 : 6 : 5"
+  ],
+  "ans": "B",
+  "exp_en": "Make B equal: 2:3 = 8:12 and 4:5 = 12:15, so A : B : C = 8 : 12 : 15.",
+  "exp_ta": "B-ஐச் சமமாக்கு: 2:3 = 8:12; 4:5 = 12:15. எனவே 8 : 12 : 15."
+ },
+ {
+  "n": 131,
+  "subject": "Mental Ability",
+  "topic": "Coding – letter values",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு குறியீட்டில் CAB = 6, FIR = 33 எனில் ARREST = ?",
+  "q_en": "In a code, CAB = 6 and FIR = 33. What is ARREST?",
+  "o_ta": [
+   "72",
+   "79",
+   "84",
+   "81"
+  ],
+  "o_en": [
+   "72",
+   "79",
+   "84",
+   "81"
+  ],
+  "ans": "D",
+  "exp_en": "Each letter takes its alphabet position: C3 + A1 + B2 = 6; F6 + I9 + R18 = 33. ARREST = 1 + 18 + 18 + 5 + 19 + 20 = 81.",
+  "exp_ta": "எழுத்தின் அகர வரிசை எண்: CAB = 3+1+2 = 6; FIR = 6+9+18 = 33. ARREST = 1+18+18+5+19+20 = 81."
+ },
+ {
+  "n": 132,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency – day of the week",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "வினா: ரவி எந்தக் கிழமையில் பிறந்தார்?\nI. ரவிக்கு இரண்டு நாள் முன்பு பிறந்த அவரது சகோதரர் வியாழக்கிழமை பிறந்தார்.\nII. ரவி மாதத்தின் 5-ஆம் தேதி பிறந்தார்.",
+  "q_en": "Question: On which day of the week was Ravi born?\nI. His brother, born two days before Ravi, was born on a Thursday.\nII. Ravi was born on the 5th of the month.",
+  "o_ta": [
+   "I மட்டும் போதுமானது",
+   "II மட்டும் போதுமானது",
+   "I அல்லது II ஏதேனும் ஒன்று போதுமானது",
+   "I, II இரண்டும் சேர்ந்து தேவை"
+  ],
+  "o_en": [
+   "I alone is sufficient",
+   "II alone is sufficient",
+   "Either I or II alone is sufficient",
+   "Both I and II together are needed"
+  ],
+  "ans": "A",
+  "exp_en": "From I, Ravi was born two days after a Thursday – Saturday. II gives a date without month and year, so it does not fix the day.",
+  "exp_ta": "I-லிருந்து: வியாழனுக்கு இரண்டு நாள் பின் – சனி. II மாதம், ஆண்டு இல்லாத தேதி மட்டும்; போதாது."
+ },
+ {
+  "n": 133,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – possibility conclusions",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லாப் பேனாக்களும் குறிப்பான்கள் (markers). சில குறிப்பான்கள் அழிப்பான்கள். எந்த அழிப்பானும் அளவுகோல் அல்ல.\nமுடிவுகள்:\nI. சில பேனாக்கள் அழிப்பான்கள்.\nII. சில குறிப்பான்கள் அளவுகோல்கள் அல்ல.\nIII. எல்லாப் பேனாக்களும் அழிப்பான்களாக இருப்பது சாத்தியம்.\nIV. சில அளவுகோல்கள் பேனாக்களாக இருப்பது சாத்தியம்.",
+  "q_en": "Statements: All pens are markers. Some markers are erasers. No eraser is a ruler.\nConclusions:\nI. Some pens are erasers.\nII. Some markers are not rulers.\nIII. All pens being erasers is a possibility.\nIV. Some rulers being pens is a possibility.",
+  "o_ta": [
+   "II மட்டும்",
+   "II, III மட்டும்",
+   "II, III, IV மட்டும்",
+   "அனைத்தும்"
+  ],
+  "o_en": [
+   "Only II follows",
+   "Only II and III follow",
+   "Only II, III and IV follow",
+   "All follow"
+  ],
+  "ans": "C",
+  "exp_en": "II: the markers that are erasers cannot be rulers – definite. I is not definite. III is possible (pens can lie wholly inside the eraser part of markers). IV is possible (pens outside erasers may be rulers). Each possibility is judged separately.",
+  "exp_ta": "II உறுதி: அழிப்பான்களாக உள்ள குறிப்பான்கள் அளவுகோல்கள் அல்ல. I உறுதியல்ல. III, IV தனித்தனியாகச் சாத்தியம் – பொருந்தும்."
+ },
+ {
+  "n": 134,
+  "subject": "Numerical Analysis",
+  "topic": "Time and work",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "A ஒரு வேலையை 12 நாள்களிலும், B அதை 18 நாள்களிலும் முடிப்பர். இருவரும் சேர்ந்து 4 நாள்கள் வேலை செய்த பின் A விலகுகிறார். மீதி வேலையை B முடிக்க எத்தனை நாள் ஆகும்?",
+  "q_en": "A can finish a job in 12 days and B in 18 days. They work together for 4 days, then A leaves. How many more days will B take to finish the job?",
+  "o_ta": [
+   "6",
+   "10",
+   "9",
+   "8"
+  ],
+  "o_en": [
+   "6",
+   "10",
+   "9",
+   "8"
+  ],
+  "ans": "D",
+  "exp_en": "Together per day = 1/12 + 1/18 = 5/36; in 4 days = 20/36 = 5/9. Remaining 4/9 × 18 = 8 days for B.",
+  "exp_ta": "இருவரும் நாளொன்றுக்கு 5/36; 4 நாளில் 5/9. மீதி 4/9 × 18 = 8 நாள்."
+ },
+ {
+  "n": 135,
+  "subject": "Mental Ability",
+  "topic": "Mirror image of a clock",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு கடிகாரம் 3:40 எனக் காட்டுகிறது. அதன் கண்ணாடிப் பிம்பத்தில் தெரியும் நேரம்:",
+  "q_en": "A clock shows 3:40. What time does its mirror image appear to show?",
+  "o_ta": [
+   "8:20",
+   "9:20",
+   "8:40",
+   "3:20"
+  ],
+  "o_en": [
+   "8:20",
+   "9:20",
+   "8:40",
+   "3:20"
+  ],
+  "ans": "A",
+  "exp_en": "Mirror time = 11:60 − actual time = 11:60 − 3:40 = 8:20.",
+  "exp_ta": "கண்ணாடி நேரம் = 11:60 − 3:40 = 8:20."
+ },
+ {
+  "n": 136,
+  "subject": "Information Handling",
+  "topic": "Scheduling puzzle",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "A, B, C, D, E ஆகிய ஐந்து காவலர்கள் திங்கள் முதல் வெள்ளி வரை நாளுக்கு ஒருவராக இரவு ரோந்துப் பணி செய்கின்றனர். C புதன்கிழமை பணி செய்கிறார். B-க்கு அடுத்த நாளே A பணி செய்கிறார். D திங்களோ வெள்ளியோ பணி செய்வதில்லை. E திங்கள் பணி செய்வதில்லை. வியாழக்கிழமை பணி செய்பவர் யார்?",
+  "q_en": "Five constables A, B, C, D and E do night patrol from Monday to Friday, one per day. C is on Wednesday. A is on the day immediately after B. D is not on Monday or Friday. E is not on Monday. Who is on Thursday?",
+  "o_ta": [
+   "B",
+   "D",
+   "E",
+   "A"
+  ],
+  "o_en": [
+   "B",
+   "D",
+   "E",
+   "A"
+  ],
+  "ans": "B",
+  "exp_en": "B–A must be Mon–Tue or Thu–Fri. If Thu–Fri, D takes Tuesday and E is forced onto Monday – not allowed. So B Mon, A Tue, C Wed; D cannot take Friday, so D is on Thursday and E on Friday.",
+  "exp_ta": "B–A திங்கள்–செவ்வாய் அல்லது வியாழன்–வெள்ளி. வியாழன்–வெள்ளி எனில் E திங்கள் வர வேண்டும் – அனுமதியில்லை. எனவே B திங்கள், A செவ்வாய், C புதன், D வியாழன், E வெள்ளி."
+ },
+ {
+  "n": 137,
+  "subject": "Mental Ability",
+  "topic": "Ranking in a row",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "40 பயிற்சியாளர்கள் உள்ள ஒரு வரிசையில் குமார் இடமிருந்து 14-ஆவது, ரவி வலமிருந்து 17-ஆவது இடத்தில் உள்ளனர். இருவருக்கும் இடையில் எத்தனை பேர் உள்ளனர்?",
+  "q_en": "In a row of 40 trainees, Kumar is 14th from the left and Ravi is 17th from the right. How many trainees are between them?",
+  "o_ta": [
+   "10",
+   "8",
+   "9",
+   "11"
+  ],
+  "o_en": [
+   "10",
+   "8",
+   "9",
+   "11"
+  ],
+  "ans": "C",
+  "exp_en": "Ravi from the left = 40 − 17 + 1 = 24. Between = 24 − 14 − 1 = 9.",
+  "exp_ta": "ரவி இடமிருந்து = 40 − 17 + 1 = 24. இடையில் = 24 − 14 − 1 = 9."
+ },
+ {
+  "n": 138,
+  "subject": "Logical Analysis",
+  "topic": "Situational judgement – police duty",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "பேருந்து நிலையத்தில் அழுதுகொண்டிருக்கும் காணாமல் போன ஒரு குழந்தையை ரோந்துக் காவலர் காண்கிறார். அவரது மிகச் சரியான முதல் நடவடிக்கை எது?",
+  "q_en": "A patrolling constable finds a lost child crying at a bus stand. What is the most appropriate first action?",
+  "o_ta": [
+   "உறவினர் எனக் கூறும் ஒருவரிடம் சரிபார்க்காமல் குழந்தையை ஒப்படைத்தல்",
+   "பெற்றோர் வருவார்கள் என்று குழந்தையை அங்கேயே விட்டுச் செல்லுதல்",
+   "குழந்தையின் புகைப்படத்தைச் சமூக ஊடகத்தில் பதிவிட்டுக் காத்திருத்தல்",
+   "குழந்தையைப் பாதுகாப்பில் எடுத்து, கட்டுப்பாட்டு அறைக்கும் குழந்தைகள் உதவி எண் 1098-க்கும் தெரிவித்து, பெற்றோரைத் தேடுதல்"
+  ],
+  "o_en": [
+   "Hand the child to someone claiming to be a relative without verification",
+   "Leave the child there, assuming the parents will return",
+   "Post the child's photo on social media and wait",
+   "Take the child into safe custody, inform the control room and Childline 1098, and trace the parents"
+  ],
+  "ans": "D",
+  "exp_en": "The child's safety comes first, followed by official reporting and tracing. Handing the child over without verification risks trafficking; abandoning or only posting online is negligent.",
+  "exp_ta": "முதலில் குழந்தையின் பாதுகாப்பு; பின் முறையான தகவல், பெற்றோர் தேடல். சரிபார்க்காமல் ஒப்படைத்தல் கடத்தலுக்கு வழிவகுக்கும்; விட்டுச் செல்லுதல் அலட்சியம்."
+ },
+ {
+  "n": 139,
+  "subject": "Numerical Analysis",
+  "topic": "Circumference and revolutions",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "70 செ.மீ விட்டமுள்ள ஒரு சக்கரம் 1.1 கி.மீ தொலைவைக் கடக்க எத்தனை சுற்றுகள் சுழல வேண்டும்? (π = 22/7)",
+  "q_en": "How many revolutions must a wheel of diameter 70 cm make to cover 1.1 km? (π = 22/7)",
+  "o_ta": [
+   "500",
+   "250",
+   "400",
+   "1000"
+  ],
+  "o_en": [
+   "500",
+   "250",
+   "400",
+   "1000"
+  ],
+  "ans": "A",
+  "exp_en": "Circumference = πd = 22/7 × 70 = 220 cm. 1.1 km = 110,000 cm; revolutions = 110000/220 = 500. (1000 uses the radius instead of the diameter.)",
+  "exp_ta": "சுற்றளவு = 22/7 × 70 = 220 செ.மீ. 110000/220 = 500 சுற்றுகள்."
+ },
+ {
+  "n": 140,
+  "subject": "Mental Ability",
+  "topic": "Analogy",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கடிகாரம் : நேரம் :: வெப்பமானி : ?",
+  "q_en": "Clock : Time :: Thermometer : ?",
+  "o_ta": [
+   "வெப்பம்",
+   "வெப்பநிலை",
+   "பாதரசம்",
+   "காய்ச்சல்"
+  ],
+  "o_en": [
+   "Heat",
+   "Temperature",
+   "Mercury",
+   "Fever"
+  ],
+  "ans": "B",
+  "exp_en": "A clock measures time; a thermometer measures temperature. Heat is energy, not what the thermometer reads; mercury is only its liquid.",
+  "exp_ta": "கடிகாரம் நேரத்தை அளக்கிறது; வெப்பமானி வெப்பநிலையை அளக்கிறது. பாதரசம் அதிலுள்ள திரவம் மட்டுமே."
+ }
+]

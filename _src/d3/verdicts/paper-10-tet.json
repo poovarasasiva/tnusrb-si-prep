@@ -1,0 +1,602 @@
+[
+{
+"id": "P10-TET-1",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-2",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-3",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-4",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-5",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-6",
+"pick": "A",
+"conf": "medium",
+"note": "Both 'poo+kodi' and 'poom+kodi' defensible; textbook usually poo+kodi."
+},
+{
+"id": "P10-TET-7",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-8",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-9",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-10",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-11",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-12",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-13",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-14",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-15",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-16",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-17",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-18",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-19",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-20",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-21",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-22",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-23",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-24",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-25",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-26",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-27",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-28",
+"pick": "C",
+"conf": "medium",
+"note": ""
+},
+{
+"id": "P10-TET-29",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-30",
+"pick": "C",
+"conf": "high",
+"note": "S2 false: Ponniyin Selvan is Chola era."
+},
+{
+"id": "P10-TET-31",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-32",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-33",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-34",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-35",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-36",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-37",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-38",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-39",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-40",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-41",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-42",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-43",
+"pick": "C",
+"conf": "medium",
+"note": "Could also read as uruvagam (malar-pol kai); uvamaiththogai assumed."
+},
+{
+"id": "P10-TET-44",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-45",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-46",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-47",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-48",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-49",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-50",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-51",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-52",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-53",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-54",
+"pick": "A",
+"conf": "medium",
+"note": "Earliest kalambagam attribution (Nandhi) per convention; some dispute."
+},
+{
+"id": "P10-TET-55",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-56",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-57",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-58",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-59",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-60",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-61",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-62",
+"pick": "B",
+"conf": "medium",
+"note": "Maarbu: r + bu, idaiththodar; could be misread as nedil-thodar."
+},
+{
+"id": "P10-TET-63",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-64",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-65",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-66",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-67",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-68",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-69",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-70",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-71",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-72",
+"pick": "B",
+"conf": "medium",
+"note": "Poorikko compiled Kurunthogai; fairly sure."
+},
+{
+"id": "P10-TET-73",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-74",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-75",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-76",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-77",
+"pick": "A",
+"conf": "medium",
+"note": "Question wording: 'vaaippaadu' vs end-seer; koovilam is a seer, not allowed end. Wording poor."
+},
+{
+"id": "P10-TET-78",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-79",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-80",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-81",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-82",
+"pick": "A",
+"conf": "medium",
+"note": "Aga/pura-chuttu convention: avveedu = purachchuttu."
+},
+{
+"id": "P10-TET-83",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-84",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-85",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-86",
+"pick": "D",
+"conf": "medium",
+"note": "1967 passed, effective 14 Jan 1969; choice 1969 assumed."
+},
+{
+"id": "P10-TET-87",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-88",
+"pick": "A",
+"conf": "medium",
+"note": "Could be labelled thinai vazhuvamaidhi; paal option also plausible."
+},
+{
+"id": "P10-TET-89",
+"pick": "B",
+"conf": "medium",
+"note": "Velaan Vedham attributed to Naladiyar (also Kural claimed)."
+},
+{
+"id": "P10-TET-90",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-91",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-92",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-93",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-94",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-95",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-96",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-97",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-98",
+"pick": "B",
+"conf": "medium",
+"note": "Nathamunigal compiled the Prabandham."
+},
+{
+"id": "P10-TET-99",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P10-TET-100",
+"pick": "D",
+"conf": "high",
+"note": ""
+}
+]

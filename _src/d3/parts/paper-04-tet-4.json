@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியம் – சீவகசிந்தாமணி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மணநூல்' என்று அழைக்கப்படும் காப்பியம் எது?",
+  "q_en": "Which epic is called 'Mananool' (book of marriages)?",
+  "o_ta": [
+   "குண்டலகேசி",
+   "மணிமேகலை",
+   "வளையாபதி",
+   "சீவகசிந்தாமணி"
+  ],
+  "o_en": [
+   "Kundalakesi",
+   "Manimekalai",
+   "Valaiyapathi",
+   "Seevaka Sinthamani"
+  ],
+  "ans": "D",
+  "exp_en": "In Thiruthakkathevar's Seevaka Sinthamani the hero marries eight women, so it is called Mananool.",
+  "exp_ta": "திருத்தக்கதேவர் இயற்றிய சீவகசிந்தாமணியில் சீவகன் எட்டு மகளிரை மணப்பதால் இது 'மணநூல்' எனப்படும்."
+ },
+ {
+  "n": 62,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியம் – குண்டலகேசி",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "பௌத்தக் காப்பியமான 'குண்டலகேசி'யை இயற்றியவர் யார்?",
+  "q_en": "Who wrote the Buddhist epic 'Kundalakesi'?",
+  "o_ta": [
+   "நாதகுத்தனார்",
+   "திருத்தக்கதேவர்",
+   "சீத்தலைச் சாத்தனார்",
+   "இளங்கோவடிகள்"
+  ],
+  "o_en": [
+   "Nathakuthanar",
+   "Thiruthakkathevar",
+   "Seethalai Saathanar",
+   "Ilango Adigal"
+  ],
+  "ans": "A",
+  "exp_en": "Kundalakesi is by Nathakuthanar. Manimekalai – Seethalai Saathanar; Seevaka Sinthamani – Thiruthakkathevar; Silappathikaram – Ilango Adigal.",
+  "exp_ta": "குண்டலகேசியை இயற்றியவர் நாதகுத்தனார். மணிமேகலை – சீத்தலைச் சாத்தனார்; சீவகசிந்தாமணி – திருத்தக்கதேவர்; சிலப்பதிகாரம் – இளங்கோவடிகள்."
+ },
+ {
+  "n": 63,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியம் – ஐஞ்சிறுகாப்பியங்கள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஐஞ்சிறுகாப்பியங்களுள் இடம்பெறாதது எது?",
+  "q_en": "Which is NOT one of the five minor epics?",
+  "o_ta": [
+   "சூளாமணி",
+   "யசோதர காவியம்",
+   "வளையாபதி",
+   "நாககுமார காவியம்"
+  ],
+  "o_en": [
+   "Soolamani",
+   "Yasodhara Kaaviyam",
+   "Valaiyapathi",
+   "Nagakumara Kaaviyam"
+  ],
+  "ans": "C",
+  "exp_en": "The five minor epics are Soolamani, Neelakesi, Udhayanakumara, Nagakumara and Yasodhara Kaaviyam. Valaiyapathi is one of the five great epics.",
+  "exp_ta": "ஐஞ்சிறுகாப்பியங்கள்: சூளாமணி, நீலகேசி, உதயணகுமார காவியம், நாககுமார காவியம், யசோதர காவியம். வளையாபதி ஐம்பெருங்காப்பியங்களுள் ஒன்று."
+ },
+ {
+  "n": 64,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – கலம்பகம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கலம்பக நூல்களுள் காலத்தால் முந்தியதாகக் கருதப்படுவது எது?",
+  "q_en": "Which is regarded as the earliest kalambakam?",
+  "o_ta": [
+   "காசிக் கலம்பகம்",
+   "மதுரைக் கலம்பகம்",
+   "திருவரங்கக் கலம்பகம்",
+   "நந்திக் கலம்பகம்"
+  ],
+  "o_en": [
+   "Kasi Kalambakam",
+   "Madurai Kalambakam",
+   "Thiruvaranga Kalambakam",
+   "Nandhi Kalambakam"
+  ],
+  "ans": "D",
+  "exp_en": "Nandhi Kalambakam, on the Pallava king Nandivarman III, is considered the first kalambakam (author unknown). A kalambakam has 18 components.",
+  "exp_ta": "பல்லவ மன்னன் மூன்றாம் நந்திவர்மனைப் பாடும் நந்திக் கலம்பகமே முதல் கலம்பக நூலாகக் கருதப்படுகிறது. கலம்பகம் பதினெட்டு உறுப்புகளைக் கொண்டது; அதன் ஆசிரியர் பெயர் அறியப்படவில்லை."
+ },
+ {
+  "n": 65,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – உலா",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "உலா இலக்கியத்தில், பேதை முதல் பேரிளம்பெண் வரை எத்தனை பருவ மகளிர் இடம்பெறுவர்?",
+  "q_en": "In an ulaa, how many age-groups of women (from pethai to perilampen) appear?",
+  "o_ta": [
+   "பத்து",
+   "எட்டு",
+   "ஐந்து",
+   "ஏழு"
+  ],
+  "o_en": [
+   "Ten",
+   "Eight",
+   "Five",
+   "Seven"
+  ],
+  "ans": "D",
+  "exp_en": "Seven groups (pethai, pethumbai, mangai, madanthai, arivai, therivai, perilampen) fall in love as the hero passes in procession. Pillaitamil has ten paruvams.",
+  "exp_ta": "பேதை, பெதும்பை, மங்கை, மடந்தை, அரிவை, தெரிவை, பேரிளம்பெண் என ஏழு பருவ மகளிர் தலைவன் உலா வரும்போது அவன் மீது காதல் கொள்வதாக உலா பாடப்படும். பிள்ளைத்தமிழில் பத்துப் பருவங்கள்."
+ },
+ {
+  "n": 66,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – அந்தாதி",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அபிராமி அந்தாதி'யை இயற்றியவர் யார்?",
+  "q_en": "Who composed 'Abirami Anthathi'?",
+  "o_ta": [
+   "அருணகிரிநாதர்",
+   "அபிராமி பட்டர்",
+   "ஒட்டக்கூத்தர்",
+   "குமரகுருபரர்"
+  ],
+  "o_en": [
+   "Arunagirinathar",
+   "Abirami Pattar",
+   "Ottakoothar",
+   "Kumaraguruparar"
+  ],
+  "ans": "B",
+  "exp_en": "Abirami Pattar sang Abirami Anthathi on the goddess at Thirukkadavur. In an anthathi the last word of one verse begins the next.",
+  "exp_ta": "திருக்கடவூர் அபிராமி அம்மையைப் பாடிய அபிராமி அந்தாதியின் ஆசிரியர் அபிராமி பட்டர். ஒரு பாடலின் இறுதிச் சொல் அடுத்த பாடலின் தொடக்கமாக வருவது அந்தாதி."
+ },
+ {
+  "n": 67,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – சதகம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "நூறு பாடல்களைக் கொண்டு அமையும் சிற்றிலக்கிய வகை எது?",
+  "q_en": "Which minor genre consists of a hundred verses?",
+  "o_ta": [
+   "சதகம்",
+   "தூது",
+   "குறவஞ்சி",
+   "பரணி"
+  ],
+  "o_en": [
+   "Sathakam",
+   "Thoothu",
+   "Kuravanji",
+   "Parani"
+  ],
+  "ans": "A",
+  "exp_en": "Satham means hundred; a sathakam has 100 verses (e.g. Arappaleesura Sathakam).",
+  "exp_ta": "'சதம்' என்றால் நூறு; நூறு பாடல்களைக் கொண்டது சதகம் (எ.கா. அறப்பளீசுர சதகம்)."
+ },
+ {
+  "n": 68,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – வகைகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சிற்றிலக்கியங்கள் பொதுவாக எத்தனை வகைப்படும் எனக் கூறப்படுகிறது?",
+  "q_en": "Traditionally, how many types of minor literature (பிரபந்தம்) are counted?",
+  "o_ta": [
+   "96",
+   "18",
+   "64",
+   "108"
+  ],
+  "o_en": [
+   "96",
+   "18",
+   "64",
+   "108"
+  ],
+  "ans": "A",
+  "exp_en": "Minor literature is traditionally counted as 96 types. 18 is the count of Keezhkanakku works or kalambakam components; 64 is the number of arts.",
+  "exp_ta": "சிற்றிலக்கியங்கள் 'தொண்ணூற்றாறு வகைப் பிரபந்தங்கள்' எனக் கூறப்படுகின்றன. 18 என்பது பதினெண் கீழ்க்கணக்கு நூல்கள், கலம்பக உறுப்புகள் போன்றவற்றின் எண்ணிக்கை; 64 கலைகள்."
+ },
+ {
+  "n": 69,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – ஊக்கமுடைமை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'வெள்ளத் தனைய மலர்நீட்டம் மாந்தர்தம்\nஉள்ளத் தனையது ______' – விடுபட்ட சொல்லைத் தேர்க.",
+  "q_en": "Fill in the Kural: 'Vellath thanaiya malarneettam maanthartham / ullath thanaiyathu ____'",
+  "o_ta": [
+   "பெருமை",
+   "உணர்வு",
+   "உயர்வு",
+   "செல்வம்"
+  ],
+  "o_en": [
+   "Perumai",
+   "Unarvu",
+   "Uyarvu (eminence)",
+   "Selvam"
+  ],
+  "ans": "C",
+  "exp_en": "As a water-lily's stalk rises with the water level, a person's eminence matches their zeal (Kural 595, Ookkamudaimai).",
+  "exp_ta": "நீரின் அளவுக்கு ஏற்ப நீர்ப்பூவின் தண்டு உயரும்; அதுபோல மக்களின் உயர்வு அவர்களின் ஊக்கத்தின் அளவுக்கு ஏற்ப அமையும் (குறள் 595, ஊக்கமுடைமை)."
+ },
+ {
+  "n": 70,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அறிவுடைமை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள்\nமெய்ப்பொருள் காண்பது அறிவு' – இக்குறள் இடம்பெறும் அதிகாரம் எது?",
+  "q_en": "Which chapter contains the Kural 'Epporul yaaryaarvaai...'?",
+  "o_ta": [
+   "அறிவுடைமை",
+   "கல்லாமை",
+   "கேள்வி",
+   "கல்வி"
+  ],
+  "o_en": [
+   "Arivudaimai",
+   "Kallaamai",
+   "Kelvi",
+   "Kalvi"
+  ],
+  "ans": "A",
+  "exp_en": "Kural 423 is in Arivudaimai: wisdom is finding the truth of what is said, whoever says it. Do not confuse it with the Kelvi chapter.",
+  "exp_ta": "இக்குறள் (423) அறிவுடைமை அதிகாரத்தில் உள்ளது. எதை யார் சொன்னாலும் அதன் உண்மைப் பொருளை ஆராய்ந்து காண்பதே அறிவு என்கிறது. 'கேள்வி' அதிகாரத்துடன் குழப்பம் ஏற்படலாம்."
+ },
+ {
+  "n": 71,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – ஒப்புரவறிதல்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "'ஊருணி நீர்நிறைந் தற்றே உலகவாம்\nபேரறி வாளன் திரு' – இக்குறளில் 'ஊருணி' என்பதன் பொருள் யாது?",
+  "q_en": "In this Kural, what does 'ஊருணி' mean?",
+  "o_ta": [
+   "ஊர் மக்கள் கூடும் மன்றம்",
+   "ஊர் மக்கள் நீர் உண்ணும் குளம்",
+   "ஊரைச் சுற்றியுள்ள காடு",
+   "ஊரின் தலைவன்"
+  ],
+  "o_en": [
+   "The village assembly hall",
+   "The village drinking-water tank",
+   "The forest around the village",
+   "The village head"
+  ],
+  "ans": "B",
+  "exp_en": "Oorunni is the village drinking-water tank. A wise man's wealth benefits all, like a full village tank (Kural 215, Oppuravarithal).",
+  "exp_ta": "ஊருணி என்பது ஊர் மக்கள் நீர் எடுத்துப் பருகும் குளம். அது நீர் நிறைந்திருப்பது எல்லோர்க்கும் பயன்படுவது போல, உலகை விரும்பும் பேரறிவாளனின் செல்வமும் அனைவர்க்கும் பயன்படும் (குறள் 215, ஒப்புரவறிதல்)."
+ },
+ {
+  "n": 72,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – இன்னாசெய்யாமை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண\n______ செய்து விடல்' – விடுபட்ட சொல் எது?",
+  "q_en": "Fill in the Kural: 'Innaasey thaarai oruththal avarnaana / ____ seythu vidal'",
+  "o_ta": [
+   "இன்னா",
+   "பொறுமை",
+   "நன்னயம்",
+   "நன்றி"
+  ],
+  "o_en": [
+   "Innaa",
+   "Porumai",
+   "Nannayam (kindness)",
+   "Nandri"
+  ],
+  "ans": "C",
+  "exp_en": "The way to punish those who harm you is to shame them by doing them good and forgetting the harm (Kural 314, Innaaseyyaamai).",
+  "exp_ta": "தீங்கு செய்தவரைத் தண்டிக்கும் வழி, அவரே நாணும்படி அவருக்கு நன்மை செய்து அத்தீங்கை மறந்துவிடுவதே (குறள் 314, இன்னாசெய்யாமை)."
+ },
+ {
+  "n": 73,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அமைப்பு",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "திருக்குறளின் அறத்துப்பாலில் உள்ள அதிகாரங்களின் எண்ணிக்கை யாது?",
+  "q_en": "How many chapters are in the Arathuppaal of Thirukkural?",
+  "o_ta": [
+   "133",
+   "70",
+   "25",
+   "38"
+  ],
+  "o_en": [
+   "133",
+   "70",
+   "25",
+   "38"
+  ],
+  "ans": "D",
+  "exp_en": "Arathuppaal 38, Porutpaal 70, Kaamaththuppaal 25: total 133 chapters and 1330 couplets.",
+  "exp_ta": "அறத்துப்பால் – 38, பொருட்பால் – 70, காமத்துப்பால் (இன்பத்துப்பால்) – 25; மொத்தம் 133 அதிகாரங்கள், 1330 குறட்பாக்கள்."
+ },
+ {
+  "n": 74,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – திருமுறை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பன்னிரு திருமுறைகளுள் எட்டாம் திருமுறையாக அமைந்தவை எவை?",
+  "q_en": "Which works form the eighth Thirumurai?",
+  "o_ta": [
+   "திருமந்திரம்",
+   "தேவாரம்",
+   "திருவாசகம், திருக்கோவையார்",
+   "பெரியபுராணம்"
+  ],
+  "o_en": [
+   "Thirumanthiram",
+   "Thevaram",
+   "Thiruvasagam and Thirukkovaiyar",
+   "Periyapuranam"
+  ],
+  "ans": "C",
+  "exp_en": "Manikkavasagar's Thiruvasagam and Thirukkovaiyar form the 8th Thirumurai. Thevaram is 1–7, Thirumanthiram 10, Periyapuranam 12.",
+  "exp_ta": "மாணிக்கவாசகர் இயற்றிய திருவாசகமும் திருக்கோவையாரும் எட்டாம் திருமுறை. தேவாரம் 1–7, திருமந்திரம் 10, பெரியபுராணம் 12ஆம் திருமுறை."
+ },
+ {
+  "n": 75,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – வைணவம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஆழ்வார்களின் பாடல்களை 'நாலாயிரத் திவ்வியப் பிரபந்தம்' எனத் தொகுத்தவர் யார்?",
+  "q_en": "Who compiled the Azhwars' hymns as the Naalaayira Divya Prabandham?",
+  "o_ta": [
+   "நம்பியாண்டார் நம்பி",
+   "நாதமுனி",
+   "சேக்கிழார்",
+   "இராமானுசர்"
+  ],
+  "o_en": [
+   "Nambiyandar Nambi",
+   "Nathamuni",
+   "Sekkizhar",
+   "Ramanujar"
+  ],
+  "ans": "B",
+  "exp_en": "Nathamuni compiled the Divya Prabandham. Nambiyandar Nambi compiled the Saiva Thirumurais.",
+  "exp_ta": "நாலாயிரத் திவ்வியப் பிரபந்தத்தைத் தொகுத்தவர் நாதமுனி. சைவத் திருமுறைகளைத் தொகுத்தவர் நம்பியாண்டார் நம்பி."
+ },
+ {
+  "n": 76,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – காரைக்கால் அம்மையார்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அற்புதத் திருவந்தாதி'யை இயற்றியவர் யார்?",
+  "q_en": "Who composed 'Arputha Thiruvandhaadhi'?",
+  "o_ta": [
+   "மாணிக்கவாசகர்",
+   "காரைக்கால் அம்மையார்",
+   "நம்மாழ்வார்",
+   "ஆண்டாள்"
+  ],
+  "o_en": [
+   "Manikkavasagar",
+   "Karaikkal Ammaiyar",
+   "Nammazhwar",
+   "Aandaal"
+  ],
+  "ans": "B",
+  "exp_en": "Arputha Thiruvandhaadhi is by Karaikkal Ammaiyar, one of the 63 Nayanmars and among the earliest Saiva poets; she also wrote Thiruvirattai Manimaalai.",
+  "exp_ta": "அற்புதத் திருவந்தாதியை இயற்றியவர் 63 நாயன்மார்களுள் ஒருவரும் காலத்தால் முந்திய சைவப் புலவருமான காரைக்கால் அம்மையார்; திருவிரட்டை மணிமாலையும் அவருடையதே."
+ },
+ {
+  "n": 77,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – தேவாரம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "திருநாவுக்கரசர் (அப்பர்) பாடிய தேவாரப் பாடல்கள் எத்தனையாம் திருமுறைகளாகத் தொகுக்கப்பட்டுள்ளன?",
+  "q_en": "Appar's Thevaram hymns form which Thirumurais?",
+  "o_ta": [
+   "1, 2, 3",
+   "8, 9",
+   "4, 5, 6",
+   "7"
+  ],
+  "o_en": [
+   "1, 2, 3",
+   "8, 9",
+   "4, 5, 6",
+   "7"
+  ],
+  "ans": "C",
+  "exp_en": "Sambandar 1–3; Appar 4–6; Sundarar 7.",
+  "exp_ta": "திருஞானசம்பந்தர் – 1, 2, 3; திருநாவுக்கரசர் – 4, 5, 6; சுந்தரர் – 7ஆம் திருமுறை."
+ },
+ {
+  "n": 78,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – வ.உ.சிதம்பரனார்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "1906இல் தூத்துக்குடியில் 'சுதேசி நாவாய்ச் சங்கம்' என்னும் கப்பல் நிறுவனத்தைத் தொடங்கியவர் யார்?",
+  "q_en": "Who started the Swadeshi Steam Navigation Company at Thoothukudi in 1906?",
+  "o_ta": [
+   "வாஞ்சிநாதன்",
+   "வ.உ. சிதம்பரனார்",
+   "இராஜாஜி",
+   "சுப்பிரமணிய சிவா"
+  ],
+  "o_en": [
+   "Vanchinathan",
+   "V.O. Chidambaranar",
+   "Rajaji",
+   "Subramaniya Siva"
+  ],
+  "ans": "B",
+  "exp_en": "V.O. Chidambaranar, 'the Tamil who sailed ships', founded the Swadeshi Steam Navigation Company in 1906 to compete with British shipping.",
+  "exp_ta": "'கப்பலோட்டிய தமிழன்' எனப் போற்றப்படும் வ.உ. சிதம்பரனார் 1906இல் சுதேசி நாவாய்ச் சங்கத்தைத் தொடங்கி ஆங்கிலேயக் கப்பல் நிறுவனத்துக்குப் போட்டியாகக் கப்பல்களை இயக்கினார்."
+ },
+ {
+  "n": 79,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – தில்லையாடி வள்ளியம்மை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தென்னாப்பிரிக்காவில் காந்தியடிகள் நடத்திய அறப்போரில் கலந்துகொண்டு சிறை சென்று, பதினாறு வயதில் உயிர் நீத்த தமிழ்ப் பெண் யார்?",
+  "q_en": "Which Tamil girl joined Gandhi's satyagraha in South Africa, was jailed, and died at 16?",
+  "o_ta": [
+   "மூவலூர் இராமாமிர்தம்",
+   "அஞ்சலை அம்மாள்",
+   "வேலுநாச்சியார்",
+   "தில்லையாடி வள்ளியம்மை"
+  ],
+  "o_en": [
+   "Moovalur Ramamirtham",
+   "Anjalai Ammal",
+   "Velu Nachiyar",
+   "Thillaiyadi Valliammai"
+  ],
+  "ans": "D",
+  "exp_en": "Thillaiyadi Valliammai joined Gandhi's satyagraha in South Africa, fell ill in prison and died young; Gandhi praised her.",
+  "exp_ta": "தில்லையாடி வள்ளியம்மை தென்னாப்பிரிக்காவில் காந்தியடிகளுடன் அறப்போரில் ஈடுபட்டுச் சிறையில் நோயுற்று இளம் வயதிலேயே உயிர் நீத்தார்; காந்தியடிகள் அவரைப் போற்றியுள்ளார்."
+ },
+ {
+  "n": 80,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – வேலுநாச்சியார்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "ஆங்கிலேயரை எதிர்த்துப் போரிட்டுத் தம் நாட்டை மீட்ட சிவகங்கை அரசி யார்?",
+  "q_en": "Which Sivagangai queen fought the British and regained her kingdom?",
+  "o_ta": [
+   "வேலுநாச்சியார்",
+   "ராணி மங்கம்மாள்",
+   "ஜான்சி ராணி",
+   "தில்லையாடி வள்ளியம்மை"
+  ],
+  "o_en": [
+   "Velu Nachiyar",
+   "Rani Mangammal",
+   "Rani of Jhansi",
+   "Thillaiyadi Valliammai"
+  ],
+  "ans": "A",
+  "exp_en": "Velu Nachiyar of Sivagangai, with Hyder Ali's help, fought the British and regained Sivagangai. Rani Mangammal was a Madurai Nayak queen.",
+  "exp_ta": "சிவகங்கை அரசி வேலுநாச்சியார் ஹைதர் அலியின் உதவியுடன் ஆங்கிலேயரை எதிர்த்துப் போரிட்டுச் சிவகங்கையை மீட்டார். ராணி மங்கம்மாள் மதுரை நாயக்க அரசி."
+ }
+]

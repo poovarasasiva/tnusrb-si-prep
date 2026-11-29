@@ -1,0 +1,3 @@
+Paper 4: replace these questions (each repeats another paper's question). Keep section, n, subject, difficulty, type, per-subject counts, answer-letter balance; write a DIFFERENT original question on a different fact of the same subject/topic (grep `_src/d3/parts` first). Edit the chunk file shown.
+- PSY Q117 in paper-04-psy-2.json [Mental Ability / Letter series / M]: Find the next letter: B, E, H, K, N, ?   (repeats Paper 2)
+- TET Q92 in paper-04-tet-5.json [Tamil Prose GK / மொழி வரலாறு – செம்மொழி நிறுவனம் / M]: In which city is the Central Institute of Classical Tamil located?   (repeats Paper 2)

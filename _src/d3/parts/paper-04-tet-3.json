@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சுரதா",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'உவமைக் கவிஞர்' எனப் போற்றப்படுபவர் யார்?",
+  "q_en": "Who is hailed as 'Uvamai Kavignar' (poet of similes)?",
+  "o_ta": [
+   "முடியரசன்",
+   "சுரதா",
+   "கண்ணதாசன்",
+   "வாணிதாசன்"
+  ],
+  "o_en": [
+   "Mudiyarasan",
+   "Suratha",
+   "Kannadasan",
+   "Vanidasan"
+  ],
+  "ans": "B",
+  "exp_en": "Suratha (short for Subburathinadasan, after Bharathidasan) is called the poet of similes.",
+  "exp_ta": "பாரதிதாசன் மீது கொண்ட பற்றால் 'சுப்புரத்தினதாசன்' எனப் பெயர் கொண்டவர் சுரதா; அவர் 'உவமைக் கவிஞர்' எனப் போற்றப்படுகிறார்."
+ },
+ {
+  "n": 42,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – முடியரசன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'பூங்கொடி' என்னும் காப்பியத்தை இயற்றியவர் யார்?",
+  "q_en": "Who wrote the epic poem 'Poonkodi'?",
+  "o_ta": [
+   "முடியரசன்",
+   "கண்ணதாசன்",
+   "சுரதா",
+   "அழ. வள்ளியப்பா"
+  ],
+  "o_en": [
+   "Mudiyarasan",
+   "Kannadasan",
+   "Suratha",
+   "Azha. Valliappa"
+  ],
+  "ans": "A",
+  "exp_en": "Poonkodi and Veerakaaviyam are by Mudiyarasan (real name Durairasu).",
+  "exp_ta": "'பூங்கொடி', 'வீரகாவியம்' ஆகியவை முடியரசன் இயற்றிய காப்பியங்கள். அவரது இயற்பெயர் துரைராசு."
+ },
+ {
+  "n": 43,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – அப்துல் ரகுமான்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'ஆலாபனை' என்னும் கவிதை நூலுக்காகச் சாகித்திய அகாதெமி விருது பெற்ற 'கவிக்கோ' யார்?",
+  "q_en": "Which 'Kavikko' won the Sahitya Akademi award for 'Aalaapanai'?",
+  "o_ta": [
+   "அப்துல் ரகுமான்",
+   "இன்குலாப்",
+   "வைரமுத்து",
+   "மு. மேத்தா"
+  ],
+  "o_en": [
+   "Abdul Rahman",
+   "Inquilab",
+   "Vairamuthu",
+   "Mu. Metha"
+  ],
+  "ans": "A",
+  "exp_en": "Kavikko Abdul Rahman received the Sahitya Akademi award (1999) for Aalaapanai.",
+  "exp_ta": "'கவிக்கோ' அப்துல் ரகுமான் 'ஆலாபனை' நூலுக்காகச் சாகித்திய அகாதெமி விருது (1999) பெற்றார்."
+ },
+ {
+  "n": 44,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சாகித்திய அகாதெமி",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "சாகித்திய அகாதெமி விருது பெற்ற நூல்களைப் பொருத்துக:\na) கள்ளிக்காட்டு இதிகாசம் – 1) மு. மேத்தா\nb) ஆகாயத்துக்கு அடுத்த வீடு – 2) நாஞ்சில் நாடன்\nc) வணக்கம் வள்ளுவ – 3) வைரமுத்து\nd) சூடிய பூ சூடற்க – 4) ஈரோடு தமிழன்பன்",
+  "q_en": "Match Sahitya Akademi-winning works with authors:\na) Kallikkaattu Ithikaasam b) Aakaayaththukku Aduththa Veedu c) Vanakkam Valluva d) Soodiya Poo Soodarka\n1) Mu. Metha 2) Nanjil Nadan 3) Vairamuthu 4) Erode Tamilanban",
+  "o_ta": [
+   "a-3, b-4, c-1, d-2",
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "o_en": [
+   "a-3, b-4, c-1, d-2",
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Kallikkaattu Ithikaasam – Vairamuthu; Aakaayaththukku Aduththa Veedu – Mu. Metha; Vanakkam Valluva – Erode Tamilanban; Soodiya Poo Soodarka – Nanjil Nadan.",
+  "exp_ta": "கள்ளிக்காட்டு இதிகாசம் – வைரமுத்து; ஆகாயத்துக்கு அடுத்த வீடு – மு. மேத்தா; வணக்கம் வள்ளுவ – ஈரோடு தமிழன்பன்; சூடிய பூ சூடற்க – நாஞ்சில் நாடன்."
+ },
+ {
+  "n": 45,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – அகிலன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தமிழில் முதன்முதலில் ஞானபீட விருது பெற்ற 'சித்திரப்பாவை' புதினத்தின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote 'Chithirappaavai', the first Tamil work to win the Jnanpith award?",
+  "o_ta": [
+   "ஜெயகாந்தன்",
+   "மு. வரதராசனார்",
+   "அகிலன்",
+   "கல்கி"
+  ],
+  "o_en": [
+   "Jayakanthan",
+   "Mu. Varadarasanar",
+   "Akilan",
+   "Kalki"
+  ],
+  "ans": "C",
+  "exp_en": "Akilan's Chithirappaavai won the 1975 Jnanpith, the first for Tamil. Jayakanthan won it later (2002).",
+  "exp_ta": "அகிலனின் 'சித்திரப்பாவை' 1975ஆம் ஆண்டுக்கான ஞானபீட விருதைப் பெற்றது; இதுவே தமிழுக்குக் கிடைத்த முதல் ஞானபீட விருது. ஜெயகாந்தன் பின்னர் (2002) ஞானபீடம் பெற்றார்."
+ },
+ {
+  "n": 46,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதுக்கவிதை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'காட்டு வாத்து' என்னும் கவிதைத் தொகுப்பை எழுதிய, புதுக்கவிதையின் முன்னோடிகளுள் ஒருவர் யார்?",
+  "q_en": "Which pioneer of Tamil free verse wrote the collection 'Kaattu Vaaththu'?",
+  "o_ta": [
+   "முடியரசன்",
+   "சுரதா",
+   "ந. பிச்சமூர்த்தி",
+   "சி.சு. செல்லப்பா"
+  ],
+  "o_en": [
+   "Mudiyarasan",
+   "Suratha",
+   "N. Pichamurthy",
+   "C.S. Chellappa"
+  ],
+  "ans": "C",
+  "exp_en": "Kaattu Vaaththu is by N. Pichamurthy, a pioneer of Tamil free verse.",
+  "exp_ta": "'காட்டு வாத்து' ந. பிச்சமூர்த்தியின் கவிதைத் தொகுப்பு. அவர் புதுக்கவிதையின் முன்னோடிகளுள் ஒருவராகப் போற்றப்படுகிறார்."
+ },
+ {
+  "n": 47,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – குழந்தை இலக்கியம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'குழந்தைக் கவிஞர்' எனப் போற்றப்படுபவர் யார்?",
+  "q_en": "Who is hailed as the 'children's poet' (Kuzhanthai Kavignar)?",
+  "o_ta": [
+   "அழ. வள்ளியப்பா",
+   "கண்ணதாசன்",
+   "சுரதா",
+   "முடியரசன்"
+  ],
+  "o_en": [
+   "Azha. Valliappa",
+   "Kannadasan",
+   "Suratha",
+   "Mudiyarasan"
+  ],
+  "ans": "A",
+  "exp_en": "Azha. Valliappa, who wrote many songs for children (e.g. Malarum Ullam), is called the children's poet.",
+  "exp_ta": "குழந்தைகளுக்காக எளிய இனிய பாடல்கள் பல எழுதிய அழ. வள்ளியப்பா 'குழந்தைக் கவிஞர்' எனப் போற்றப்படுகிறார்; 'மலரும் உள்ளம்' அவரது நூல்."
+ },
+ {
+  "n": 48,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சிற்றிதழ்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'எழுத்து' என்னும் இலக்கிய இதழைத் தொடங்கி நடத்தியவரும், 'வாடிவாசல்' குறுநாவலின் ஆசிரியருமானவர் யார்?",
+  "q_en": "Who founded the literary magazine 'Ezhuthu' and wrote the novella 'Vaadivaasal'?",
+  "o_ta": [
+   "ந. பிச்சமூர்த்தி",
+   "தி. ஜானகிராமன்",
+   "சி.சு. செல்லப்பா",
+   "கல்கி"
+  ],
+  "o_en": [
+   "N. Pichamurthy",
+   "T. Janakiraman",
+   "C.S. Chellappa",
+   "Kalki"
+  ],
+  "ans": "C",
+  "exp_en": "C.S. Chellappa founded Ezhuthu, which gave space to free verse, and wrote Vaadivaasal, set around bull-taming.",
+  "exp_ta": "சி.சு. செல்லப்பா 'எழுத்து' இதழைத் தொடங்கிப் புதுக்கவிதைக்கு இடமளித்தார். ஏறுதழுவுதலைக் களமாகக் கொண்ட 'வாடிவாசல்' அவரது படைப்பு."
+ },
+ {
+  "n": 49,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கல்கி",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'பொன்னியின் செல்வன்' புதினத்தை எழுதிய கல்கியின் இயற்பெயர் யாது?",
+  "q_en": "What was the real name of Kalki, author of 'Ponniyin Selvan'?",
+  "o_ta": [
+   "தி. ஜானகிராமன்",
+   "ரா. கிருஷ்ணமூர்த்தி",
+   "பி.வி. அகிலாண்டம்",
+   "எஸ். ரங்கராஜன்"
+  ],
+  "o_en": [
+   "T. Janakiraman",
+   "R. Krishnamurthy",
+   "P.V. Akilandam",
+   "S. Rangarajan"
+  ],
+  "ans": "B",
+  "exp_en": "Kalki = R. Krishnamurthy. S. Rangarajan is Sujatha; P.V. Akilandam is Akilan.",
+  "exp_ta": "கல்கியின் இயற்பெயர் ரா. கிருஷ்ணமூர்த்தி. எஸ். ரங்கராஜன் – சுஜாதா; பி.வி. அகிலாண்டம் – அகிலன்."
+ },
+ {
+  "n": 50,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சிறப்புப் பெயர்கள்",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: தாராபாரதி 'கவிஞாயிறு' எனப் போற்றப்படுகிறார்.\nகூற்று 2: உடுமலை நாராயணகவி 'மக்கள் கவிஞர்' எனப் போற்றப்படுகிறார்.\nசரியானதைத் தேர்க.",
+  "q_en": "Statement 1: Tharabharathi is called 'Kavignayiru'.\nStatement 2: Udumalai Narayanakavi is called 'Makkal Kavignar'.\nChoose the correct answer.",
+  "o_ta": [
+   "1 மட்டும் சரி",
+   "2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only 1 is true",
+   "Only 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "A",
+  "exp_en": "Statement 1 is true. Udumalai Narayanakavi is called 'Pagutharivu Kavirayar'; 'Makkal Kavignar' is Pattukkottai Kalyanasundaram, so statement 2 is false.",
+  "exp_ta": "தாராபாரதி 'கவிஞாயிறு' எனப் போற்றப்படுகிறார் – சரி. உடுமலை நாராயணகவி 'பகுத்தறிவுக் கவிராயர்' எனப் போற்றப்படுகிறார்; 'மக்கள் கவிஞர்' என்பது பட்டுக்கோட்டை கல்யாணசுந்தரத்தைக் குறிக்கும். எனவே கூற்று 2 தவறு."
+ },
+ {
+  "n": 51,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதினம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'நாகம்மாள்' என்னும் புதினத்தின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote the novel 'Nagammal'?",
+  "o_ta": [
+   "சி.சு. செல்லப்பா",
+   "சுஜாதா",
+   "ஆர். சண்முகசுந்தரம்",
+   "அகிலன்"
+  ],
+  "o_en": [
+   "C.S. Chellappa",
+   "Sujatha",
+   "R. Shanmugasundaram",
+   "Akilan"
+  ],
+  "ans": "C",
+  "exp_en": "Nagammal (1942) by R. Shanmugasundaram, set in the Kongu region, is regarded as the first Tamil regional (vattara) novel.",
+  "exp_ta": "கொங்கு மண்ணைப் பின்னணியாகக் கொண்ட 'நாகம்மாள்' (1942) ஆர். சண்முகசுந்தரத்தின் புதினம்; தமிழின் முதல் வட்டாரப் புதினமாகக் கருதப்படுகிறது."
+ },
+ {
+  "n": 52,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சுஜாதா",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "அறிவியல் புனைகதைகளுக்குப் பெயர்பெற்ற எழுத்தாளர் 'சுஜாதா'வின் இயற்பெயர் யாது?",
+  "q_en": "What was the real name of the science-fiction writer 'Sujatha'?",
+  "o_ta": [
+   "துரைராசு",
+   "ரா. கிருஷ்ணமூர்த்தி",
+   "முத்தையா",
+   "எஸ். ரங்கராஜன்"
+  ],
+  "o_en": [
+   "Durairasu",
+   "R. Krishnamurthy",
+   "Muthiah",
+   "S. Rangarajan"
+  ],
+  "ans": "D",
+  "exp_en": "Sujatha was S. Rangarajan, who wrote under his wife's name. R. Krishnamurthy is Kalki; Muthiah is Kannadasan.",
+  "exp_ta": "சுஜாதாவின் இயற்பெயர் எஸ். ரங்கராஜன்; தம் மனைவியின் பெயரைப் புனைபெயராகக் கொண்டார். ரா. கிருஷ்ணமூர்த்தி – கல்கி; முத்தையா – கண்ணதாசன்."
+ },
+ {
+  "n": 53,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – குறுந்தொகை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நான்கு அடி முதல் எட்டு அடி வரையிலான பாடல்களைக் கொண்ட எட்டுத்தொகை நூல் எது?",
+  "q_en": "Which Ettuthokai anthology has poems of 4 to 8 lines?",
+  "o_ta": [
+   "அகநானூறு",
+   "குறுந்தொகை",
+   "நற்றிணை",
+   "ஐங்குறுநூறு"
+  ],
+  "o_en": [
+   "Akananuru",
+   "Kurunthokai",
+   "Natrinai",
+   "Ainkurunuru"
+  ],
+  "ans": "B",
+  "exp_en": "Kurunthokai 4–8 lines; Natrinai 9–12; Akananuru 13–31; Ainkurunuru 3–6.",
+  "exp_ta": "குறுந்தொகை – 4 முதல் 8 அடி; நற்றிணை – 9 முதல் 12 அடி; அகநானூறு – 13 முதல் 31 அடி; ஐங்குறுநூறு – 3 முதல் 6 அடி."
+ },
+ {
+  "n": 54,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பதிற்றுப்பத்து",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சேர மன்னர்கள் பதின்மரின் சிறப்புகளைப் பாடும் எட்டுத்தொகை நூல் எது?",
+  "q_en": "Which Ettuthokai work sings of ten Chera kings?",
+  "o_ta": [
+   "கலித்தொகை",
+   "பரிபாடல்",
+   "புறநானூறு",
+   "பதிற்றுப்பத்து"
+  ],
+  "o_en": [
+   "Kalithokai",
+   "Paripaadal",
+   "Purananuru",
+   "Pathitruppathu"
+  ],
+  "ans": "D",
+  "exp_en": "Pathitruppathu has ten decads on ten Chera kings. Purananuru covers many kings and chieftains.",
+  "exp_ta": "பதிற்றுப்பத்து பத்துச் சேர மன்னர்களைப் பற்றிப் பத்துப் பத்துப் பாடல்களாகப் பாடுகிறது. புறநானூறு மூவேந்தர், குறுநில மன்னர் எனப் பலரையும் பாடுகிறது."
+ },
+ {
+  "n": 55,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – ஆற்றுப்படை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'புலவராற்றுப்படை' என்னும் வேறு பெயர் கொண்ட பத்துப்பாட்டு நூல் எது?",
+  "q_en": "Which Pathuppaattu work is also called 'Pulavaraatruppadai'?",
+  "o_ta": [
+   "திருமுருகாற்றுப்படை",
+   "சிறுபாணாற்றுப்படை",
+   "மலைபடுகடாம்",
+   "பொருநராற்றுப்படை"
+  ],
+  "o_en": [
+   "Thirumurugaatruppadai",
+   "Sirupaanaatruppadai",
+   "Malaipadukadaam",
+   "Porunaraatruppadai"
+  ],
+  "ans": "A",
+  "exp_en": "Nakkeerar's Thirumurugaatruppadai guides a poet to Murugan, hence Pulavaraatruppadai. Malaipadukadaam is Koothar-aatruppadai.",
+  "exp_ta": "நக்கீரர் இயற்றிய திருமுருகாற்றுப்படை, முருகனிடம் புலவரை ஆற்றுப்படுத்துவதால் 'புலவராற்றுப்படை' எனவும் வழங்கப்படும். மலைபடுகடாம் 'கூத்தராற்றுப்படை' எனப்படும்."
+ },
+ {
+  "n": 56,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பட்டினப்பாலை",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "கடியலூர் உருத்திரங்கண்ணனார் இயற்றிய 'பட்டினப்பாலை'யின் பாட்டுடைத் தலைவன் யார்?",
+  "q_en": "Who is the hero of 'Pattinappaalai' by Kadiyalur Uruthirangannanar?",
+  "o_ta": [
+   "கரிகால் பெருவளத்தான்",
+   "நெடுஞ்செழியன்",
+   "தொண்டைமான் இளந்திரையன்",
+   "நன்னன்"
+  ],
+  "o_en": [
+   "Karikaal Peruvalaththaan",
+   "Nedunchezhiyan",
+   "Thondaiman Ilanthiraiyan",
+   "Nannan"
+  ],
+  "ans": "A",
+  "exp_en": "Pattinappaalai praises the Chola Karikaalan and Kaveripoompattinam. The same poet's Perumpaanaatruppadai praises Thondaiman Ilanthiraiyan.",
+  "exp_ta": "பட்டினப்பாலை சோழன் கரிகால் பெருவளத்தானையும் காவிரிப்பூம்பட்டினத்தையும் பாடுகிறது. அதே ஆசிரியரின் பெரும்பாணாற்றுப்படையின் தலைவன் தொண்டைமான் இளந்திரையன்."
+ },
+ {
+  "n": 57,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – ஐங்குறுநூறு",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "ஐங்குறுநூற்றில் உள்ள பாடல்களின் எண்ணிக்கை யாது?",
+  "q_en": "How many poems are in Ainkurunuru?",
+  "o_ta": [
+   "100",
+   "500",
+   "150",
+   "400"
+  ],
+  "o_en": [
+   "100",
+   "500",
+   "150",
+   "400"
+  ],
+  "ans": "B",
+  "exp_en": "Ainkurunuru has 100 poems for each of the five thinais = 500. Akananuru, Purananuru and Natrinai have 400 each.",
+  "exp_ta": "ஐந்து திணைகளுக்கும் திணைக்கு நூறு பாடல்கள் வீதம் ஐங்குறுநூற்றில் 500 பாடல்கள் உள்ளன. நானூறு என்னும் பெயர் கொண்ட நூல்கள் அகநானூறு, புறநானூறு, நற்றிணை (400)."
+ },
+ {
+  "n": 58,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – கலித்தொகை",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "கலிப்பாவால் அமைந்த 'கலித்தொகை'யைத் தொகுத்தவர் யார்?",
+  "q_en": "Who compiled 'Kalithokai', composed in the kalippaa metre?",
+  "o_ta": [
+   "உருத்திரசன்மன்",
+   "நல்லந்துவனார்",
+   "பூரிக்கோ",
+   "புலத்துறை முற்றிய கூடலூர் கிழார்"
+  ],
+  "o_en": [
+   "Uruthirasanman",
+   "Nallanthuvanar",
+   "Poorikko",
+   "Kudalur Kizhar"
+  ],
+  "ans": "B",
+  "exp_en": "Kalithokai was compiled by Nallanthuvanar. Poorikko compiled Kurunthokai, Uruthirasanman Akananuru, Kudalur Kizhar Ainkurunuru.",
+  "exp_ta": "கலித்தொகையைத் தொகுத்தவர் நல்லந்துவனார். குறுந்தொகையைத் தொகுத்தவர் பூரிக்கோ; அகநானூற்றைத் தொகுத்தவர் உருத்திரசன்மன்; ஐங்குறுநூற்றைத் தொகுத்தவர் கூடலூர் கிழார்."
+ },
+ {
+  "n": 59,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியம் – சிலப்பதிகாரம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சிலப்பதிகாரத்தில் உள்ள காதைகளின் எண்ணிக்கை யாது?",
+  "q_en": "How many kaathais (cantos) are in Silappathikaram?",
+  "o_ta": [
+   "3",
+   "13",
+   "30",
+   "33"
+  ],
+  "o_en": [
+   "3",
+   "13",
+   "30",
+   "33"
+  ],
+  "ans": "C",
+  "exp_en": "Silappathikaram has 3 kaandams (Puhar, Madurai, Vanji) and 30 kaathais.",
+  "exp_ta": "சிலப்பதிகாரம் புகார்க் காண்டம், மதுரைக் காண்டம், வஞ்சிக் காண்டம் என மூன்று காண்டங்களும் முப்பது காதைகளும் கொண்டது."
+ },
+ {
+  "n": 60,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியம் – மணிமேகலை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மணிமேகலை பெற்ற, எடுக்க எடுக்கக் குறையாமல் உணவு தரும் பாத்திரத்தின் பெயர் யாது?",
+  "q_en": "What was the name of Manimekalai's inexhaustible food bowl?",
+  "o_ta": [
+   "காமதேனு",
+   "சிந்தாமணி",
+   "கற்பகதரு",
+   "அமுதசுரபி"
+  ],
+  "o_en": [
+   "Kamadhenu",
+   "Chinthamani",
+   "Karpagatharu",
+   "Amuthasurabhi"
+  ],
+  "ans": "D",
+  "exp_en": "At Manipallavam Manimekalai received the Amuthasurabhi bowl and fed the hungry with it.",
+  "exp_ta": "மணிமேகலை, மணிபல்லவத் தீவில் உள்ள கோமுகிப் பொய்கையில் 'அமுதசுரபி' என்னும் அட்சய பாத்திரத்தைப் பெற்று, பசித்தோருக்கு உணவளித்தாள்."
+ }
+]

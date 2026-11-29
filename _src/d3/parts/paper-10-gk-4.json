@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Physics",
+  "topic": "Discoveries – X-rays",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "1895இல் X-கதிர்களைக் கண்டுபிடித்தவர்",
+  "q_en": "X-rays were discovered in 1895 by",
+  "o_ta": [
+   "ஹென்றி பெக்கரல்",
+   "மேரி கியூரி",
+   "எர்னஸ்ட் ரூதர்ஃபோர்டு",
+   "வில்ஹெம் ரான்ட்ஜன்"
+  ],
+  "o_en": [
+   "Henri Becquerel",
+   "Marie Curie",
+   "Ernest Rutherford",
+   "Wilhelm Röntgen"
+  ],
+  "ans": "D",
+  "exp_en": "Wilhelm Conrad Röntgen discovered X-rays in 1895 and won the first Nobel Prize in Physics (1901). Becquerel discovered radioactivity (1896).",
+  "exp_ta": "வில்ஹெம் கான்ராட் ரான்ட்ஜன் 1895இல் X-கதிர்களைக் கண்டுபிடித்தார்; முதல் இயற்பியல் நோபல் பரிசு (1901) பெற்றார். பெக்கரல் – கதிரியக்கம் (1896)."
+ },
+ {
+  "n": 62,
+  "subject": "Polity",
+  "topic": "Emergency – 44th Amendment",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தேசிய அவசரநிலை அறிவிப்புக்கான காரணமாக இருந்த 'உள்நாட்டுக் குழப்பம்' என்பதை 'ஆயுதக் கிளர்ச்சி' என மாற்றிய அரசமைப்புத் திருத்தம் எது?",
+  "q_en": "Which Constitutional Amendment replaced the words 'internal disturbance' with 'armed rebellion' as a ground for proclaiming a National Emergency?",
+  "o_ta": [
+   "44ஆவது திருத்தம்",
+   "42ஆவது திருத்தம்",
+   "38ஆவது திருத்தம்",
+   "52ஆவது திருத்தம்"
+  ],
+  "o_en": [
+   "44th Amendment",
+   "42nd Amendment",
+   "38th Amendment",
+   "52nd Amendment"
+  ],
+  "ans": "A",
+  "exp_en": "The 44th Amendment (1978) made this change and also required the Cabinet's written advice for an emergency. The 42nd (1976) is the 'mini-Constitution'; the 52nd (1985) is the anti-defection law.",
+  "exp_ta": "44ஆவது திருத்தம் (1978) இந்த மாற்றத்தைச் செய்தது; அமைச்சரவையின் எழுத்துப்பூர்வ ஆலோசனையையும் கட்டாயமாக்கியது. 42ஆவது (1976) – 'சிறு அரசமைப்பு'; 52ஆவது (1985) – கட்சித்தாவல் தடை."
+ },
+ {
+  "n": 63,
+  "subject": "Geography",
+  "topic": "Maps – Indian Standard Time",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "இந்தியத் திட்ட நேரக்கோடு (82°30′ கி) எந்த நகருக்கு அருகே செல்கிறது?",
+  "q_en": "The Standard Meridian of India (82°30′ E) passes close to which town?",
+  "o_ta": [
+   "வாரணாசி",
+   "மிர்சாபூர்",
+   "ஜபல்பூர்",
+   "நாக்பூர்"
+  ],
+  "o_en": [
+   "Varanasi",
+   "Mirzapur",
+   "Jabalpur",
+   "Nagpur"
+  ],
+  "ans": "B",
+  "exp_en": "The 82°30′ E meridian, used for Indian Standard Time (GMT + 5:30), passes near Mirzapur in Uttar Pradesh.",
+  "exp_ta": "இந்தியத் திட்ட நேரத்திற்கான (GMT + 5:30) 82°30′ கி தீர்க்கக்கோடு உத்தரப் பிரதேசத்தின் மிர்சாபூர் அருகே செல்கிறது."
+ },
+ {
+  "n": 64,
+  "subject": "Misc",
+  "topic": "Sports trophies",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பின்வருவனவற்றுள் (கோப்பை – விளையாட்டு) தவறாகப் பொருந்திய இணை எது?",
+  "q_en": "Which of the following pairs (trophy – sport) is NOT correctly matched?",
+  "o_ta": [
+   "டூராண்ட் கோப்பை – கால்பந்து",
+   "ரஞ்சி கோப்பை – கிரிக்கெட்",
+   "தாமஸ் கோப்பை – இறகுப்பந்து",
+   "ஆகா கான் கோப்பை – டென்னிஸ்"
+  ],
+  "o_en": [
+   "Durand Cup – Football",
+   "Ranji Trophy – Cricket",
+   "Thomas Cup – Badminton",
+   "Aga Khan Cup – Tennis"
+  ],
+  "ans": "D",
+  "exp_en": "The Aga Khan Cup is a hockey tournament. The Durand Cup (football), Ranji Trophy (cricket) and Thomas Cup (men's team badminton) are correctly matched.",
+  "exp_ta": "ஆகா கான் கோப்பை – வளைதடிப் பந்தாட்டம் (ஹாக்கி). மற்ற மூன்றும் சரியான இணைகள்."
+ },
+ {
+  "n": 65,
+  "subject": "Diet & Nutrition",
+  "topic": "Vitamins – deficiency diseases",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தோலழற்சி, வயிற்றுப்போக்கு, நினைவிழப்பு ஆகியவற்றை உடைய பெல்லாக்ரா நோய் எதன் குறைபாட்டால் ஏற்படுகிறது?",
+  "q_en": "Pellagra, marked by dermatitis, diarrhoea and dementia, is caused by the deficiency of",
+  "o_ta": [
+   "தயமின் (B1)",
+   "ரிபோஃபிளேவின் (B2)",
+   "நியாசின் (B3)",
+   "கோபாலமின் (B12)"
+  ],
+  "o_en": [
+   "Thiamine (B1)",
+   "Riboflavin (B2)",
+   "Niacin (B3)",
+   "Cobalamin (B12)"
+  ],
+  "ans": "C",
+  "exp_en": "Niacin (vitamin B3) deficiency causes pellagra – the '3 Ds'. Thiamine deficiency causes beriberi and B12 deficiency pernicious anaemia.",
+  "exp_ta": "நியாசின் (B3) குறைபாடு – பெல்லாக்ரா ('3D'). தயமின் குறைபாடு – பெரிபெரி; B12 குறைபாடு – பெர்னிஷியஸ் இரத்தசோகை."
+ },
+ {
+  "n": 66,
+  "subject": "Physics",
+  "topic": "Light – uses of mirrors",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. குவி ஆடிகள் நேரான, சிறிய பிம்பங்களைத் தந்து பரந்த பார்வைப் பரப்பை அளிப்பதால் வாகனங்களில் பின்னோக்கு ஆடிகளாகப் பயன்படுகின்றன.\nII. பற்களின் பெரிதாக்கப்பட்ட பிம்பத்தைக் காணப் பல் மருத்துவர்கள் குவி ஆடிகளைப் பயன்படுத்துகின்றனர்.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. Convex mirrors are used as rear-view mirrors in vehicles because they form erect, diminished images and give a wider field of view.\nII. Dentists use convex mirrors to see enlarged images of teeth.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct. II is wrong: dentists use concave mirrors, which give an enlarged erect image when the tooth is within the focal length.",
+  "exp_ta": "I சரி. II தவறு: பல் மருத்துவர்கள் குழி ஆடியைப் பயன்படுத்துகின்றனர்; பொருள் குவியத் தொலைவுக்குள் இருக்கும்போது அது பெரிதான நேரான பிம்பம் தரும்."
+ },
+ {
+  "n": 67,
+  "subject": "Chemistry",
+  "topic": "Alloys",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பின்வருவனவற்றுள் (உலோகக்கலவை – முக்கியக் கூறுகள்) தவறாகப் பொருந்திய இணை எது?",
+  "q_en": "Which of the following pairs (alloy – main constituents) is NOT correctly matched?",
+  "o_ta": [
+   "பித்தளை – தாமிரம் + துத்தநாகம்",
+   "ஜெர்மன் வெள்ளி – வெள்ளி + தாமிரம் + துத்தநாகம்",
+   "வெண்கலம் – தாமிரம் + வெள்ளீயம்",
+   "பற்றாசு – காரீயம் + வெள்ளீயம்"
+  ],
+  "o_en": [
+   "Brass – Copper + Zinc",
+   "German silver – Silver + Copper + Zinc",
+   "Bronze – Copper + Tin",
+   "Solder – Lead + Tin"
+  ],
+  "ans": "B",
+  "exp_en": "German silver contains no silver: it is copper, zinc and nickel. The other three pairs are correct.",
+  "exp_ta": "ஜெர்மன் வெள்ளியில் வெள்ளி இல்லை; அது தாமிரம், துத்தநாகம், நிக்கல் கலவை. மற்ற மூன்றும் சரி."
+ },
+ {
+  "n": 68,
+  "subject": "Geography",
+  "topic": "Disasters – cyclones in Tamil Nadu",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "டிசம்பர் 2016இல் சென்னை அருகே கரையைக் கடந்து நகரில் ஆயிரக்கணக்கான மரங்களை வேரோடு சாய்த்த புயல் எது?",
+  "q_en": "Which cyclone crossed the coast near Chennai in December 2016, uprooting thousands of trees in the city?",
+  "o_ta": [
+   "தானே",
+   "கஜா",
+   "வர்தா",
+   "நிவர்"
+  ],
+  "o_en": [
+   "Thane",
+   "Gaja",
+   "Vardah",
+   "Nivar"
+  ],
+  "ans": "C",
+  "exp_en": "Cyclone Vardah hit Chennai on 12 December 2016. Thane struck Cuddalore (2011), Gaja the delta districts (2018) and Nivar crossed near Puducherry (2020).",
+  "exp_ta": "வர்தா புயல் 12 டிசம்பர் 2016 அன்று சென்னையைத் தாக்கியது. தானே – கடலூர் (2011); கஜா – டெல்டா மாவட்டங்கள் (2018); நிவர் – புதுச்சேரி அருகே (2020)."
+ },
+ {
+  "n": 69,
+  "subject": "History",
+  "topic": "Pallavas – temple architecture",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "காஞ்சிபுரம் கைலாசநாதர் கோவிலைக் கட்டிய பல்லவ மன்னர்",
+  "q_en": "The Kailasanatha temple at Kanchipuram was built by the Pallava king",
+  "o_ta": [
+   "ராஜசிம்மன் (இரண்டாம் நரசிம்மவர்மன்)",
+   "முதலாம் மகேந்திரவர்மன்",
+   "முதலாம் நரசிம்மவர்மன்",
+   "முதலாம் ராஜராஜன்"
+  ],
+  "o_en": [
+   "Rajasimha (Narasimhavarman II)",
+   "Mahendravarman I",
+   "Narasimhavarman I",
+   "Rajaraja I"
+  ],
+  "ans": "A",
+  "exp_en": "Rajasimha (Narasimhavarman II) built the structural Kailasanatha temple and the Shore Temple. Narasimhavarman I is linked with the Mamallapuram rathas; Rajaraja I was a Chola king.",
+  "exp_ta": "ராஜசிம்மன் (இரண்டாம் நரசிம்மவர்மன்) கைலாசநாதர் கோவிலையும் கடற்கரைக் கோவிலையும் கட்டினார். முதலாம் நரசிம்மவர்மன் – மாமல்லபுர ரதங்கள்; ராஜராஜன் – சோழ மன்னர்."
+ },
+ {
+  "n": 70,
+  "subject": "Biology",
+  "topic": "Human brain",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "உடல் சமநிலையைப் பேணி, இயக்க ஒருங்கிணைப்பைச் செய்யும் மூளைப் பகுதி எது?",
+  "q_en": "Which part of the human brain maintains body balance and coordinates voluntary movements?",
+  "o_ta": [
+   "பெருமூளை",
+   "முகுளம்",
+   "ஹைப்போதலாமஸ்",
+   "சிறுமூளை"
+  ],
+  "o_en": [
+   "Cerebrum",
+   "Medulla oblongata",
+   "Hypothalamus",
+   "Cerebellum"
+  ],
+  "ans": "D",
+  "exp_en": "The cerebellum controls balance, posture and coordination. The medulla controls involuntary actions like breathing and heartbeat; the hypothalamus regulates temperature, hunger and thirst.",
+  "exp_ta": "சிறுமூளை சமநிலை, உடல்நிலை, இயக்க ஒருங்கிணைப்பைக் கட்டுப்படுத்தும். முகுளம் – சுவாசம், இதயத்துடிப்பு போன்ற தன்னிச்சையற்ற செயல்கள்; ஹைப்போதலாமஸ் – உடல் வெப்பம், பசி, தாகம்."
+ },
+ {
+  "n": 71,
+  "subject": "Economy",
+  "topic": "Taxation – GST Council",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "சரக்கு மற்றும் சேவை வரி (GST) மன்றம் அரசமைப்பின் எந்தச் சட்டப்பிரிவின் கீழ் அமைக்கப்பட்டுள்ளது?",
+  "q_en": "The GST Council is constituted under which Article of the Constitution?",
+  "o_ta": [
+   "சட்டப்பிரிவு 246A",
+   "சட்டப்பிரிவு 279A",
+   "சட்டப்பிரிவு 269A",
+   "சட்டப்பிரிவு 280"
+  ],
+  "o_en": [
+   "Article 246A",
+   "Article 279A",
+   "Article 269A",
+   "Article 280"
+  ],
+  "ans": "B",
+  "exp_en": "Article 279A (101st Amendment, 2016) provides for the GST Council chaired by the Union Finance Minister. Article 246A gives the power to levy GST and 269A deals with IGST on inter-State supply.",
+  "exp_ta": "சட்டப்பிரிவு 279A (101ஆவது திருத்தம், 2016) – மத்திய நிதி அமைச்சர் தலைமையிலான GST மன்றம். 246A – GST விதிக்கும் அதிகாரம்; 269A – மாநிலங்களிடை IGST."
+ },
+ {
+  "n": 72,
+  "subject": "Environment",
+  "topic": "Climate change – greenhouse gases",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "புதைபடிவ எரிபொருள்களை எரிப்பதால் வெளியாகி, மனிதச் செயல்களால் ஏற்படும் புவி வெப்பமயமாதலுக்கு மிக அதிகம் பங்களிக்கும் பசுமைக்குடில் வாயு எது?",
+  "q_en": "Which greenhouse gas released by burning fossil fuels contributes the most to human-caused global warming?",
+  "o_ta": [
+   "கார்பன் டை ஆக்சைடு",
+   "மீத்தேன்",
+   "நைட்ரஸ் ஆக்சைடு",
+   "சல்பர் ஹெக்சாஃபுளூரைடு"
+  ],
+  "o_en": [
+   "Carbon dioxide",
+   "Methane",
+   "Nitrous oxide",
+   "Sulphur hexafluoride"
+  ],
+  "ans": "A",
+  "exp_en": "CO2 is the largest contributor because of the huge quantities emitted. Methane is more potent per molecule but is emitted in far smaller amounts.",
+  "exp_ta": "அதிக அளவில் வெளியாவதால் CO2 மிகப்பெரிய பங்களிப்பாளர். மீத்தேன் மூலக்கூறுக்கு வீரியம் அதிகம் என்றாலும் வெளியாகும் அளவு மிகக் குறைவு."
+ },
+ {
+  "n": 73,
+  "subject": "Misc",
+  "topic": "Important days",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சர்வதேச யோகா தினம் ஆண்டுதோறும் கடைப்பிடிக்கப்படும் நாள்",
+  "q_en": "International Day of Yoga is observed every year on",
+  "o_ta": [
+   "மார்ச் 21",
+   "ஜூன் 5",
+   "ஜூலை 11",
+   "ஜூன் 21"
+  ],
+  "o_en": [
+   "21 March",
+   "5 June",
+   "11 July",
+   "21 June"
+  ],
+  "ans": "D",
+  "exp_en": "The UN declared 21 June (the summer solstice) as International Day of Yoga in 2014. 5 June is World Environment Day and 11 July World Population Day.",
+  "exp_ta": "2014இல் ஐ.நா. ஜூன் 21ஐ (கோடைக் கதிர்த்திருப்பம்) சர்வதேச யோகா தினமாக அறிவித்தது. ஜூன் 5 – உலகச் சுற்றுச்சூழல் தினம்; ஜூலை 11 – உலக மக்கள்தொகை தினம்."
+ },
+ {
+  "n": 74,
+  "subject": "Physics",
+  "topic": "SI units – electricity and magnetism",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "SI அலகை இயற்பியல் அளவுடன் பொருத்துக:\nபட்டியல் I:\na) டெஸ்லா\nb) வெபர்\nc) ஹென்றி\nd) ஃபாரடு\nபட்டியல் II:\n1. மின்தேக்குத் திறன்\n2. காந்தப் பாயம்\n3. தன் மின்தூண்டல் எண்\n4. காந்தப் பாய அடர்த்தி",
+  "q_en": "Match the SI unit with the physical quantity:\nList I:\na) Tesla\nb) Weber\nc) Henry\nd) Farad\nList II:\n1. Capacitance\n2. Magnetic flux\n3. Self-inductance\n4. Magnetic flux density",
+  "o_ta": [
+   "a-2, b-4, c-3, d-1",
+   "a-4, b-2, c-1, d-3",
+   "a-4, b-3, c-2, d-1",
+   "a-4, b-2, c-3, d-1"
+  ],
+  "o_en": [
+   "a-2, b-4, c-3, d-1",
+   "a-4, b-2, c-1, d-3",
+   "a-4, b-3, c-2, d-1",
+   "a-4, b-2, c-3, d-1"
+  ],
+  "ans": "D",
+  "exp_en": "Tesla = Wb/m² (magnetic flux density); weber = magnetic flux; henry = inductance; farad = capacitance. Option A swaps tesla and weber, the usual trap.",
+  "exp_ta": "டெஸ்லா = Wb/m² (காந்தப் பாய அடர்த்தி); வெபர் – காந்தப் பாயம்; ஹென்றி – மின்தூண்டல்; ஃபாரடு – மின்தேக்குத் திறன். விடை A இல் டெஸ்லா, வெபர் மாறியுள்ளன."
+ },
+ {
+  "n": 75,
+  "subject": "Geography",
+  "topic": "Atmosphere – layers",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தீங்கான புற ஊதாக் கதிர்களை உறிஞ்சும் ஓசோன் படலம் முக்கியமாக எந்த அடுக்கில் உள்ளது?",
+  "q_en": "The ozone layer that absorbs harmful ultraviolet rays lies mainly in the",
+  "o_ta": [
+   "அடிவளிமண்டலம்",
+   "மீள்வளிமண்டலம் (ஸ்ட்ராட்டோஸ்பியர்)",
+   "இடைவளிமண்டலம்",
+   "வெப்பவளிமண்டலம்"
+  ],
+  "o_en": [
+   "Troposphere",
+   "Stratosphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "ans": "B",
+  "exp_en": "The ozone layer lies in the stratosphere, roughly 15–35 km above the Earth. Weather phenomena occur in the troposphere.",
+  "exp_ta": "ஓசோன் படலம் மீள்வளிமண்டலத்தில் (சுமார் 15–35 கி.மீ. உயரத்தில்) உள்ளது. வானிலை நிகழ்வுகள் அடிவளிமண்டலத்தில் நிகழும்."
+ },
+ {
+  "n": 76,
+  "subject": "Current Affairs",
+  "topic": "Sports – ICC Women's ODI World Cup 2025",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. 2 நவம்பர் 2025 அன்று நவி மும்பையில் நடந்த இறுதிப் போட்டியில் தென் ஆப்பிரிக்காவை வீழ்த்தி இந்தியா ICC மகளிர் ஒருநாள் உலகக் கோப்பை 2025ஐ வென்றது.\nII. இது இந்தியாவின் இரண்டாவது மகளிர் ஒருநாள் உலகக் கோப்பை வெற்றி.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. India won the ICC Women's ODI World Cup 2025 by defeating South Africa in the final at Navi Mumbai on 2 November 2025.\nII. This was India's second Women's ODI World Cup title.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct: India, led by Harmanpreet Kaur, beat South Africa by 52 runs at DY Patil Stadium. II is wrong: it was India's first Women's ODI World Cup title (they had lost the 2005 and 2017 finals).",
+  "exp_ta": "I சரி: ஹர்மன்ப்ரீத் கவுர் தலைமையிலான இந்தியா டி.ஒய். பாட்டீல் மைதானத்தில் தென் ஆப்பிரிக்காவை 52 ரன்களில் வென்றது. II தவறு: இது இந்தியாவின் முதல் மகளிர் ஒருநாள் உலகக் கோப்பை (2005, 2017 இறுதிகளில் தோற்றது)."
+ },
+ {
+  "n": 77,
+  "subject": "Biology",
+  "topic": "Diseases and pathogens",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பின்வருவனவற்றுள் (நோய் – நோய்க்கிருமி வகை) தவறாகப் பொருந்திய இணை எது?",
+  "q_en": "Which of the following pairs (disease – type of pathogen) is NOT correctly matched?",
+  "o_ta": [
+   "மலேரியா – புரோட்டோசோவா",
+   "டைபாய்டு – பாக்டீரியா",
+   "படர்தாமரை – பாக்டீரியா",
+   "போலியோ – வைரஸ்"
+  ],
+  "o_en": [
+   "Malaria – Protozoan",
+   "Typhoid – Bacterium",
+   "Ringworm – Bacterium",
+   "Polio – Virus"
+  ],
+  "ans": "C",
+  "exp_en": "Ringworm is a fungal infection of the skin, not bacterial. Malaria (Plasmodium), typhoid (Salmonella typhi) and polio (poliovirus) are correctly matched.",
+  "exp_ta": "படர்தாமரை பூஞ்சைத் தொற்று; பாக்டீரியா அல்ல. மலேரியா (பிளாஸ்மோடியம்), டைபாய்டு (சால்மோனெல்லா டைஃபி), போலியோ (போலியோ வைரஸ்) சரியானவை."
+ },
+ {
+  "n": 78,
+  "subject": "Polity",
+  "topic": "Fundamental Duties",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "அடிப்படைக் கடமைகள் (சட்டப்பிரிவு 51A) எந்தத் திருத்தத்தின் மூலம் அரசமைப்பில் சேர்க்கப்பட்டன?",
+  "q_en": "Fundamental Duties (Article 51A) were added to the Constitution by which Amendment?",
+  "o_ta": [
+   "44ஆவது திருத்தம், 1978",
+   "42ஆவது திருத்தம், 1976",
+   "73ஆவது திருத்தம், 1992",
+   "74ஆவது திருத்தம், 1992"
+  ],
+  "o_en": [
+   "44th Amendment, 1978",
+   "42nd Amendment, 1976",
+   "73rd Amendment, 1992",
+   "74th Amendment, 1992"
+  ],
+  "ans": "B",
+  "exp_en": "The 42nd Amendment (1976), on the Swaran Singh Committee's advice, added ten Fundamental Duties; the 86th Amendment (2002) added the eleventh.",
+  "exp_ta": "ஸ்வரண் சிங் குழுவின் பரிந்துரைப்படி 42ஆவது திருத்தம் (1976) பத்து அடிப்படைக் கடமைகளைச் சேர்த்தது; 86ஆவது திருத்தம் (2002) பதினொன்றாவதைச் சேர்த்தது."
+ },
+ {
+  "n": 79,
+  "subject": "Geography",
+  "topic": "India – rivers",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "உலகின் மிகப்பெரிய ஆற்றுத் தீவுகளில் ஒன்றான மாஜுலி எந்த ஆற்றில் உள்ளது?",
+  "q_en": "Majuli, one of the largest river islands in the world, lies in which river?",
+  "o_ta": [
+   "பிரம்மபுத்திரா",
+   "கங்கை",
+   "கோதாவரி",
+   "சிந்து"
+  ],
+  "o_en": [
+   "Brahmaputra",
+   "Ganga",
+   "Godavari",
+   "Indus"
+  ],
+  "ans": "A",
+  "exp_en": "Majuli is in the Brahmaputra in Assam and became India's first island district in 2016.",
+  "exp_ta": "மாஜுலி அசாமில் பிரம்மபுத்திரா ஆற்றில் உள்ளது; 2016இல் இந்தியாவின் முதல் தீவு மாவட்டமானது."
+ },
+ {
+  "n": 80,
+  "subject": "Misc",
+  "topic": "Tamil Nadu – state symbols",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தமிழ்நாடு அரசின் இலச்சினையில் இடம்பெற்றுள்ள கோபுரம் எந்தக் கோவிலுடையது?",
+  "q_en": "The emblem of the Government of Tamil Nadu depicts the gopuram of which temple?",
+  "o_ta": [
+   "மீனாட்சி அம்மன் கோவில், மதுரை",
+   "பெருவுடையார் கோவில், தஞ்சாவூர்",
+   "ஆண்டாள் கோவில், திருவில்லிபுத்தூர்",
+   "அரங்கநாதர் கோவில், திருவரங்கம்"
+  ],
+  "o_en": [
+   "Meenakshi Amman temple, Madurai",
+   "Brihadeeswarar temple, Thanjavur",
+   "Andal temple, Srivilliputhur",
+   "Ranganathaswamy temple, Srirangam"
+  ],
+  "ans": "C",
+  "exp_en": "The State emblem shows the gopuram of the Andal temple at Srivilliputhur with the motto 'Vaymaiye Vellum'. The Srirangam rajagopuram is taller but is not on the emblem.",
+  "exp_ta": "மாநில இலச்சினையில் திருவில்லிபுத்தூர் ஆண்டாள் கோவில் கோபுரமும் 'வாய்மையே வெல்லும்' என்ற வாசகமும் உள்ளன. திருவரங்க ராஜகோபுரம் உயரமானது; ஆனால் இலச்சினையில் இல்லை."
+ }
+]

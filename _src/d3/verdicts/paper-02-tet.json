@@ -1,0 +1,602 @@
+[
+{
+"id": "P02-TET-1",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-2",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-3",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-4",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-5",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-6",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-7",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-8",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-9",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-10",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-11",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-12",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-13",
+"pick": "D",
+"conf": "medium",
+"note": "Could be uruvagam; simile compound 'malar pondra kai' chosen."
+},
+{
+"id": "P02-TET-14",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-15",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-16",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-17",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-18",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-19",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-20",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-21",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-22",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-23",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-24",
+"pick": "B",
+"conf": "medium",
+"note": "Eduthukkattu uvamai vs uvamai; standard key is eduthukkattu."
+},
+{
+"id": "P02-TET-25",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-26",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-27",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-28",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-29",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-30",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-31",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-32",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-33",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-34",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-35",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-36",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-37",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-38",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-39",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-40",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-41",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-42",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-43",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-44",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-45",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-46",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-47",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-48",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-49",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-50",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-51",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-52",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-53",
+"pick": "A",
+"conf": "medium",
+"note": "Paripaadal usually cited as agam+puram mix; Kalithogai/others agam only."
+},
+{
+"id": "P02-TET-54",
+"pick": "D",
+"conf": "medium",
+"note": "Count depends on whether Malaipadukadam is counted; standard five."
+},
+{
+"id": "P02-TET-55",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-56",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-57",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-58",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-59",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-60",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-61",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-62",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-63",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-64",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-65",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-66",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-67",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-68",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-69",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-70",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-71",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-72",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-73",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-74",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-75",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-76",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-77",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-78",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-79",
+"pick": "A",
+"conf": "medium",
+"note": "Kumarila Bhattar usually credited with first 'Dravida' use."
+},
+{
+"id": "P02-TET-80",
+"pick": "B",
+"conf": "medium",
+"note": "Sutra is in Nannool (Pothuviyal); Tholkappiyam also similar."
+},
+{
+"id": "P02-TET-81",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-82",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-83",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-84",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-85",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-86",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-87",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-88",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-89",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-90",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-91",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-92",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-93",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-94",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-95",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-96",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-97",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-98",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-99",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P02-TET-100",
+"pick": "C",
+"conf": "high",
+"note": ""
+}
+]

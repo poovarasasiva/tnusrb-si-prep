@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Physics",
+  "topic": "Work",
+  "diff": "E",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. சீரான வட்ட இயக்கத்தில் உள்ள பொருளின் மீது மையநோக்கு விசை செய்யும் வேலை சுழி ஆகும்.\nII. வேலையின் SI அலகான ஜூல் என்பது ஒரு நியூட்டன்-மீட்டருக்குச் சமம்.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. The work done by the centripetal force on a body in uniform circular motion is zero.\nII. The SI unit of work, the joule, equals one newton-metre.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Centripetal force acts along the radius, perpendicular to the velocity, so W = Fs cos 90° = 0 (I true). 1 J = 1 N × 1 m (II true).",
+  "exp_ta": "மையநோக்கு விசை ஆரத்தின் வழியே, திசைவேகத்திற்குச் செங்குத்தாகச் செயல்படுவதால் W = Fs cos 90° = 0 (I சரி). 1 J = 1 N × 1 m (II சரி)."
+ },
+ {
+  "n": 2,
+  "subject": "Geography",
+  "topic": "Oceans – trenches",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "புவியின் மிக ஆழமான இடமான சேலஞ்சர் ஆழம் (Challenger Deep) அமைந்துள்ள இடம்",
+  "q_en": "The Challenger Deep, the deepest known point on Earth, lies in the",
+  "o_ta": [
+   "மரியானா அகழி, பசிபிக் பெருங்கடல்",
+   "போர்ட்டோ ரிக்கோ அகழி, அட்லாண்டிக் பெருங்கடல்",
+   "ஜாவா அகழி, இந்தியப் பெருங்கடல்",
+   "டோங்கா அகழி, இந்தியப் பெருங்கடல்"
+  ],
+  "o_en": [
+   "Mariana Trench, Pacific Ocean",
+   "Puerto Rico Trench, Atlantic Ocean",
+   "Java Trench, Indian Ocean",
+   "Tonga Trench, Indian Ocean"
+  ],
+  "ans": "A",
+  "exp_en": "Challenger Deep (about 11 km deep) is at the southern end of the Mariana Trench in the western Pacific. Puerto Rico and Java trenches are the deepest of the Atlantic and Indian Oceans respectively; the Tonga Trench is in the Pacific, not the Indian Ocean.",
+  "exp_ta": "சேலஞ்சர் ஆழம் (சுமார் 11 கி.மீ.) மேற்கு பசிபிக்கில் உள்ள மரியானா அகழியின் தென்முனையில் உள்ளது. போர்ட்டோ ரிக்கோ, ஜாவா அகழிகள் முறையே அட்லாண்டிக், இந்தியப் பெருங்கடல்களின் மிக ஆழமான பகுதிகள்; டோங்கா அகழி பசிபிக்கில் உள்ளது."
+ },
+ {
+  "n": 3,
+  "subject": "History",
+  "topic": "Pallavas – capital",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பல்லவர்களின் தலைநகரம் எது?",
+  "q_en": "Which city was the capital of the Pallavas?",
+  "o_ta": [
+   "உறையூர்",
+   "வஞ்சி",
+   "காஞ்சிபுரம்",
+   "தஞ்சாவூர்"
+  ],
+  "o_en": [
+   "Uraiyur",
+   "Vanji",
+   "Kanchipuram",
+   "Thanjavur"
+  ],
+  "ans": "C",
+  "exp_en": "Kanchipuram was the Pallava capital. Uraiyur was an early Chola capital, Vanji the Chera capital, and Thanjavur the capital of the later (imperial) Cholas.",
+  "exp_ta": "காஞ்சிபுரம் பல்லவர்களின் தலைநகரம். உறையூர் – முற்காலச் சோழர், வஞ்சி – சேரர், தஞ்சாவூர் – பிற்காலச் சோழர் தலைநகரங்கள்."
+ },
+ {
+  "n": 4,
+  "subject": "Polity",
+  "topic": "President – qualifications",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இந்தியக் குடியரசுத் தலைவராகத் தேர்ந்தெடுக்கப்படக் குறைந்தபட்ச வயது",
+  "q_en": "What is the minimum age required to be elected as the President of India?",
+  "o_ta": [
+   "25 வயது",
+   "30 வயது",
+   "40 வயது",
+   "35 வயது"
+  ],
+  "o_en": [
+   "25 years",
+   "30 years",
+   "40 years",
+   "35 years"
+  ],
+  "ans": "D",
+  "exp_en": "Article 58 requires the President to have completed 35 years. 25 is for Lok Sabha membership and 30 for Rajya Sabha membership.",
+  "exp_ta": "சரத்து 58-இன்படி குடியரசுத் தலைவர் 35 வயது நிறைவடைந்திருக்க வேண்டும். மக்களவை உறுப்பினருக்கு 25, மாநிலங்களவை உறுப்பினருக்கு 30 வயது."
+ },
+ {
+  "n": 5,
+  "subject": "Chemistry",
+  "topic": "Chemical bonding – sigma and pi bonds",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "ஈத்தீன் (C₂H₄) மூலக்கூறு ஒன்றில் உள்ள சிக்மா (σ), பை (π) பிணைப்புகளின் எண்ணிக்கை",
+  "q_en": "How many sigma (σ) and pi (π) bonds are present in one molecule of ethene (C₂H₄)?",
+  "o_ta": [
+   "4 σ, 2 π",
+   "5 σ, 1 π",
+   "6 σ, 0 π",
+   "3 σ, 2 π"
+  ],
+  "o_en": [
+   "4 σ and 2 π",
+   "5 σ and 1 π",
+   "6 σ and 0 π",
+   "3 σ and 2 π"
+  ],
+  "ans": "B",
+  "exp_en": "Four C–H bonds (4 σ) + one C=C double bond (1 σ + 1 π) = 5 σ and 1 π. Shortcut: every single bond is σ; a double bond adds exactly one π.",
+  "exp_ta": "நான்கு C–H பிணைப்புகள் (4 σ) + ஒரு C=C இரட்டைப் பிணைப்பு (1 σ + 1 π) = 5 σ, 1 π. ஒவ்வொரு ஒற்றைப் பிணைப்பும் σ; இரட்டைப் பிணைப்பு ஒரு π-ஐச் சேர்க்கும்."
+ },
+ {
+  "n": 6,
+  "subject": "Physics",
+  "topic": "Kinetic energy – numerical",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "2 கி.கி. நிறையுள்ள பொருள் 10 மீ/வி திசைவேகத்தில் இயங்குகிறது. அதன் இயக்க ஆற்றல்",
+  "q_en": "A body of mass 2 kg moves with a velocity of 10 m/s. Its kinetic energy is",
+  "o_ta": [
+   "20 J",
+   "200 J",
+   "100 J",
+   "50 J"
+  ],
+  "o_en": [
+   "20 J",
+   "200 J",
+   "100 J",
+   "50 J"
+  ],
+  "ans": "C",
+  "exp_en": "KE = ½mv² = ½ × 2 × 10² = 100 J. Trap: forgetting ½ gives 200 J; using mv gives 20 J (that is momentum).",
+  "exp_ta": "இயக்க ஆற்றல் = ½mv² = ½ × 2 × 10² = 100 J. ½-ஐ மறந்தால் 200 J; mv = 20 என்பது உந்தம்."
+ },
+ {
+  "n": 7,
+  "subject": "Biology",
+  "topic": "Blood groups",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'எல்லோருக்கும் கொடையாளர்' (universal donor) என அழைக்கப்படுபவரின் இரத்த வகை",
+  "q_en": "A person with which blood group is called a 'universal donor'?",
+  "o_ta": [
+   "O நெகட்டிவ்",
+   "AB பாசிட்டிவ்",
+   "A நெகட்டிவ்",
+   "B பாசிட்டிவ்"
+  ],
+  "o_en": [
+   "O negative",
+   "AB positive",
+   "A negative",
+   "B positive"
+  ],
+  "ans": "A",
+  "exp_en": "O-negative red cells carry no A, B or Rh(D) antigen, so they can be given to anyone in an emergency. AB positive is the universal recipient.",
+  "exp_ta": "O நெகட்டிவ் இரத்தச் சிவப்பணுக்களில் A, B, Rh(D) எதிர்ப்பொருள் தூண்டிகள் இல்லாததால் யாருக்கும் வழங்கலாம். AB பாசிட்டிவ் – எல்லோரிடமிருந்தும் பெறுபவர்."
+ },
+ {
+  "n": 8,
+  "subject": "Geography",
+  "topic": "Ocean currents – match",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "கடல் நீரோட்டங்களை அவற்றின் விவரத்துடன் பொருத்துக:\na. ஹம்போல்ட் (பெரு) நீரோட்டம் – 1. ஜப்பான் அருகே வெப்ப நீரோட்டம்\nb. குரோஷியோ நீரோட்டம் – 2. தென் அமெரிக்க மேற்குக் கடற்கரை அருகே குளிர் நீரோட்டம்\nc. அகுல்ஹாஸ் நீரோட்டம் – 3. தென்மேற்கு ஆப்பிரிக்கா அருகே குளிர் நீரோட்டம்\nd. பெங்குலா நீரோட்டம் – 4. தென்கிழக்கு ஆப்பிரிக்கா அருகே வெப்ப நீரோட்டம்",
+  "q_en": "Match the ocean currents with their description:\na. Humboldt (Peru) Current – 1. Warm current off Japan\nb. Kuroshio Current – 2. Cold current off the west coast of South America\nc. Agulhas Current – 3. Cold current off south-west Africa\nd. Benguela Current – 4. Warm current off south-east Africa",
+  "o_ta": [
+   "a-1, b-2, c-3, d-4",
+   "a-2, b-1, c-4, d-3",
+   "a-2, b-1, c-3, d-4",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-1, b-2, c-3, d-4",
+   "a-2, b-1, c-4, d-3",
+   "a-2, b-1, c-3, d-4",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "B",
+  "exp_en": "Rule of thumb: currents on the west coasts of continents (Humboldt, Benguela) are cold; those on east coasts (Kuroshio, Agulhas) are warm.",
+  "exp_ta": "பொது விதி: கண்டங்களின் மேற்குக் கடற்கரை நீரோட்டங்கள் (ஹம்போல்ட், பெங்குலா) குளிர்ந்தவை; கிழக்குக் கடற்கரை நீரோட்டங்கள் (குரோஷியோ, அகுல்ஹாஸ்) வெப்பமானவை."
+ },
+ {
+  "n": 9,
+  "subject": "Economy",
+  "topic": "GST – nature of the tax",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இந்தியாவின் GST-ஐச் சிறப்பாக விவரிப்பது",
+  "q_en": "GST in India is best described as a",
+  "o_ta": [
+   "நுகர்வு நடைபெறும் இடத்தை அடிப்படையாகக் கொண்ட நுகர்வு வரி",
+   "உற்பத்தி நடைபெறும் இடத்தை அடிப்படையாகக் கொண்ட உற்பத்தி வரி",
+   "வருமானத்தின் மீதான நேரடி வரி",
+   "மத்திய அரசு மட்டும் விதிக்கும் வரி"
+  ],
+  "o_en": [
+   "destination-based consumption tax",
+   "origin-based production tax",
+   "direct tax on income",
+   "tax levied only by the Union"
+  ],
+  "ans": "A",
+  "exp_en": "GST is an indirect, destination-based tax on consumption: the tax revenue goes to the state where the goods or services are finally consumed. It is levied concurrently by the Centre (CGST) and the States (SGST).",
+  "exp_ta": "GST ஒரு மறைமுக, நுகர்வு நடைபெறும் இடத்தை அடிப்படையாகக் கொண்ட வரி; வரி வருவாய் பொருள்/சேவை நுகரப்படும் மாநிலத்துக்குச் செல்கிறது. மத்திய அரசு (CGST), மாநிலங்கள் (SGST) இரண்டும் ஒரே நேரத்தில் விதிக்கின்றன."
+ },
+ {
+  "n": 10,
+  "subject": "Diet & Nutrition",
+  "topic": "Minerals – iodine",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "உணவில் எந்தக் கனிமச்சத்துக் குறைபாட்டால் முன்கழுத்துக் கழலை (goitre) ஏற்படுகிறது?",
+  "q_en": "Deficiency of which mineral in the diet causes goitre?",
+  "o_ta": [
+   "கால்சியம்",
+   "இரும்பு",
+   "அயோடின்",
+   "சோடியம்"
+  ],
+  "o_en": [
+   "Calcium",
+   "Iron",
+   "Iodine",
+   "Sodium"
+  ],
+  "ans": "C",
+  "exp_en": "Iodine is needed to make thyroxine; its lack enlarges the thyroid gland (goitre). Iodised salt prevents it. Iron deficiency causes anaemia; calcium deficiency affects bones and teeth.",
+  "exp_ta": "தைராக்சின் உருவாக அயோடின் தேவை; அது குறைந்தால் தைராய்டு சுரப்பி பெரிதாகிறது (முன்கழுத்துக் கழலை). அயோடின் கலந்த உப்பு இதைத் தடுக்கும்."
+ },
+ {
+  "n": 11,
+  "subject": "Current Affairs",
+  "topic": "Chief Justice of India 2025",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "நீதிபதி சூர்ய காந்த் குறித்த பின்வரும் கூற்றுகளைக் கவனி:\nI. அவர் 2025 நவம்பர் 24 அன்று இந்தியாவின் 53-ஆவது தலைமை நீதிபதியாகப் பதவியேற்றார்.\nII. அவருக்கு இந்தியக் குடியரசுத் துணைத் தலைவர் பதவிப்பிரமாணம் செய்து வைத்தார்.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements about Justice Surya Kant:\nI. He was sworn in as the 53rd Chief Justice of India on 24 November 2025.\nII. The oath of office was administered to him by the Vice-President of India.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "Justice Surya Kant succeeded Justice B.R. Gavai as the 53rd CJI on 24 Nov 2025. The oath was administered by President Droupadi Murmu at Rashtrapati Bhavan, so II is wrong (the President appoints the CJI under Art. 124(2)).",
+  "exp_ta": "நீதிபதி பி.ஆர். கவாய்க்குப் பின் நீதிபதி சூர்ய காந்த் 2025 நவம்பர் 24 அன்று 53-ஆவது தலைமை நீதிபதியானார். குடியரசுத் தலைவர் திரௌபதி முர்மு பதவிப்பிரமாணம் செய்து வைத்தார்; எனவே II தவறு."
+ },
+ {
+  "n": 12,
+  "subject": "Physics",
+  "topic": "Power – numerical",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒருவர் 50 கி.கி. சுமையை 5 வினாடிகளில் 10 மீ உயரத்திற்குத் தூக்குகிறார். அவரது திறன் என்ன? (g = 10 மீ/வி²)",
+  "q_en": "A man lifts a 50 kg load to a height of 10 m in 5 seconds. What is his power? (g = 10 m/s²)",
+  "o_ta": [
+   "1000 W",
+   "500 W",
+   "2500 W",
+   "100 W"
+  ],
+  "o_en": [
+   "1000 W",
+   "500 W",
+   "2500 W",
+   "100 W"
+  ],
+  "ans": "A",
+  "exp_en": "P = mgh / t = 50 × 10 × 10 / 5 = 5000 / 5 = 1000 W (1 kW). Trap: 5000 J is the work, not the power.",
+  "exp_ta": "திறன் = mgh / t = 50 × 10 × 10 / 5 = 1000 W. 5000 J என்பது வேலை; திறன் அல்ல."
+ },
+ {
+  "n": 13,
+  "subject": "Environment",
+  "topic": "Montreal Protocol",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மாண்ட்ரியல் நெறிமுறை (1987) படிப்படியாக நீக்க முயல்வது",
+  "q_en": "The Montreal Protocol (1987) aims to phase out",
+  "o_ta": [
+   "கார்பன் வரவுகள் மூலம் பசுமைக்குடில் வாயுக்கள்",
+   "அபாயகரக் கழிவு வணிகம்",
+   "ஓசோன் படலத்தைச் சிதைக்கும் பொருள்கள்",
+   "அழியும் நிலை உயிரினங்களின் வணிகம்"
+  ],
+  "o_en": [
+   "greenhouse gases through carbon credits",
+   "hazardous waste trade",
+   "ozone-depleting substances",
+   "trade in endangered species"
+  ],
+  "ans": "C",
+  "exp_en": "The Montreal Protocol controls CFCs, halons and other ozone-depleting substances. Carbon credits come from the Kyoto Protocol, hazardous waste from the Basel Convention, and species trade from CITES.",
+  "exp_ta": "மாண்ட்ரியல் நெறிமுறை CFC, ஹேலான் போன்ற ஓசோன் சிதைப்பான்களைக் கட்டுப்படுத்துகிறது. கார்பன் வரவு – கியோட்டோ, அபாயகரக் கழிவு – பாசல், உயிரின வணிகம் – CITES."
+ },
+ {
+  "n": 14,
+  "subject": "Geography",
+  "topic": "Oceans – Sargasso Sea",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. வட அட்லாண்டிக்கில் உள்ள சர்காசோ கடலுக்கு நிலக் கடற்கரை இல்லை.\nII. வளைகுடா நீரோட்டம், கேனரி நீரோட்டம் உள்ளிட்ட கடிகாரத் திசைச் சுழல் நீரோட்டங்களால் அது சூழப்பட்டுள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. The Sargasso Sea in the North Atlantic is a sea with no land coastline.\nII. It is bounded by a clockwise ring of currents that includes the Gulf Stream and the Canary Current.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "The Sargasso Sea is the only sea defined by currents, not land: the Gulf Stream, North Atlantic Current, Canary Current and North Atlantic Equatorial Current form its clockwise gyre. Both statements are correct.",
+  "exp_ta": "நிலத்தால் அல்லாமல் நீரோட்டங்களால் வரையறுக்கப்படும் ஒரே கடல் சர்காசோ. வளைகுடா, வட அட்லாண்டிக், கேனரி, வட நிலநடுக்கோட்டு நீரோட்டங்கள் அதைச் சுற்றியுள்ளன. இரண்டும் சரி."
+ },
+ {
+  "n": 15,
+  "subject": "History",
+  "topic": "Sangam dynasties – emblems",
+  "diff": "E",
+  "type": "match",
+  "q_ta": "மரபை அதன் அரச இலச்சினையுடன் பொருத்துக:\na. சேரர் – 1. மீன்\nb. சோழர் – 2. வில்\nc. பாண்டியர் – 3. புலி\nd. பல்லவர் – 4. காளை (நந்தி)",
+  "q_en": "Match the dynasty with its royal emblem:\na. Cheras – 1. Fish\nb. Cholas – 2. Bow\nc. Pandyas – 3. Tiger\nd. Pallavas – 4. Bull (Nandi)",
+  "o_ta": [
+   "a-3, b-2, c-1, d-4",
+   "a-2, b-1, c-3, d-4",
+   "a-1, b-3, c-2, d-4",
+   "a-2, b-3, c-1, d-4"
+  ],
+  "o_en": [
+   "a-3, b-2, c-1, d-4",
+   "a-2, b-1, c-3, d-4",
+   "a-1, b-3, c-2, d-4",
+   "a-2, b-3, c-1, d-4"
+  ],
+  "ans": "D",
+  "exp_en": "Chera – bow, Chola – tiger, Pandya – fish (carp), Pallava – bull. Memory: 'Bow-Tiger-Fish' follows the order Chera-Chola-Pandya.",
+  "exp_ta": "சேரர் – வில், சோழர் – புலி, பாண்டியர் – மீன் (கயல்), பல்லவர் – காளை. 'வில்-புலி-கயல்' = சேர-சோழ-பாண்டியர் வரிசை."
+ },
+ {
+  "n": 16,
+  "subject": "Polity",
+  "topic": "President – pardoning power",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "அரசியலமைப்பின் எந்தச் சரத்தின் கீழ் குடியரசுத் தலைவர் மன்னிப்பு வழங்கவும் தண்டனையை நிறுத்தி வைக்கவும், குறைக்கவும், மாற்றவும் அதிகாரம் பெற்றுள்ளார்?",
+  "q_en": "Under which Article of the Constitution does the President have the power to grant pardons and to suspend, remit or commute sentences?",
+  "o_ta": [
+   "சரத்து 161",
+   "சரத்து 72",
+   "சரத்து 123",
+   "சரத்து 74"
+  ],
+  "o_en": [
+   "Article 161",
+   "Article 72",
+   "Article 123",
+   "Article 74"
+  ],
+  "ans": "B",
+  "exp_en": "Article 72 gives the President pardoning power, including for death sentences and court-martial cases. Article 161 is the Governor's similar (narrower) power; 123 is ordinances; 74 is the Council of Ministers.",
+  "exp_ta": "சரத்து 72 – குடியரசுத் தலைவரின் மன்னிப்பு அதிகாரம் (மரண தண்டனை, இராணுவ நீதிமன்றத் தண்டனை உட்பட). சரத்து 161 – ஆளுநரின் இதே போன்ற அதிகாரம்; 123 – அவசரச் சட்டம்; 74 – அமைச்சரவை."
+ },
+ {
+  "n": 17,
+  "subject": "Biology",
+  "topic": "Heart – pacemaker",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மனித இதயத்தின் 'இதயமுடுக்கி' (pacemaker) எனப்படும் பகுதி",
+  "q_en": "Which part of the human heart is known as the 'pacemaker'?",
+  "o_ta": [
+   "ஏட்ரியோ-வென்ட்ரிகுலர் (AV) கணு",
+   "ஹிஸ் கற்றை",
+   "புர்கின்ஜி இழைகள்",
+   "சைனோ-ஏட்ரியல் (SA) கணு"
+  ],
+  "o_en": [
+   "Atrio-ventricular (AV) node",
+   "Bundle of His",
+   "Purkinje fibres",
+   "Sino-atrial (SA) node"
+  ],
+  "ans": "D",
+  "exp_en": "The SA node in the wall of the right atrium starts each heartbeat. The AV node only relays the impulse to the ventricles through the bundle of His and Purkinje fibres.",
+  "exp_ta": "வலது ஆரிக்கிளின் சுவரில் உள்ள SA கணு ஒவ்வொரு இதயத் துடிப்பையும் தொடங்குகிறது. AV கணு அத்தூண்டலை ஹிஸ் கற்றை, புர்கின்ஜி இழைகள் வழியே வென்ட்ரிக்கிள்களுக்குக் கடத்துகிறது."
+ },
+ {
+  "n": 18,
+  "subject": "Geography",
+  "topic": "World – straits (wrong pair)",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பின்வருவனவற்றுள் நீர்ச்சந்தி – அது பிரிக்கும் நிலப்பகுதிகள் என்ற இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+  "q_en": "Which of the following pairs of strait and the land masses it separates is NOT correctly matched?",
+  "o_ta": [
+   "மலாக்கா நீர்ச்சந்தி – ஜப்பான், கொரியா",
+   "பாக் நீர்ச்சந்தி – இந்தியா, இலங்கை",
+   "ஜிப்ரால்டர் நீர்ச்சந்தி – ஸ்பெயின், மொராக்கோ",
+   "பெரிங் நீர்ச்சந்தி – ஆசியா, வட அமெரிக்கா"
+  ],
+  "o_en": [
+   "Strait of Malacca – Japan and Korea",
+   "Palk Strait – India and Sri Lanka",
+   "Strait of Gibraltar – Spain and Morocco",
+   "Bering Strait – Asia and North America"
+  ],
+  "ans": "A",
+  "exp_en": "The Strait of Malacca lies between the Malay Peninsula and Sumatra (Indonesia). Japan and Korea are separated by the Korea (Tsushima) Strait.",
+  "exp_ta": "மலாக்கா நீர்ச்சந்தி மலாய் தீபகற்பத்திற்கும் சுமத்ராவுக்கும் இடையே உள்ளது. ஜப்பானையும் கொரியாவையும் பிரிப்பது கொரியா (சுஷிமா) நீர்ச்சந்தி."
+ },
+ {
+  "n": 19,
+  "subject": "Chemistry",
+  "topic": "Hydrogen bonding",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "அறை வெப்பநிலையில் நீர் (H₂O) திரவமாகவும் ஹைட்ரஜன் சல்ஃபைடு (H₂S) வாயுவாகவும் இருப்பதற்கு முக்கியக் காரணம்",
+  "q_en": "Water (H₂O) is a liquid at room temperature while hydrogen sulphide (H₂S) is a gas. This is mainly due to",
+  "o_ta": [
+   "நீரின் அதிக மூலக்கூறு நிறை",
+   "நீரில் உள்ள அயனிப் பிணைப்பு",
+   "நீர் மூலக்கூறுகளுக்கு இடையிலான ஹைட்ரஜன் பிணைப்பு",
+   "ஆக்சிஜன் அணுவின் பெரிய அளவு"
+  ],
+  "o_en": [
+   "higher molecular mass of water",
+   "ionic bonds in water",
+   "hydrogen bonding between water molecules",
+   "greater size of the oxygen atom"
+  ],
+  "ans": "C",
+  "exp_en": "Highly electronegative oxygen forms intermolecular hydrogen bonds, raising water's boiling point. Water (18) is actually lighter than H₂S (34), and oxygen is smaller than sulphur.",
+  "exp_ta": "அதிக எலக்ட்ரான் கவர்திறன் கொண்ட ஆக்சிஜன் மூலக்கூறுகளுக்கு இடையே ஹைட்ரஜன் பிணைப்பை உருவாக்குவதால் நீரின் கொதிநிலை உயர்கிறது. நீரின் மூலக்கூறு நிறை (18) H₂S-ஐ (34) விடக் குறைவு."
+ },
+ {
+  "n": 20,
+  "subject": "Misc",
+  "topic": "Emergency helpline",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "அவசரகால உதவி ஆதரவு அமைப்பின் (ERSS) கீழ் இந்தியா முழுமைக்குமான ஒற்றை அவசர உதவி எண் எது?",
+  "q_en": "Which number is India's single pan-India emergency number under the Emergency Response Support System (ERSS)?",
+  "o_ta": [
+   "112",
+   "1098",
+   "1930",
+   "181"
+  ],
+  "o_en": [
+   "112",
+   "1098",
+   "1930",
+   "181"
+  ],
+  "ans": "A",
+  "exp_en": "112 is the single emergency number for police, fire and ambulance under ERSS. 1098 is Childline, 1930 the cyber-crime helpline and 181 the women's helpline.",
+  "exp_ta": "காவல், தீயணைப்பு, ஆம்புலன்ஸ் அனைத்திற்கும் ஒற்றை அவசர எண் 112. 1098 – குழந்தைகள் உதவி, 1930 – இணையக் குற்ற உதவி, 181 – மகளிர் உதவி எண்."
+ }
+]

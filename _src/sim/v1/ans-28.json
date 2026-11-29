@@ -1,0 +1,662 @@
+[
+ {
+  "id": "14-001",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-002",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-003",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-004",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-005",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-006",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-007",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-008",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-009",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-010",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-011",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-012",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-013",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-014",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-015",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-016",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-017",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-018",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-019",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-020",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-021",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-022",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-023",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-024",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-025",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-026",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-027",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-028",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-029",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-030",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-031",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-032",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-033",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-034",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-035",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "H, E, F all straight-line letters; S (curved) intended but H also defensible"
+ },
+ {
+  "id": "14-036",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-037",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-038",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-039",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-040",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-041",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-042",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-043",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-044",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-045",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-046",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-047",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-048",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-049",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-050",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-051",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-052",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-053",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-054",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-055",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-056",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-057",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Depends on unseen fold/hole position; 2^3=8 if hole not on crease"
+ },
+ {
+  "id": "14-058",
+  "pick": "C",
+  "flag": "flaw",
+  "note": "Depends on unseen fold/hole positions; 4 layers x 2 holes=8 if off-crease"
+ },
+ {
+  "id": "14-059",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-060",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-061",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-062",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-063",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-064",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-065",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-066",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-067",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-068",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-069",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-070",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-071",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-072",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-073",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-074",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-075",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-076",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-077",
+  "pick": "B",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-078",
+  "pick": "A",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-079",
+  "pick": "C",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-080",
+  "pick": "D",
+  "flag": "ok",
+  "note": ""
+ },
+ {
+  "id": "14-081",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-082",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-083",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-084",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-085",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-086",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-087",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-088",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-089",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-090",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-091",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-092",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-093",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-094",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-095",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-096",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-097",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-098",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-099",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-100",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-101",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-102",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-103",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-104",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-105",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-106",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-107",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-108",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-109",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ },
+ {
+  "id": "14-110",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Depends on unseen figure/diagram or missing data; cannot be answered from text"
+ }
+]

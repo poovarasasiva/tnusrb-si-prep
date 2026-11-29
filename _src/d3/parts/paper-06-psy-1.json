@@ -1,0 +1,342 @@
+[
+ {
+  "n": 81,
+  "subject": "English",
+  "topic": "Narration – statement",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Choose the correct indirect speech:\nHe said, \"I am tired.\"",
+  "o_en": [
+   "He said that he is tired.",
+   "He said that he was tired.",
+   "He said that I was tired.",
+   "He told that he was tired."
+  ],
+  "ans": "B",
+  "exp_en": "Reporting verb in the past: 'am' → 'was', and 'I' → 'he'. 'Told' needs an object (told me), so D is wrong.",
+  "exp_ta": "அறிவிப்பு வினை இறந்தகாலம் என்பதால் am → was, I → he. 'told'-க்குப் பின் செயப்படுபொருள் (told me) வேண்டும்; எனவே D தவறு."
+ },
+ {
+  "n": 82,
+  "subject": "English",
+  "topic": "Narration – wh-question",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Choose the correct indirect speech:\nShe said to me, \"Where do you live?\"",
+  "o_en": [
+   "She asked me where did I live.",
+   "She asked me where do I live.",
+   "She asked me where I lived.",
+   "She told me where I lived."
+  ],
+  "ans": "C",
+  "exp_en": "In reported questions, 'said to' → 'asked', the question becomes a statement (no 'do/did' inversion) and 'live' → 'lived'.",
+  "exp_ta": "வினாவை அறிவிக்கும்போது said to → asked; வினா அமைப்பு கூற்றாக மாறும் (do/did இல்லை); live → lived."
+ },
+ {
+  "n": 83,
+  "subject": "English",
+  "topic": "Narration – imperative",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Choose the correct indirect speech:\nThe officer said to the constable, \"Close the gate at once.\"",
+  "o_en": [
+   "The officer ordered the constable to close the gate at once.",
+   "The officer said the constable to close the gate at once.",
+   "The officer ordered that the constable closes the gate at once.",
+   "The officer told the constable that close the gate at once."
+  ],
+  "ans": "A",
+  "exp_en": "An order is reported with 'ordered/commanded + object + to-infinitive'. 'Said the constable' lacks 'to' and is ungrammatical.",
+  "exp_ta": "கட்டளை வாக்கியம்: ordered/commanded + object + to + வினை. 'said the constable' தவறான அமைப்பு."
+ },
+ {
+  "n": 84,
+  "subject": "English",
+  "topic": "Narration – exclamation",
+  "diff": "H",
+  "type": "application",
+  "q_en": "Choose the correct indirect speech:\nHe said, \"What a beautiful sunrise!\"",
+  "o_en": [
+   "He said that what a beautiful sunrise it was.",
+   "He exclaimed what a beautiful sunrise is it.",
+   "He asked that it was a beautiful sunrise.",
+   "He exclaimed with wonder that the sunrise was very beautiful."
+  ],
+  "ans": "D",
+  "exp_en": "An exclamation is reported with 'exclaimed (with wonder/joy) that'; 'What a beautiful sunrise!' becomes the statement 'the sunrise was very beautiful'. A keeps the exclamatory 'what'; B keeps question order and present tense; C wrongly uses 'asked'.",
+  "exp_ta": "உணர்ச்சி வாக்கியம் 'exclaimed (with wonder) that' கொண்டு அறிவிக்கப்படும்; 'What a beautiful sunrise!' → 'the sunrise was very beautiful'. A-வில் 'what' நீடிக்கிறது; B-யில் வினா அமைப்பும் நிகழ்காலமும்; C-யில் 'asked' தவறு."
+ },
+ {
+  "n": 85,
+  "subject": "English",
+  "topic": "Narration – universal truth",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Fill in the blank:\nThe teacher said, \"The earth revolves around the sun.\"\n→ The teacher said that the earth ______ around the sun.",
+  "o_en": [
+   "revolved",
+   "revolves",
+   "had revolved",
+   "was revolving"
+  ],
+  "ans": "B",
+  "exp_en": "A universal truth keeps its present tense in indirect speech even when the reporting verb is in the past.",
+  "exp_ta": "பொது உண்மை அறிவிக்கப்படும்போது அறிவிப்பு வினை இறந்தகாலமாக இருந்தாலும் நிகழ்காலம் மாறாது."
+ },
+ {
+  "n": 86,
+  "subject": "English",
+  "topic": "Narration – yes/no question",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Choose the correct indirect speech:\nHe said to her, \"Will you come tomorrow?\"",
+  "o_en": [
+   "He asked her will she come tomorrow.",
+   "He told her if she will come the next day.",
+   "He asked her that would she come the next day.",
+   "He asked her if she would come the next day."
+  ],
+  "ans": "D",
+  "exp_en": "Yes/no questions take 'if/whether'; 'will' → 'would'; 'tomorrow' → 'the next day'; no inversion and no 'that'.",
+  "exp_ta": "ஆம்/இல்லை வினா: if/whether; will → would; tomorrow → the next day; that சேர்க்கக்கூடாது."
+ },
+ {
+  "n": 87,
+  "subject": "English",
+  "topic": "Narration – indirect to direct",
+  "diff": "H",
+  "type": "application",
+  "q_en": "Choose the correct direct speech:\nShe told me that she had finished her work.",
+  "o_en": [
+   "She said to me, \"I have finished my work.\"",
+   "She said to me, \"I had finished my work.\"",
+   "She said to me, \"She has finished her work.\"",
+   "She said to me, \"I finished your work.\""
+  ],
+  "ans": "A",
+  "exp_en": "Reverse the changes: past perfect 'had finished' → present perfect 'have finished'; 'she/her' → 'I/my'.",
+  "exp_ta": "மாற்றங்களைத் திருப்பு: had finished → have finished; she/her → I/my."
+ },
+ {
+  "n": 88,
+  "subject": "English",
+  "topic": "Narration – request",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Choose the correct indirect speech:\nHe said to the clerk, \"Please give me a form.\"",
+  "o_en": [
+   "He said the clerk please to give him a form.",
+   "He ordered the clerk to give me a form.",
+   "He requested the clerk to give him a form.",
+   "He requested the clerk that please give him a form."
+  ],
+  "ans": "C",
+  "exp_en": "'Please' signals a request: use 'requested + object + to-infinitive' and drop 'please'; 'me' → 'him'.",
+  "exp_ta": "'Please' – வேண்டுகோள்: requested + object + to + வினை; please நீக்கப்படும்; me → him."
+ },
+ {
+  "n": 89,
+  "subject": "English",
+  "topic": "Narration – 'Let us'",
+  "diff": "H",
+  "type": "application",
+  "q_en": "Choose the correct indirect speech:\nThey said, \"Let us go for a walk.\"",
+  "o_en": [
+   "They said let them go for a walk.",
+   "They ordered to go for a walk.",
+   "They told that let us go for a walk.",
+   "They suggested that they should go for a walk."
+  ],
+  "ans": "D",
+  "exp_en": "'Let us' expressing a suggestion is reported as 'suggested/proposed that they should …'. A keeps 'let'; B uses 'ordered' with no object; C keeps the direct form after 'that'.",
+  "exp_ta": "ஆலோசனையைக் குறிக்கும் 'Let us' → 'suggested that they should …'. A-வில் 'let' நீடிக்கிறது; B-யில் 'ordered' பொருந்தாது; C-யில் நேர்க்கூற்று அப்படியே உள்ளது."
+ },
+ {
+  "n": 90,
+  "subject": "English",
+  "topic": "Articles",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Fill in the blank with the correct article:\n______ honest officer is respected by all.",
+  "o_en": [
+   "A",
+   "An",
+   "The",
+   "No article"
+  ],
+  "ans": "B",
+  "exp_en": "'Honest' begins with a vowel sound (the 'h' is silent), so 'an' is used.",
+  "exp_ta": "'honest'-இல் h ஒலிக்காது; உயிர் ஒலியில் தொடங்குவதால் 'an'."
+ },
+ {
+  "n": 91,
+  "subject": "English",
+  "topic": "Prepositions",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Fill in the blank with the correct preposition:\nThe suspect was charged ______ theft.",
+  "o_en": [
+   "of",
+   "for",
+   "with",
+   "on"
+  ],
+  "ans": "C",
+  "exp_en": "The fixed expression is 'charged with' an offence ('accused of' takes 'of').",
+  "exp_ta": "'charged with' என்பது நிலையான சேர்க்கை; 'accused of' என்பதில் தான் 'of'."
+ },
+ {
+  "n": 92,
+  "subject": "English",
+  "topic": "Subject–verb agreement",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Fill in the blank:\nTen kilometres ______ a long distance to walk in the hot sun.",
+  "o_en": [
+   "are",
+   "is",
+   "were",
+   "have been"
+  ],
+  "ans": "B",
+  "exp_en": "An amount of distance, money or time taken as one whole takes a singular verb: 'Ten kilometres is …'.",
+  "exp_ta": "தொலைவு, பணம், காலம் ஆகியவற்றின் அளவு ஒரே தொகுப்பாகக் கருதப்படும்போது ஒருமை வினை: 'Ten kilometres is …'."
+ },
+ {
+  "n": 93,
+  "subject": "English",
+  "topic": "Idioms",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Choose the meaning of the idiom:\n'to turn a blind eye'",
+  "o_en": [
+   "to pretend not to notice",
+   "to become blind",
+   "to look carefully",
+   "to lose hope"
+  ],
+  "ans": "A",
+  "exp_en": "'Turn a blind eye (to something)' means deliberately ignoring something wrong.",
+  "exp_ta": "தவறைத் தெரிந்தும் கண்டுகொள்ளாமல் இருப்பது என்பது பொருள்."
+ },
+ {
+  "n": 94,
+  "subject": "English",
+  "topic": "One-word substitution",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "One word for: a person who can speak two languages",
+  "o_en": [
+   "Polyglot",
+   "Linguist",
+   "Monolingual",
+   "Bilingual"
+  ],
+  "ans": "D",
+  "exp_en": "Bilingual = speaks two languages; polyglot = many languages; linguist = one who studies language scientifically.",
+  "exp_ta": "இரு மொழி பேசுபவர் – Bilingual; பல மொழி – Polyglot; மொழியியல் அறிஞர் – Linguist."
+ },
+ {
+  "n": 95,
+  "subject": "Tamil",
+  "topic": "பிரித்து எழுதுதல்",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "'கற்றூண்' – பிரித்து எழுதுக.",
+  "o_ta": [
+   "கற் + றூண்",
+   "கற்று + ஊண்",
+   "கல் + தூண்",
+   "கல் + றூண்"
+  ],
+  "ans": "C",
+  "exp_en": "Katrun = kal (stone) + thoon (pillar): before 'th', the final 'l' becomes 'r' and the 'th' becomes 'r' (ற்ற).",
+  "exp_ta": "கல் + தூண்: நிலைமொழி ஈற்று லகரம் றகரமாகவும், வருமொழி முதல் தகரம் றகரமாகவும் திரிந்து 'கற்றூண்' ஆனது (திரிதல் விகாரம்)."
+ },
+ {
+  "n": 96,
+  "subject": "Tamil",
+  "topic": "சேர்த்து எழுதுதல்",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "'மரம் + வேர்' – சேர்த்து எழுதுக.",
+  "o_ta": [
+   "மரம்வேர்",
+   "மரவேர்",
+   "மரவ்வேர்",
+   "மரத்துவேர்"
+  ],
+  "ans": "B",
+  "exp_en": "Before a consonant-initial word the final 'm' of 'maram' drops: maram + ver → maraver.",
+  "exp_ta": "நிலைமொழி ஈற்று மகரம் மெய்ம்முதல் வருமொழி முன் கெடும்: மரம் + வேர் = மரவேர்."
+ },
+ {
+  "n": 97,
+  "subject": "Tamil",
+  "topic": "கலைச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'CHARGE SHEET' – என்பதற்கு இணையான தமிழ்ச் சொல்:",
+  "o_ta": [
+   "முதல் தகவல் அறிக்கை",
+   "பிடியாணை",
+   "அழைப்பாணை",
+   "குற்றப்பத்திரிகை"
+  ],
+  "ans": "D",
+  "exp_en": "Charge sheet = kutrappaththirikai. FIR = muthal thagaval arikkai; warrant = pidiyaanai; summons = azhaippaanai.",
+  "exp_ta": "Charge sheet – குற்றப்பத்திரிகை; FIR – முதல் தகவல் அறிக்கை; Warrant – பிடியாணை; Summons – அழைப்பாணை."
+ },
+ {
+  "n": 98,
+  "subject": "Tamil",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'இன்பம்' – என்பதன் எதிர்ச்சொல்:",
+  "o_ta": [
+   "துன்பம்",
+   "மகிழ்ச்சி",
+   "உவகை",
+   "களிப்பு"
+  ],
+  "ans": "A",
+  "exp_en": "The opposite of inbam (joy) is thunbam (sorrow); the other three are synonyms of joy.",
+  "exp_ta": "இன்பம் × துன்பம். மகிழ்ச்சி, உவகை, களிப்பு – இன்பத்தின் ஒருபொருட் சொற்கள்."
+ },
+ {
+  "n": 99,
+  "subject": "Tamil",
+  "topic": "விடைக்கேற்ற வினா அமைத்தல்",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "'காவல் நிலையம் ஊரின் கிழக்கே உள்ளது.' – இவ்விடைக்கு ஏற்ற வினா எது?",
+  "o_ta": [
+   "காவல் நிலையம் எப்போது திறக்கப்பட்டது?",
+   "காவல் நிலையம் ஊரின் எத்திசையில் உள்ளது?",
+   "காவல் நிலையத்தில் யார் உள்ளனர்?",
+   "ஊரில் எத்தனை காவல் நிலையங்கள் உள்ளன?"
+  ],
+  "ans": "B",
+  "exp_en": "The answer gives a direction ('east of the town'), so the question must ask 'in which direction'.",
+  "exp_ta": "விடை திசையைக் ('கிழக்கே') குறிப்பதால் 'எத்திசையில்' என்ற வினாவே பொருந்தும்."
+ },
+ {
+  "n": 100,
+  "subject": "Tamil",
+  "topic": "பேச்சுவழக்கு – எழுத்துவழக்கு",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "பேச்சுவழக்குத் தொடரை எழுத்துவழக்கில் மாற்றுக:\n'நாளைக்கு நான் ஊருக்குப் போறேன்.'",
+  "o_ta": [
+   "நாளைக்கு நான் ஊருக்குப் போறேன்.",
+   "நாளைக்கு நான் ஊருக்குப் போயிருவேன்.",
+   "நாளை நான் ஊருக்குச் செல்கிறேன்.",
+   "நாளைக்கு நான் ஊர்க்கு போறன்."
+  ],
+  "ans": "C",
+  "exp_en": "'Poren', 'poyiruven' and 'porann' are colloquial forms. Only C uses the standard written forms 'naalai' and 'selkiren'.",
+  "exp_ta": "'போறேன்', 'போயிருவேன்', 'போறன்' – பேச்சுவழக்கு. 'நாளை … செல்கிறேன்' என்ற C மட்டுமே எழுத்துவழக்கு."
+ }
+]

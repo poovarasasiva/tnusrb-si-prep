@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – வெண்பா",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "வெண்பாவின் ஈற்றடி எத்தனை சீர்களைக் கொண்டிருக்கும்?",
+  "q_en": "How many feet (seer) does the last line of a venpaa have?",
+  "o_ta": [
+   "இரண்டு",
+   "மூன்று",
+   "நான்கு",
+   "ஐந்து"
+  ],
+  "o_en": [
+   "Two",
+   "Three",
+   "Four",
+   "Five"
+  ],
+  "ans": "B",
+  "exp_en": "The last line of a venpaa is a sindhadi of three seers; the other lines are alavadi (four seers).",
+  "exp_ta": "வெண்பாவின் ஈற்றடி மூன்று சீர்களைக் கொண்ட சிந்தடி; ஏனைய அடிகள் நான்கு சீர் கொண்ட அளவடி."
+ },
+ {
+  "n": 22,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – உருவக அணி",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "உவமையையும் உவமேயத்தையும் வேறுபாடின்றி ஒன்றாகக் கூறுவது எவ்வணி?",
+  "q_en": "Which figure of speech identifies the compared object and the comparison as one?",
+  "o_ta": [
+   "வஞ்சப்புகழ்ச்சி அணி",
+   "உருவக அணி",
+   "உவமை அணி",
+   "பின்வருநிலை அணி"
+  ],
+  "o_en": [
+   "Vanjappugazhchi ani",
+   "Uruvaga ani (metaphor)",
+   "Uvamai ani (simile)",
+   "Pinvarunilai ani"
+  ],
+  "ans": "B",
+  "exp_en": "Uruvaga ani merges the two (e.g. முகமலர் – face itself is the flower). Uvamai ani keeps them separate with a word like போல.",
+  "exp_ta": "உவமையும் உவமேயமும் ஒன்றே எனக் கூறுவது உருவக அணி (எ.கா. முகமலர்). 'போல' முதலிய உவம உருபுகளால் வேறுபடுத்திக் கூறுவது உவமை அணி."
+ },
+ {
+  "n": 23,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – தற்குறிப்பேற்ற அணி",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "மதுரை மதில்மேல் காற்றில் அசைந்த கொடிகள், 'வர வேண்டாம்' எனக் கோவலனைக் கைகாட்டித் தடுப்பதுபோல் இருந்தன என இளங்கோவடிகள் பாடுவதில் அமைந்துள்ள அணி எது?",
+  "q_en": "Flags fluttering on Madurai's fort seemed to wave Kovalan away – which figure of speech?",
+  "o_ta": [
+   "இரட்டுறமொழிதல் அணி",
+   "உவமை அணி",
+   "தீவக அணி",
+   "தற்குறிப்பேற்ற அணி"
+  ],
+  "o_en": [
+   "Irattura mozhithal ani",
+   "Uvamai ani",
+   "Theevaga ani",
+   "Tharkurippetra ani"
+  ],
+  "ans": "D",
+  "exp_en": "Flags naturally flutter in the wind; the poet imposes his own intention on that natural event ('don't come') – this is tharkurippetra ani.",
+  "exp_ta": "கொடி காற்றில் அசைவது இயல்பு; அதன்மேல் 'வாரல்' என்ற தம் குறிப்பைக் கவிஞர் ஏற்றிக் கூறியதால் தற்குறிப்பேற்ற அணி."
+ },
+ {
+  "n": 24,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – உவமை அணி / உருவக அணி",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "'கயல் போலும் விழி' – இத்தொடரில் உவமேயம் எது? அமைந்துள்ள அணி எது?",
+  "q_en": "In 'kayal polum vizhi' (eyes like the kayal fish), what is the upameyam (thing compared) and which ani is it?",
+  "o_ta": [
+   "உவமேயம் – விழி; உவமை அணி",
+   "உவமேயம் – கயல்; உவமை அணி",
+   "உவமேயம் – விழி; உருவக அணி",
+   "உவமேயம் – கயல்; உருவக அணி"
+  ],
+  "o_en": [
+   "Upameyam – vizhi (eye); uvamai ani",
+   "Upameyam – kayal (fish); uvamai ani",
+   "Upameyam – vizhi (eye); uruvaga ani",
+   "Upameyam – kayal (fish); uruvaga ani"
+  ],
+  "ans": "A",
+  "exp_en": "The eye (vizhi) is the thing described (upameyam) and the kayal fish is the comparison (uvamaanam). The comparison word 'polum' (உவம உருபு) is stated, so it is uvamai ani. Uruvaga ani would identify the two directly ('vizhik kayal'), with no comparison word.",
+  "exp_ta": "விழி – உவமேயம்; கயல் – உவமானம். 'போலும்' என்ற உவம உருபு வெளிப்படையாக வந்துள்ளதால் உவமை அணி. உவமேயத்தையும் உவமானத்தையும் ஒன்றாக்கி ('விழிக்கயல்') உருபின்றிக் கூறினால் உருவக அணி."
+ },
+ {
+  "n": 25,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – சிறுபொழுது",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "திணையையும் அதற்குரிய சிறுபொழுதையும் பொருத்துக.\na) குறிஞ்சி – 1) எற்பாடு\nb) முல்லை – 2) வைகறை\nc) மருதம் – 3) யாமம்\nd) நெய்தல் – 4) மாலை",
+  "q_en": "Match the landscape with its time of day (sirupozhuthu).\na) Kurinji – 1) Erpaadu (afternoon)\nb) Mullai – 2) Vaikarai (dawn)\nc) Marutham – 3) Yaamam (midnight)\nd) Neithal – 4) Maalai (evening)",
+  "o_ta": [
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-1, d-2",
+   "a-2, b-1, c-4, d-3",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-1, d-2",
+   "a-2, b-1, c-4, d-3",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "Kurinji – yaamam, Mullai – maalai, Marutham – vaikarai, Neithal – erpaadu (Paalai – nanpagal).",
+  "exp_ta": "குறிஞ்சி – யாமம்; முல்லை – மாலை; மருதம் – வைகறை; நெய்தல் – எற்பாடு; பாலை – நண்பகல்."
+ },
+ {
+  "n": 26,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – கருப்பொருள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "முல்லை நிலத்துக்குரிய மக்கள் யார்?",
+  "q_en": "Who are the people of the Mullai (forest-pasture) land?",
+  "o_ta": [
+   "பரதவர்",
+   "ஆயர்",
+   "உழவர்",
+   "குறவர்"
+  ],
+  "o_en": [
+   "Paradhavar (fisherfolk)",
+   "Aayar (herders)",
+   "Uzhavar (farmers)",
+   "Kuravar (hill people)"
+  ],
+  "ans": "B",
+  "exp_en": "Mullai – aayar/idaiyar (cattle herders). Paradhavar belong to Neithal, uzhavar to Marutham, kuravar to Kurinji.",
+  "exp_ta": "முல்லை – ஆயர், இடையர். பரதவர் – நெய்தல்; உழவர் – மருதம்; குறவர் – குறிஞ்சி."
+ },
+ {
+  "n": 27,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – புறத்திணை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பகைவர் நாட்டு ஆநிரைகளைக் கவர்ந்து வருவதைக் கூறும் புறத்திணை எது?",
+  "q_en": "Which puraththinai describes seizing the enemy's cattle?",
+  "o_ta": [
+   "கரந்தைத் திணை",
+   "உழிஞைத் திணை",
+   "வெட்சித் திணை",
+   "வஞ்சித் திணை"
+  ],
+  "o_en": [
+   "Karanthai",
+   "Uzhinai",
+   "Vetchi",
+   "Vanji"
+  ],
+  "ans": "C",
+  "exp_en": "Vetchi – seizing cattle; karanthai – recovering them; vanji – invading for land; uzhinai – besieging a fort.",
+  "exp_ta": "வெட்சி – ஆநிரை கவர்தல்; கரந்தை – ஆநிரை மீட்டல்; வஞ்சி – மண்ணாசையால் படையெடுத்தல்; உழிஞை – மதிலை வளைத்தல்."
+ },
+ {
+  "n": 28,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'ஈதல்' என்பதன் எதிர்ச்சொல் எது?",
+  "q_en": "Antonym of 'eethal' (giving)?",
+  "o_ta": [
+   "வழங்குதல்",
+   "கொடுத்தல்",
+   "ஏற்றல்",
+   "அளித்தல்"
+  ],
+  "o_en": [
+   "Vazhanguthal (granting)",
+   "Koduththal (giving)",
+   "Etral (receiving)",
+   "Aliththal (offering)"
+  ],
+  "ans": "C",
+  "exp_en": "ஈதல் means giving; its opposite is ஏற்றல் (receiving). The other three are synonyms of ஈதல்.",
+  "exp_ta": "ஈதல் – கொடுத்தல்; எதிர்ச்சொல் ஏற்றல் (பெறுதல்). மற்ற மூன்றும் ஈதலின் ஒருபொருட் சொற்கள்."
+ },
+ {
+  "n": 29,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'புகழ்' என்பதன் எதிர்ச்சொல் எது?",
+  "q_en": "Antonym of 'pugazh' (praise/fame)?",
+  "o_ta": [
+   "இகழ்",
+   "சிறப்பு",
+   "மாண்பு",
+   "பெருமை"
+  ],
+  "o_en": [
+   "Igazh (contempt)",
+   "Sirappu (excellence)",
+   "Maanbu (dignity)",
+   "Perumai (greatness)"
+  ],
+  "ans": "A",
+  "exp_en": "புகழ் × இகழ். The other options are near-synonyms of புகழ்.",
+  "exp_ta": "புகழ் × இகழ். மற்றவை புகழுக்கு நிகரான பொருள் தருவன."
+ },
+ {
+  "n": 30,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக.",
+  "q_en": "Find the odd word.",
+  "o_ta": [
+   "மலை",
+   "வரை",
+   "ஆழி",
+   "குன்று"
+  ],
+  "o_en": [
+   "Malai (mountain)",
+   "Varai (mountain)",
+   "Aazhi (sea)",
+   "Kundru (hill)"
+  ],
+  "ans": "C",
+  "exp_en": "வரை, குன்று, மலை all mean hill/mountain; ஆழி means sea.",
+  "exp_ta": "வரை, குன்று, மலை – மலையைக் குறிப்பன; ஆழி – கடல்."
+ },
+ {
+  "n": 31,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'ஞாலம்' என்னும் சொல்லின் பொருள் யாது?",
+  "q_en": "Meaning of 'njaalam'?",
+  "o_ta": [
+   "கடல்",
+   "மலை",
+   "வானம்",
+   "உலகம்"
+  ],
+  "o_en": [
+   "Sea",
+   "Mountain",
+   "Sky",
+   "World"
+  ],
+  "ans": "D",
+  "exp_en": "ஞாலம் = உலகம் (world), as in the Kural 'ஞாலம் கருதினும் கைகூடும்'.",
+  "exp_ta": "ஞாலம் – உலகம்."
+ },
+ {
+  "n": 32,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கேண்மை' என்னும் சொல்லின் பொருள் யாது?",
+  "q_en": "Meaning of 'kenmai'?",
+  "o_ta": [
+   "செல்வம்",
+   "கல்வி",
+   "நட்பு",
+   "பகை"
+  ],
+  "o_en": [
+   "Wealth",
+   "Learning",
+   "Friendship",
+   "Enmity"
+  ],
+  "ans": "C",
+  "exp_en": "கேண்மை means friendship (கேளிர் = relatives/friends).",
+  "exp_ta": "கேண்மை – நட்பு. (கேளிர் – உறவினர், நண்பர்)"
+ },
+ {
+  "n": 33,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல் – சொல்வகை",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக.",
+  "q_en": "Find the odd word (by word class).",
+  "o_ta": [
+   "பாடகன்",
+   "ஓடினான்",
+   "பாடினான்",
+   "ஆடினான்"
+  ],
+  "o_en": [
+   "paadagan (singer – noun)",
+   "odinaan (ran)",
+   "paadinaan (sang)",
+   "aadinaan (danced)"
+  ],
+  "ans": "A",
+  "exp_en": "ஓடினான், பாடினான், ஆடினான் are finite verbs (vinaimutru); பாடகன் is a noun.",
+  "exp_ta": "ஓடினான், பாடினான், ஆடினான் – வினைமுற்றுகள்; பாடகன் – பெயர்ச்சொல்."
+ },
+ {
+  "n": 34,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – வல்லினம் மிகா இடம்",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "பிழையான தொடரைக் கண்டறிக.",
+  "q_en": "Find the incorrect phrase (hard-consonant doubling).",
+  "o_ta": [
+   "தம்பிப் படித்தான்",
+   "பாடத்தைப் படித்தான்",
+   "அந்தக் கோயில்",
+   "வீட்டுக்குச் சென்றான்"
+  ],
+  "o_en": [
+   "thambip padiththaan",
+   "paadaththaip padiththaan",
+   "anthak koyil",
+   "veettukkuch sendraan"
+  ],
+  "ans": "A",
+  "exp_en": "In a subject–verb phrase (எழுவாய்த் தொடர்) the hard consonant does not double: 'தம்பி படித்தான்'. It doubles after அந்த, after the ஐ case marker and after கு.",
+  "exp_ta": "எழுவாய்த் தொடரில் வல்லினம் மிகாது: 'தம்பி படித்தான்' என்பதே சரி. அந்த, இரண்டாம் வேற்றுமை 'ஐ', நான்காம் வேற்றுமை 'கு' ஆகியவற்றின் பின் வல்லினம் மிகும்."
+ },
+ {
+  "n": 35,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – ஒருமை பன்மை",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "பிழையற்ற தொடர் எது?",
+  "q_en": "Which sentence is correct (number agreement)?",
+  "o_ta": [
+   "மாடு புல் மேய்ந்தன",
+   "மாடுகள் புல் மேய்ந்தான்",
+   "மாடுகள் புல் மேய்ந்தது",
+   "மாடுகள் புல் மேய்ந்தன"
+  ],
+  "o_en": [
+   "Singular subject, plural verb",
+   "Plural subject, masculine verb",
+   "Plural subject, singular verb",
+   "The cows grazed (plural–plural)"
+  ],
+  "ans": "D",
+  "exp_en": "A plural non-human subject (மாடுகள்) takes the plural non-human verb ending 'அன' (மேய்ந்தன).",
+  "exp_ta": "பலவின்பால் எழுவாய் 'மாடுகள்' – பலவின்பால் வினைமுற்று 'மேய்ந்தன' கொண்டு முடிய வேண்டும்."
+ },
+ {
+  "n": 36,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – ல ள ழ",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சரியான சொல் எது?",
+  "q_en": "Which spelling is correct (plantain fruit)?",
+  "o_ta": [
+   "வாழைப்பலம்",
+   "வாலைப்பழம்",
+   "வாளைப்பழம்",
+   "வாழைப்பழம்"
+  ],
+  "o_en": [
+   "vaazhaippalam (pa-la with ல)",
+   "vaalaippazham (vaa-lai with ல)",
+   "vaalaippazham (vaa-lai with ள)",
+   "vaazhaippazham (ழ in both)"
+  ],
+  "ans": "D",
+  "exp_en": "Both வாழை and பழம் take ழ. வாளை is a kind of fish.",
+  "exp_ta": "வாழை, பழம் இரண்டிலும் 'ழ' வரும். வாளை என்பது ஒரு மீன்வகை."
+ },
+ {
+  "n": 37,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'Satellite' – இதற்கு நிகரான தமிழ்ச் சொல் எது?",
+  "q_en": "Tamil equivalent of 'Satellite'?",
+  "o_ta": [
+   "ஏவுகணை",
+   "செயற்கைக்கோள்",
+   "தொலைநோக்கி",
+   "விண்கலம்"
+  ],
+  "o_en": [
+   "Evugani (missile)",
+   "Seyarkaikkol",
+   "Tholainokki (telescope)",
+   "Vinkalam (spacecraft)"
+  ],
+  "ans": "B",
+  "exp_en": "Satellite = செயற்கைக்கோள். விண்கலம் = spacecraft, தொலைநோக்கி = telescope, ஏவுகணை = missile.",
+  "exp_ta": "Satellite – செயற்கைக்கோள்; Spacecraft – விண்கலம்; Telescope – தொலைநோக்கி; Missile – ஏவுகணை."
+ },
+ {
+  "n": 38,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'Volcano' – இதற்கு நிகரான தமிழ்ச் சொல் எது?",
+  "q_en": "Tamil equivalent of 'Volcano'?",
+  "o_ta": [
+   "நிலநடுக்கம்",
+   "ஆழிப்பேரலை",
+   "எரிமலை",
+   "நிலச்சரிவு"
+  ],
+  "o_en": [
+   "Nilanadukkam (earthquake)",
+   "Aazhipperalai (tsunami)",
+   "Erimalai",
+   "Nilacharivu (landslide)"
+  ],
+  "ans": "C",
+  "exp_en": "Volcano = எரிமலை. Earthquake = நிலநடுக்கம்; tsunami = ஆழிப்பேரலை; landslide = நிலச்சரிவு.",
+  "exp_ta": "Volcano – எரிமலை; Earthquake – நிலநடுக்கம்; Tsunami – ஆழிப்பேரலை; Landslide – நிலச்சரிவு."
+ },
+ {
+  "n": 39,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'Irrigation' – இதற்கு நிகரான தமிழ்ச் சொல் எது?",
+  "q_en": "Tamil equivalent of 'Irrigation'?",
+  "o_ta": [
+   "வடிகால்",
+   "அணைக்கட்டு",
+   "நீர்த்தேக்கம்",
+   "நீர்ப்பாசனம்"
+  ],
+  "o_en": [
+   "Vadikaal (drainage)",
+   "Anaikkattu (dam)",
+   "Neerththekkam (reservoir)",
+   "Neerppaasanam"
+  ],
+  "ans": "D",
+  "exp_en": "Irrigation = நீர்ப்பாசனம். Drainage = வடிகால்; dam = அணைக்கட்டு; reservoir = நீர்த்தேக்கம்.",
+  "exp_ta": "Irrigation – நீர்ப்பாசனம்; Drainage – வடிகால்; Dam – அணைக்கட்டு; Reservoir – நீர்த்தேக்கம்."
+ },
+ {
+  "n": 40,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பத்துப்பாட்டு",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் பத்துப்பாட்டு நூல் எது?",
+  "q_en": "Which of these belongs to Pathuppaattu?",
+  "o_ta": [
+   "பரிபாடல்",
+   "முல்லைப்பாட்டு",
+   "அகநானூறு",
+   "கலித்தொகை"
+  ],
+  "o_en": [
+   "Paripaadal",
+   "Mullaippaattu",
+   "Agananooru",
+   "Kalithogai"
+  ],
+  "ans": "B",
+  "exp_en": "Mullaippaattu (by Napoothanaar) is one of the Ten Idylls. Kalithogai, Agananooru and Paripaadal are in Ettuthogai.",
+  "exp_ta": "முல்லைப்பாட்டு (நப்பூதனார்) பத்துப்பாட்டு நூல். கலித்தொகை, அகநானூறு, பரிபாடல் – எட்டுத்தொகை."
+ }
+]

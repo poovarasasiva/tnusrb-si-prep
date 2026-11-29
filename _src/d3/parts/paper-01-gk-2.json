@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "History",
+  "topic": "Indus Valley Civilisation – sites and states",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக (சிந்து சமவெளித் தளம் – இன்றைய இடம்):\na. ஹரப்பா – 1. ஹரியானா\nb. காலிபங்கன் – 2. குஜராத்\nc. ராக்கிகர்கி – 3. ராஜஸ்தான்\nd. தோலாவீரா – 4. பாகிஸ்தான் (பஞ்சாப்)",
+  "q_en": "Match the Indus site with its present location:\na. Harappa – 1. Haryana\nb. Kalibangan – 2. Gujarat\nc. Rakhigarhi – 3. Rajasthan\nd. Dholavira – 4. Pakistan (Punjab)",
+  "o_ta": [
+   "a-4, b-1, c-3, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-2, d-1",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "o_en": [
+   "a-4, b-1, c-3, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-2, d-1",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Harappa is on the Ravi in Pakistani Punjab; Kalibangan is in Hanumangarh district, Rajasthan; Rakhigarhi is in Hisar district, Haryana; Dholavira is in Kutch, Gujarat.",
+  "exp_ta": "ஹரப்பா – பாகிஸ்தான் பஞ்சாப் (ராவி நதிக்கரை); காலிபங்கன் – ராஜஸ்தான்; ராக்கிகர்கி – ஹரியானா (ஹிசார்); தோலாவீரா – குஜராத் (கட்ச்)."
+ },
+ {
+  "n": 22,
+  "subject": "Indian Polity",
+  "topic": "Preamble – 42nd Amendment",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: 'சமதர்ம (Socialist)', 'சமயச் சார்பற்ற (Secular)', 'ஒருமைப்பாடு (Integrity)' ஆகிய சொற்கள் 1976-ஆம் ஆண்டு 42-வது திருத்தத்தின் மூலம் முகவுரையில் சேர்க்கப்பட்டன.\nகூற்று II: இந்திய அரசியலமைப்பின் முகவுரை இதுவரை இரண்டு முறை திருத்தப்பட்டுள்ளது.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: The words 'Socialist', 'Secular' and 'Integrity' were added to the Preamble by the 42nd Amendment, 1976.\nStatement II: The Preamble of the Indian Constitution has been amended twice so far.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "The Preamble has been amended only once – by the 42nd Amendment (1976), which added these three words. So only I is correct.",
+  "exp_ta": "முகவுரை ஒரே ஒரு முறைதான் திருத்தப்பட்டது – 42-வது திருத்தம் (1976) மூலம் இம்மூன்று சொற்களும் சேர்க்கப்பட்டன. எனவே I மட்டும் சரி."
+ },
+ {
+  "n": 23,
+  "subject": "Physics",
+  "topic": "Prefixes of units",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "1 நானோமீட்டர் (nm) என்பது",
+  "q_en": "1 nanometre (nm) is equal to",
+  "o_ta": [
+   "10⁻³ மீ",
+   "10⁻⁶ மீ",
+   "10⁻⁹ மீ",
+   "10⁻¹² மீ"
+  ],
+  "o_en": [
+   "10⁻³ m",
+   "10⁻⁶ m",
+   "10⁻⁹ m",
+   "10⁻¹² m"
+  ],
+  "ans": "C",
+  "exp_en": "milli = 10⁻³, micro = 10⁻⁶, nano = 10⁻⁹, pico = 10⁻¹². The wavelength of visible light (400–700 nm) is measured in nanometres.",
+  "exp_ta": "மில்லி = 10⁻³, மைக்ரோ = 10⁻⁶, நானோ = 10⁻⁹, பிக்கோ = 10⁻¹². கண்ணுறு ஒளியின் அலைநீளம் (400–700 nm) நானோமீட்டரில் அளக்கப்படுகிறது."
+ },
+ {
+  "n": 24,
+  "subject": "Current Affairs",
+  "topic": "Appointments – Chief Justice of India",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நீதிபதி பி.ஆர். கவாய்க்கு அடுத்து, 24 நவம்பர் 2025 அன்று இந்தியாவின் 53-வது தலைமை நீதிபதியாகப் பதவியேற்றவர் யார்?",
+  "q_en": "Who took oath as the 53rd Chief Justice of India on 24 November 2025, succeeding Justice B.R. Gavai?",
+  "o_ta": [
+   "நீதிபதி பி.வி. நாகரத்னா",
+   "நீதிபதி சூர்ய காந்த்",
+   "நீதிபதி சஞ்சீவ் கன்னா",
+   "நீதிபதி விக்ரம் நாத்"
+  ],
+  "o_en": [
+   "Justice B.V. Nagarathna",
+   "Justice Surya Kant",
+   "Justice Sanjiv Khanna",
+   "Justice Vikram Nath"
+  ],
+  "ans": "B",
+  "exp_en": "Justice Surya Kant succeeded Justice B.R. Gavai (52nd CJI). President Droupadi Murmu administered the oath; the CJI is appointed under Article 124(2). He is the first CJI from Haryana.",
+  "exp_ta": "நீதிபதி பி.ஆர். கவாய்க்கு (52-வது) அடுத்து நீதிபதி சூர்ய காந்த் பதவியேற்றார். குடியரசுத் தலைவர் திரௌபதி முர்மு பதவிப் பிரமாணம் செய்து வைத்தார்; நியமனம் சட்டப்பிரிவு 124(2)-இன் கீழ். ஹரியானாவிலிருந்து வந்த முதல் தலைமை நீதிபதி."
+ },
+ {
+  "n": 25,
+  "subject": "Geography",
+  "topic": "Earth's revolution – perihelion and aphelion",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: பூமி சூரியனுக்கு மிக அருகில் வரும் நிலை (Perihelion) ஏறத்தாழ ஜனவரி 3 அன்று நிகழ்கிறது.\nகூற்று II: பூமி சூரியனிலிருந்து மிகத் தொலைவில் இருக்கும் நிலை (Aphelion) ஏறத்தாழ டிசம்பர் 22 அன்று நிகழ்கிறது.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: The Earth is closest to the Sun (perihelion) around 3 January.\nStatement II: The Earth is farthest from the Sun (aphelion) around 22 December.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "Perihelion is around 3 January and aphelion around 4 July. 22 December is the winter solstice, not aphelion. So only I is correct.",
+  "exp_ta": "சூரிய அண்மை நிலை ஏறத்தாழ ஜனவரி 3; சூரியச் சேய்மை நிலை ஏறத்தாழ ஜூலை 4. டிசம்பர் 22 என்பது குளிர்கால கதிர்த்திருப்பம். எனவே I மட்டும் சரி."
+ },
+ {
+  "n": 26,
+  "subject": "Economics",
+  "topic": "National income concepts",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: நிகர நாட்டு உற்பத்தி (NNP) = மொத்த நாட்டு உற்பத்தி (GNP) − தேய்மானம்.\nகூற்று II: தனிநபர் வருமானம் = நாட்டு வருமானம் ÷ மக்கள்தொகை.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: Net National Product (NNP) = Gross National Product (GNP) − Depreciation.\nStatement II: Per capita income = National income ÷ Population.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Both are standard definitions. Gross minus depreciation gives 'net'; dividing national income by population gives the average income per person.",
+  "exp_ta": "இரண்டும் சரியான வரையறைகள். 'மொத்தம்' − தேய்மானம் = 'நிகரம்'; நாட்டு வருமானத்தை மக்கள்தொகையால் வகுத்தால் தனிநபர் சராசரி வருமானம் கிடைக்கும்."
+ },
+ {
+  "n": 27,
+  "subject": "Biology",
+  "topic": "Plant cell vs animal cell",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் விலங்கு செல்லில் காணப்படாதது எது?",
+  "q_en": "Which of the following is absent in an animal cell?",
+  "o_ta": [
+   "செல் சவ்வு",
+   "மைட்டோகாண்ட்ரியா",
+   "உட்கரு",
+   "செல் சுவர்"
+  ],
+  "o_en": [
+   "Cell membrane",
+   "Mitochondria",
+   "Nucleus",
+   "Cell wall"
+  ],
+  "ans": "D",
+  "exp_en": "The cell wall (made of cellulose) is found in plant cells but not in animal cells. Plant cells also have plastids and a large central vacuole.",
+  "exp_ta": "செல்லுலோஸால் ஆன செல் சுவர் தாவர செல்லில் உண்டு; விலங்கு செல்லில் இல்லை. தாவர செல்லில் கணிகங்களும் பெரிய நுண்குமிழும் உள்ளன."
+ },
+ {
+  "n": 28,
+  "subject": "Chemistry",
+  "topic": "States of matter – plasma and BEC",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று I: பிளாஸ்மா என்பது அதிக வெப்பநிலையில் அயனியாக்கப்பட்ட வாயுக்களால் ஆன பொருளின் நிலை; சூரியனிலும் விண்மீன்களிலும் இது காணப்படுகிறது.\nகூற்று II: போஸ்–ஐன்ஸ்டீன் சுருக்கம் (BEC) மிக அதிக வெப்பநிலையில் உருவாகிறது.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: Plasma is a state of matter made of ionised gases at very high temperature; it is found in the Sun and stars.\nStatement II: Bose–Einstein Condensate (BEC) is formed at very high temperatures.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "BEC forms when a gas of very low density is cooled to near absolute zero, not at high temperature. Plasma is correctly described. So only I is correct.",
+  "exp_ta": "BEC மிகக் குறைந்த அடர்த்தி வாயுவைத் தனிச்சுழி வெப்பநிலைக்கு அருகில் குளிர்விக்கும்போது உருவாகிறது; அதிக வெப்பத்தில் அல்ல. பிளாஸ்மா பற்றிய கூற்று சரி. எனவே I மட்டும் சரி."
+ },
+ {
+  "n": 29,
+  "subject": "Physics",
+  "topic": "Fundamental and derived quantities",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் அடிப்படை அளவு அல்லாதது எது?",
+  "q_en": "Which of the following is NOT a fundamental quantity?",
+  "o_ta": [
+   "நீளம்",
+   "திசைவேகம்",
+   "நிறை",
+   "காலம்"
+  ],
+  "o_en": [
+   "Length",
+   "Velocity",
+   "Mass",
+   "Time"
+  ],
+  "ans": "B",
+  "exp_en": "Velocity = displacement ÷ time, so it is a derived quantity (unit m/s). Length, mass and time are fundamental quantities.",
+  "exp_ta": "திசைவேகம் = இடப்பெயர்ச்சி ÷ காலம்; எனவே அது வழி அளவு (அலகு மீ/வி). நீளம், நிறை, காலம் அடிப்படை அளவுகள்."
+ },
+ {
+  "n": 30,
+  "subject": "Geography",
+  "topic": "Asteroid belt",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சிறுகோள் மண்டலம் (Asteroid belt) எந்த இரண்டு கோள்களுக்கு இடையே உள்ளது?",
+  "q_en": "The asteroid belt lies between the orbits of",
+  "o_ta": [
+   "புவி மற்றும் செவ்வாய்",
+   "வியாழன் மற்றும் சனி",
+   "செவ்வாய் மற்றும் வியாழன்",
+   "வெள்ளி மற்றும் புவி"
+  ],
+  "o_en": [
+   "Earth and Mars",
+   "Jupiter and Saturn",
+   "Mars and Jupiter",
+   "Venus and Earth"
+  ],
+  "ans": "C",
+  "exp_en": "The main asteroid belt lies between Mars and Jupiter; it separates the inner (rocky) planets from the outer (gaseous) planets. Ceres, the largest body there, is a dwarf planet.",
+  "exp_ta": "சிறுகோள் மண்டலம் செவ்வாய்க்கும் வியாழனுக்கும் இடையே உள்ளது; இது உட்கோள்களையும் வெளிக்கோள்களையும் பிரிக்கிறது. அங்குள்ள மிகப்பெரிய பொருளான சீரஸ் ஒரு குறுங்கோள்."
+ },
+ {
+  "n": 31,
+  "subject": "History",
+  "topic": "Indus Valley Civilisation – features",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: சிந்து சமவெளி நாகரிகம் ஒரு வெண்கலக் கால நாகரிகம் ஆகும்.\nகூற்று II: சிந்து சமவெளி மக்கள் இரும்பைப் பரவலாகப் பயன்படுத்தினர்.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: The Indus Valley Civilisation was a Bronze Age civilisation.\nStatement II: The Indus people widely used iron.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "The Harappans used copper and bronze; iron was unknown to them. Iron came into use in India later, in the later Vedic period. So only I is correct.",
+  "exp_ta": "ஹரப்பா மக்கள் செம்பையும் வெண்கலத்தையும் பயன்படுத்தினர்; இரும்பை அறியவில்லை. இரும்பு பின் வேதகாலத்தில்தான் பயன்பாட்டுக்கு வந்தது. எனவே I மட்டும் சரி."
+ },
+ {
+  "n": 32,
+  "subject": "Misc",
+  "topic": "Books and authors",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அக்னிச் சிறகுகள்' (Wings of Fire) என்ற தன்வரலாற்று நூலை எழுதியவர் யார்?",
+  "q_en": "Who wrote the autobiography 'Wings of Fire'?",
+  "o_ta": [
+   "டாக்டர் ஏ.பி.ஜே. அப்துல் கலாம்",
+   "டாக்டர் விக்ரம் சாராபாய்",
+   "டாக்டர் சி.வி. ராமன்",
+   "டாக்டர் கே. சிவன்"
+  ],
+  "o_en": [
+   "Dr. A.P.J. Abdul Kalam",
+   "Dr. Vikram Sarabhai",
+   "Dr. C.V. Raman",
+   "Dr. K. Sivan"
+  ],
+  "ans": "A",
+  "exp_en": "'Wings of Fire' (1999) is the autobiography of Dr. A.P.J. Abdul Kalam, written with Arun Tiwari. Kalam was born in Rameswaram and was President of India (2002–2007).",
+  "exp_ta": "'அக்னிச் சிறகுகள்' (1999) டாக்டர் ஏ.பி.ஜே. அப்துல் கலாமின் தன்வரலாறு; அருண் திவாரியுடன் இணைந்து எழுதப்பட்டது. கலாம் ராமேஸ்வரத்தில் பிறந்தவர்; இந்தியக் குடியரசுத் தலைவராக (2002–2007) இருந்தவர்."
+ },
+ {
+  "n": 33,
+  "subject": "Environmental Science",
+  "topic": "Ten per cent law of energy flow",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு உணவுச் சங்கிலியில் உற்பத்தியாளர்கள் 10,000 J ஆற்றலைக் கொண்டுள்ளனர். லிண்டிமேனின் 10% விதிப்படி மூன்றாம் நிலை நுகர்வோருக்குக் கிடைக்கும் ஆற்றல் எவ்வளவு?",
+  "q_en": "Producers in a food chain hold 10,000 J of energy. According to Lindeman's 10% law, how much energy reaches the tertiary consumers?",
+  "o_ta": [
+   "1000 J",
+   "100 J",
+   "10 J",
+   "1 J"
+  ],
+  "o_en": [
+   "1000 J",
+   "100 J",
+   "10 J",
+   "1 J"
+  ],
+  "ans": "C",
+  "exp_en": "Only about 10% passes to each next level: producers 10,000 → primary 1000 → secondary 100 → tertiary 10 J. Fast method: divide by 10 once per step (3 steps).",
+  "exp_ta": "ஒவ்வொரு நிலைக்கும் ஏறத்தாழ 10% மட்டுமே செல்லும்: 10,000 → முதல்நிலை 1000 → இரண்டாம் நிலை 100 → மூன்றாம் நிலை 10 J. விரைவு முறை: ஒவ்வொரு படிக்கும் 10-ஆல் வகு (3 படிகள்)."
+ },
+ {
+  "n": 34,
+  "subject": "Diet & Nutrition",
+  "topic": "Iodine deficiency",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "முன்கழுத்துக் கழலை (Goitre) எந்தக் கனிமத்தின் குறைபாட்டால் ஏற்படுகிறது?",
+  "q_en": "Goitre is caused by the deficiency of which mineral?",
+  "o_ta": [
+   "இரும்பு",
+   "கால்சியம்",
+   "அயோடின்",
+   "சோடியம்"
+  ],
+  "o_en": [
+   "Iron",
+   "Calcium",
+   "Iodine",
+   "Sodium"
+  ],
+  "ans": "C",
+  "exp_en": "Iodine is needed by the thyroid gland to make thyroxine; its deficiency enlarges the thyroid (goitre). Iodised salt prevents it. Iron deficiency causes anaemia.",
+  "exp_ta": "தைராக்ஸின் உற்பத்திக்குத் தைராய்டு சுரப்பிக்கு அயோடின் தேவை; அதன் குறைபாட்டால் தைராய்டு வீங்கும் (முன்கழுத்துக் கழலை). அயோடின் கலந்த உப்பு இதைத் தடுக்கும். இரும்புக் குறைபாடு இரத்தசோகையை உண்டாக்கும்."
+ },
+ {
+  "n": 35,
+  "subject": "Geography",
+  "topic": "Dwarf planets",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பன்னாட்டு வானியல் ஒன்றியம் (IAU) புளூட்டோவைக் 'குறுங்கோள்' (Dwarf planet) என வகைப்படுத்திய ஆண்டு",
+  "q_en": "In which year did the International Astronomical Union (IAU) reclassify Pluto as a 'dwarf planet'?",
+  "o_ta": [
+   "2004",
+   "2006",
+   "2008",
+   "2010"
+  ],
+  "o_en": [
+   "2004",
+   "2006",
+   "2008",
+   "2010"
+  ],
+  "ans": "B",
+  "exp_en": "In August 2006 the IAU defined a planet as a body that has cleared its orbital neighbourhood; Pluto has not, so it became a dwarf planet. The solar system now has 8 planets.",
+  "exp_ta": "2006 ஆகஸ்டில் IAU, தன் சுற்றுப்பாதையைச் சுத்தம் செய்த பொருளே கோள் என வரையறுத்தது; புளூட்டோ அவ்வாறு இல்லாததால் குறுங்கோள் ஆனது. இப்போது சூரியக் குடும்பத்தில் 8 கோள்கள்."
+ },
+ {
+  "n": 36,
+  "subject": "Indian Polity",
+  "topic": "Constituent Assembly",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்திய அரசியலமைப்பு நிர்ணய சபையின் முதல் கூட்டம் நடைபெற்ற நாள்",
+  "q_en": "The first meeting of the Constituent Assembly of India was held on",
+  "o_ta": [
+   "9 டிசம்பர் 1946",
+   "13 டிசம்பர் 1946",
+   "15 ஆகஸ்ட் 1947",
+   "26 நவம்பர் 1949"
+  ],
+  "o_en": [
+   "9 December 1946",
+   "13 December 1946",
+   "15 August 1947",
+   "26 November 1949"
+  ],
+  "ans": "A",
+  "exp_en": "The first meeting was on 9 December 1946 with Sachchidananda Sinha as temporary President. 13 December 1946 is the date Nehru moved the Objectives Resolution; 26 November 1949 is the date of adoption.",
+  "exp_ta": "முதல் கூட்டம் 9 டிசம்பர் 1946 அன்று சச்சிதானந்த சின்ஹா தற்காலிகத் தலைவராக இருக்க நடந்தது. 13 டிசம்பர் 1946 – நேரு குறிக்கோள் தீர்மானம் கொண்டுவந்த நாள்; 26 நவம்பர் 1949 – ஏற்றுக்கொள்ளப்பட்ட நாள்."
+ },
+ {
+  "n": 37,
+  "subject": "Physics",
+  "topic": "Vernier caliper – least count",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு வெர்னியர் அளவியில் முதன்மைக் கோலின் ஒரு பிரிவு 1 மி.மீ. வெர்னியர் கோலின் 10 பிரிவுகள் முதன்மைக் கோலின் 9 பிரிவுகளுக்குச் சமம். அதன் மீச்சிற்றளவு (Least count) என்ன?",
+  "q_en": "In a vernier caliper, one main-scale division is 1 mm and 10 vernier divisions coincide with 9 main-scale divisions. What is its least count?",
+  "o_ta": [
+   "0.01 மி.மீ",
+   "0.1 மி.மீ",
+   "0.9 மி.மீ",
+   "1 மி.மீ"
+  ],
+  "o_en": [
+   "0.01 mm",
+   "0.1 mm",
+   "0.9 mm",
+   "1 mm"
+  ],
+  "ans": "B",
+  "exp_en": "LC = 1 MSD − 1 VSD = 1 mm − 9/10 mm = 0.1 mm (= 0.01 cm). Shortcut: LC = 1 MSD ÷ number of vernier divisions = 1/10 mm.",
+  "exp_ta": "மீச்சிற்றளவு = 1 MSD − 1 VSD = 1 − 0.9 = 0.1 மி.மீ (= 0.01 செ.மீ). குறுக்கு வழி: 1 MSD ÷ வெர்னியர் பிரிவுகள் = 1/10 மி.மீ."
+ },
+ {
+  "n": 38,
+  "subject": "Current Affairs",
+  "topic": "India AI Impact Summit 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பிப்ரவரி 2026-இல் 'இந்தியா AI தாக்க உச்சி மாநாடு' (India AI Impact Summit) எங்கு நடைபெற்றது?",
+  "q_en": "Where was the 'India AI Impact Summit' held in February 2026?",
+  "o_ta": [
+   "ஹைதராபாத் பன்னாட்டு மாநாட்டு மையம் (HICC)",
+   "மகாத்மா மந்திர், காந்திநகர்",
+   "சென்னை வர்த்தக மையம்",
+   "பாரத் மண்டபம், புதுதில்லி"
+  ],
+  "o_en": [
+   "Hyderabad International Convention Centre (HICC)",
+   "Mahatma Mandir, Gandhinagar",
+   "Chennai Trade Centre",
+   "Bharat Mandapam, New Delhi"
+  ],
+  "ans": "D",
+  "exp_en": "The India AI Impact Summit 2026 was held at Bharat Mandapam, New Delhi, from 16 to 20 February 2026 (the leaders' segment was on 19–20 February). It was organised by the Ministry of Electronics and IT.",
+  "exp_ta": "இந்தியா AI தாக்க உச்சி மாநாடு 2026, 2026 பிப்ரவரி 16 முதல் 20 வரை புது தில்லி பாரத் மண்டபத்தில் நடைபெற்றது (தலைவர்கள் அமர்வு பிப்ரவரி 19–20). இதை மின்னணு மற்றும் தகவல் தொழில்நுட்ப அமைச்சகம் ஏற்பாடு செய்தது."
+ },
+ {
+  "n": 39,
+  "subject": "Biology",
+  "topic": "Plant tissues",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வருவனவற்றுள் தவறாகப் பொருந்தியுள்ள இணை எது?",
+  "q_en": "Which of the following pairs is wrongly matched?",
+  "o_ta": [
+   "சைலம் – நீர் கடத்துதல்",
+   "ஃபுளோயம் – உணவு கடத்துதல்",
+   "ஆக்குத்திசு – செல் பகுப்பு",
+   "ஸ்கிளீரன்கைமா – ஒளிச்சேர்க்கை"
+  ],
+  "o_en": [
+   "Xylem – conduction of water",
+   "Phloem – conduction of food",
+   "Meristematic tissue – cell division",
+   "Sclerenchyma – photosynthesis"
+  ],
+  "ans": "D",
+  "exp_en": "Sclerenchyma is made of thick-walled dead cells that give mechanical strength (e.g. coconut husk fibres). Photosynthesis is done by chlorenchyma (parenchyma with chloroplasts).",
+  "exp_ta": "ஸ்கிளீரன்கைமா தடித்த சுவருடைய இறந்த செல்களால் ஆனது; உறுதியைத் தருகிறது (எ.கா. தேங்காய் நார்). ஒளிச்சேர்க்கை செய்வது பசுங்கணிகம் கொண்ட குளோரன்கைமா."
+ },
+ {
+  "n": 40,
+  "subject": "Chemistry",
+  "topic": "Evaporation",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் ஆவியாதலின் வீதத்தைக் குறைப்பது எது?",
+  "q_en": "Which of the following decreases the rate of evaporation?",
+  "o_ta": [
+   "காற்றின் வேகம் அதிகரித்தல்",
+   "வெப்பநிலை அதிகரித்தல்",
+   "ஈரப்பதம் அதிகரித்தல்",
+   "பரப்பளவு அதிகரித்தல்"
+  ],
+  "o_en": [
+   "Increase in wind speed",
+   "Increase in temperature",
+   "Increase in humidity",
+   "Increase in surface area"
+  ],
+  "ans": "C",
+  "exp_en": "When air already holds a lot of water vapour (high humidity), it takes up less, so evaporation slows. Wind, temperature and surface area all increase evaporation. That is why wet clothes dry slowly on humid days.",
+  "exp_ta": "காற்றில் ஏற்கனவே நீராவி அதிகமாக இருந்தால் (அதிக ஈரப்பதம்) ஆவியாதல் குறையும். காற்றின் வேகம், வெப்பநிலை, பரப்பளவு ஆகியவை ஆவியாதலை அதிகரிக்கும். அதனால்தான் ஈரப்பதமான நாளில் துணிகள் மெதுவாகக் காய்கின்றன."
+ }
+]

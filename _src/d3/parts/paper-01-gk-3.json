@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Geography",
+  "topic": "Natural satellites",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் தவறாகப் பொருந்தியுள்ள இணை எது (துணைக்கோள் – கோள்)?",
+  "q_en": "Which of the following pairs (satellite – planet) is wrongly matched?",
+  "o_ta": [
+   "டைட்டன் – சனி",
+   "கானிமீடு – வியாழன்",
+   "ஃபோபோஸ் – செவ்வாய்",
+   "ட்ரைட்டன் – யுரேனஸ்"
+  ],
+  "o_en": [
+   "Titan – Saturn",
+   "Ganymede – Jupiter",
+   "Phobos – Mars",
+   "Triton – Uranus"
+  ],
+  "ans": "D",
+  "exp_en": "Triton is the largest moon of Neptune, not Uranus. Ganymede (Jupiter) is the largest moon in the solar system; Titan is Saturn's largest; Phobos and Deimos orbit Mars.",
+  "exp_ta": "ட்ரைட்டன் நெப்டியூனின் மிகப்பெரிய துணைக்கோள்; யுரேனஸுடையது அல்ல. கானிமீடு (வியாழன்) சூரியக் குடும்பத்தின் மிகப்பெரிய துணைக்கோள்; டைட்டன் சனியின் பெரிய துணைக்கோள்; ஃபோபோஸ், டீமோஸ் செவ்வாயைச் சுற்றுகின்றன."
+ },
+ {
+  "n": 42,
+  "subject": "History",
+  "topic": "Vedic literature",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: ரிக் வேதம் 10 மண்டலங்களைக் கொண்டது.\nகூற்று II: காயத்ரி மந்திரம் சாம வேதத்தில் இடம்பெற்றுள்ளது.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: The Rig Veda is divided into 10 mandalas.\nStatement II: The Gayatri Mantra is found in the Sama Veda.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "The Rig Veda, the oldest Veda, has 10 mandalas, and the Gayatri Mantra is in its third mandala – so it is in the Rig Veda, not the Sama Veda. Only I is correct.",
+  "exp_ta": "மிகப் பழமையான ரிக் வேதம் 10 மண்டலங்களைக் கொண்டது; காயத்ரி மந்திரம் அதன் மூன்றாம் மண்டலத்தில் உள்ளது – சாம வேதத்தில் அல்ல. எனவே I மட்டும் சரி."
+ },
+ {
+  "n": 43,
+  "subject": "Physics",
+  "topic": "Screw gauge – least count",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு திருகு அளவியின் புரியிடைத் தூரம் (Pitch) 0.5 மி.மீ; அதன் தலைக்கோலில் 50 பிரிவுகள் உள்ளன. மீச்சிற்றளவு என்ன?",
+  "q_en": "A screw gauge has a pitch of 0.5 mm and 50 divisions on its head scale. What is its least count?",
+  "o_ta": [
+   "0.1 மி.மீ",
+   "0.05 மி.மீ",
+   "0.01 மி.மீ",
+   "0.001 மி.மீ"
+  ],
+  "o_en": [
+   "0.1 mm",
+   "0.05 mm",
+   "0.01 mm",
+   "0.001 mm"
+  ],
+  "ans": "C",
+  "exp_en": "LC = pitch ÷ number of head-scale divisions = 0.5 ÷ 50 = 0.01 mm. A screw gauge is about ten times more precise than a vernier caliper (0.1 mm).",
+  "exp_ta": "மீச்சிற்றளவு = புரியிடைத் தூரம் ÷ தலைக்கோல் பிரிவுகள் = 0.5 ÷ 50 = 0.01 மி.மீ. இது வெர்னியர் அளவியைவிட (0.1 மி.மீ) பத்து மடங்கு நுட்பமானது."
+ },
+ {
+  "n": 44,
+  "subject": "Economics",
+  "topic": "Sectors of the economy",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் மூன்றாம் நிலைத் துறை (சேவைத் துறை) செயல்பாடு எது?",
+  "q_en": "Which of the following is a tertiary (service) sector activity?",
+  "o_ta": [
+   "மீன்பிடித்தல்",
+   "வங்கிப் பணி",
+   "நெசவு",
+   "சுரங்கத் தொழில்"
+  ],
+  "o_en": [
+   "Fishing",
+   "Banking",
+   "Weaving",
+   "Mining"
+  ],
+  "ans": "B",
+  "exp_en": "Banking provides a service, so it is tertiary. Fishing and mining are primary activities (using natural resources directly); weaving is secondary (manufacturing).",
+  "exp_ta": "வங்கிப் பணி ஒரு சேவை; எனவே மூன்றாம் நிலைத் துறை. மீன்பிடித்தல், சுரங்கம் – முதன்மைத் துறை; நெசவு – இரண்டாம் நிலை (உற்பத்தி) துறை."
+ },
+ {
+  "n": 45,
+  "subject": "Indian Polity",
+  "topic": "Adoption and commencement of the Constitution",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இந்தியாவில் 'அரசியலமைப்பு தினம்' (சம்விதான் திவஸ்) கொண்டாடப்படும் நாள்",
+  "q_en": "Constitution Day (Samvidhan Divas) is observed in India on",
+  "o_ta": [
+   "26 ஜனவரி",
+   "15 ஆகஸ்ட்",
+   "26 நவம்பர்",
+   "2 அக்டோபர்"
+  ],
+  "o_en": [
+   "26 January",
+   "15 August",
+   "26 November",
+   "2 October"
+  ],
+  "ans": "C",
+  "exp_en": "The Constituent Assembly adopted the Constitution on 26 November 1949, now observed as Constitution Day. It came fully into force on 26 January 1950 (Republic Day).",
+  "exp_ta": "நிர்ணய சபை 26 நவம்பர் 1949 அன்று அரசியலமைப்பை ஏற்றுக்கொண்டது; அதுவே அரசியலமைப்பு தினம். அது 26 ஜனவரி 1950 (குடியரசு தினம்) முதல் முழுமையாக நடைமுறைக்கு வந்தது."
+ },
+ {
+  "n": 46,
+  "subject": "Misc",
+  "topic": "International organisations – headquarters",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "உலக சுகாதார நிறுவனத்தின் (WHO) தலைமையகம் எங்குள்ளது?",
+  "q_en": "Where is the headquarters of the World Health Organization (WHO)?",
+  "o_ta": [
+   "நியூயார்க்",
+   "பாரிஸ்",
+   "வியன்னா",
+   "ஜெனீவா"
+  ],
+  "o_en": [
+   "New York",
+   "Paris",
+   "Vienna",
+   "Geneva"
+  ],
+  "ans": "D",
+  "exp_en": "WHO (founded 7 April 1948 – observed as World Health Day) is headquartered in Geneva, Switzerland. New York hosts the UN headquarters and Paris hosts UNESCO.",
+  "exp_ta": "WHO (7 ஏப்ரல் 1948 – உலக சுகாதார தினம்) தலைமையகம் சுவிட்சர்லாந்தின் ஜெனீவாவில் உள்ளது. நியூயார்க்கில் ஐ.நா. தலைமையகம், பாரிஸில் யுனெஸ்கோ."
+ },
+ {
+  "n": 47,
+  "subject": "Geography",
+  "topic": "Stars and galaxies",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: நாம் வாழும் பால்வெளி மண்டலம் (Milky Way) ஒரு சுருள் வடிவ விண்மீன் மண்டலம்.\nகூற்று II: சூரியனுக்கு அடுத்தபடியாகப் பூமிக்கு மிக அருகில் உள்ள விண்மீன் துருவ விண்மீன் (Pole Star).\nசரியானது எது / எவை?",
+  "q_en": "Statement I: Our Milky Way is a spiral galaxy.\nStatement II: After the Sun, the star nearest to the Earth is the Pole Star.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "The Milky Way is a (barred) spiral galaxy. After the Sun, the nearest star is Proxima Centauri (about 4.2 light years away); the Pole Star is far more distant. Only I is correct.",
+  "exp_ta": "பால்வெளி ஒரு சுருள் வடிவ விண்மீன் மண்டலம். சூரியனுக்கு அடுத்த அருகிலுள்ள விண்மீன் பிராக்ஸிமா சென்டாரி (சுமார் 4.2 ஒளி ஆண்டு); துருவ விண்மீன் மிகத் தொலைவில் உள்ளது. எனவே I மட்டும் சரி."
+ },
+ {
+  "n": 48,
+  "subject": "Chemistry",
+  "topic": "Elements, compounds and mixtures",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் சேர்மம் (Compound) எது?",
+  "q_en": "Which of the following is a compound?",
+  "o_ta": [
+   "காற்று",
+   "பித்தளை",
+   "காய்ச்சி வடித்த நீர்",
+   "கடல் நீர்"
+  ],
+  "o_en": [
+   "Air",
+   "Brass",
+   "Distilled water",
+   "Sea water"
+  ],
+  "ans": "C",
+  "exp_en": "Distilled water (H₂O) is a compound of hydrogen and oxygen in a fixed ratio. Air and sea water are mixtures, and brass is an alloy (a mixture of copper and zinc).",
+  "exp_ta": "காய்ச்சி வடித்த நீர் (H₂O) ஹைட்ரஜனும் ஆக்சிஜனும் நிலையான விகிதத்தில் சேர்ந்த சேர்மம். காற்று, கடல் நீர் – கலவைகள்; பித்தளை – செம்பு, துத்தநாகம் கலந்த உலோகக் கலவை."
+ },
+ {
+  "n": 49,
+  "subject": "Biology",
+  "topic": "Animal cells – neuron",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மனித உடலின் மிக நீளமான செல் எது?",
+  "q_en": "Which is the longest cell in the human body?",
+  "o_ta": [
+   "நரம்பு செல் (நியூரான்)",
+   "இரத்த வெள்ளை அணு",
+   "தசை செல்",
+   "அண்டம் (கருமுட்டை)"
+  ],
+  "o_en": [
+   "Nerve cell (neuron)",
+   "White blood cell",
+   "Muscle cell",
+   "Ovum"
+  ],
+  "ans": "A",
+  "exp_en": "Neurons can be about a metre long (e.g. from the spinal cord to the toes). The ovum is the largest human cell by size, which is the usual trap.",
+  "exp_ta": "நியூரான் ஏறத்தாழ ஒரு மீட்டர் நீளம் வரை இருக்கலாம் (தண்டுவடம் முதல் கால்விரல் வரை). அளவில் மிகப்பெரிய மனித செல் அண்டம் – இதுவே பொதுவான குழப்பம்."
+ },
+ {
+  "n": 50,
+  "subject": "Current Affairs",
+  "topic": "Environment – COP30",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நவம்பர் 2025-இல் ஐ.நா. காலநிலை மாற்ற மாநாடு COP30 எந்த நகரில் நடைபெற்றது?",
+  "q_en": "In November 2025, the UN Climate Change Conference COP30 was held in which city?",
+  "o_ta": [
+   "பாகு, அஜர்பைஜான்",
+   "துபாய், ஐக்கிய அரபு அமீரகம்",
+   "பெலெம், பிரேசில்",
+   "பான், ஜெர்மனி"
+  ],
+  "o_en": [
+   "Baku, Azerbaijan",
+   "Dubai, UAE",
+   "Belém, Brazil",
+   "Bonn, Germany"
+  ],
+  "ans": "C",
+  "exp_en": "COP30 was held in Belém, in the Amazon region of Brazil, on 10–21 November 2025. COP29 (2024) was in Baku and COP28 (2023) in Dubai. Bonn hosts the UNFCCC secretariat.",
+  "exp_ta": "COP30 பிரேசிலின் அமேசான் பகுதியிலுள்ள பெலெம் நகரில் 10–21 நவம்பர் 2025-இல் நடைபெற்றது. COP29 (2024) – பாகு; COP28 (2023) – துபாய். பான் நகரில் UNFCCC செயலகம் உள்ளது."
+ },
+ {
+  "n": 51,
+  "subject": "Physics",
+  "topic": "Temperature scales",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "300 K வெப்பநிலைக்குச் சமமான செல்சியஸ் வெப்பநிலை (ஏறத்தாழ)",
+  "q_en": "A temperature of 300 K is approximately equal to",
+  "o_ta": [
+   "573 °C",
+   "27 °C",
+   "−27 °C",
+   "100 °C"
+  ],
+  "o_en": [
+   "573 °C",
+   "27 °C",
+   "−27 °C",
+   "100 °C"
+  ],
+  "ans": "B",
+  "exp_en": "°C = K − 273 = 300 − 273 = 27 °C. Kelvin is the SI unit of temperature; 0 K (−273 °C) is absolute zero. 573 is the trap of adding instead of subtracting.",
+  "exp_ta": "°C = K − 273 = 300 − 273 = 27 °C. வெப்பநிலையின் SI அலகு கெல்வின்; 0 K (−273 °C) தனிச்சுழி. 573 என்பது கூட்டியதால் வரும் தவறு."
+ },
+ {
+  "n": 52,
+  "subject": "History",
+  "topic": "Upanishads – national motto",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியாவின் தேசிய குறிக்கோள் வாசகமான 'சத்யமேவ ஜெயதே' எந்த நூலிலிருந்து எடுக்கப்பட்டது?",
+  "q_en": "India's national motto 'Satyameva Jayate' is taken from",
+  "o_ta": [
+   "கட உபநிடதம்",
+   "ரிக் வேதம்",
+   "பகவத் கீதை",
+   "முண்டக உபநிடதம்"
+  ],
+  "o_en": [
+   "Katha Upanishad",
+   "Rig Veda",
+   "Bhagavad Gita",
+   "Mundaka Upanishad"
+  ],
+  "ans": "D",
+  "exp_en": "'Satyameva Jayate' (Truth alone triumphs) is from the Mundaka Upanishad. It is inscribed below the Lion Capital in the State Emblem.",
+  "exp_ta": "'சத்யமேவ ஜெயதே' (வாய்மையே வெல்லும்) முண்டக உபநிடதத்திலிருந்து எடுக்கப்பட்டது. இது தேசியச் சின்னத்தின் சிங்கத் தூணின் கீழ் பொறிக்கப்பட்டுள்ளது."
+ },
+ {
+  "n": 53,
+  "subject": "Geography",
+  "topic": "Earth's axial tilt and seasons",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "பூமியில் பருவகாலங்கள் ஏற்படுவதற்கு முக்கியக் காரணம்",
+  "q_en": "The main reason for the occurrence of seasons on the Earth is",
+  "o_ta": [
+   "பூமியின் தற்சுழற்சி மட்டும்",
+   "சூரியனிலிருந்து பூமியின் தொலைவு மாறுதல்",
+   "சந்திரனின் ஈர்ப்பு",
+   "பூமியின் அச்சு சாய்வுடன் கூடிய சுற்றுதல் (Revolution)"
+  ],
+  "o_en": [
+   "Rotation of the Earth alone",
+   "Change in the Earth–Sun distance",
+   "Pull of the Moon",
+   "Revolution of the Earth with its tilted axis"
+  ],
+  "ans": "D",
+  "exp_en": "The Earth's axis is tilted about 23½° and it keeps this tilt while revolving, so each hemisphere gets more direct sunlight in one part of the year. Distance is not the cause – the Earth is nearest the Sun in January, during the northern winter. Rotation causes day and night.",
+  "exp_ta": "பூமியின் அச்சு ஏறத்தாழ 23½° சாய்ந்துள்ளது; அதே சாய்வுடன் சூரியனைச் சுற்றுவதால் ஒவ்வொரு அரைக்கோளமும் ஆண்டின் ஒரு பகுதியில் நேரடி ஒளி பெறுகிறது. தொலைவு காரணம் அல்ல – ஜனவரியில் (வடக்கே குளிர்காலம்) பூமி சூரியனுக்கு அருகில் உள்ளது. தற்சுழற்சி இரவு–பகலை உண்டாக்குகிறது."
+ },
+ {
+  "n": 54,
+  "subject": "Environmental Science",
+  "topic": "Components of an ecosystem",
+  "diff": "E",
+  "type": "statement",
+  "q_ta": "கூற்று I: சூழ்மண்டலத்தில் பசுந்தாவரங்கள் உற்பத்தியாளர்கள் ஆகும்.\nகூற்று II: வெப்பநிலை, நீர், மண் ஆகியவை உயிரற்ற (Abiotic) காரணிகள்.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: Green plants are the producers in an ecosystem.\nStatement II: Temperature, water and soil are abiotic factors.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Green plants make food by photosynthesis (producers), and non-living physical factors such as temperature, water and soil are abiotic components.",
+  "exp_ta": "இரண்டும் சரி. பசுந்தாவரங்கள் ஒளிச்சேர்க்கை மூலம் உணவு தயாரிக்கின்றன (உற்பத்தியாளர்கள்); வெப்பநிலை, நீர், மண் ஆகியவை உயிரற்ற காரணிகள்."
+ },
+ {
+  "n": 55,
+  "subject": "Indian Polity",
+  "topic": "Objectives Resolution",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "13 டிசம்பர் 1946 அன்று அரசியலமைப்பு நிர்ணய சபையில் 'குறிக்கோள் தீர்மானத்தை' (Objectives Resolution) முன்மொழிந்தவர் யார்?",
+  "q_en": "Who moved the 'Objectives Resolution' in the Constituent Assembly on 13 December 1946?",
+  "o_ta": [
+   "சர்தார் வல்லபாய் படேல்",
+   "ஜவஹர்லால் நேரு",
+   "டாக்டர் பி.ஆர். அம்பேத்கர்",
+   "டாக்டர் ராஜேந்திர பிரசாத்"
+  ],
+  "o_en": [
+   "Sardar Vallabhbhai Patel",
+   "Jawaharlal Nehru",
+   "Dr. B.R. Ambedkar",
+   "Dr. Rajendra Prasad"
+  ],
+  "ans": "B",
+  "exp_en": "Jawaharlal Nehru moved the Objectives Resolution; it was adopted on 22 January 1947 and later became the basis of the Preamble.",
+  "exp_ta": "ஜவஹர்லால் நேரு குறிக்கோள் தீர்மானத்தை முன்மொழிந்தார்; அது 22 ஜனவரி 1947 அன்று ஏற்கப்பட்டது; பின்னர் முகவுரைக்கு அடிப்படையானது."
+ },
+ {
+  "n": 56,
+  "subject": "Diet & Nutrition",
+  "topic": "Protein-energy malnutrition",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: குவாஷியார்கர் (Kwashiorkor) முக்கியமாகப் புரதக் குறைபாட்டால் ஏற்படுகிறது.\nகூற்று II: மராஸ்மஸ் (Marasmus) புரதம் மற்றும் கலோரி (ஆற்றல்) இரண்டும் குறைவதால் ஏற்படுகிறது.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: Kwashiorkor is caused mainly by protein deficiency.\nStatement II: Marasmus is caused by deficiency of both protein and calories (energy).\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Kwashiorkor (protein lack) shows swollen belly and oedema; marasmus (protein + energy lack) shows extreme thinness – 'skin and bones'.",
+  "exp_ta": "இரண்டும் சரி. குவாஷியார்கர் (புரதக் குறைவு) – வீங்கிய வயிறு, நீர்க்கோவை; மராஸ்மஸ் (புரதம் + ஆற்றல் குறைவு) – 'எலும்பும் தோலுமாக' மெலிதல்."
+ },
+ {
+  "n": 57,
+  "subject": "Physics",
+  "topic": "Measuring instruments",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் தவறாகப் பொருந்தியுள்ள இணை எது (கருவி – அளப்பது)?",
+  "q_en": "Which of the following pairs (instrument – measures) is wrongly matched?",
+  "o_ta": [
+   "அம்மீட்டர் – மின்னழுத்தம்",
+   "பாரமானி – வளிமண்டல அழுத்தம்",
+   "ஈரநிலைமானி – ஈரப்பதம்",
+   "ஓடோமீட்டர் – வாகனம் கடந்த தொலைவு"
+  ],
+  "o_en": [
+   "Ammeter – voltage",
+   "Barometer – atmospheric pressure",
+   "Hygrometer – humidity",
+   "Odometer – distance covered by a vehicle"
+  ],
+  "ans": "A",
+  "exp_en": "An ammeter measures electric current (in amperes); voltage (potential difference) is measured by a voltmeter. The other pairs are correct.",
+  "exp_ta": "அம்மீட்டர் மின்னோட்டத்தை (ஆம்பியர்) அளக்கிறது; மின்னழுத்தத்தை அளப்பது வோல்ட்மீட்டர். மற்ற இணைகள் சரி."
+ },
+ {
+  "n": 58,
+  "subject": "Misc",
+  "topic": "Emergency services",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இந்தியாவின் அவசர உதவிக்கான ஒருங்கிணைந்த எண் (Emergency Response Support System – ERSS) எது?",
+  "q_en": "Which is India's single pan-India emergency number under the Emergency Response Support System (ERSS)?",
+  "o_ta": [
+   "100",
+   "108",
+   "1098",
+   "112"
+  ],
+  "o_en": [
+   "100",
+   "108",
+   "1098",
+   "112"
+  ],
+  "ans": "D",
+  "exp_en": "112 is the single emergency number that connects police, fire and ambulance. 100 was the old police number, 108 is the ambulance service and 1098 is Childline.",
+  "exp_ta": "112 – காவல், தீயணைப்பு, ஆம்புலன்ஸ் ஆகியவற்றை இணைக்கும் ஒருங்கிணைந்த அவசர எண். 100 – பழைய காவல் எண்; 108 – ஆம்புலன்ஸ்; 1098 – குழந்தைகள் உதவி எண்."
+ },
+ {
+  "n": 59,
+  "subject": "Geography",
+  "topic": "Peninsular rivers – Godavari",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தீபகற்ப இந்தியாவின் மிக நீளமான ஆறு எது?",
+  "q_en": "Which is the longest river of peninsular India?",
+  "o_ta": [
+   "கிருஷ்ணா",
+   "காவிரி",
+   "கோதாவரி",
+   "மகாநதி"
+  ],
+  "o_en": [
+   "Krishna",
+   "Kaveri",
+   "Godavari",
+   "Mahanadi"
+  ],
+  "ans": "C",
+  "exp_en": "The Godavari (about 1,465 km) rises at Trimbakeshwar near Nashik, Maharashtra, and flows into the Bay of Bengal. It is the longest peninsular river and is popularly called the 'Dakshin Ganga'. The Krishna (about 1,400 km) is second.",
+  "exp_ta": "கோதாவரி (சுமார் 1,465 கி.மீ) மகாராஷ்டிர நாசிக் அருகே திரியம்பகேஸ்வரில் தோன்றி வங்காள விரிகுடாவில் கலக்கிறது. தீபகற்ப இந்தியாவின் மிக நீளமான ஆறு; 'தட்சிண கங்கை' எனவும் அழைக்கப்படுகிறது. கிருஷ்ணா (சுமார் 1,400 கி.மீ) இரண்டாவது."
+ },
+ {
+  "n": 60,
+  "subject": "Economics",
+  "topic": "Estimation of national income",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியாவில் நாட்டு வருமானத்தைக் கணக்கிட்டு வெளியிடும் அமைப்பு எது?",
+  "q_en": "Which body compiles and releases national income estimates in India?",
+  "o_ta": [
+   "இந்திய ரிசர்வ் வங்கி",
+   "தேசிய புள்ளியியல் அலுவலகம் (NSO)",
+   "நிதி ஆயோக்",
+   "நிதி அமைச்சகம்"
+  ],
+  "o_en": [
+   "Reserve Bank of India",
+   "National Statistical Office (NSO)",
+   "NITI Aayog",
+   "Ministry of Finance"
+  ],
+  "ans": "B",
+  "exp_en": "The National Statistical Office (NSO), under the Ministry of Statistics and Programme Implementation, compiles national income (GDP) estimates. It was formed by merging the CSO and NSSO in 2019.",
+  "exp_ta": "புள்ளியியல் மற்றும் திட்ட அமலாக்க அமைச்சகத்தின் கீழுள்ள தேசிய புள்ளியியல் அலுவலகம் (NSO) நாட்டு வருமானத்தைக் கணக்கிடுகிறது. 2019-இல் CSO, NSSO இணைக்கப்பட்டு உருவானது."
+ }
+]

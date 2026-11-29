@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – சார்பெழுத்து",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சார்பெழுத்துகளின் வகைகள் எத்தனை?",
+  "q_en": "How many kinds of சார்பெழுத்து (dependent letters) are there?",
+  "o_ta": [
+   "பத்து",
+   "ஐந்து",
+   "பன்னிரண்டு",
+   "மூன்று"
+  ],
+  "o_en": [
+   "Ten",
+   "Five",
+   "Twelve",
+   "Three"
+  ],
+  "ans": "A",
+  "exp_en": "Dependent letters are of ten kinds (உயிர்மெய், ஆய்தம், two அளபெடைs, குற்றியலுகரம், குற்றியலிகரம் and four குறுக்கங்கள்). Twelve is the count of vowels, not of சார்பெழுத்து.",
+  "exp_ta": "உயிர்மெய், ஆய்தம், உயிரளபெடை, ஒற்றளபெடை, குற்றியலுகரம், குற்றியலிகரம், ஐகாரக் குறுக்கம், ஔகாரக் குறுக்கம், மகரக் குறுக்கம், ஆய்தக் குறுக்கம் எனச் சார்பெழுத்துகள் பத்து வகைப்படும்."
+ },
+ {
+  "n": 2,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – ஐகாரக் குறுக்கம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சொல்லின் இடையிலும் இறுதியிலும் வரும் ஐகாரக் குறுக்கத்தின் மாத்திரை அளவு யாது?",
+  "q_en": "What is the duration (மாத்திரை) of ஐகாரக் குறுக்கம் in the middle or end of a word?",
+  "o_ta": [
+   "ஒன்றரை மாத்திரை",
+   "ஒரு மாத்திரை",
+   "இரண்டு மாத்திரை",
+   "அரை மாத்திரை"
+  ],
+  "o_en": [
+   "1½ mātra",
+   "1 mātra",
+   "2 mātra",
+   "½ mātra"
+  ],
+  "ans": "B",
+  "exp_en": "ஐ shortens to 1½ mātra at the beginning of a word and to 1 mātra in the middle or end. 2 mātra is the full (unshortened) length of ஐ.",
+  "exp_ta": "ஐகாரம் சொல்லின் முதலில் குறுகும்போது ஒன்றரை மாத்திரை; இடையிலும் இறுதியிலும் ஒரு மாத்திரை. இரண்டு மாத்திரை என்பது குறுகாத ஐகாரத்தின் அளவு."
+ },
+ {
+  "n": 3,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – பிறப்பு",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மெல்லின எழுத்துகள் பிறக்கும் இடம் எது?",
+  "q_en": "Where are the soft consonants (மெல்லினம்) produced?",
+  "o_ta": [
+   "மூக்கு",
+   "கழுத்து",
+   "தலை",
+   "மார்பு"
+  ],
+  "o_en": [
+   "Nose",
+   "Neck",
+   "Head",
+   "Chest"
+  ],
+  "ans": "A",
+  "exp_en": "Soft consonants arise from the nose; hard consonants (வல்லினம்) from the chest and medial ones (இடையினம்) from the neck.",
+  "exp_ta": "மெல்லினம் மூக்கையும், வல்லினம் மார்பையும், இடையினம் கழுத்தையும் இடமாகக் கொண்டு பிறக்கின்றன."
+ },
+ {
+  "n": 4,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – அளபெடை",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "செய்யுளில் ஓசை குறையும்போது அதனை நிறைவு செய்ய மெய்யெழுத்து நீண்டு ஒலிப்பது எவ்வாறு அழைக்கப்படும்?",
+  "q_en": "When a consonant is lengthened in verse to make up the metre, it is called:",
+  "o_ta": [
+   "இசைநிறை அளபெடை",
+   "சொல்லிசை அளபெடை",
+   "ஒற்றளபெடை",
+   "இன்னிசை அளபெடை"
+  ],
+  "o_en": [
+   "இசைநிறை அளபெடை",
+   "சொல்லிசை அளபெடை",
+   "ஒற்றளபெடை",
+   "இன்னிசை அளபெடை"
+  ],
+  "ans": "C",
+  "exp_en": "Lengthening of a consonant (ஒற்று) is ஒற்றளபெடை. The other three are kinds of உயிரளபெடை (vowel lengthening).",
+  "exp_ta": "மெய் (ஒற்று) அளபெடுப்பது ஒற்றளபெடை. இன்னிசை, சொல்லிசை, இசைநிறை ஆகிய மூன்றும் உயிரளபெடையின் வகைகள்."
+ },
+ {
+  "n": 5,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – குற்றியலிகரம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "குற்றியலிகரம் இடம்பெற்றுள்ள சொல் எது?",
+  "q_en": "Which word contains குற்றியலிகரம்?",
+  "o_ta": [
+   "பசித்தது",
+   "வரகியாது",
+   "கிளிகள்",
+   "மணியோசை"
+  ],
+  "o_en": [
+   "பசித்தது",
+   "வரகியாது",
+   "கிளிகள்",
+   "மணியோசை"
+  ],
+  "ans": "B",
+  "exp_en": "வரகு + யாது → வரகியாது. When ய follows, the final குற்றியலுகரம் becomes இ and is shortened to ½ mātra; this is குற்றியலிகரம். The இ in the other words is a full short vowel (1 mātra).",
+  "exp_ta": "வரகு + யாது = வரகியாது. நிலைமொழி இறுதிக் குற்றியலுகரம் யகரம் வருமொழியாக வரும்போது இகரமாகத் திரிந்து அரை மாத்திரையாகக் குறுகும்; இதுவே குற்றியலிகரம். மற்றச் சொற்களில் உள்ள இகரம் முழு அளவு (1 மாத்திரை) கொண்டது."
+ },
+ {
+  "n": 6,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – குற்றியலுகரம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "வன்தொடர்க் குற்றியலுகரச் சொல் எது?",
+  "q_en": "Which word is a வன்தொடர்க் குற்றியலுகரம்?",
+  "o_ta": [
+   "பஞ்சு",
+   "மார்பு",
+   "பட்டு",
+   "அஃது"
+  ],
+  "o_en": [
+   "பஞ்சு",
+   "மார்பு",
+   "பட்டு",
+   "அஃது"
+  ],
+  "ans": "C",
+  "exp_en": "In பட்டு the final டு is preceded by the hard consonant ட், so it is வன்தொடர். மார்பு is இடைத்தொடர், பஞ்சு மென்தொடர், அஃது ஆய்தத்தொடர்.",
+  "exp_ta": "பட்டு – இறுதி 'டு'வுக்கு முன் வல்லின மெய் 'ட்' உள்ளது; எனவே வன்தொடர். மார்பு – இடைத்தொடர், பஞ்சு – மென்தொடர், அஃது – ஆய்தத்தொடர்."
+ },
+ {
+  "n": 7,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – ஆகுபெயர்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "'ஊர் சிரித்தது' – இதில் அமைந்துள்ள ஆகுபெயர் எது?",
+  "q_en": "'ஊர் சிரித்தது' (the town laughed) – which ஆகுபெயர is this?",
+  "o_ta": [
+   "சினையாகுபெயர்",
+   "பொருளாகுபெயர்",
+   "காலவாகுபெயர்",
+   "இடவாகுபெயர்"
+  ],
+  "o_en": [
+   "Part metonymy",
+   "Object metonymy",
+   "Time metonymy",
+   "Place metonymy"
+  ],
+  "ans": "D",
+  "exp_en": "The place-name ஊர் stands for the people living there, so it is இடவாகுபெயர் (place for its occupants).",
+  "exp_ta": "ஊர் என்னும் இடப்பெயர் அங்கு வாழும் மக்களைக் குறிப்பதால் இது இடவாகுபெயர்."
+ },
+ {
+  "n": 8,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – வேற்றுமை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'நண்பனோடு சென்றான்' – இதில் 'ஓடு' எந்த வேற்றுமை உருபு?",
+  "q_en": "In 'நண்பனோடு சென்றான்', 'ஓடு' is the marker of which case?",
+  "o_ta": [
+   "மூன்றாம் வேற்றுமை",
+   "ஏழாம் வேற்றுமை",
+   "நான்காம் வேற்றுமை",
+   "இரண்டாம் வேற்றுமை"
+  ],
+  "o_en": [
+   "Third case",
+   "Seventh case",
+   "Fourth case",
+   "Second case"
+  ],
+  "ans": "A",
+  "exp_en": "ஆல், ஆன், ஒடு, ஓடு are third-case markers; here ஓடு expresses accompaniment.",
+  "exp_ta": "ஆல், ஆன், ஒடு, ஓடு ஆகியவை மூன்றாம் வேற்றுமை உருபுகள்; இங்கு உடனிகழ்ச்சிப் பொருளில் வந்துள்ளது."
+ },
+ {
+  "n": 9,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – எச்சம்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "'எழுதிய கடிதம்' – இதில் 'எழுதிய' என்பது:",
+  "q_en": "In 'எழுதிய கடிதம்' (the letter that was written), 'எழுதிய' is a:",
+  "o_ta": [
+   "பெயரெச்சம்",
+   "வினையெச்சம்",
+   "தொழிற்பெயர்",
+   "வினைமுற்று"
+  ],
+  "o_en": [
+   "Relative participle",
+   "Verbal participle",
+   "Verbal noun",
+   "Finite verb"
+  ],
+  "ans": "A",
+  "exp_en": "எழுதிய is incomplete and is completed by the noun கடிதம், so it is a பெயரெச்சம். A வினையெச்சம் is completed by a verb.",
+  "exp_ta": "'எழுதிய' என்பது முற்றுப்பெறாமல் 'கடிதம்' என்ற பெயர்ச்சொல்லைக் கொண்டு முடிவதால் பெயரெச்சம். வினையைக் கொண்டு முடிந்தால்தான் வினையெச்சம்."
+ },
+ {
+  "n": 10,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – தொகைநிலைத் தொடர்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "'ஆடுமாடுகள்' என்பது எவ்வகைத் தொகை?",
+  "q_en": "'ஆடுமாடுகள்' (goats and cattle) is which kind of தொகை?",
+  "o_ta": [
+   "உம்மைத்தொகை",
+   "பண்புத்தொகை",
+   "வினைத்தொகை",
+   "உவமைத்தொகை"
+  ],
+  "o_en": [
+   "உம்மைத்தொகை",
+   "பண்புத்தொகை",
+   "வினைத்தொகை",
+   "உவமைத்தொகை"
+  ],
+  "ans": "A",
+  "exp_en": "It means ஆடுகளும் மாடுகளும் with the conjunction 'உம்' hidden, hence உம்மைத்தொகை.",
+  "exp_ta": "ஆடுகளும் மாடுகளும் என 'உம்' என்னும் இடைச்சொல் மறைந்து வருவதால் உம்மைத்தொகை."
+ },
+ {
+  "n": 11,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – தொகாநிலைத் தொடர்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "'வந்தான் கண்ணன்' என்பது எவ்வகைத் தொடர்?",
+  "q_en": "'வந்தான் கண்ணன்' is which kind of phrase?",
+  "o_ta": [
+   "எழுவாய்த் தொடர்",
+   "விளித் தொடர்",
+   "பெயரெச்சத் தொடர்",
+   "வினைமுற்றுத் தொடர்"
+  ],
+  "o_en": [
+   "Subject phrase",
+   "Vocative phrase",
+   "Relative-participle phrase",
+   "Finite-verb phrase"
+  ],
+  "ans": "D",
+  "exp_en": "The finite verb வந்தான் comes first and is followed by a noun, so it is a வினைமுற்றுத் தொடர். 'கண்ணன் வந்தான்' would be an எழுவாய்த் தொடர்.",
+  "exp_ta": "வினைமுற்று (வந்தான்) முதலில் நின்று பெயர்ச்சொல்லுடன் தொடர்வதால் வினைமுற்றுத் தொடர். 'கண்ணன் வந்தான்' என்றால் எழுவாய்த் தொடர்."
+ },
+ {
+  "n": 12,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – பகுபத உறுப்பிலக்கணம்",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "'செய்தான்' என்பதில் இறந்தகால இடைநிலை எது?",
+  "q_en": "In 'செய்தான்', which element is the past-tense marker (இடைநிலை)?",
+  "o_ta": [
+   "செய்",
+   "ஆன்",
+   "ய்",
+   "த்"
+  ],
+  "o_en": [
+   "செய்",
+   "ஆன்",
+   "ய்",
+   "த்"
+  ],
+  "ans": "D",
+  "exp_en": "செய் + த் + ஆன்: செய் is the root (பகுதி), த் the past-tense marker (இடைநிலை) and ஆன் the masculine singular suffix (விகுதி). ய் is only the last letter of the root.",
+  "exp_ta": "செய் + த் + ஆன். செய் – பகுதி; த் – இறந்தகால இடைநிலை; ஆன் – ஆண்பால் வினைமுற்று விகுதி. 'ய்' பகுதியின் இறுதி எழுத்து மட்டுமே."
+ },
+ {
+  "n": 13,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – தன்வினை/பிறவினை",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பிறவினைச் சொல் எது?",
+  "q_en": "Which is a causative verb (பிறவினை)?",
+  "o_ta": [
+   "கற்றான்",
+   "கற்பித்தான்",
+   "எழுதினான்",
+   "படித்தான்"
+  ],
+  "o_en": [
+   "Learnt",
+   "Taught (made learn)",
+   "Wrote",
+   "Read"
+  ],
+  "ans": "B",
+  "exp_en": "கற்றான் is the subject's own action (தன்வினை); கற்பித்தான் means he made others learn (பிறவினை).",
+  "exp_ta": "கற்றான் (தானே கற்றல்) தன்வினை; கற்பித்தான் (பிறரைக் கற்கச் செய்தல்) பிறவினை."
+ },
+ {
+  "n": 14,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – பிரித்து எழுதுதல்",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "'பூங்கொடி' – பிரித்து எழுதுக.",
+  "q_en": "Split 'பூங்கொடி'.",
+  "o_ta": [
+   "பூங் + கொடி",
+   "பூங்கு + ஒடி",
+   "பூ + கொடி",
+   "பூம் + கொடி"
+  ],
+  "o_en": [
+   "பூங் + கொடி",
+   "பூங்கு + ஒடி",
+   "பூ + கொடி",
+   "பூம் + கொடி"
+  ],
+  "ans": "C",
+  "exp_en": "The words are பூ (flower) + கொடி. Nannool's rule for பூ says that before a hard consonant (க) the matching nasal ங் is added: பூ + ங் + கொடி = பூங்கொடி. 'பூம்' and 'பூங்' are not words on their own, so the correct split is பூ + கொடி.",
+  "exp_ta": "நிலைமொழி 'பூ', வருமொழி 'கொடி'. 'பூப்பெயர் முன் இன மென்மையும் தோன்றும்' என்னும் நன்னூல் விதிப்படி வல்லினம் (க) வர, அதன் இனமான மெல்லினம் ங் தோன்றியது: பூ + ங் + கொடி = பூங்கொடி. 'பூம்', 'பூங்' தனிச் சொற்கள் அல்ல; எனவே சரியான பிரிப்பு பூ + கொடி."
+ },
+ {
+  "n": 15,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – சேர்த்து எழுதுதல்",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "'மலை + அருவி' – சேர்த்து எழுதுக.",
+  "q_en": "Join 'மலை + அருவி'.",
+  "o_ta": [
+   "மலைவருவி",
+   "மலையருவி",
+   "மலருவி",
+   "மலைஅருவி"
+  ],
+  "o_en": [
+   "மலைவருவி",
+   "மலையருவி",
+   "மலருவி",
+   "மலைஅருவி"
+  ],
+  "ans": "B",
+  "exp_en": "After final ஐ, a vowel takes the glide ய், giving மலையருவி. இ, ஈ, ஐ take ய், not வ்.",
+  "exp_ta": "ஐகார ஈற்றின் முன் உயிர் வருவதால் 'ய்' உடம்படுமெய் தோன்றி மலையருவி ஆகும். இ, ஈ, ஐ ஈற்றுக்கு யகரம்; வகரம் அன்று."
+ },
+ {
+  "n": 16,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – உடம்படுமெய்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "'திருவடி' – இதில் தோன்றியுள்ள உடம்படுமெய் எது?",
+  "q_en": "In 'திருவடி' (திரு + அடி), which glide consonant (உடம்படுமெய்) appears?",
+  "o_ta": [
+   "ய்",
+   "ம்",
+   "ட்",
+   "வ்"
+  ],
+  "o_en": [
+   "ய்",
+   "ம்",
+   "ட்",
+   "வ்"
+  ],
+  "ans": "D",
+  "exp_en": "திரு ends in உ; before a vowel the glide வ் appears. ய் is used only after இ, ஈ, ஐ.",
+  "exp_ta": "திரு + அடி: உகர ஈற்றின் முன் உயிர் வருவதால் 'வ்' உடம்படுமெய் தோன்றியது. 'ய்' இ, ஈ, ஐ ஈற்றுகளுக்கு மட்டும்."
+ },
+ {
+  "n": 17,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – விகாரம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "'பாட்டு + இசை = பாட்டிசை' – இப்புணர்ச்சியில் நிகழ்ந்த விகாரம் எது?",
+  "q_en": "'பாட்டு + இசை = பாட்டிசை' – which change (விகாரம்) occurs?",
+  "o_ta": [
+   "தோன்றல்",
+   "திரிதல்",
+   "இயல்பு",
+   "கெடுதல்"
+  ],
+  "o_en": [
+   "Insertion",
+   "Substitution",
+   "No change",
+   "Deletion"
+  ],
+  "ans": "D",
+  "exp_en": "The final shortened உ of பாட்டு drops before the vowel இ (ட் + இ = டி), so it is deletion (கெடுதல்).",
+  "exp_ta": "நிலைமொழி இறுதியில் உள்ள குற்றியலுகரம் (உ) உயிர் வரும்போது கெட்டது (ட் + இ = டி). எனவே கெடுதல் விகாரம்."
+ },
+ {
+  "n": 18,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – விகாரம்",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "திரிதல் விகாரத்துக்கு எடுத்துக்காட்டு எது?",
+  "q_en": "Which is an example of திரிதல் (substitution) in புணர்ச்சி?",
+  "o_ta": [
+   "மரவேர்",
+   "பற்பொடி",
+   "வாழைமரம்",
+   "பூப்பந்து"
+  ],
+  "o_en": [
+   "மரவேர்",
+   "பற்பொடி",
+   "வாழைமரம்",
+   "பூப்பந்து"
+  ],
+  "ans": "B",
+  "exp_en": "பல் + பொடி: ல் becomes ற் – substitution. பூப்பந்து shows insertion, மரவேர் deletion and வாழைமரம் no change.",
+  "exp_ta": "பல் + பொடி = பற்பொடி: 'ல்' 'ற்' ஆகத் திரிந்தது. பூப்பந்து – ப் தோன்றல்; மரவேர் – ம் கெடுதல்; வாழைமரம் – இயல்பு."
+ },
+ {
+  "n": 19,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – அசை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "'படம்' என்னும் சொல் எந்த அசை?",
+  "q_en": "Which அசை (metrical syllable) is 'படம்'?",
+  "o_ta": [
+   "நேர்பு",
+   "நேர்",
+   "நிரைபு",
+   "நிரை"
+  ],
+  "o_en": [
+   "நேர்பு",
+   "நேர்",
+   "நிரைபு",
+   "நிரை"
+  ],
+  "ans": "D",
+  "exp_en": "Two short letters followed by a consonant (short-short-consonant) form நிரை; ப-ட-ம் fits that pattern.",
+  "exp_ta": "இரண்டு குறில் ஒற்றுடன் (குறில் + குறில் + ஒற்று) வருவது நிரையசை. ப + ட + ம் = நிரை."
+ },
+ {
+  "n": 20,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – தொடை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "செய்யுளில் அடிதோறும் இறுதி எழுத்தோ, அசையோ, சீரோ ஒன்றி வருவது எத்தொடை?",
+  "q_en": "When the last letter, syllable or foot of each line agrees, the தொடை is:",
+  "o_ta": [
+   "எதுகை",
+   "இயைபு",
+   "மோனை",
+   "முரண்"
+  ],
+  "o_en": [
+   "எதுகை",
+   "இயைபு",
+   "மோனை",
+   "முரண்"
+  ],
+  "ans": "B",
+  "exp_en": "Agreement at the end of lines is இயைபு. மோனை = first letter, எதுகை = second letter, முரண் = contrasting words.",
+  "exp_ta": "இறுதியில் ஒன்றி வருவது இயைபுத் தொடை. முதல் எழுத்து ஒன்றுவது மோனை; இரண்டாம் எழுத்து ஒன்றுவது எதுகை; முரண் என்பது எதிர்ச்சொற்கள் அமைவது."
+ }
+]

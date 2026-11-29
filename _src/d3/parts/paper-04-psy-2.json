@@ -1,0 +1,482 @@
+[
+ {
+  "n": 101,
+  "subject": "Numerical Analysis",
+  "topic": "Ages",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "தந்தையின் வயது மகனின் வயதைப் போல் மூன்று மடங்கு. 15 ஆண்டுகளுக்குப் பின் அது இரு மடங்காக இருக்கும். மகனின் தற்போதைய வயது என்ன?",
+  "q_en": "A father is three times as old as his son. After 15 years he will be twice as old as his son. What is the son's present age?",
+  "o_ta": [
+   "10 வயது",
+   "15 வயது",
+   "20 வயது",
+   "12 வயது"
+  ],
+  "o_en": [
+   "10 years",
+   "15 years",
+   "20 years",
+   "12 years"
+  ],
+  "ans": "B",
+  "exp_en": "Let son = x, father = 3x. 3x + 15 = 2(x + 15) → x = 15. Check: 45 + 15 = 60 = 2 × 30. Shortcut: try the options – only 15 works.",
+  "exp_ta": "மகன் = x, தந்தை = 3x. 3x + 15 = 2(x + 15) → x = 15. சரிபார்ப்பு: 60 = 2 × 30."
+ },
+ {
+  "n": 102,
+  "subject": "Numerical Analysis",
+  "topic": "Profit percentage",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "₹800-க்கு வாங்கிய பொருள் ₹920-க்கு விற்கப்படுகிறது. லாப சதவீதம்",
+  "q_en": "An article bought for ₹800 is sold for ₹920. The profit percentage is",
+  "o_ta": [
+   "12%",
+   "13.5%",
+   "15%",
+   "20%"
+  ],
+  "o_en": [
+   "12%",
+   "13.5%",
+   "15%",
+   "20%"
+  ],
+  "ans": "C",
+  "exp_en": "Profit = 920 − 800 = 120; profit % = 120 / 800 × 100 = 15%. Trap: dividing by SP (120/920) gives about 13%.",
+  "exp_ta": "லாபம் = 120; லாப % = 120 / 800 × 100 = 15%. விற்ற விலையால் வகுத்தால் தவறு."
+ },
+ {
+  "n": 103,
+  "subject": "Numerical Analysis",
+  "topic": "Discount",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "ஒரு மின்விசிறியின் குறித்த விலை ₹1,200. 15% தள்ளுபடி வழங்கப்படுகிறது. விற்பனை விலை என்ன?",
+  "q_en": "The marked price of a fan is ₹1,200. A discount of 15% is given. What is the selling price?",
+  "o_ta": [
+   "₹1,050",
+   "₹1,180",
+   "₹1,000",
+   "₹1,020"
+  ],
+  "o_en": [
+   "₹1,050",
+   "₹1,180",
+   "₹1,000",
+   "₹1,020"
+  ],
+  "ans": "D",
+  "exp_en": "SP = 1200 × 85/100 = ₹1,020. Fast: 10% = 120, 5% = 60, so 15% = 180; 1200 − 180 = 1020.",
+  "exp_ta": "விற்பனை விலை = 1200 × 85/100 = ₹1,020. விரைவு: 10% = 120, 5% = 60; 15% = 180; 1200 − 180 = 1020."
+ },
+ {
+  "n": 104,
+  "subject": "Numerical Analysis",
+  "topic": "Profit and loss – same SP",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு கடைக்காரர் இரண்டு கடிகாரங்களை தலா ₹990-க்கு விற்கிறார்; ஒன்றில் 10% லாபம், மற்றொன்றில் 10% நட்டம். மொத்தத்தில் அவருக்கு",
+  "q_en": "A shopkeeper sells two watches for ₹990 each, gaining 10% on one and losing 10% on the other. On the whole he",
+  "o_ta": [
+   "1% நட்டம்",
+   "லாபமும் இல்லை நட்டமும் இல்லை",
+   "1% லாபம்",
+   "2% நட்டம்"
+  ],
+  "o_en": [
+   "loses 1%",
+   "neither gains nor loses",
+   "gains 1%",
+   "loses 2%"
+  ],
+  "ans": "A",
+  "exp_en": "Shortcut: same SP with x% gain and x% loss always gives a loss of x²/100 % = 100/100 = 1%. Working: CPs = 990/1.1 = 900 and 990/0.9 = 1100; total CP 2000, SP 1980, loss ₹20 = 1%.",
+  "exp_ta": "குறுக்கு வழி: ஒரே விற்பனை விலையில் x% லாபம், x% நட்டம் எனில் எப்போதும் x²/100 % நட்டம் = 1%. கணக்கு: அடக்க விலைகள் 900, 1100; மொத்தம் 2000; விற்பனை 1980; நட்டம் ₹20 = 1%."
+ },
+ {
+  "n": 105,
+  "subject": "Numerical Analysis",
+  "topic": "Simple interest",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "₹5,000-க்கு ஆண்டுக்கு 8% வீதம் 3 ஆண்டுகளுக்கான தனிவட்டியைக் காண்க.",
+  "q_en": "Find the simple interest on ₹5,000 at 8% per annum for 3 years.",
+  "o_ta": [
+   "₹1,000",
+   "₹1,500",
+   "₹1,200",
+   "₹400"
+  ],
+  "o_en": [
+   "₹1,000",
+   "₹1,500",
+   "₹1,200",
+   "₹400"
+  ],
+  "ans": "C",
+  "exp_en": "SI = PRT/100 = 5000 × 8 × 3 / 100 = ₹1,200. (₹400 is the interest for one year only.)",
+  "exp_ta": "தனிவட்டி = PRT/100 = 5000 × 8 × 3 / 100 = ₹1,200. (₹400 ஓராண்டு வட்டி மட்டும்.)"
+ },
+ {
+  "n": 106,
+  "subject": "Numerical Analysis",
+  "topic": "Compound interest – CI minus SI",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "₹10,000-க்கு ஆண்டுக்கு 10% வீதம் 2 ஆண்டுகளுக்கான கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வேறுபாடு என்ன?",
+  "q_en": "What is the difference between compound interest and simple interest on ₹10,000 at 10% per annum for 2 years?",
+  "o_ta": [
+   "₹200",
+   "₹210",
+   "₹110",
+   "₹100"
+  ],
+  "o_en": [
+   "₹200",
+   "₹210",
+   "₹110",
+   "₹100"
+  ],
+  "ans": "D",
+  "exp_en": "Shortcut for 2 years: CI − SI = P(R/100)² = 10000 × (0.1)² = ₹100. Check: CI = 12100 − 10000 = 2100, SI = 2000, difference 100.",
+  "exp_ta": "2 ஆண்டுகளுக்கான குறுக்கு வழி: CI − SI = P(R/100)² = 10000 × 0.01 = ₹100. சரிபார்ப்பு: CI = 2100, SI = 2000."
+ },
+ {
+  "n": 107,
+  "subject": "Numerical Analysis",
+  "topic": "Simple interest – doubling",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "எந்தத் தனிவட்டி வீதத்தில் ஒரு தொகை 8 ஆண்டுகளில் இரு மடங்காகும்?",
+  "q_en": "At what rate of simple interest will a sum of money double itself in 8 years?",
+  "o_ta": [
+   "8%",
+   "12.5%",
+   "10%",
+   "16%"
+  ],
+  "o_en": [
+   "8%",
+   "12.5%",
+   "10%",
+   "16%"
+  ],
+  "ans": "B",
+  "exp_en": "Doubling means SI = P. So P = P × R × 8 / 100 → R = 100/8 = 12.5%. Shortcut: rate = 100 / years.",
+  "exp_ta": "இரு மடங்கு எனில் வட்டி = அசல். R = 100 / 8 = 12.5%. குறுக்கு வழி: வீதம் = 100 / ஆண்டுகள்."
+ },
+ {
+  "n": 108,
+  "subject": "Numerical Analysis",
+  "topic": "Time and work",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு வேலையை A 12 நாள்களிலும் B 18 நாள்களிலும் முடிப்பர். இருவரும் சேர்ந்து எத்தனை நாள்களில் முடிப்பர்?",
+  "q_en": "A can finish a piece of work in 12 days and B in 18 days. Working together, in how many days will they finish it?",
+  "o_ta": [
+   "15 நாள்கள்",
+   "7.2 நாள்கள்",
+   "6 நாள்கள்",
+   "7.5 நாள்கள்"
+  ],
+  "o_en": [
+   "15 days",
+   "7.2 days",
+   "6 days",
+   "7.5 days"
+  ],
+  "ans": "B",
+  "exp_en": "Shortcut: together = ab/(a + b) = 12 × 18 / 30 = 216/30 = 7.2 days. (LCM method: work = 36 units; A = 3/day, B = 2/day; 36/5 = 7.2.)",
+  "exp_ta": "குறுக்கு வழி: சேர்ந்து = ab/(a + b) = 216/30 = 7.2 நாள்கள். (மீ.சி.ம. முறை: வேலை 36 அலகு; A = 3, B = 2 / நாள்; 36/5 = 7.2.)"
+ },
+ {
+  "n": 109,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லாக் காவலர்களும் அலுவலர்கள். சில அலுவலர்கள் நேர்மையானவர்கள்.\nமுடிவுகள்:\nI. சில காவலர்கள் நேர்மையானவர்கள்.\nII. சில நேர்மையானவர்கள் அலுவலர்கள்.",
+  "q_en": "Statements: All policemen are officers. Some officers are honest.\nConclusions:\nI. Some policemen are honest.\nII. Some honest persons are officers.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "B",
+  "exp_en": "The honest officers may or may not include policemen (Venn: the 'honest' circle can touch only the non-police part of 'officers'), so I does not follow. 'Some officers are honest' converts to 'some honest are officers', so II follows.",
+  "exp_ta": "நேர்மையான அலுவலர்களில் காவலர்கள் இருக்கலாம் அல்லது இல்லாமலும் இருக்கலாம்; எனவே I உறுதியில்லை. 'சில அலுவலர்கள் நேர்மையானவர்' என்பதன் மறுதலை 'சில நேர்மையானவர் அலுவலர்கள்'; II பின்பற்றுகிறது."
+ },
+ {
+  "n": 110,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – negative",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எந்தப் பேனாவும் பென்சில் அல்ல. எல்லாப் பென்சில்களும் அழிப்பான்கள்.\nமுடிவுகள்:\nI. சில அழிப்பான்கள் பேனாக்கள் அல்ல.\nII. எந்த அழிப்பானும் பேனா அல்ல.",
+  "q_en": "Statements: No pen is a pencil. All pencils are erasers.\nConclusions:\nI. Some erasers are not pens.\nII. No eraser is a pen.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "A",
+  "exp_en": "The erasers that are pencils can never be pens, so 'some erasers are not pens' is certain (I follows). But other erasers outside the pencil circle may be pens, so II does not follow.",
+  "exp_ta": "பென்சிலான அழிப்பான்கள் பேனாவாக இருக்க முடியாது; எனவே I உறுதி. பென்சில் அல்லாத சில அழிப்பான்கள் பேனாவாக இருக்கலாம்; எனவே II பின்பற்றாது."
+ },
+ {
+  "n": 111,
+  "subject": "Logical Analysis",
+  "topic": "Course of action",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "கூற்று: ஒரு குடியிருப்புப் பகுதியில் சங்கிலிப் பறிப்பு வழக்குகள் திடீரென அதிகரித்துள்ளன.\nகாவல்துறைக்கு மிகப் பொருத்தமான நடவடிக்கை எது?",
+  "q_en": "Statement: Chain-snatching cases have increased sharply in a residential locality.\nWhich is the most suitable course of action for the police?",
+  "o_ta": [
+   "ரோந்துப் பணியை அதிகரித்து, அபாயமான இடங்களில் CCTV கேமராக்களைப் பொருத்துதல்",
+   "பொது இடங்களில் பெண்கள் நகை அணியத் தடை விதித்தல்",
+   "அப்பகுதிக்குள் வெளியாட்கள் நுழைவதை நிரந்தரமாகத் தடுத்தல்",
+   "பொதுமக்கள் சந்தேக நபரைத் தெரிவிக்கும் வரை காத்திருத்தல்"
+  ],
+  "o_en": [
+   "Increase patrolling and install CCTV cameras at vulnerable spots",
+   "Ban women from wearing jewellery in public",
+   "Close the locality to all outsiders permanently",
+   "Wait until a suspect is reported by the public"
+  ],
+  "ans": "A",
+  "exp_en": "A good course of action is practical, lawful and solves the problem. Patrolling and CCTV deter and detect offenders; the other options are impractical, restrict citizens' rights or are passive.",
+  "exp_ta": "நல்ல நடவடிக்கை நடைமுறைக்கு ஏற்றதாகவும் சட்டப்படியானதாகவும் பிரச்சினையைத் தீர்ப்பதாகவும் இருக்க வேண்டும். ரோந்தும் CCTV-யும் குற்றத்தைத் தடுக்கும்; மற்றவை நடைமுறைக்கு ஒவ்வாதவை அல்லது உரிமைகளைப் பறிப்பவை."
+ },
+ {
+  "n": 112,
+  "subject": "Information Handling",
+  "topic": "DI table – percentage increase (Set 1)",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "2024 முதல் 2025 வரை வழக்குகளில் மிக அதிக சதவீத உயர்வு பதிவான நிலையம் எது?\nஐந்து காவல் நிலையங்களில் பதிவான வழக்குகள்\nநிலையம் | 2024 | 2025\nP | 120 | 150\nQ | 90 | 108\nR | 150 | 135\nS | 80 | 100\nT | 60 | 90",
+  "q_en": "Which station recorded the highest percentage increase in cases from 2024 to 2025?\nCases registered at five police stations\nStation | 2024 | 2025\nP | 120 | 150\nQ | 90 | 108\nR | 150 | 135\nS | 80 | 100\nT | 60 | 90",
+  "o_ta": [
+   "P",
+   "S",
+   "Q",
+   "T"
+  ],
+  "o_en": [
+   "P",
+   "S",
+   "Q",
+   "T"
+  ],
+  "ans": "D",
+  "exp_en": "% increase = rise / 2024 value: P 30/120 = 25%, Q 18/90 = 20%, R fell, S 20/80 = 25%, T 30/60 = 50%. T is highest. Trap: P and T have the same absolute rise (30), but T's base is smaller.",
+  "exp_ta": "% உயர்வு = உயர்வு / 2024 மதிப்பு: P 25%, Q 20%, R குறைவு, S 25%, T 30/60 = 50%. T அதிகம். P, T இரண்டிலும் உயர்வு 30 என்றாலும் T-இன் அடிப்படை சிறியது."
+ },
+ {
+  "n": 113,
+  "subject": "Information Handling",
+  "topic": "DI table – total (Set 1)",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "2025-இல் ஐந்து நிலையங்களிலும் பதிவான மொத்த வழக்குகள் எத்தனை?\nஐந்து காவல் நிலையங்களில் பதிவான வழக்குகள்\nநிலையம் | 2024 | 2025\nP | 120 | 150\nQ | 90 | 108\nR | 150 | 135\nS | 80 | 100\nT | 60 | 90",
+  "q_en": "What is the total number of cases registered at all five stations in 2025?\nCases registered at five police stations\nStation | 2024 | 2025\nP | 120 | 150\nQ | 90 | 108\nR | 150 | 135\nS | 80 | 100\nT | 60 | 90",
+  "o_ta": [
+   "500",
+   "583",
+   "593",
+   "573"
+  ],
+  "o_en": [
+   "500",
+   "583",
+   "593",
+   "573"
+  ],
+  "ans": "B",
+  "exp_en": "150 + 108 + 135 + 100 + 90 = 583. Fast: pair them – (150 + 100) + (135 + 90) + 108 = 250 + 225 + 108 = 583.",
+  "exp_ta": "150 + 108 + 135 + 100 + 90 = 583. விரைவு: (150 + 100) + (135 + 90) + 108 = 583."
+ },
+ {
+  "n": 114,
+  "subject": "Information Handling",
+  "topic": "DI table – average (Set 1)",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "2024-இல் ஒரு நிலையத்திற்கான சராசரி வழக்குகள் எத்தனை?\nஐந்து காவல் நிலையங்களில் பதிவான வழக்குகள்\nநிலையம் | 2024 | 2025\nP | 120 | 150\nQ | 90 | 108\nR | 150 | 135\nS | 80 | 100\nT | 60 | 90",
+  "q_en": "What was the average number of cases per station in 2024?\nCases registered at five police stations\nStation | 2024 | 2025\nP | 120 | 150\nQ | 90 | 108\nR | 150 | 135\nS | 80 | 100\nT | 60 | 90",
+  "o_ta": [
+   "116.6",
+   "96",
+   "100",
+   "110"
+  ],
+  "o_en": [
+   "116.6",
+   "96",
+   "100",
+   "110"
+  ],
+  "ans": "C",
+  "exp_en": "Total 2024 = 120 + 90 + 150 + 80 + 60 = 500; average = 500 / 5 = 100. (116.6 is the 2025 average.)",
+  "exp_ta": "2024 மொத்தம் = 500; சராசரி = 500 / 5 = 100. (116.6 என்பது 2025 சராசரி.)"
+ },
+ {
+  "n": 115,
+  "subject": "Information Handling",
+  "topic": "DI table – ratio (Set 1)",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "2025-இல் P நிலைய வழக்குகளுக்கும் T நிலைய வழக்குகளுக்கும் உள்ள விகிதம்\nஐந்து காவல் நிலையங்களில் பதிவான வழக்குகள்\nநிலையம் | 2024 | 2025\nP | 120 | 150\nQ | 90 | 108\nR | 150 | 135\nS | 80 | 100\nT | 60 | 90",
+  "q_en": "What is the ratio of cases at station P to cases at station T in 2025?\nCases registered at five police stations\nStation | 2024 | 2025\nP | 120 | 150\nQ | 90 | 108\nR | 150 | 135\nS | 80 | 100\nT | 60 | 90",
+  "o_ta": [
+   "5 : 3",
+   "3 : 5",
+   "2 : 1",
+   "5 : 4"
+  ],
+  "o_en": [
+   "5 : 3",
+   "3 : 5",
+   "2 : 1",
+   "5 : 4"
+  ],
+  "ans": "A",
+  "exp_en": "P : T (2025) = 150 : 90; divide by 30 → 5 : 3. (2 : 1 is the 2024 ratio 120 : 60.)",
+  "exp_ta": "P : T (2025) = 150 : 90 = 5 : 3. (2 : 1 என்பது 2024 விகிதம் 120 : 60.)"
+ },
+ {
+  "n": 116,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding – letter shift",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டு முறையில் GUARD என்பது HVBSE என எழுதப்படுகிறது. அதே முறையில் FORCE எவ்வாறு எழுதப்படும்?",
+  "q_en": "In a certain code, GUARD is written as HVBSE. How is FORCE written in that code?",
+  "o_ta": [
+   "GPSDF",
+   "GPSEF",
+   "EPSDF",
+   "GQSDF"
+  ],
+  "o_en": [
+   "GPSDF",
+   "GPSEF",
+   "EPSDF",
+   "GQSDF"
+  ],
+  "ans": "A",
+  "exp_en": "Each letter moves one step forward: G→H, U→V, A→B, R→S, D→E. So F→G, O→P, R→S, C→D, E→F = GPSDF.",
+  "exp_ta": "ஒவ்வொரு எழுத்தும் ஒரு படி முன்னேறுகிறது (+1). F→G, O→P, R→S, C→D, E→F = GPSDF."
+ },
+ {
+  "n": 117,
+  "subject": "Mental Ability",
+  "topic": "Letter series",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "அடுத்த எழுத்தைக் காண்க: D, G, K, P, ?",
+  "q_en": "Find the next letter: D, G, K, P, ?",
+  "o_ta": [
+   "U",
+   "V",
+   "W",
+   "T"
+  ],
+  "o_en": [
+   "U",
+   "V",
+   "W",
+   "T"
+  ],
+  "ans": "B",
+  "exp_en": "Positions 4, 7, 11, 16 – gaps +3, +4, +5, so the next gap is +6: 16 + 6 = 22 = V. Tip: EJOTY (5, 10, 15, 20, 25) helps locate letter numbers fast.",
+  "exp_ta": "இட எண்கள் 4, 7, 11, 16 – இடைவெளிகள் +3, +4, +5; அடுத்தது +6: 22 = V."
+ },
+ {
+  "n": 118,
+  "subject": "Mental Ability",
+  "topic": "Blood relations",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒருவரைக் காட்டி ரவி, \"இவர் என் தந்தையின் ஒரே சகோதரியின் மகன்\" என்றார். அவர் ரவிக்கு என்ன உறவு?",
+  "q_en": "Pointing to a man, Ravi said, \"He is the son of my father's only sister.\" How is the man related to Ravi?",
+  "o_ta": [
+   "சகோதரன்",
+   "மருமகன் (nephew)",
+   "மாமா",
+   "அத்தை மகன் (cousin)"
+  ],
+  "o_en": [
+   "Brother",
+   "Nephew",
+   "Uncle",
+   "Cousin"
+  ],
+  "ans": "D",
+  "exp_en": "Father's sister = Ravi's aunt (அத்தை); her son is Ravi's cousin.",
+  "exp_ta": "தந்தையின் சகோதரி = அத்தை; அத்தையின் மகன் ரவியின் அத்தை மகன் (cousin)."
+ },
+ {
+  "n": 119,
+  "subject": "Mental Ability",
+  "topic": "Direction sense",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "ஒரு காவலர் வடக்கே 10 கி.மீ. நடந்து, வலப்புறம் திரும்பி 6 கி.மீ., மீண்டும் வலப்புறம் திரும்பி 2 கி.மீ. நடக்கிறார். தொடக்கப் புள்ளியிலிருந்து அவர் எவ்வளவு தொலைவில் உள்ளார்?",
+  "q_en": "A constable walks 10 km north, turns right and walks 6 km, then turns right again and walks 2 km. How far is he from the starting point?",
+  "o_ta": [
+   "8 கி.மீ.",
+   "12 கி.மீ.",
+   "10 கி.மீ.",
+   "18 கி.மீ."
+  ],
+  "o_en": [
+   "8 km",
+   "12 km",
+   "10 km",
+   "18 km"
+  ],
+  "ans": "C",
+  "exp_en": "North 10, right → east 6, right → south 2. Net: 8 km north and 6 km east. Distance = √(8² + 6²) = √100 = 10 km (6-8-10 triangle). Trap: 18 km is the total path walked.",
+  "exp_ta": "வடக்கு 10, வலம் → கிழக்கு 6, வலம் → தெற்கு 2. நிகர இடப்பெயர்ச்சி: வடக்கு 8, கிழக்கு 6. தொலைவு = √(64 + 36) = 10 கி.மீ."
+ },
+ {
+  "n": 120,
+  "subject": "Numerical Analysis",
+  "topic": "Pipes and cisterns",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "குழாய்கள் A, B ஒரு தொட்டியை முறையே 20, 30 மணி நேரத்தில் நிரப்பும்; குழாய் C நிறைந்த தொட்டியை 60 மணி நேரத்தில் காலி செய்யும். மூன்றையும் ஒரே நேரத்தில் திறந்தால் காலித் தொட்டி எத்தனை மணி நேரத்தில் நிரம்பும்?",
+  "q_en": "Pipes A and B can fill a tank in 20 hours and 30 hours respectively, while pipe C can empty the full tank in 60 hours. If all three are opened together, in how many hours will the empty tank be filled?",
+  "o_ta": [
+   "12 மணி",
+   "10 மணி",
+   "20 மணி",
+   "15 மணி"
+  ],
+  "o_en": [
+   "12 hours",
+   "10 hours",
+   "20 hours",
+   "15 hours"
+  ],
+  "ans": "D",
+  "exp_en": "Take tank = LCM(20, 30, 60) = 60 units. A = +3, B = +2, C = −1 per hour → net 4 units/hour; time = 60/4 = 15 hours. (12 hours is A + B without C.)",
+  "exp_ta": "தொட்டி = மீ.சி.ம. 60 அலகு. A = +3, B = +2, C = −1 / மணி; நிகரம் 4; நேரம் = 60/4 = 15 மணி. (C இல்லாமல் 12 மணி.)"
+ }
+]

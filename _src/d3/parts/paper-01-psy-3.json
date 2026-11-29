@@ -1,0 +1,482 @@
+[
+ {
+  "n": 121,
+  "subject": "Numerical Analysis",
+  "topic": "Fractions of a number",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "600-இன் 2/5 பங்கின் 3/4 பங்கு என்ன?",
+  "q_en": "What is 3/4 of 2/5 of 600?",
+  "o_ta": [
+   "240",
+   "180",
+   "120",
+   "160"
+  ],
+  "o_en": [
+   "240",
+   "180",
+   "120",
+   "160"
+  ],
+  "ans": "B",
+  "exp_en": "2/5 of 600 = 240; 3/4 of 240 = 180. Fast: 600 × 3/4 × 2/5 = 600 × 6/20 = 180.",
+  "exp_ta": "600-இன் 2/5 = 240; 240-இன் 3/4 = 180. விரைவு: 600 × 6/20 = 180."
+ },
+ {
+  "n": 122,
+  "subject": "Logical Analysis",
+  "topic": "Situational judgement – police duty",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "ஒரு பெற்றோர் தங்கள் 8 வயதுக் குழந்தை காணவில்லை எனக் காவல் நிலையத்துக்கு வருகின்றனர். பணியில் உள்ள உதவி ஆய்வாளர் முதலில் செய்ய வேண்டியது",
+  "q_en": "Parents come to a police station saying their 8-year-old child is missing. The Sub-Inspector on duty should first",
+  "o_ta": [
+   "24 மணி நேரம் கழித்துப் புகார் பதிவு செய்யச் சொல்லுதல்",
+   "பெற்றோரையே முதலில் தேடிப் பார்க்கச் சொல்லுதல்",
+   "ஊடகங்களுக்கு மட்டும் தகவல் தெரிவித்தல்",
+   "உடனே புகாரைப் பதிவு செய்து, கட்டுப்பாட்டு அறை மற்றும் அருகிலுள்ள நிலையங்களுக்கு எச்சரிக்கை அனுப்புதல்"
+  ],
+  "o_en": [
+   "Ask them to come back after 24 hours to register a complaint",
+   "Ask the parents to search on their own first",
+   "Inform only the media",
+   "Register the complaint at once and alert the control room and nearby stations"
+  ],
+  "ans": "D",
+  "exp_en": "A missing child is an emergency; the first hours matter most. Immediate registration and a wide alert give the best chance of tracing the child. Delaying or shifting the duty to others is wrong.",
+  "exp_ta": "காணாமல் போன குழந்தை அவசர நிலை; முதல் சில மணிநேரங்களே முக்கியம். உடனடிப் பதிவும் பரந்த எச்சரிக்கையுமே சரியானவை; தாமதிப்பதோ பொறுப்பைப் பிறரிடம் தள்ளுவதோ தவறு."
+ },
+ {
+  "n": 123,
+  "subject": "Mental Ability",
+  "topic": "Blood relations",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "ஒரு சிறுவனைச் சுட்டிக்காட்டி பிரியா, \"இவன் என் தந்தையின் ஒரே மகனுடைய மகன்\" என்றாள். அச்சிறுவன் பிரியாவுக்கு என்ன உறவு?",
+  "q_en": "Pointing to a boy, Priya said, \"He is the son of my father's only son.\" How is the boy related to Priya?",
+  "o_ta": [
+   "மகன்",
+   "சகோதரன்",
+   "சகோதரனின் மகன் (மருமகன்)",
+   "ஒன்றுவிட்ட சகோதரன்"
+  ],
+  "o_en": [
+   "Son",
+   "Brother",
+   "Nephew (brother's son)",
+   "Cousin"
+  ],
+  "ans": "C",
+  "exp_en": "Priya is female, so her father's only son is her brother. The boy is her brother's son – her nephew.",
+  "exp_ta": "பிரியா பெண்; எனவே அவள் தந்தையின் ஒரே மகன் அவளுடைய சகோதரன். சிறுவன் சகோதரனின் மகன் – மருமகன் (nephew)."
+ },
+ {
+  "n": 124,
+  "subject": "Numerical Analysis",
+  "topic": "HCF and LCM",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "இரண்டு எண்களின் பெருக்கற்பலன் 2400; அவற்றின் மீ.பொ.வ (HCF) 20 எனில், மீ.பொ.ம (LCM) என்ன?",
+  "q_en": "The product of two numbers is 2400 and their HCF is 20. What is their LCM?",
+  "o_ta": [
+   "120",
+   "240",
+   "60",
+   "480"
+  ],
+  "o_en": [
+   "120",
+   "240",
+   "60",
+   "480"
+  ],
+  "ans": "A",
+  "exp_en": "Product of two numbers = HCF × LCM, so LCM = 2400 ÷ 20 = 120. (Example: 40 and 60.)",
+  "exp_ta": "இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.வ × மீ.பொ.ம; எனவே LCM = 2400 ÷ 20 = 120 (எ.கா. 40, 60)."
+ },
+ {
+  "n": 125,
+  "subject": "Information Handling",
+  "topic": "Pie chart",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு குடும்பத்தின் மாதச் செலவு ₹20,000. செலவுகளைக் காட்டும் வட்ட வரைபடத்தில் உணவுக்கான பகுதியின் கோணம் 90° எனில், உணவுக்கான செலவு எவ்வளவு?",
+  "q_en": "A family's monthly expenditure is ₹20,000. In a pie chart of its expenses, the sector for food is 90°. How much is spent on food?",
+  "o_ta": [
+   "₹4,000",
+   "₹5,000",
+   "₹6,000",
+   "₹4,500"
+  ],
+  "o_en": [
+   "₹4,000",
+   "₹5,000",
+   "₹6,000",
+   "₹4,500"
+  ],
+  "ans": "B",
+  "exp_en": "Share = 90/360 = 1/4; food = 20,000 ÷ 4 = ₹5,000.",
+  "exp_ta": "பங்கு = 90/360 = 1/4; உணவுச் செலவு = 20,000 ÷ 4 = ₹5,000."
+ },
+ {
+  "n": 126,
+  "subject": "Mental Ability",
+  "topic": "Direction sense",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "அருண் வடக்கு நோக்கி 5 கி.மீ நடந்து, வலப்புறம் திரும்பி 3 கி.மீ நடந்தான். பின் மீண்டும் வலப்புறம் திரும்பி 5 கி.மீ நடந்தான். இப்போது அவன் தொடங்கிய இடத்திலிருந்து எங்கு உள்ளான்?",
+  "q_en": "Arun walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. Where is he now with respect to his starting point?",
+  "o_ta": [
+   "3 கி.மீ கிழக்கே",
+   "3 கி.மீ மேற்கே",
+   "13 கி.மீ வடக்கே",
+   "5 கி.மீ கிழக்கே"
+  ],
+  "o_en": [
+   "3 km east",
+   "3 km west",
+   "13 km north",
+   "5 km east"
+  ],
+  "ans": "A",
+  "exp_en": "North 5 → right = east 3 → right = south 5. The north and south 5 km cancel, leaving him 3 km east of the start.",
+  "exp_ta": "வடக்கு 5 → வலம் = கிழக்கு 3 → வலம் = தெற்கு 5. வடக்கு–தெற்கு 5 கி.மீ சமன்; தொடக்கத்திலிருந்து 3 கி.மீ கிழக்கே."
+ },
+ {
+  "n": 127,
+  "subject": "Logical Analysis",
+  "topic": "Cause and effect",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "நிகழ்வு I: மேட்டூர் அணையின் நீர்ப்பிடிப்புப் பகுதிகளில் கனமழை பெய்தது.\nநிகழ்வு II: அணையின் மதகுகள் திறக்கப்பட்டு, காவிரிக் கரையோர மக்களுக்கு வெள்ள எச்சரிக்கை விடுக்கப்பட்டது.\nஇவ்விரண்டுக்கும் உள்ள தொடர்பு",
+  "q_en": "Event I: Heavy rain fell in the catchment areas of the Mettur dam.\nEvent II: The dam's shutters were opened and a flood alert was issued to people along the Kaveri.\nThe relation between the two is",
+  "o_ta": [
+   "II காரணம், I அதன் விளைவு",
+   "I, II இரண்டும் தனித்தனிக் காரணங்களின் விளைவுகள்",
+   "I, II இரண்டும் ஒரே பொதுக் காரணத்தின் விளைவுகள்",
+   "I காரணம், II அதன் விளைவு"
+  ],
+  "o_en": [
+   "II is the cause and I is its effect",
+   "I and II are effects of independent causes",
+   "I and II are effects of a common cause",
+   "I is the cause and II is its effect"
+  ],
+  "ans": "D",
+  "exp_en": "Heavy rain in the catchment raises inflow into the dam, which forces the release of water and a flood alert. So I is the cause and II is its effect; opening shutters cannot cause rain.",
+  "exp_ta": "நீர்ப்பிடிப்பில் கனமழை → அணைக்கு நீர்வரத்து உயர்வு → மதகு திறப்பு, வெள்ள எச்சரிக்கை. எனவே I காரணம், II விளைவு."
+ },
+ {
+  "n": 128,
+  "subject": "Numerical Analysis",
+  "topic": "Successive percentage change",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு பொருளின் விலை முதலில் 20% உயர்த்தப்பட்டு, பின்னர் 20% குறைக்கப்பட்டது. மொத்தத்தில் விலையில் ஏற்பட்ட மாற்றம்",
+  "q_en": "The price of an article is first increased by 20% and then decreased by 20%. The net change in price is",
+  "o_ta": [
+   "மாற்றமில்லை",
+   "4% உயர்வு",
+   "4% குறைவு",
+   "2% குறைவு"
+  ],
+  "o_en": [
+   "No change",
+   "4% increase",
+   "4% decrease",
+   "2% decrease"
+  ],
+  "ans": "C",
+  "exp_en": "Net % = a + b + ab/100 = 20 − 20 + (20 × −20)/100 = −4, i.e. a 4% decrease. Check: 100 → 120 → 96.",
+  "exp_ta": "நிகர % = a + b + ab/100 = 20 − 20 − 400/100 = −4; அதாவது 4% குறைவு. சரிபார்ப்பு: 100 → 120 → 96."
+ },
+ {
+  "n": 129,
+  "subject": "Mental Ability",
+  "topic": "Ranking",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு வரிசையில் ரவி மேலிருந்து 7-ஆவது இடத்திலும் கீழிருந்து 18-ஆவது இடத்திலும் உள்ளான். அந்த வரிசையில் மொத்தம் எத்தனை மாணவர்கள்?",
+  "q_en": "In a row, Ravi is 7th from the top and 18th from the bottom. How many students are there in the row?",
+  "o_ta": [
+   "25",
+   "24",
+   "23",
+   "26"
+  ],
+  "o_en": [
+   "25",
+   "24",
+   "23",
+   "26"
+  ],
+  "ans": "B",
+  "exp_en": "Total = (rank from top) + (rank from bottom) − 1 = 7 + 18 − 1 = 24. Ravi is counted twice, hence − 1.",
+  "exp_ta": "மொத்தம் = மேலிருந்து இடம் + கீழிருந்து இடம் − 1 = 7 + 18 − 1 = 24 (ரவி இருமுறை எண்ணப்பட்டதால் − 1)."
+ },
+ {
+  "n": 130,
+  "subject": "Information Handling",
+  "topic": "Inference from facts",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "தகவல்: 90-க்கு மேல் மதிப்பெண் பெற்ற எல்லா மாணவர்களுக்கும் பரிசு வழங்கப்பட்டது. ரவிக்குப் பரிசு கிடைக்கவில்லை.\nஇதிலிருந்து உறுதியாக அறியக்கூடியது",
+  "q_en": "Information: Every student who scored above 90 was given a prize. Ravi did not get a prize.\nWhat can be definitely concluded?",
+  "o_ta": [
+   "ரவி சரியாக 90 மதிப்பெண் பெற்றான்",
+   "ரவி 90-க்கு மேல் மதிப்பெண் பெறவில்லை",
+   "ரவி தேர்வில் தோல்வியடைந்தான்",
+   "ரவி 90-க்கு மேல் மதிப்பெண் பெற்றான்"
+  ],
+  "o_en": [
+   "Ravi scored exactly 90",
+   "Ravi did not score above 90",
+   "Ravi failed the examination",
+   "Ravi scored above 90"
+  ],
+  "ans": "B",
+  "exp_en": "If Ravi had scored above 90, he would have got a prize. He did not, so he did not score above 90. Whether he scored exactly 90 or failed cannot be known.",
+  "exp_ta": "ரவி 90-க்கு மேல் பெற்றிருந்தால் பரிசு கிடைத்திருக்கும்; கிடைக்கவில்லை, எனவே 90-க்கு மேல் பெறவில்லை. சரியாக 90 பெற்றானா, தோல்வியா என்பதை அறிய இயலாது."
+ },
+ {
+  "n": 131,
+  "subject": "Mental Ability",
+  "topic": "Classification – shapes",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "பொருந்தாததைக் கண்டறிக (வடிவங்கள்):",
+  "q_en": "Find the odd one out (shapes):",
+  "o_ta": [
+   "சதுரம்",
+   "செவ்வகம்",
+   "சாய்சதுரம்",
+   "முக்கோணம்"
+  ],
+  "o_en": [
+   "Square",
+   "Rectangle",
+   "Rhombus",
+   "Triangle"
+  ],
+  "ans": "D",
+  "exp_en": "Square, rectangle and rhombus are quadrilaterals (4 sides); a triangle has 3 sides.",
+  "exp_ta": "சதுரம், செவ்வகம், சாய்சதுரம் – நாற்கரங்கள் (4 பக்கங்கள்); முக்கோணத்துக்கு 3 பக்கங்கள்."
+ },
+ {
+  "n": 132,
+  "subject": "Numerical Analysis",
+  "topic": "Ratio – dividing an amount",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "₹720-ஐ 5 : 7 என்ற விகிதத்தில் பிரித்தால் சிறிய பங்கு எவ்வளவு?",
+  "q_en": "If ₹720 is divided in the ratio 5 : 7, what is the smaller share?",
+  "o_ta": [
+   "₹300",
+   "₹420",
+   "₹360",
+   "₹240"
+  ],
+  "o_en": [
+   "₹300",
+   "₹420",
+   "₹360",
+   "₹240"
+  ],
+  "ans": "A",
+  "exp_en": "Total parts = 5 + 7 = 12; one part = 720 ÷ 12 = 60; smaller share = 5 × 60 = ₹300 (larger = ₹420).",
+  "exp_ta": "மொத்தப் பங்குகள் = 12; ஒரு பங்கு = 60; சிறிய பங்கு = 5 × 60 = ₹300 (பெரியது ₹420)."
+ },
+ {
+  "n": 133,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – some and all",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: சில தலைவர்கள் நேர்மையானவர்கள். நேர்மையானவர்கள் அனைவரும் மதிக்கப்படுகின்றனர்.\nமுடிவுகள்: I. சில தலைவர்கள் மதிக்கப்படுகின்றனர். II. நேர்மையானவர்களில் சிலர் தலைவர்கள்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது?",
+  "q_en": "Statements: Some leaders are honest. All honest people are respected.\nConclusions: I. Some leaders are respected. II. Some honest people are leaders.\nWhich conclusion(s) follow?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "எதுவும் இல்லை"
+  ],
+  "o_en": [
+   "Only I",
+   "Only II",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "The honest leaders lie inside 'honest', which lies inside 'respected', so some leaders are respected (I). 'Some leaders are honest' converts directly to 'Some honest people are leaders' (II). Both follow.",
+  "exp_ta": "நேர்மையான தலைவர்கள் 'நேர்மையானவர்' வட்டத்துக்குள்; அது 'மதிக்கப்படுபவர்' வட்டத்துக்குள்; எனவே I பின்பற்றும். 'சில தலைவர்கள் நேர்மையானவர்கள்' ⇒ 'நேர்மையானவர்களில் சிலர் தலைவர்கள்'; எனவே II-உம் பின்பற்றும்."
+ },
+ {
+  "n": 134,
+  "subject": "Mental Ability",
+  "topic": "Analogy – unit and quantity",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கிலோகிராம் : நிறை :: லிட்டர் : ?",
+  "q_en": "Kilogram : Mass :: Litre : ?",
+  "o_ta": [
+   "எடை",
+   "திரவம்",
+   "கனஅளவு",
+   "அடர்த்தி"
+  ],
+  "o_en": [
+   "Weight",
+   "Liquid",
+   "Volume",
+   "Density"
+  ],
+  "ans": "C",
+  "exp_en": "The kilogram is a unit of mass; the litre is a unit of volume (capacity). 'Liquid' is a substance, not a quantity.",
+  "exp_ta": "கிலோகிராம் நிறையின் அலகு; லிட்டர் கனஅளவின் (கொள்ளளவு) அலகு. 'திரவம்' ஓர் அளவு அல்ல."
+ },
+ {
+  "n": 135,
+  "subject": "Numerical Analysis",
+  "topic": "Average of consecutive numbers",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "தொடர்ச்சியான 5 ஒற்றை எண்களின் சராசரி 21 எனில், அவற்றுள் மிகப்பெரிய எண் எது?",
+  "q_en": "The average of five consecutive odd numbers is 21. What is the largest of them?",
+  "o_ta": [
+   "23",
+   "25",
+   "27",
+   "21"
+  ],
+  "o_en": [
+   "23",
+   "25",
+   "27",
+   "21"
+  ],
+  "ans": "B",
+  "exp_en": "For consecutive numbers the average is the middle number, 21. The numbers are 17, 19, 21, 23, 25, so the largest is 25.",
+  "exp_ta": "தொடர்ச்சியான எண்களின் சராசரியே நடு எண் = 21. எண்கள் 17, 19, 21, 23, 25; மிகப்பெரியது 25."
+ },
+ {
+  "n": 136,
+  "subject": "Information Handling",
+  "topic": "Inference from a passage",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "பத்தி: ஒரு நகரின் அனைத்துப் பேருந்து நிறுத்தங்களிலும் CCTV கேமராக்கள் பொருத்தப்பட்ட பிறகு, ஓராண்டில் சங்கிலிப் பறிப்பு வழக்குகள் 40-இலிருந்து 12 ஆகக் குறைந்தன; மற்ற குற்றங்களின் எண்ணிக்கை மாறவில்லை.\nஇதிலிருந்து பெறக்கூடிய மிகப் பொருத்தமான முடிவு எது?",
+  "q_en": "Passage: After CCTV cameras were installed at all bus stops in a town, chain-snatching cases fell from 40 to 12 in a year, while the number of other crimes stayed the same.\nWhich is the most reasonable inference?",
+  "o_ta": [
+   "CCTV கேமராக்கள் எல்லாக் குற்றங்களையும் ஒழித்துவிட்டன",
+   "அந்நகரில் இனி காவல் ரோந்து தேவையில்லை",
+   "சங்கிலிப் பறிப்புக் குற்றவாளிகள் அனைவரும் கைது செய்யப்பட்டனர்",
+   "பேருந்து நிறுத்தங்களில் CCTV பொருத்தியது சங்கிலிப் பறிப்பைக் குறைக்க உதவியிருக்கலாம்"
+  ],
+  "o_en": [
+   "CCTV cameras have eliminated all crimes",
+   "Police patrolling is no longer needed in the town",
+   "All chain-snatchers have been arrested",
+   "Installing CCTV at bus stops probably helped reduce chain-snatching"
+  ],
+  "ans": "D",
+  "exp_en": "Only chain-snatching fell while other crimes stayed the same, so the cameras probably helped with that crime. The other options go beyond the data ('all crimes', 'no patrolling', 'all arrested').",
+  "exp_ta": "சங்கிலிப் பறிப்பு மட்டும் குறைந்தது; பிற குற்றங்கள் மாறவில்லை. எனவே கேமராக்கள் அக்குற்றத்தைக் குறைக்க உதவியிருக்கலாம். மற்ற விடைகள் தரவைத் தாண்டிய மிகைப்படுத்தல்கள்."
+ },
+ {
+  "n": 137,
+  "subject": "Logical Analysis",
+  "topic": "Statement and conclusions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: தண்டவாளப் பராமரிப்புப் பணி காரணமாக ஞாயிற்றுக்கிழமை மதுரைக்குச் செல்லும் அனைத்து ரயில்களும் ரத்து செய்யப்பட்டுள்ளன.\nமுடிவுகள்: I. ஞாயிற்றுக்கிழமை மதுரைக்கு ரயிலில் பயணம் செய்ய இயலாது. II. தண்டவாளப் பராமரிப்புப் பணி ஞாயிற்றுக்கிழமைகளில் மட்டுமே நடைபெறும்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது?",
+  "q_en": "Statement: All trains to Madurai on Sunday have been cancelled because of track maintenance work.\nConclusions: I. One cannot travel to Madurai by train on Sunday. II. Track maintenance work is done only on Sundays.\nWhich conclusion(s) follow?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "எதுவும் இல்லை"
+  ],
+  "o_en": [
+   "Only I",
+   "Only II",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "If every train to Madurai on Sunday is cancelled, no train journey to Madurai is possible that day, so I follows. The statement says nothing about maintenance on other days, so II ('only on Sundays') does not follow.",
+  "exp_ta": "ஞாயிறன்று மதுரைக்குச் செல்லும் அனைத்து ரயில்களும் ரத்து என்பதால் அன்று ரயில் பயணம் இயலாது – I பின்பற்றும். மற்ற நாள்களில் பணி பற்றி கூற்றில் எதுவும் இல்லை; எனவே II ('மட்டுமே') பின்பற்றாது."
+ },
+ {
+  "n": 138,
+  "subject": "Mental Ability",
+  "topic": "Classification – letter groups",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "பொருந்தாத எழுத்துக் குழுவைக் கண்டறிக:",
+  "q_en": "Find the odd letter group:",
+  "o_ta": [
+   "AB",
+   "DE",
+   "GH",
+   "JL"
+  ],
+  "o_en": [
+   "AB",
+   "DE",
+   "GH",
+   "JL"
+  ],
+  "ans": "D",
+  "exp_en": "AB, DE and GH are pairs of consecutive letters. In JL one letter (K) is skipped.",
+  "exp_ta": "AB, DE, GH – அடுத்தடுத்த எழுத்துகள். JL-இல் K விடுபட்டுள்ளது."
+ },
+ {
+  "n": 139,
+  "subject": "Numerical Analysis",
+  "topic": "Simple interest",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "₹5,000-க்கு ஆண்டுக்கு 8% வட்டி வீதத்தில் 3 ஆண்டுகளுக்கான தனிவட்டி என்ன?",
+  "q_en": "What is the simple interest on ₹5,000 at 8% per annum for 3 years?",
+  "o_ta": [
+   "₹1,000",
+   "₹1,100",
+   "₹1,200",
+   "₹1,500"
+  ],
+  "o_en": [
+   "₹1,000",
+   "₹1,100",
+   "₹1,200",
+   "₹1,500"
+  ],
+  "ans": "C",
+  "exp_en": "SI = P × R × T / 100 = 5000 × 8 × 3 / 100 = ₹1,200. Fast: 8% of 5000 = 400 per year × 3 = 1200.",
+  "exp_ta": "தனிவட்டி = P × R × T / 100 = 5000 × 8 × 3 / 100 = ₹1,200. விரைவு: ஆண்டுக்கு 400 × 3 = 1200."
+ },
+ {
+  "n": 140,
+  "subject": "Mental Ability",
+  "topic": "Classification – perfect squares",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "பொருந்தாத எண்ணைக் கண்டறிக:",
+  "q_en": "Find the odd number out:",
+  "o_ta": [
+   "121",
+   "190",
+   "144",
+   "169"
+  ],
+  "o_en": [
+   "121",
+   "190",
+   "144",
+   "169"
+  ],
+  "ans": "B",
+  "exp_en": "121 = 11², 144 = 12², 169 = 13² are perfect squares; 190 is not.",
+  "exp_ta": "121 = 11², 144 = 12², 169 = 13² – முழு வர்க்கங்கள்; 190 அல்ல."
+ }
+]

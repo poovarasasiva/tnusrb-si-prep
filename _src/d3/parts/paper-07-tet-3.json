@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பத்துப்பாட்டு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மதுரைக்காஞ்சி' நூலின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote 'Maduraikkanchi'?",
+  "o_ta": [
+   "மாங்குடி மருதனார்",
+   "கடியலூர் உருத்திரங்கண்ணனார்",
+   "முடத்தாமக்கண்ணியார்",
+   "நல்லூர் நத்தத்தனார்"
+  ],
+  "o_en": [
+   "Mangudi Marudhanar",
+   "Kadiyalur Uruthirankannanar",
+   "Mudathamakkanniyar",
+   "Nalloor Nathathanar"
+  ],
+  "ans": "A",
+  "exp_en": "Maduraikkanchi is by Mangudi Marudhanar, on the Pandya Nedunchezhiyan. Kadiyalur Uruthirankannanar wrote Pattinappaalai and Perumpanatruppadai.",
+  "exp_ta": "மதுரைக்காஞ்சியைப் பாடியவர் மாங்குடி மருதனார்; பாட்டுடைத் தலைவன் தலையாலங்கானத்துச் செருவென்ற நெடுஞ்செழியன். கடியலூர் உருத்திரங்கண்ணனார் பட்டினப்பாலை, பெரும்பாணாற்றுப்படை ஆகியவற்றைப் பாடினார்."
+ },
+ {
+  "n": 42,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – எட்டுத்தொகை",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "குறுந்தொகைப் பாடல்களின் அடி எல்லை யாது?",
+  "q_en": "What is the line range of Kurunthokai poems?",
+  "o_ta": [
+   "9 – 12 அடிகள்",
+   "4 – 8 அடிகள்",
+   "3 – 6 அடிகள்",
+   "13 – 31 அடிகள்"
+  ],
+  "o_en": [
+   "9–12 lines",
+   "4–8 lines",
+   "3–6 lines",
+   "13–31 lines"
+  ],
+  "ans": "B",
+  "exp_en": "Kurunthokai: 4–8 lines. Ainkurunooru 3–6, Natrinai 9–12, Akananooru 13–31.",
+  "exp_ta": "குறுந்தொகை 4–8 அடி; ஐங்குறுநூறு 3–6 அடி; நற்றிணை 9–12 அடி; அகநானூறு 13–31 அடி."
+ },
+ {
+  "n": 43,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – எட்டுத்தொகை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "திருமால், முருகன், வையை ஆறு ஆகியவற்றைப் பாடும் இசைப்பாடல் வடிவிலான எட்டுத்தொகை நூல் எது?",
+  "q_en": "Which Ettuthokai work, set to music, sings of Thirumal, Murugan and the river Vaigai?",
+  "o_ta": [
+   "கலித்தொகை",
+   "அகநானூறு",
+   "பரிபாடல்",
+   "புறநானூறு"
+  ],
+  "o_en": [
+   "Kalithokai",
+   "Akananooru",
+   "Paripaadal",
+   "Purananooru"
+  ],
+  "ans": "C",
+  "exp_en": "Paripaadal, composed in the paripaadal metre and set to music, has hymns to Thirumal and Murugan and songs on the Vaigai. Kalithokai is in the kalippaa metre.",
+  "exp_ta": "பரிபாடல் இசையோடு பாடப்பெறும் நூல்; திருமால், முருகன் வாழ்த்துகளும் வையை ஆறு பற்றிய பாடல்களும் கொண்டது. கலித்தொகை கலிப்பாவால் ஆனது."
+ },
+ {
+  "n": 44,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – எட்டுத்தொகை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கற்றறிந்தார் ஏத்தும்' என்று சிறப்பிக்கப்படும் எட்டுத்தொகை நூல் எது?",
+  "q_en": "Which Ettuthokai work is praised as one 'extolled by the learned' (கற்றறிந்தார் ஏத்தும்)?",
+  "o_ta": [
+   "குறுந்தொகை",
+   "கலித்தொகை",
+   "பரிபாடல்",
+   "அகநானூறு"
+  ],
+  "o_en": [
+   "Kurunthokai",
+   "Kalithokai",
+   "Paripaadal",
+   "Akananooru"
+  ],
+  "ans": "B",
+  "exp_en": "The traditional verse listing the Ettuthokai calls Kalithokai 'கற்றறிந்தார் ஏத்தும் கலி'; 'ஓங்கு' qualifies Paripaadal and 'நல்ல' Kurunthokai.",
+  "exp_ta": "எட்டுத்தொகை நூல்களைக் கூறும் பழம்பாடலில் 'கற்றறிந்தார் ஏத்தும் கலி' என்று கலித்தொகை சிறப்பிக்கப்படுகிறது; 'ஓங்கு பரிபாடல்', 'நல்ல குறுந்தொகை' என்பவை பிற நூல்களின் அடைமொழிகள்."
+ },
+ {
+  "n": 45,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – ஆற்றுப்படை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சிறுபாணாற்றுப்படையின் பாட்டுடைத் தலைவன் யார்?",
+  "q_en": "Who is the hero of Sirupanatruppadai?",
+  "o_ta": [
+   "தொண்டைமான் இளந்திரையன்",
+   "முருகன்",
+   "நல்லியக்கோடன்",
+   "நன்னன்"
+  ],
+  "o_en": [
+   "Thondaiman Ilanthiraiyan",
+   "Murugan",
+   "Nalliyakkodan",
+   "Nannan"
+  ],
+  "ans": "C",
+  "exp_en": "Sirupanatruppadai (by Nalloor Nathathanar) praises Nalliyakkodan. Ilanthiraiyan is the hero of Perumpanatruppadai, Nannan of Malaipadukadaam.",
+  "exp_ta": "சிறுபாணாற்றுப்படை (நல்லூர் நத்தத்தனார்) – நல்லியக்கோடன். பெரும்பாணாற்றுப்படை – தொண்டைமான் இளந்திரையன்; மலைபடுகடாம் – நன்னன்; திருமுருகாற்றுப்படை – முருகன்."
+ },
+ {
+  "n": 46,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – ஐம்பெருங்காப்பியம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஐம்பெருங்காப்பியங்களுள் ஆசிரியர் பெயர் அறியப்படாத நூல் எது?",
+  "q_en": "Among the five great epics, whose author is unknown?",
+  "o_ta": [
+   "குண்டலகேசி",
+   "மணிமேகலை",
+   "வளையாபதி",
+   "சீவகசிந்தாமணி"
+  ],
+  "o_en": [
+   "Kundalakesi",
+   "Manimekalai",
+   "Valaiyapathi",
+   "Seevaka Chinthamani"
+  ],
+  "ans": "C",
+  "exp_en": "Valaiyapathi's author is unknown. Seevaka Chinthamani – Thiruthakkathevar; Manimekalai – Seethalai Saathanar; Kundalakesi – Nathakuthanar.",
+  "exp_ta": "வளையாபதியின் ஆசிரியர் பெயர் தெரியவில்லை. சீவகசிந்தாமணி – திருத்தக்கதேவர்; மணிமேகலை – சீத்தலைச் சாத்தனார்; குண்டலகேசி – நாதகுத்தனார்."
+ },
+ {
+  "n": 47,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – சிலப்பதிகாரம், மணிமேகலை",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று 1: சிலப்பதிகாரம் மூன்று காண்டங்களையும் முப்பது காதைகளையும் கொண்டது.\nகூற்று 2: மணிமேகலையை இயற்றியவர் இளங்கோவடிகள்.",
+  "q_en": "Statement 1: Silappathikaram has 3 kaandams and 30 kaathais.\nStatement 2: Manimekalai was written by Ilango Adigal.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is true",
+   "Only statement 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "A",
+  "exp_en": "Silappathikaram has three kaandams (Puhar, Madurai, Vanji) and 30 kaathais – true. Manimekalai is by Seethalai Saathanar, not Ilango – false.",
+  "exp_ta": "சிலப்பதிகாரம் புகார், மதுரை, வஞ்சி என மூன்று காண்டங்களும் 30 காதைகளும் கொண்டது – சரி. மணிமேகலையை இயற்றியவர் சீத்தலைச் சாத்தனார்; இளங்கோவடிகள் சிலப்பதிகாரத்தின் ஆசிரியர் – எனவே கூற்று 2 தவறு."
+ },
+ {
+  "n": 48,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – மணிமேகலை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மணிமேகலைக்குக் கிடைத்த, எடுக்க எடுக்கக் குறையாமல் உணவு தரும் பாத்திரத்தின் பெயர் என்ன?",
+  "q_en": "What was the name of Manimekalai's never-emptying food bowl?",
+  "o_ta": [
+   "காமதேனு",
+   "அமுதசுரபி",
+   "கற்பகம்",
+   "சிந்தாமணி"
+  ],
+  "o_en": [
+   "Kamadhenu",
+   "Amudhasurabi",
+   "Karpagam",
+   "Chinthamani"
+  ],
+  "ans": "B",
+  "exp_en": "Manimekalai fed the hungry with the Amudhasurabi bowl. Kamadhenu is a wish-granting cow, Karpagam a wish-granting tree.",
+  "exp_ta": "மணிமேகலை அமுதசுரபி என்னும் பாத்திரத்தைக் கொண்டு பசிப்பிணி போக்கினாள். காமதேனு பசு; கற்பகம் மரம்."
+ },
+ {
+  "n": 49,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – கம்பராமாயணம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கம்பரை ஆதரித்த வள்ளல் யார்?",
+  "q_en": "Which patron supported Kambar?",
+  "o_ta": [
+   "சடையப்ப வள்ளல்",
+   "குமண வள்ளல்",
+   "பாரி",
+   "சீதக்காதி"
+  ],
+  "o_en": [
+   "Sadaiyappa Vallal",
+   "Kumanan",
+   "Paari",
+   "Seethakkathi"
+  ],
+  "ans": "A",
+  "exp_en": "Sadaiyappa Vallal of Thiruvennainallur patronised Kambar, who praises him in his Ramayanam. Paari and Kumanan are Sangam-age patrons.",
+  "exp_ta": "திருவெண்ணெய்நல்லூர்ச் சடையப்ப வள்ளல் கம்பரை ஆதரித்தார்; கம்பர் தம் இராமாயணத்தில் அவரைப் போற்றியுள்ளார். பாரி, குமணன் சங்ககால வள்ளல்கள்."
+ },
+ {
+  "n": 50,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – சீவகசிந்தாமணி",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'மண நூல்' என்று அழைக்கப்படும் காப்பியம் எது?",
+  "q_en": "Which epic is called the 'மண நூல்' (book of marriages)?",
+  "o_ta": [
+   "சீவகசிந்தாமணி",
+   "சிலப்பதிகாரம்",
+   "வளையாபதி",
+   "மணிமேகலை"
+  ],
+  "o_en": [
+   "Seevaka Chinthamani",
+   "Silappathikaram",
+   "Valaiyapathi",
+   "Manimekalai"
+  ],
+  "ans": "A",
+  "exp_en": "Seevaka Chinthamani narrates Seevakan's eight marriages, hence 'மண நூல்'; most of its இலம்பகங்கள் are named after the brides.",
+  "exp_ta": "சீவகன் எட்டு மகளிரை மணந்ததைக் கூறுவதால் சீவகசிந்தாமணி 'மண நூல்' எனப்படுகிறது; அதன் இலம்பகங்கள் பெரும்பாலும் மகளிர் பெயரால் அமைந்தவை."
+ },
+ {
+  "n": 51,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – நூலும் ஆசிரியரும்",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) மூவருலா – 1. திரிகூடராசப்பக் கவிராயர்\nb) கலிங்கத்துப்பரணி – 2. ஒட்டக்கூத்தர்\nc) மீனாட்சியம்மை பிள்ளைத்தமிழ் – 3. குமரகுருபரர்\nd) குற்றாலக் குறவஞ்சி – 4. ஜெயங்கொண்டார்",
+  "q_en": "Match the minor works with authors:\na) Moovarula – 1. Thirikooda Rasappa Kavirayar\nb) Kalingathupparani – 2. Ottakoothar\nc) Meenakshiyammai Pillaithamizh – 3. Kumaragurubarar\nd) Kutrala Kuravanji – 4. Jayankondar",
+  "o_ta": [
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-4, c-1, d-3",
+   "a-3, b-1, c-2, d-4",
+   "a-4, b-2, c-3, d-1"
+  ],
+  "o_en": [
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-4, c-1, d-3",
+   "a-3, b-1, c-2, d-4",
+   "a-4, b-2, c-3, d-1"
+  ],
+  "ans": "A",
+  "exp_en": "Moovarula – Ottakoothar; Kalingathupparani – Jayankondar; Meenakshiyammai Pillaithamizh – Kumaragurubarar; Kutrala Kuravanji – Thirikooda Rasappa Kavirayar.",
+  "exp_ta": "மூவருலா – ஒட்டக்கூத்தர்; கலிங்கத்துப்பரணி – ஜெயங்கொண்டார்; மீனாட்சியம்மை பிள்ளைத்தமிழ் – குமரகுருபரர்; குற்றாலக் குறவஞ்சி – திரிகூடராசப்பக் கவிராயர்."
+ },
+ {
+  "n": 52,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – கலம்பகம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "நந்திக் கலம்பகத்தின் பாட்டுடைத் தலைவன் யார்?",
+  "q_en": "Who is the hero of Nandhi Kalambakam?",
+  "o_ta": [
+   "முதலாம் மகேந்திரவர்மன்",
+   "முதலாம் இராசராசன்",
+   "முதலாம் நரசிம்மவர்மன்",
+   "மூன்றாம் நந்திவர்மன்"
+  ],
+  "o_en": [
+   "Mahendravarman I",
+   "Rajaraja I",
+   "Narasimhavarman I",
+   "Nandivarman III"
+  ],
+  "ans": "D",
+  "exp_en": "Nandhi Kalambakam celebrates the Pallava king Nandivarman III; its author is unknown. It is regarded as the earliest kalambakam.",
+  "exp_ta": "நந்திக் கலம்பகம் பல்லவ மன்னன் மூன்றாம் நந்திவர்மனைப் பாடுகிறது; இதன் ஆசிரியர் பெயர் அறியப்படவில்லை. கலம்பக வகையில் இதுவே முதல் நூல் எனக் கருதப்படுகிறது."
+ },
+ {
+  "n": 53,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – அந்தாதி",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "ஒரு பாடலின் இறுதிச் சொல்லோ எழுத்தோ அடுத்த பாடலின் தொடக்கமாக வருமாறு பாடப்படும் சிற்றிலக்கியம் எது?",
+  "q_en": "In which genre does the end of one stanza begin the next?",
+  "o_ta": [
+   "பரணி",
+   "உலா",
+   "கோவை",
+   "அந்தாதி"
+  ],
+  "o_en": [
+   "Parani",
+   "Ula",
+   "Kovai",
+   "Anthathi"
+  ],
+  "ans": "D",
+  "exp_en": "Antham (end) + aathi (beginning) = Anthathi: each stanza's ending opens the next one.",
+  "exp_ta": "அந்தம் (முடிவு) + ஆதி (தொடக்கம்) = அந்தாதி. ஒரு பாடலின் முடிவு அடுத்த பாடலின் தொடக்கமாக அமையும்."
+ },
+ {
+  "n": 54,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – தூது",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தூது இலக்கியம் பெரும்பாலும் எந்தப் பாவகையில் பாடப்படுகிறது?",
+  "q_en": "In which metre is தூது literature composed?",
+  "o_ta": [
+   "கலிவெண்பா",
+   "கட்டளைக் கலித்துறை",
+   "வஞ்சிப்பா",
+   "ஆசிரியப்பா"
+  ],
+  "o_en": [
+   "Kalivenba",
+   "Kattalai Kalithurai",
+   "Vanjippa",
+   "Asiriyappa"
+  ],
+  "ans": "A",
+  "exp_en": "தூது poems are composed in கலிவெண்பா (in couplet units called கண்ணி). Kattalai kalithurai is typical of kovai and anthathi.",
+  "exp_ta": "தூது இலக்கியம் கலிவெண்பாவால் (கண்ணிகளாக) பாடப்படும். கட்டளைக் கலித்துறை கோவை, அந்தாதி போன்றவற்றில் மிகுதியாக வரும்."
+ },
+ {
+  "n": 55,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – பிள்ளைத்தமிழ்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பிள்ளைத்தமிழ் நூலில் உள்ள பருவங்களின் எண்ணிக்கை யாது?",
+  "q_en": "How many பருவங்கள் (stages) are there in a Pillaithamizh?",
+  "o_ta": [
+   "எட்டு",
+   "பன்னிரண்டு",
+   "ஏழு",
+   "பத்து"
+  ],
+  "o_en": [
+   "Eight",
+   "Twelve",
+   "Seven",
+   "Ten"
+  ],
+  "ans": "D",
+  "exp_en": "A Pillaithamizh has ten stages; the first seven are common to the male and female types and the last three differ.",
+  "exp_ta": "பிள்ளைத்தமிழ் பத்துப் பருவங்களைக் கொண்டது; முதல் ஏழு பருவங்கள் ஆண்பால், பெண்பால் இரண்டுக்கும் பொதுவானவை; இறுதி மூன்று வேறுபடும்."
+ },
+ {
+  "n": 56,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – நிரப்புக",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "\"எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள்\n________ காண்பது அறிவு\" – விடுபட்ட சொல்லை நிரப்புக.",
+  "q_en": "Fill in the missing word of the Kural.",
+  "o_ta": [
+   "மெய்ப்பொருள்",
+   "அரும்பொருள்",
+   "நற்பொருள்",
+   "செம்பொருள்"
+  ],
+  "o_en": [
+   "மெய்ப்பொருள்",
+   "அரும்பொருள்",
+   "நற்பொருள்",
+   "செம்பொருள்"
+  ],
+  "ans": "A",
+  "exp_en": "Whoever says something, true wisdom is to see its real meaning (மெய்ப்பொருள்) – from the chapter அறிவுடைமை.",
+  "exp_ta": "எச்செய்தியை யார் கூறினாலும் அதன் உண்மைப் பொருளைக் (மெய்ப்பொருள்) காண்பதே அறிவு என்கிறார் வள்ளுவர் (அறிவுடைமை அதிகாரம்)."
+ },
+ {
+  "n": 57,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அதிகாரம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "\"தொட்டனைத் தூறும் மணற்கேணி மாந்தர்க்குக்\nகற்றனைத் தூறும் அறிவு\" – இக்குறள் இடம்பெற்ற அதிகாரம் எது?",
+  "q_en": "This Kural (the sand-well and learning) belongs to which chapter?",
+  "o_ta": [
+   "கல்லாமை",
+   "கல்வி",
+   "அறிவுடைமை",
+   "கேள்வி"
+  ],
+  "o_en": [
+   "Ignorance",
+   "Learning",
+   "Possession of wisdom",
+   "Listening"
+  ],
+  "ans": "B",
+  "exp_en": "Water rises in a sand-well as much as it is dug; knowledge grows as much as one learns – a couplet of the chapter கல்வி.",
+  "exp_ta": "தோண்டும் அளவுக்கு மணற்கேணியில் நீர் ஊறுவது போலக் கற்கும் அளவுக்கு அறிவு வளரும் – இது கல்வி அதிகாரத்துக் குறள்."
+ },
+ {
+  "n": 58,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அணி",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "\"உடுக்கை இழந்தவன் கைபோல ஆங்கே\nஇடுக்கண் களைவதாம் நட்பு\" – இக்குறளில் அமைந்துள்ள அணி எது?",
+  "q_en": "Which அணி is used in this Kural on friendship?",
+  "o_ta": [
+   "வஞ்சப்புகழ்ச்சி அணி",
+   "உருவக அணி",
+   "உவமை அணி",
+   "தற்குறிப்பேற்ற அணி"
+  ],
+  "o_en": [
+   "Ironic praise",
+   "Metaphor",
+   "Simile",
+   "தற்குறிப்பேற்றம்"
+  ],
+  "ans": "C",
+  "exp_en": "The hand instantly catching a slipping garment is compared to a friend removing distress, with the marker 'போல' – simile (உவமை).",
+  "exp_ta": "நழுவும் ஆடையைக் கை உடனே பற்றுவதை நண்பன் துன்பம் போக்குவதற்கு ஒப்புமை கூறி 'போல' என்ற உவம உருபு வந்துள்ளதால் உவமை அணி."
+ },
+ {
+  "n": 59,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அமைப்பு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "திருக்குறள் காமத்துப்பாலில் உள்ள அதிகாரங்களின் எண்ணிக்கை யாது?",
+  "q_en": "How many chapters are in the காமத்துப்பால் of Thirukkural?",
+  "o_ta": [
+   "25",
+   "70",
+   "133",
+   "38"
+  ],
+  "o_en": [
+   "25",
+   "70",
+   "133",
+   "38"
+  ],
+  "ans": "A",
+  "exp_en": "Arathuppal 38, Porutpal 70, Kamathuppal 25 – total 133 chapters.",
+  "exp_ta": "அறத்துப்பால் 38, பொருட்பால் 70, காமத்துப்பால் 25; மொத்தம் 133 அதிகாரங்கள்."
+ },
+ {
+  "n": 60,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – உரையாசிரியர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "திருக்குறளுக்கு உரை எழுதிய பதின்மருள் சிறந்ததாகப் போற்றப்படும் உரையை எழுதியவர் யார்?",
+  "q_en": "Whose commentary is regarded as the best among the ten old commentaries on Thirukkural?",
+  "o_ta": [
+   "நச்சினார்க்கினியர்",
+   "இளம்பூரணர்",
+   "பரிமேலழகர்",
+   "அடியார்க்குநல்லார்"
+  ],
+  "o_en": [
+   "Nachinarkkiniyar",
+   "Ilampooranar",
+   "Parimelazhagar",
+   "Adiyarkkunallar"
+  ],
+  "ans": "C",
+  "exp_en": "Parimelazhagar's commentary is the most celebrated. Adiyarkkunallar commented on Silappathikaram and Ilampooranar on Tholkappiyam.",
+  "exp_ta": "திருக்குறளுக்குப் பரிமேலழகர் உரை சிறந்ததாகப் போற்றப்படுகிறது. அடியார்க்குநல்லார் சிலப்பதிகாரத்துக்கும், இளம்பூரணர் தொல்காப்பியத்துக்கும் உரை எழுதியவர்கள்."
+ }
+]

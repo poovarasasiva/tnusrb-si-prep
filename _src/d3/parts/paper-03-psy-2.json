@@ -1,0 +1,482 @@
+[
+ {
+  "n": 101,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding: reversal",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டில் STORM என்பது MROTS என எழுதப்படுகிறது. அதே குறியீட்டில் CYCLONE என்பது:",
+  "q_en": "In a code, STORM is written as MROTS. In the same code, CYCLONE is written as:",
+  "o_ta": [
+   "ENOLCYC",
+   "ENOLYCC",
+   "ENLOCYC",
+   "EONLCYC"
+  ],
+  "o_en": [
+   "ENOLCYC",
+   "ENOLYCC",
+   "ENLOCYC",
+   "EONLCYC"
+  ],
+  "ans": "A",
+  "exp_en": "The word is simply written in reverse order. CYCLONE reversed = E-N-O-L-C-Y-C = ENOLCYC.",
+  "exp_ta": "சொல் தலைகீழாக எழுதப்படுகிறது. CYCLONE → ENOLCYC."
+ },
+ {
+  "n": 102,
+  "subject": "Numerical Analysis",
+  "topic": "Dividing in a ratio",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "₹1,800-ஐ 4 : 5 என்ற விகிதத்தில் பிரித்தால் பெரிய பங்கு எவ்வளவு?",
+  "q_en": "If ₹1,800 is divided in the ratio 4 : 5, what is the larger share?",
+  "o_ta": [
+   "₹800",
+   "₹900",
+   "₹1,000",
+   "₹1,200"
+  ],
+  "o_en": [
+   "₹800",
+   "₹900",
+   "₹1,000",
+   "₹1,200"
+  ],
+  "ans": "C",
+  "exp_en": "Total parts = 9; one part = 1800 ÷ 9 = 200. Larger share = 5 × 200 = ₹1,000 (smaller = ₹800).",
+  "exp_ta": "மொத்தப் பகுதிகள் 9; ஒரு பகுதி = 200. பெரிய பங்கு = 5 × 200 = ₹1,000."
+ },
+ {
+  "n": 103,
+  "subject": "Logical Analysis",
+  "topic": "Statement and conclusions",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கூற்று: 'நுழைவுச் சீட்டு (hall ticket) இல்லாத தேர்வர்கள் தேர்வு அறைக்குள் அனுமதிக்கப்படமாட்டார்கள்.'\nமுடிவுகள்: I. நுழைவுச் சீட்டை மறந்து வரும் தேர்வர் அந்த மையத்தில் தேர்வு எழுத இயலாது. II. நுழைவுச் சீட்டு மட்டுமே சரிபார்க்கப்படும் ஒரே ஆவணம்.",
+  "q_en": "Statement: 'Candidates without a hall ticket will not be allowed into the examination hall.'\nConclusions: I. A candidate who forgets the hall ticket cannot write the exam at that centre. II. The hall ticket is the only document that will be checked.",
+  "o_ta": [
+   "II மட்டும் பின்பற்றுகிறது",
+   "எதுவும் பின்பற்றவில்லை",
+   "I மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன"
+  ],
+  "o_en": [
+   "Only II follows",
+   "Neither follows",
+   "Only I follows",
+   "Both I and II follow"
+  ],
+  "ans": "C",
+  "exp_en": "I follows directly from the rule. The statement makes the hall ticket necessary, not the only document; other ID proof may also be checked, so II does not follow.",
+  "exp_ta": "I விதியிலிருந்து நேரடியாகப் பின்பற்றும். நுழைவுச் சீட்டு அவசியம் என்பதே கூற்று; அது ஒரே ஆவணம் என்று சொல்லவில்லை. II பின்பற்றாது."
+ },
+ {
+  "n": 104,
+  "subject": "Information Handling",
+  "topic": "Table reading – totals",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "மூன்று மாதங்களிலும் சேர்த்து அதிக மொத்த மழை பெற்ற மாவட்டம் எது?\nஅட்டவணை: நான்கு மாவட்டங்களின் வடகிழக்குப் பருவமழை (மி.மீ.)\nமாவட்டம் | அக் | நவ | டிச\nசென்னை | 280 | 410 | 190\nகடலூர் | 250 | 390 | 160\nநாகப்பட்டினம் | 300 | 450 | 230\nதிருவள்ளூர் | 220 | 350 | 150",
+  "q_en": "Which district received the highest total rainfall over the three months?\nTable: North-east monsoon rainfall (mm) in four districts\nDistrict | Oct | Nov | Dec\nChennai | 280 | 410 | 190\nCuddalore | 250 | 390 | 160\nNagapattinam | 300 | 450 | 230\nTiruvallur | 220 | 350 | 150",
+  "o_ta": [
+   "சென்னை",
+   "கடலூர்",
+   "நாகப்பட்டினம்",
+   "திருவள்ளூர்"
+  ],
+  "o_en": [
+   "Chennai",
+   "Cuddalore",
+   "Nagapattinam",
+   "Tiruvallur"
+  ],
+  "ans": "C",
+  "exp_en": "Totals: Chennai 880, Cuddalore 800, Nagapattinam 980, Tiruvallur 720. Highest = Nagapattinam.",
+  "exp_ta": "மொத்தம்: சென்னை 880, கடலூர் 800, நாகப்பட்டினம் 980, திருவள்ளூர் 720. அதிகம் – நாகப்பட்டினம்."
+ },
+ {
+  "n": 105,
+  "subject": "Information Handling",
+  "topic": "Table reading – average",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "நான்கு மாவட்டங்களின் நவம்பர் மாதச் சராசரி மழை எவ்வளவு?\nஅட்டவணை: நான்கு மாவட்டங்களின் வடகிழக்குப் பருவமழை (மி.மீ.)\nமாவட்டம் | அக் | நவ | டிச\nசென்னை | 280 | 410 | 190\nகடலூர் | 250 | 390 | 160\nநாகப்பட்டினம் | 300 | 450 | 230\nதிருவள்ளூர் | 220 | 350 | 150",
+  "q_en": "What is the average November rainfall of the four districts?\nTable: North-east monsoon rainfall (mm) in four districts\nDistrict | Oct | Nov | Dec\nChennai | 280 | 410 | 190\nCuddalore | 250 | 390 | 160\nNagapattinam | 300 | 450 | 230\nTiruvallur | 220 | 350 | 150",
+  "o_ta": [
+   "380 மி.மீ.",
+   "400 மி.மீ.",
+   "410 மி.மீ.",
+   "420 மி.மீ."
+  ],
+  "o_en": [
+   "380 mm",
+   "400 mm",
+   "410 mm",
+   "420 mm"
+  ],
+  "ans": "B",
+  "exp_en": "November total = 410 + 390 + 450 + 350 = 1600. Average = 1600 ÷ 4 = 400 mm.",
+  "exp_ta": "நவம்பர் மொத்தம் = 1600; சராசரி = 1600 ÷ 4 = 400 மி.மீ."
+ },
+ {
+  "n": 106,
+  "subject": "Information Handling",
+  "topic": "Table reading – percentage change",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "கடலூரின் நவம்பர் மழை அதன் அக்டோபர் மழையை விட எத்தனை சதவீதம் அதிகம்?\nஅட்டவணை: நான்கு மாவட்டங்களின் வடகிழக்குப் பருவமழை (மி.மீ.)\nமாவட்டம் | அக் | நவ | டிச\nசென்னை | 280 | 410 | 190\nகடலூர் | 250 | 390 | 160\nநாகப்பட்டினம் | 300 | 450 | 230\nதிருவள்ளூர் | 220 | 350 | 150",
+  "q_en": "By what percentage is Cuddalore's November rainfall more than its October rainfall?\nTable: North-east monsoon rainfall (mm) in four districts\nDistrict | Oct | Nov | Dec\nChennai | 280 | 410 | 190\nCuddalore | 250 | 390 | 160\nNagapattinam | 300 | 450 | 230\nTiruvallur | 220 | 350 | 150",
+  "o_ta": [
+   "56%",
+   "140%",
+   "35.9%",
+   "64%"
+  ],
+  "o_en": [
+   "56%",
+   "140%",
+   "35.9%",
+   "64%"
+  ],
+  "ans": "A",
+  "exp_en": "Increase = 390 − 250 = 140 mm. % increase = 140 ÷ 250 × 100 = 56%. Dividing by 390 instead (35.9%) is the usual trap — always divide by the original value.",
+  "exp_ta": "அதிகரிப்பு = 140 மி.மீ.; சதவீதம் = 140 ÷ 250 × 100 = 56%. 390 ஆல் வகுத்தால் (35.9%) தவறு – அடிப்படை மதிப்பால் வகுக்க வேண்டும்."
+ },
+ {
+  "n": 107,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding: letter values",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டில் CAT = 24 எனில், DOG = ?",
+  "q_en": "In a code, CAT = 24. Then DOG = ?",
+  "o_ta": [
+   "24",
+   "26",
+   "27",
+   "25"
+  ],
+  "o_en": [
+   "24",
+   "26",
+   "27",
+   "25"
+  ],
+  "ans": "B",
+  "exp_en": "Letter positions are added: C(3) + A(1) + T(20) = 24. So D(4) + O(15) + G(7) = 26.",
+  "exp_ta": "எழுத்தின் வரிசை எண்கள் கூட்டப்படுகின்றன: C3 + A1 + T20 = 24. D4 + O15 + G7 = 26."
+ },
+ {
+  "n": 108,
+  "subject": "Numerical Analysis",
+  "topic": "Partnership with time",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "A ₹15,000 முதலீட்டில் ஒரு தொழிலைத் தொடங்கினார். சில மாதங்களுக்குப் பின் B ₹20,000 உடன் சேர்ந்தார். ஆண்டு இறுதியில் லாபம் A : B = 3 : 2 என்ற விகிதத்தில் பகிரப்பட்டது. B எத்தனை மாதங்களுக்குப் பின் சேர்ந்தார்?",
+  "q_en": "A started a business with ₹15,000. After some months, B joined with ₹20,000. At the end of the year the profit was shared as A : B = 3 : 2. After how many months did B join?",
+  "o_ta": [
+   "4",
+   "5",
+   "8",
+   "6"
+  ],
+  "o_en": [
+   "4",
+   "5",
+   "8",
+   "6"
+  ],
+  "ans": "D",
+  "exp_en": "A = 15,000 × 12 = 1,80,000. B = 20,000 × (12 − x). 1,80,000 : 20,000(12 − x) = 3 : 2 → 20,000(12 − x) = 1,20,000 → 12 − x = 6 → x = 6 months.",
+  "exp_ta": "A = 1,80,000; B = 20,000 × (12 − x). 3 : 2 எனில் 20,000(12 − x) = 1,20,000 → 12 − x = 6 → x = 6 மாதங்கள்."
+ },
+ {
+  "n": 109,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism with a negative statement",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எந்த ஆறும் ஏரி அல்ல. எல்லா ஏரிகளும் குளங்கள்.\nமுடிவுகள்: I. சில குளங்கள் ஆறுகள் அல்ல. II. எந்தக் குளமும் ஆறு அல்ல.",
+  "q_en": "Statements: No river is a lake. All lakes are ponds.\nConclusions: I. Some ponds are not rivers. II. No pond is a river.",
+  "o_ta": [
+   "I மட்டும் பின்பற்றுகிறது",
+   "II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I அல்லது II ஏதேனும் ஒன்று பின்பற்றுகிறது"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Either I or II follows"
+  ],
+  "ans": "A",
+  "exp_en": "The ponds that are lakes can never be rivers, so 'Some ponds are not rivers' is definite (I follows). Ponds outside the lake circle may or may not be rivers, so II is not certain.",
+  "exp_ta": "ஏரிகளாக உள்ள குளங்கள் ஆறுகளாக இருக்க முடியாது; எனவே I உறுதி. ஏரி அல்லாத குளங்கள் ஆறாக இருக்கலாம்; II உறுதியல்ல."
+ },
+ {
+  "n": 110,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding: opposite letters",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டில் SUN என்பது HFM என எழுதப்படுகிறது. அதே குறியீட்டில் MOON என்பது:",
+  "q_en": "In a code, SUN is written as HFM. In the same code, MOON is written as:",
+  "o_ta": [
+   "NMMN",
+   "MLLN",
+   "NLLN",
+   "NLLM"
+  ],
+  "o_en": [
+   "NMMN",
+   "MLLN",
+   "NLLN",
+   "NLLM"
+  ],
+  "ans": "D",
+  "exp_en": "Each letter is replaced by its opposite (position sum = 27): S(19)→H(8), U(21)→F(6), N(14)→M(13). So M→N, O→L, O→L, N→M = NLLM.",
+  "exp_ta": "ஒவ்வொரு எழுத்தும் அதன் எதிர் எழுத்தால் (வரிசை எண் கூட்டுத்தொகை 27) மாற்றப்படுகிறது: M→N, O→L, O→L, N→M = NLLM."
+ },
+ {
+  "n": 111,
+  "subject": "Numerical Analysis",
+  "topic": "Mean proportional",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "4 மற்றும் 25 இன் இடைவிகிதம் (mean proportional) என்ன?",
+  "q_en": "What is the mean proportional between 4 and 25?",
+  "o_ta": [
+   "14.5",
+   "10",
+   "100",
+   "20"
+  ],
+  "o_en": [
+   "14.5",
+   "10",
+   "100",
+   "20"
+  ],
+  "ans": "B",
+  "exp_en": "Mean proportional = √(4 × 25) = √100 = 10. 14.5 is the arithmetic mean, not the mean proportional.",
+  "exp_ta": "இடைவிகிதம் = √(4 × 25) = 10. 14.5 என்பது கூட்டுச் சராசரி."
+ },
+ {
+  "n": 112,
+  "subject": "Logical Analysis",
+  "topic": "Situational judgement (police)",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "ரோந்துப் பணியின்போது சாலையோரம் இரத்தம் வழியக் கிடக்கும் விபத்தில் சிக்கியவரை ஒரு உதவி ஆய்வாளர் காண்கிறார். அவர் முதலில் செய்ய வேண்டியது:",
+  "q_en": "While on patrol, an SI finds a road-accident victim lying by the roadside, bleeding. What should he do FIRST?",
+  "o_ta": [
+   "வாகன எண்ணைக் குறித்துக்கொண்டு புறப்படுதல்",
+   "உடனடி முதலுதவி செய்து பாதிக்கப்பட்டவரை மருத்துவமனைக்கு அனுப்புதல்",
+   "பாதிக்கப்பட்டவரின் உறவினர்கள் வரும் வரை காத்திருத்தல்",
+   "சுற்றியுள்ளவர்களை விசாரிக்கத் தொடங்குதல்"
+  ],
+  "o_en": [
+   "Note down the vehicle number and leave",
+   "Arrange immediate first aid and shift the victim to hospital",
+   "Wait for the victim's relatives to arrive",
+   "Start questioning the bystanders"
+  ],
+  "ans": "B",
+  "exp_en": "Saving life comes first: give first aid and get the victim to hospital (golden hour). Investigation, noting details and informing relatives come after.",
+  "exp_ta": "உயிர் காப்பதே முதல் கடமை: முதலுதவி செய்து மருத்துவமனைக்கு அனுப்புதல் (பொன்னான நேரம்). விசாரணை, விவரம் குறித்தல் பின்னர்."
+ },
+ {
+  "n": 113,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency – age",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ரவியின் தற்போதைய வயது என்ன?\nதகவல் I: ரவி குமாரை விட 4 வயது மூத்தவர்.\nதகவல் II: குமாரின் வயது 24 வயதில் பாதி.",
+  "q_en": "What is Ravi's present age?\nStatement I: Ravi is 4 years older than Kumar.\nStatement II: Kumar's age is half of 24 years.",
+  "o_ta": [
+   "தகவல் I மட்டுமே போதுமானது",
+   "தகவல் II மட்டுமே போதுமானது",
+   "I அல்லது II ஏதேனும் ஒன்று தனியே போதுமானது",
+   "I, II இரண்டும் சேர்ந்தால்தான் போதுமானது"
+  ],
+  "o_en": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Either I or II alone is sufficient",
+   "Both I and II together are needed"
+  ],
+  "ans": "D",
+  "exp_en": "II gives Kumar = 12, but says nothing about Ravi. I links Ravi to Kumar but gives no number. Together: Ravi = 12 + 4 = 16. So both are needed.",
+  "exp_ta": "II – குமார் = 12; ரவி பற்றி இல்லை. I – தொடர்பு மட்டும், எண் இல்லை. இரண்டும் சேர்ந்தால் ரவி = 16."
+ },
+ {
+  "n": 114,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding: word codes",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு மொழியில்:\n'pit na sa' = 'heavy rain today'\n'sa lo ru' = 'today is cold'\n'na ru ki' = 'rain is good'\n'is' என்பதன் குறியீடு எது?",
+  "q_en": "In a certain language:\n'pit na sa' = 'heavy rain today'\n'sa lo ru' = 'today is cold'\n'na ru ki' = 'rain is good'\nWhat is the code for 'is'?",
+  "o_ta": [
+   "sa",
+   "na",
+   "ru",
+   "ki"
+  ],
+  "o_en": [
+   "sa",
+   "na",
+   "ru",
+   "ki"
+  ],
+  "ans": "C",
+  "exp_en": "'is' appears in sentences 2 and 3; the only code common to both is 'ru'. (Similarly 'today' = sa and 'rain' = na.)",
+  "exp_ta": "'is' 2, 3 ஆம் தொடர்களில் உள்ளது; இரண்டிலும் பொதுவான குறியீடு 'ru'. (today = sa, rain = na.)"
+ },
+ {
+  "n": 115,
+  "subject": "Numerical Analysis",
+  "topic": "Ages in a ratio",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "இரு சகோதரர்களின் தற்போதைய வயது விகிதம் 5 : 7. 6 ஆண்டுகளுக்குப் பின் விகிதம் 3 : 4 ஆகும். மூத்தவரின் தற்போதைய வயது என்ன?",
+  "q_en": "The present ages of two brothers are in the ratio 5 : 7. After 6 years the ratio will be 3 : 4. What is the elder brother's present age?",
+  "o_ta": [
+   "35 ஆண்டுகள்",
+   "42 ஆண்டுகள்",
+   "30 ஆண்டுகள்",
+   "28 ஆண்டுகள்"
+  ],
+  "o_en": [
+   "35 years",
+   "42 years",
+   "30 years",
+   "28 years"
+  ],
+  "ans": "B",
+  "exp_en": "(5x + 6)/(7x + 6) = 3/4 → 20x + 24 = 21x + 18 → x = 6. Elder = 7 × 6 = 42 years (younger 30).",
+  "exp_ta": "(5x + 6)/(7x + 6) = 3/4 → x = 6. மூத்தவர் = 42 ஆண்டுகள் (இளையவர் 30)."
+ },
+ {
+  "n": 116,
+  "subject": "Mental Ability",
+  "topic": "Number series (n² + 1)",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "தொடரில் அடுத்த எண் என்ன? 2, 5, 10, 17, 26, ?",
+  "q_en": "Find the next number: 2, 5, 10, 17, 26, ?",
+  "o_ta": [
+   "35",
+   "36",
+   "37",
+   "39"
+  ],
+  "o_en": [
+   "35",
+   "36",
+   "37",
+   "39"
+  ],
+  "ans": "C",
+  "exp_en": "Terms are n² + 1 (1+1, 4+1, 9+1, 16+1, 25+1); differences 3, 5, 7, 9, 11. Next = 36 + 1 = 37.",
+  "exp_ta": "உறுப்புகள் n² + 1; வித்தியாசங்கள் 3, 5, 7, 9, 11. அடுத்தது 36 + 1 = 37."
+ },
+ {
+  "n": 117,
+  "subject": "Information Handling",
+  "topic": "Pie chart",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "ஒரு குடும்பத்தின் மாதச் செலவு ₹30,000 வட்ட விளக்கப்படத்தில் (pie chart) காட்டப்பட்டுள்ளது. வாடகைக்கான பகுதியின் கோணம் 72° எனில் வாடகைச் செலவு எவ்வளவு?",
+  "q_en": "A family's monthly expenditure of ₹30,000 is shown in a pie chart. If the sector for rent has an angle of 72°, how much is spent on rent?",
+  "o_ta": [
+   "₹6,000",
+   "₹7,200",
+   "₹5,000",
+   "₹8,000"
+  ],
+  "o_en": [
+   "₹6,000",
+   "₹7,200",
+   "₹5,000",
+   "₹8,000"
+  ],
+  "ans": "A",
+  "exp_en": "Rent = 72/360 × 30,000 = 1/5 × 30,000 = ₹6,000.",
+  "exp_ta": "வாடகை = 72/360 × 30,000 = ₹6,000."
+ },
+ {
+  "n": 118,
+  "subject": "Logical Analysis",
+  "topic": "Cause and effect",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "I. கர்நாடகத்தில் காவிரி நீர்ப்பிடிப்புப் பகுதியில் ஒரு வாரமாகக் கனமழை பெய்தது.\nII. மேட்டூர் அணையின் நீர்மட்டம் கூர்மையாக உயர்ந்தது.",
+  "q_en": "I. Heavy rain lashed the Kaveri catchment area in Karnataka for a week.\nII. The water level in Mettur dam rose sharply.",
+  "o_ta": [
+   "I காரணம், II அதன் விளைவு",
+   "II காரணம், I அதன் விளைவு",
+   "இரண்டும் தனித்தனிக் காரணங்கள்",
+   "இரண்டும் தனித்தனிக் காரணங்களின் விளைவுகள்"
+  ],
+  "o_en": [
+   "I is the cause and II is its effect",
+   "II is the cause and I is its effect",
+   "Both are independent causes",
+   "Both are effects of independent causes"
+  ],
+  "ans": "A",
+  "exp_en": "Rain in the upper Kaveri catchment increases inflow downstream into Mettur (Stanley Reservoir), so I is the cause and II the effect.",
+  "exp_ta": "மேல் காவிரி நீர்ப்பிடிப்பில் மழை → மேட்டூருக்கு நீர்வரத்து அதிகரிப்பு. I காரணம், II விளைவு."
+ },
+ {
+  "n": 119,
+  "subject": "Mental Ability",
+  "topic": "Letter series",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "தொடரில் அடுத்த எழுத்து என்ன? B, E, I, N, ?",
+  "q_en": "Find the next letter: B, E, I, N, ?",
+  "o_ta": [
+   "S",
+   "T",
+   "R",
+   "U"
+  ],
+  "o_en": [
+   "S",
+   "T",
+   "R",
+   "U"
+  ],
+  "ans": "B",
+  "exp_en": "Positions 2, 5, 9, 14 increase by +3, +4, +5; next +6 → 20 = T.",
+  "exp_ta": "வரிசை எண்கள் 2, 5, 9, 14 (+3, +4, +5); அடுத்து +6 → 20 = T."
+ },
+ {
+  "n": 120,
+  "subject": "Numerical Analysis",
+  "topic": "Coins in a ratio",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு பையில் ₹1, ₹2, ₹5 நாணயங்கள் 5 : 3 : 2 என்ற எண்ணிக்கை விகிதத்தில் உள்ளன. மொத்த மதிப்பு ₹63 எனில் ₹5 நாணயங்கள் எத்தனை?",
+  "q_en": "A bag contains ₹1, ₹2 and ₹5 coins in the ratio 5 : 3 : 2 by number. If the total value is ₹63, how many ₹5 coins are there?",
+  "o_ta": [
+   "9",
+   "15",
+   "3",
+   "6"
+  ],
+  "o_en": [
+   "9",
+   "15",
+   "3",
+   "6"
+  ],
+  "ans": "D",
+  "exp_en": "Value = 5x × 1 + 3x × 2 + 2x × 5 = 21x = 63 → x = 3. Number of ₹5 coins = 2 × 3 = 6 (₹1 coins 15, ₹2 coins 9).",
+  "exp_ta": "மதிப்பு = 5x + 6x + 10x = 21x = 63 → x = 3. ₹5 நாணயங்கள் = 6."
+ }
+]

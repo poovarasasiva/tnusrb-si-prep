@@ -1,0 +1,482 @@
+[
+ {
+  "n": 121,
+  "subject": "Numerical Analysis",
+  "topic": "Trains – crossing a pole",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "240 மீ நீளமுள்ள ரயில் மணிக்கு 72 கி.மீ. வேகத்தில் செல்கிறது. ஒரு சமிக்ஞைக் கம்பத்தைக் கடக்க அதற்கு ஆகும் நேரம்",
+  "q_en": "A train 240 m long runs at 72 km/h. How long will it take to cross a signal pole?",
+  "o_ta": [
+   "12 வினாடிகள்",
+   "10 வினாடிகள்",
+   "15 வினாடிகள்",
+   "20 வினாடிகள்"
+  ],
+  "o_en": [
+   "12 seconds",
+   "10 seconds",
+   "15 seconds",
+   "20 seconds"
+  ],
+  "ans": "A",
+  "exp_en": "72 km/h × 5/18 = 20 m/s. To cross a pole the train covers its own length: 240 / 20 = 12 s.",
+  "exp_ta": "72 கி.மீ./மணி × 5/18 = 20 மீ/வி. கம்பத்தைக் கடக்க ரயில் தன் நீளத்தைக் கடக்க வேண்டும்: 240 / 20 = 12 வினாடிகள்."
+ },
+ {
+  "n": 122,
+  "subject": "Numerical Analysis",
+  "topic": "Boats and streams",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு படகு நீரோட்டத்தின் திசையில் மணிக்கு 15 கி.மீ., எதிர்த்திசையில் மணிக்கு 9 கி.மீ. வேகத்தில் செல்கிறது. நீரோட்டத்தின் வேகம் என்ன?",
+  "q_en": "A boat goes downstream at 15 km/h and upstream at 9 km/h. What is the speed of the stream?",
+  "o_ta": [
+   "6 கி.மீ./மணி",
+   "3 கி.மீ./மணி",
+   "12 கி.மீ./மணி",
+   "4 கி.மீ./மணி"
+  ],
+  "o_en": [
+   "6 km/h",
+   "3 km/h",
+   "12 km/h",
+   "4 km/h"
+  ],
+  "ans": "B",
+  "exp_en": "Stream speed = (downstream − upstream)/2 = (15 − 9)/2 = 3 km/h. (Boat speed in still water = (15 + 9)/2 = 12 km/h – the tempting distractor.)",
+  "exp_ta": "நீரோட்ட வேகம் = (கீழ் − மேல்)/2 = (15 − 9)/2 = 3 கி.மீ./மணி. (நிலைநீரில் படகு வேகம் = 12.)"
+ },
+ {
+  "n": 123,
+  "subject": "Numerical Analysis",
+  "topic": "Average speed",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு ரோந்து ஜீப் X நகரிலிருந்து Y நகருக்கு மணிக்கு 40 கி.மீ. வேகத்திலும், அதே சாலையில் மணிக்கு 60 கி.மீ. வேகத்திலும் திரும்புகிறது. முழுப் பயணத்தின் சராசரி வேகம்",
+  "q_en": "A patrol jeep goes from town X to town Y at 40 km/h and returns along the same road at 60 km/h. Its average speed for the whole journey is",
+  "o_ta": [
+   "50 கி.மீ./மணி",
+   "45 கி.மீ./மணி",
+   "48 கி.மீ./மணி",
+   "52 கி.மீ./மணி"
+  ],
+  "o_en": [
+   "50 km/h",
+   "45 km/h",
+   "48 km/h",
+   "52 km/h"
+  ],
+  "ans": "C",
+  "exp_en": "For equal distances, average speed = 2xy/(x + y) = 2 × 40 × 60 / 100 = 48 km/h. Trap: the simple mean 50 is wrong because more time is spent at the lower speed.",
+  "exp_ta": "சம தொலைவுகளுக்கு சராசரி வேகம் = 2xy/(x + y) = 4800/100 = 48 கி.மீ./மணி. எளிய சராசரி 50 தவறு."
+ },
+ {
+  "n": 124,
+  "subject": "Numerical Analysis",
+  "topic": "Mensuration – circle",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "14 செ.மீ. ஆரமுள்ள வட்டத்தின் பரப்பைக் காண்க. (π = 22/7)",
+  "q_en": "Find the area of a circle of radius 14 cm. (π = 22/7)",
+  "o_ta": [
+   "88 செ.மீ.²",
+   "308 செ.மீ.²",
+   "616 செ.மீ.²",
+   "1232 செ.மீ.²"
+  ],
+  "o_en": [
+   "88 cm²",
+   "308 cm²",
+   "616 cm²",
+   "1232 cm²"
+  ],
+  "ans": "C",
+  "exp_en": "Area = πr² = 22/7 × 14 × 14 = 22 × 2 × 14 = 616 cm². (88 cm is the circumference 2πr.)",
+  "exp_ta": "பரப்பு = πr² = 22/7 × 14 × 14 = 616 செ.மீ.². (88 என்பது சுற்றளவு 2πr.)"
+ },
+ {
+  "n": 125,
+  "subject": "Numerical Analysis",
+  "topic": "Mensuration – cube",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "6 செ.மீ. விளிம்புள்ள கனசதுரத்தின் மொத்தப் புறப்பரப்பு என்ன?",
+  "q_en": "What is the total surface area of a cube of edge 6 cm?",
+  "o_ta": [
+   "144 செ.மீ.²",
+   "36 செ.மீ.²",
+   "72 செ.மீ.²",
+   "216 செ.மீ.²"
+  ],
+  "o_en": [
+   "144 cm²",
+   "36 cm²",
+   "72 cm²",
+   "216 cm²"
+  ],
+  "ans": "D",
+  "exp_en": "TSA = 6a² = 6 × 36 = 216 cm². (Note: for a = 6 the volume a³ is also 216, but in cm³.) Lateral area 4a² = 144 is the distractor.",
+  "exp_ta": "மொத்தப் புறப்பரப்பு = 6a² = 6 × 36 = 216 செ.மீ.². பக்கப் பரப்பு 4a² = 144."
+ },
+ {
+  "n": 126,
+  "subject": "Numerical Analysis",
+  "topic": "Mensuration – cylinder",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஓர் உருளை வடிவ நீர்த்தொட்டியின் ஆரம் 7 மீ, உயரம் 10 மீ. அதன் கனஅளவு (π = 22/7)",
+  "q_en": "A cylindrical water tank has radius 7 m and height 10 m. Its volume is (π = 22/7)",
+  "o_ta": [
+   "1540 மீ³",
+   "440 மீ³",
+   "1100 மீ³",
+   "3080 மீ³"
+  ],
+  "o_en": [
+   "1540 m³",
+   "440 m³",
+   "1100 m³",
+   "3080 m³"
+  ],
+  "ans": "A",
+  "exp_en": "V = πr²h = 22/7 × 49 × 10 = 22 × 7 × 10 = 1540 m³. (440 m² is the curved surface area 2πrh.)",
+  "exp_ta": "கனஅளவு = πr²h = 22/7 × 49 × 10 = 1540 மீ³. (440 என்பது வளைபரப்பு 2πrh.)"
+ },
+ {
+  "n": 127,
+  "subject": "Numerical Analysis",
+  "topic": "Number series",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "அடுத்த எண்ணைக் காண்க: 4, 9, 25, 49, 121, ?",
+  "q_en": "Find the next number: 4, 9, 25, 49, 121, ?",
+  "o_ta": [
+   "144",
+   "169",
+   "196",
+   "225"
+  ],
+  "o_en": [
+   "144",
+   "169",
+   "196",
+   "225"
+  ],
+  "ans": "B",
+  "exp_en": "These are squares of consecutive prime numbers: 2², 3², 5², 7², 11², so next = 13² = 169. Trap: 144 = 12², but 12 is not prime.",
+  "exp_ta": "இவை அடுத்தடுத்த பகா எண்களின் வர்க்கங்கள்: 2², 3², 5², 7², 11²; அடுத்தது 13² = 169. 12 பகா எண் அல்ல; எனவே 144 தவறு."
+ },
+ {
+  "n": 128,
+  "subject": "Numerical Analysis",
+  "topic": "HCF and LCM",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "இரு எண்களின் மீ.சி.ம. 180, மீ.பொ.வ. 6. ஓர் எண் 30 எனில் மற்றோர் எண்",
+  "q_en": "The LCM of two numbers is 180 and their HCF is 6. If one number is 30, the other is",
+  "o_ta": [
+   "36",
+   "45",
+   "24",
+   "60"
+  ],
+  "o_en": [
+   "36",
+   "45",
+   "24",
+   "60"
+  ],
+  "ans": "A",
+  "exp_en": "Product of two numbers = HCF × LCM, so other = 6 × 180 / 30 = 36. Check: HCF(30, 36) = 6, LCM = 180.",
+  "exp_ta": "இரு எண்களின் பெருக்கல் = மீ.பொ.வ. × மீ.சி.ம்; மற்றோர் எண் = 6 × 180 / 30 = 36."
+ },
+ {
+  "n": 129,
+  "subject": "Logical Analysis",
+  "topic": "Statement and assumptions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: \"எப்போதும் இருக்கைப் பட்டை அணியுங்கள் – அது உங்கள் உயிரைக் காக்கும்.\" – போக்குவரத்துக் காவல்துறையின் சாலைப் பாதுகாப்புச் செய்தி.\nஊகங்கள்:\nI. சாலை விபத்துகளில் இருக்கைப் பட்டை காயங்களைக் குறைக்கிறது.\nII. இத்தகைய செய்திகளால் மக்கள் தாக்கம் பெறுவர்.",
+  "q_en": "Statement: \"Always wear a seat belt – it can save your life.\" – a road-safety message by the Traffic Police.\nAssumptions:\nI. Seat belts reduce injuries in road accidents.\nII. People can be influenced by such messages.",
+  "o_ta": [
+   "ஊகம் I மட்டும் உள்ளடங்கியுள்ளது",
+   "ஊகம் II மட்டும் உள்ளடங்கியுள்ளது",
+   "I, II இரண்டும் உள்ளடங்கியுள்ளன",
+   "I, II இரண்டும் உள்ளடங்கவில்லை"
+  ],
+  "o_en": [
+   "Only assumption I is implicit",
+   "Only assumption II is implicit",
+   "Both I and II are implicit",
+   "Neither I nor II is implicit"
+  ],
+  "ans": "C",
+  "exp_en": "The message claims a seat belt saves life, which assumes it reduces injuries (I). Any advisory message is issued only if its maker assumes people will respond to it (II). Both are implicit.",
+  "exp_ta": "இருக்கைப் பட்டை உயிரைக் காக்கும் என்ற கூற்று அது காயத்தைக் குறைக்கும் என்பதை ஊகிக்கிறது (I). மக்கள் செவிமடுப்பர் என்ற நம்பிக்கையிலேயே அறிவுரைச் செய்தி வெளியிடப்படுகிறது (II). இரண்டும் உள்ளடங்கியவை."
+ },
+ {
+  "n": 130,
+  "subject": "Logical Analysis",
+  "topic": "Statement and conclusions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: எழுத்துத் தேர்வில் 60 மதிப்பெண்களுக்கு மேல் பெற்றவர்கள் மட்டுமே நேர்காணலுக்கு அழைக்கப்படுவர். மீனா நேர்காணலுக்கு அழைக்கப்பட்டுள்ளார்.\nமுடிவுகள்:\nI. மீனா எழுத்துத் தேர்வில் 60-க்கு மேல் மதிப்பெண் பெற்றார்.\nII. மீனா பணிக்குத் தேர்ந்தெடுக்கப்படுவார்.",
+  "q_en": "Statement: Only candidates who score above 60 marks in the written test will be called for the interview. Meena has been called for the interview.\nConclusions:\nI. Meena scored above 60 marks in the written test.\nII. Meena will be selected for the post.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "A",
+  "exp_en": "'Only' makes scoring above 60 a necessary condition for an interview call, so I follows. Being called for an interview does not guarantee selection, so II does not follow.",
+  "exp_ta": "'மட்டுமே' என்பதால் 60-க்கு மேல் பெறுவது நேர்காணலுக்கு அவசியம்; I பின்பற்றுகிறது. நேர்காணல் அழைப்பு தேர்வை உறுதி செய்யாது; II பின்பற்றாது."
+ },
+ {
+  "n": 131,
+  "subject": "Logical Analysis",
+  "topic": "Situational judgement – police duty",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "பணியில் உள்ள காவலர் ஒருவர், நெரிசலான பேருந்து நிலையத்தில் பெற்றோரைத் தவறவிட்டு அழும் குழந்தையைக் காண்கிறார். அவர் முதலில் செய்ய வேண்டியது",
+  "q_en": "A police constable on duty finds a crying child who has lost her parents at a crowded bus stand. What should he do FIRST?",
+  "o_ta": [
+   "உதவ முன்வரும் முதல் வழிப்போக்கரிடம் குழந்தையை ஒப்படைத்தல்",
+   "குழந்தையைப் பாதுகாப்பாக வைத்து, கட்டுப்பாட்டு அறைக்குத் தெரிவித்து, ஒலிபெருக்கி அறிவிப்பு மூலம் பெற்றோரைத் தேடுதல்",
+   "அதே இடத்தில் காத்திருக்கச் சொல்லி ரோந்தைத் தொடர்தல்",
+   "குழந்தையைத் தன் வீட்டுக்கு அழைத்துச் சென்று பெற்றோர் காவல்நிலையம் வரும் வரை காத்திருத்தல்"
+  ],
+  "o_en": [
+   "Hand the child to the first passer-by who offers help",
+   "Keep the child safe, inform the control room and announce over the public-address system to trace the parents",
+   "Tell the child to wait at the same spot and continue his patrol",
+   "Take the child home and wait for the parents to come to the police station"
+  ],
+  "ans": "B",
+  "exp_en": "The child's safety comes first, followed by quick lawful steps to reunite the family (control room, announcement, Childline 1098 if needed). Handing her to a stranger or leaving her alone exposes her to risk; taking her home is not proper procedure.",
+  "exp_ta": "முதலில் குழந்தையின் பாதுகாப்பு; பின் குடும்பத்துடன் சேர்க்க விரைவான முறையான நடவடிக்கைகள் (கட்டுப்பாட்டு அறை, அறிவிப்பு, தேவைப்பட்டால் 1098). அந்நியரிடம் ஒப்படைத்தல் அல்லது தனியே விடுதல் ஆபத்தானது."
+ },
+ {
+  "n": 132,
+  "subject": "Information Handling",
+  "topic": "DI – budget amount (Set 2)",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "குடும்பம் உணவுக்கு மாதந்தோறும் செலவிடும் தொகை எவ்வளவு?\nஒரு குடும்பத்தின் மாதச் செலவு (மொத்த வருமானம் ₹40,000)\nவகை | வருமானத்தில் பங்கு\nஉணவு | 30%\nவீட்டு வாடகை | 20%\nகல்வி | 15%\nபோக்குவரத்து | 10%\nசேமிப்பு | 25%",
+  "q_en": "How much does the family spend on food every month?\nMonthly expenditure of a family (total income ₹40,000)\nItem | Share of income\nFood | 30%\nHouse rent | 20%\nEducation | 15%\nTransport | 10%\nSavings | 25%",
+  "o_ta": [
+   "₹12,000",
+   "₹10,000",
+   "₹8,000",
+   "₹14,000"
+  ],
+  "o_en": [
+   "₹12,000",
+   "₹10,000",
+   "₹8,000",
+   "₹14,000"
+  ],
+  "ans": "A",
+  "exp_en": "30% of 40,000 = 0.3 × 40,000 = ₹12,000. Fast: 10% = 4,000, so 30% = 12,000.",
+  "exp_ta": "40,000-இல் 30% = ₹12,000. விரைவு: 10% = 4,000; 30% = 12,000."
+ },
+ {
+  "n": 133,
+  "subject": "Information Handling",
+  "topic": "DI – budget difference (Set 2)",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "குடும்பத்தின் மாதச் சேமிப்பு போக்குவரத்துச் செலவை விட எவ்வளவு அதிகம்?\nஒரு குடும்பத்தின் மாதச் செலவு (மொத்த வருமானம் ₹40,000)\nவகை | வருமானத்தில் பங்கு\nஉணவு | 30%\nவீட்டு வாடகை | 20%\nகல்வி | 15%\nபோக்குவரத்து | 10%\nசேமிப்பு | 25%",
+  "q_en": "By how much do the family's monthly savings exceed its transport expenditure?\nMonthly expenditure of a family (total income ₹40,000)\nItem | Share of income\nFood | 30%\nHouse rent | 20%\nEducation | 15%\nTransport | 10%\nSavings | 25%",
+  "o_ta": [
+   "₹4,000",
+   "₹6,000",
+   "₹10,000",
+   "₹5,000"
+  ],
+  "o_en": [
+   "₹4,000",
+   "₹6,000",
+   "₹10,000",
+   "₹5,000"
+  ],
+  "ans": "B",
+  "exp_en": "Shortcut: work with percentages first – 25% − 10% = 15%; 15% of 40,000 = ₹6,000. (Savings 10,000 − transport 4,000.)",
+  "exp_ta": "குறுக்கு வழி: சதவீத வேறுபாடு 25% − 10% = 15%; 40,000-இல் 15% = ₹6,000."
+ },
+ {
+  "n": 134,
+  "subject": "Information Handling",
+  "topic": "DI – pie-chart angle (Set 2)",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "இத்தரவை வட்ட விளக்கப்படமாக (pie chart) வரைந்தால், கல்விக்கான பகுதியின் மையக் கோணம் என்ன?\nஒரு குடும்பத்தின் மாதச் செலவு (மொத்த வருமானம் ₹40,000)\nவகை | வருமானத்தில் பங்கு\nஉணவு | 30%\nவீட்டு வாடகை | 20%\nகல்வி | 15%\nபோக்குவரத்து | 10%\nசேமிப்பு | 25%",
+  "q_en": "If this data is drawn as a pie chart, what is the central angle of the sector for Education?\nMonthly expenditure of a family (total income ₹40,000)\nItem | Share of income\nFood | 30%\nHouse rent | 20%\nEducation | 15%\nTransport | 10%\nSavings | 25%",
+  "o_ta": [
+   "45°",
+   "60°",
+   "36°",
+   "54°"
+  ],
+  "o_en": [
+   "45°",
+   "60°",
+   "36°",
+   "54°"
+  ],
+  "ans": "D",
+  "exp_en": "Central angle = share × 360° = 15% × 360° = 54°. Shortcut: 1% = 3.6°, so 15 × 3.6 = 54°. (36° is Transport at 10%.)",
+  "exp_ta": "மையக் கோணம் = பங்கு × 360° = 15% × 360° = 54°. குறுக்கு வழி: 1% = 3.6°. (36° – போக்குவரத்து.)"
+ },
+ {
+  "n": 135,
+  "subject": "Information Handling",
+  "topic": "Venn diagram – numbers",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "60 காவல் பயிற்சியாளர்கள் கொண்ட குழுவில் 35 பேர் கிரிக்கெட், 30 பேர் கால்பந்து, 10 பேர் இரண்டும் விளையாடுகின்றனர். இரண்டும் விளையாடாதவர் எத்தனை பேர்?",
+  "q_en": "In a batch of 60 police trainees, 35 play cricket, 30 play football and 10 play both. How many trainees play neither game?",
+  "o_ta": [
+   "15",
+   "0",
+   "5",
+   "10"
+  ],
+  "o_en": [
+   "15",
+   "0",
+   "5",
+   "10"
+  ],
+  "ans": "C",
+  "exp_en": "n(C ∪ F) = 35 + 30 − 10 = 55. Neither = 60 − 55 = 5. Trap: forgetting to subtract 'both' gives 65 > 60.",
+  "exp_ta": "n(C ∪ F) = 35 + 30 − 10 = 55. இரண்டும் இல்லை = 60 − 55 = 5."
+ },
+ {
+  "n": 136,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "வினா: குமாரின் தற்போதைய வயது என்ன?\nகூற்றுகள்:\nI. குமார் ரவியை விட 5 வயது மூத்தவர்.\nII. ரவியின் தற்போதைய வயது 20.",
+  "q_en": "Question: What is Kumar's present age?\nStatements:\nI. Kumar is 5 years older than Ravi.\nII. Ravi's present age is 20 years.",
+  "o_ta": [
+   "கூற்று I மட்டும் போதுமானது",
+   "கூற்று II மட்டும் போதுமானது",
+   "இரண்டு கூற்றுகளும் சேர்ந்து தேவை",
+   "இரண்டும் சேர்ந்தாலும் போதாது"
+  ],
+  "o_en": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both statements together are needed",
+   "Both statements together are not sufficient"
+  ],
+  "ans": "C",
+  "exp_en": "I gives only a relation (K = R + 5); II gives only Ravi's age. Together: Kumar = 20 + 5 = 25. So both are needed.",
+  "exp_ta": "I உறவை மட்டும் தருகிறது (K = R + 5); II ரவியின் வயதை மட்டும். சேர்த்தால் குமார் = 25. இரண்டும் தேவை."
+ },
+ {
+  "n": 137,
+  "subject": "Mental Ability",
+  "topic": "Ranking",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு வரிசையில் அருண் மேலிருந்து 12-ஆவதாகவும் கீழிருந்து 18-ஆவதாகவும் உள்ளார். வரிசையில் உள்ள மாணவர்கள் எத்தனை பேர்?",
+  "q_en": "In a row of students, Arun is 12th from the top and 18th from the bottom. How many students are there in the row?",
+  "o_ta": [
+   "30",
+   "29",
+   "28",
+   "31"
+  ],
+  "o_en": [
+   "30",
+   "29",
+   "28",
+   "31"
+  ],
+  "ans": "B",
+  "exp_en": "Total = (position from top + position from bottom) − 1 = 12 + 18 − 1 = 29. Arun is counted twice, so subtract 1.",
+  "exp_ta": "மொத்தம் = (மேலிருந்து இடம் + கீழிருந்து இடம்) − 1 = 12 + 18 − 1 = 29."
+ },
+ {
+  "n": 138,
+  "subject": "Mental Ability",
+  "topic": "Clock – coincidence of hands",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு நாளில் (24 மணி நேரம்) கடிகாரத்தின் மணி முள்ளும் நிமிட முள்ளும் எத்தனை முறை ஒன்றின் மேல் ஒன்று பொருந்தும்?",
+  "q_en": "How many times do the hour hand and the minute hand of a clock coincide in a day (24 hours)?",
+  "o_ta": [
+   "24",
+   "48",
+   "22",
+   "44"
+  ],
+  "o_en": [
+   "24",
+   "48",
+   "22",
+   "44"
+  ],
+  "ans": "C",
+  "exp_en": "The minute hand gains 330° per hour on the hour hand, so the hands meet every 720/11 = 65 5/11 minutes, i.e. 11 times in 12 hours (the 11–1 o'clock meeting happens only once, at 12). In 24 hours: 22 times. (44 is the count of right angles in a day.)",
+  "exp_ta": "நிமிட முள் மணிக்கு 330° முந்துவதால் 720/11 = 65 5/11 நிமிடத்துக்கு ஒருமுறை முட்கள் பொருந்தும்; 12 மணியில் 11 முறை (11-க்கும் 1-க்கும் இடையே 12 மணிக்கு ஒருமுறை மட்டும்). 24 மணியில் 22 முறை. (44 – ஒரு நாளில் செங்கோணங்கள்.)"
+ },
+ {
+  "n": 139,
+  "subject": "Mental Ability",
+  "topic": "Calendar",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "2026 ஜனவரி 1 வியாழக்கிழமை. 2027 ஜனவரி 1 என்ன கிழமை?",
+  "q_en": "1 January 2026 was a Thursday. What day of the week will 1 January 2027 be?",
+  "o_ta": [
+   "வெள்ளி",
+   "வியாழன்",
+   "சனி",
+   "புதன்"
+  ],
+  "o_en": [
+   "Friday",
+   "Thursday",
+   "Saturday",
+   "Wednesday"
+  ],
+  "ans": "A",
+  "exp_en": "2026 is not a leap year: 365 days = 52 weeks + 1 odd day, so the day moves forward by 1: Thursday → Friday. (A leap year would move it by 2.)",
+  "exp_ta": "2026 நெட்டாண்டு அல்ல: 365 நாள் = 52 வாரம் + 1 மிகை நாள்; எனவே ஒரு நாள் முன்னேறும்: வியாழன் → வெள்ளி."
+ },
+ {
+  "n": 140,
+  "subject": "Mental Ability",
+  "topic": "Number analogy",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "2 : 8 :: 3 : 27 :: 4 : ?",
+  "q_en": "2 : 8 :: 3 : 27 :: 4 : ?",
+  "o_ta": [
+   "16",
+   "32",
+   "64",
+   "81"
+  ],
+  "o_en": [
+   "16",
+   "32",
+   "64",
+   "81"
+  ],
+  "ans": "C",
+  "exp_en": "8 = 2³ and 27 = 3³, so the rule is n → n³: 4³ = 64. (16 = 4² and 81 = 3⁴ fit only one of the given pairs.)",
+  "exp_ta": "8 = 2³, 27 = 3³; விதி n → n³; எனவே 4³ = 64."
+ }
+]

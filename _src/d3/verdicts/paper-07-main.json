@@ -1,0 +1,842 @@
+[
+{
+"id": "P07-GK-1",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-2",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-3",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-4",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-5",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-6",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-7",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-8",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-9",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-10",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-11",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-12",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-13",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-14",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-15",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-16",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-17",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-18",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-19",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-20",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-21",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-22",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-23",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-24",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-25",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-26",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-27",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-28",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-29",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-30",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-31",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-32",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-33",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-34",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-35",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-36",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-37",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-38",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-39",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-40",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-41",
+"pick": "C",
+"conf": "medium",
+"note": "Repo rate figure unverified; C fits by elimination (BRICS India, 125 days, 4.3%)."
+},
+{
+"id": "P07-GK-42",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-43",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-44",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-45",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-46",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-47",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-48",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-49",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-50",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-51",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-52",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-53",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-54",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-55",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-56",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-57",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-58",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-59",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-60",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-61",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-62",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-63",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-64",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-65",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-66",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-67",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-68",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-69",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-70",
+"pick": "A",
+"conf": "medium",
+"note": "Declaration signed by ~88-91 countries, not all 193; statement I assumed true."
+},
+{
+"id": "P07-GK-71",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-72",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-73",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-74",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-75",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-76",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-77",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-78",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-79",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-GK-80",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-81",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-82",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-83",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-84",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-85",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-86",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-87",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-88",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-89",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-90",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-91",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-92",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-93",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-94",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-95",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-96",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-97",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-98",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-99",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-100",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-101",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-102",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-103",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-104",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-105",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-106",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-107",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-108",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-109",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-110",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-111",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-112",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-113",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-114",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-115",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-116",
+"pick": "C",
+"conf": "medium",
+"note": "Causal claim not supported; \"probably false\" not offered, so data inadequate."
+},
+{
+"id": "P07-PSY-117",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-118",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-119",
+"pick": "B",
+"conf": "medium",
+"note": "Only II follows; I does not (singers outside lawyers unconstrained)."
+},
+{
+"id": "P07-PSY-120",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-121",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-122",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-123",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-124",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-125",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-126",
+"pick": "C",
+"conf": "medium",
+"note": "Complementary some/no pair: either-or conclusion."
+},
+{
+"id": "P07-PSY-127",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-128",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-129",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-130",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-131",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-132",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-133",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-134",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-135",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-136",
+"pick": "C",
+"conf": "medium",
+"note": "Both assumptions plausibly implicit."
+},
+{
+"id": "P07-PSY-137",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-138",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-139",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-PSY-140",
+"pick": "C",
+"conf": "high",
+"note": ""
+}
+]

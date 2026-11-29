@@ -1,0 +1,7 @@
+Paper 3: replace these questions (each repeats an earlier paper's question). Keep section, n, subject, difficulty, type and per-subject counts, and keep answer letters balanced; write a DIFFERENT original question on a different fact of the same subject/topic (grep `_src/d3/parts` first so you do not reuse facts that other papers already ask). Edit the chunk file shown.
+- PSY Q116 in paper-03-psy-2.json [Mental Ability / Number series / E]: Find the next number: 3, 7, 15, 31, 63, ?   (repeats Paper 2)
+- PSY Q135 in paper-03-psy-3.json [Mental Ability / Clock – angle between hands / H]: What is the angle between the hour hand and the minute hand of a clock at 3:40?   (repeats Paper 2)
+- TET Q19 in paper-03-tet-1.json [Tamil Grammar / யாப்பு – ஓசை / E]: Which rhythm (osai) belongs to aasiriyappaa?   (repeats Paper 1)
+- TET Q38 in paper-03-tet-2.json [Tamil Grammar / ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல் / M]: Tamil equivalent of 'Inscription'?   (repeats Paper 2)
+- TET Q92 in paper-03-tet-5.json [Tamil Prose GK / மொழி வரலாறு – இலக்கண நூல்கள் / H]: Who wrote the grammar 'Nannool'?   (repeats Paper 1)
+- TET Q94 in paper-03-tet-5.json [Tamil Prose GK / மொழி வரலாறு – செம்மொழி / M]: In which year did the Government of India declare Tamil a classical language?   (repeats Paper 1)

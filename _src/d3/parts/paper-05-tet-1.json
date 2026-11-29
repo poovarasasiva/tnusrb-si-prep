@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – மாத்திரை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மகரக்குறுக்கத்தின் மாத்திரை அளவு யாது?",
+  "q_en": "Duration (māttirai) of makarak-kuṟukkam?",
+  "o_ta": [
+   "அரை மாத்திரை",
+   "கால் மாத்திரை",
+   "ஒரு மாத்திரை",
+   "ஒன்றரை மாத்திரை"
+  ],
+  "o_en": [
+   "½",
+   "¼",
+   "1",
+   "1½"
+  ],
+  "ans": "B",
+  "exp_en": "Makarak-kuṟukkam (shortened ம்) is ¼ māttirai; an ordinary consonant is ½.",
+  "exp_ta": "மகரக்குறுக்கம் கால் மாத்திரை; சாதாரண மெய் அரை மாத்திரை."
+ },
+ {
+  "n": 2,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – சுட்டு எழுத்து",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் சுட்டு எழுத்து அல்லாதது எது?",
+  "q_en": "Which is NOT a demonstrative (cuṭṭu) letter?",
+  "o_ta": [
+   "அ",
+   "இ",
+   "உ",
+   "எ"
+  ],
+  "o_en": [
+   "a",
+   "i",
+   "u",
+   "e"
+  ],
+  "ans": "D",
+  "exp_en": "அ, இ, உ are cuṭṭu letters; எ is an interrogative (viṉā) letter.",
+  "exp_ta": "அ, இ, உ சுட்டு எழுத்துகள்; எ வினா எழுத்து."
+ },
+ {
+  "n": 3,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – இன எழுத்து",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மெல்லின எழுத்து 'ஞ' எந்த வல்லின எழுத்தின் இன எழுத்து?",
+  "q_en": "ஞ is the nasal pair (iṉam) of which hard consonant?",
+  "o_ta": [
+   "க",
+   "ச",
+   "த",
+   "ப"
+  ],
+  "o_en": [
+   "ka",
+   "ca",
+   "ta",
+   "pa"
+  ],
+  "ans": "B",
+  "exp_en": "Pairs: க-ங, ச-ஞ, ட-ண, த-ந, ப-ம, ற-ன.",
+  "exp_ta": "இன எழுத்துகள்: க-ங, ச-ஞ, ட-ண, த-ந, ப-ம, ற-ன."
+ },
+ {
+  "n": 4,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – குற்றியலுகரம்",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "'எஃகு' என்பது எவ்வகைக் குற்றியலுகரம்?",
+  "q_en": "'eḵku' is which type of kuṟṟiyalukaram?",
+  "o_ta": [
+   "நெடில்தொடர்க் குற்றியலுகரம்",
+   "உயிர்த்தொடர்க் குற்றியலுகரம்",
+   "ஆய்தத்தொடர்க் குற்றியலுகரம்",
+   "வன்தொடர்க் குற்றியலுகரம்"
+  ],
+  "o_en": [
+   "Neṭil-toṭar",
+   "Uyir-toṭar",
+   "Āytha-toṭar",
+   "Vaṉ-toṭar"
+  ],
+  "ans": "C",
+  "exp_en": "The letter before கு is the āytham (ஃ), so it is āytha-toṭark kuṟṟiyalukaram.",
+  "exp_ta": "கு-விற்கு முன் ஆய்த எழுத்து (ஃ) வருவதால் ஆய்தத்தொடர்க் குற்றியலுகரம்."
+ },
+ {
+  "n": 5,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – சார்பெழுத்து",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சார்பெழுத்துகள் எத்தனை வகைப்படும்?",
+  "q_en": "How many kinds of dependent letters (cārpeḻuttu)?",
+  "o_ta": [
+   "பத்து",
+   "எட்டு",
+   "பன்னிரண்டு",
+   "பதினெட்டு"
+  ],
+  "o_en": [
+   "10",
+   "8",
+   "12",
+   "18"
+  ],
+  "ans": "A",
+  "exp_en": "Naṉṉūl lists 10 kinds of cārpeḻuttu (uyirmey, āytham, uyiraḷapeṭai, etc.). 12 = vowels, 18 = consonants.",
+  "exp_ta": "நன்னூல் சார்பெழுத்தைப் பத்து வகையாகக் கூறுகிறது. 12 உயிர், 18 மெய்."
+ },
+ {
+  "n": 6,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – பிறப்பு",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: மெல்லின மெய்கள் மூக்கை இடமாகக் கொண்டு பிறக்கின்றன.\nகூற்று 2: வல்லின மெய்கள் கழுத்தை இடமாகக் கொண்டு பிறக்கின்றன.\nசரியானதைத் தேர்க.",
+  "q_en": "S1: Soft (nasal) consonants arise from the nose. S2: Hard consonants arise from the throat. Choose.",
+  "o_ta": [
+   "இரண்டும் சரி",
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Both true",
+   "Only S1 true",
+   "Only S2 true",
+   "Both false"
+  ],
+  "ans": "B",
+  "exp_en": "Mellinam – nose; vallinam – chest (mārpu); iṭaiyinam – throat. So S2 is false.",
+  "exp_ta": "மெல்லினம் மூக்கு, வல்லினம் மார்பு, இடையினம் கழுத்து. எனவே கூற்று 2 தவறு."
+ },
+ {
+  "n": 7,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – பகுபத உறுப்பிலக்கணம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "'உண்டான்' என்ற சொல்லில் 'ட்' என்பது",
+  "q_en": "In 'uṇṭāṉ', the 'ṭ' is the …",
+  "o_ta": [
+   "பகுதி",
+   "சந்தி",
+   "இறந்தகால இடைநிலை",
+   "விகுதி"
+  ],
+  "o_en": [
+   "Root",
+   "Junction letter",
+   "Past-tense infix",
+   "Suffix"
+  ],
+  "ans": "C",
+  "exp_en": "உண் (root) + ட் (past-tense iṭainilai) + ஆன் (masculine suffix).",
+  "exp_ta": "உண் – பகுதி; ட் – இறந்தகால இடைநிலை; ஆன் – ஆண்பால் வினைமுற்று விகுதி."
+ },
+ {
+  "n": 8,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – வேற்றுமை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மூன்றாம் வேற்றுமை உருபு அல்லாதது எது?",
+  "q_en": "Which is NOT a 3rd-case marker?",
+  "o_ta": [
+   "ஆல்",
+   "ஓடு",
+   "ஆன்",
+   "கு"
+  ],
+  "o_en": [
+   "āl",
+   "ōṭu",
+   "āṉ",
+   "ku"
+  ],
+  "ans": "D",
+  "exp_en": "3rd case: ஆல், ஆன், ஒடு, ஓடு. கு is the 4th-case marker.",
+  "exp_ta": "மூன்றாம் வேற்றுமை உருபுகள்: ஆல், ஆன், ஒடு, ஓடு. 'கு' நான்காம் வேற்றுமை உருபு."
+ },
+ {
+  "n": 9,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – தொழிற்பெயர்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் தொழிற்பெயர் எது?",
+  "q_en": "Which is a verbal noun (toḻiṟpeyar)?",
+  "o_ta": [
+   "படித்தல்",
+   "படித்த",
+   "படித்து",
+   "படித்தான்"
+  ],
+  "o_en": [
+   "paṭittal (reading)",
+   "paṭitta (adj. participle)",
+   "paṭittu (adv. participle)",
+   "paṭittāṉ (finite verb)"
+  ],
+  "ans": "A",
+  "exp_en": "படித்தல் names the action (-தல் suffix). படித்த = peyarechcham, படித்து = viṉaiyechcham, படித்தான் = viṉaimuṟṟu.",
+  "exp_ta": "'தல்' விகுதி பெற்ற படித்தல் தொழிற்பெயர்; படித்த – பெயரெச்சம்; படித்து – வினையெச்சம்; படித்தான் – வினைமுற்று."
+ },
+ {
+  "n": 10,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – எச்சம்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "'வந்து' என்பது",
+  "q_en": "'vantu' is a …",
+  "o_ta": [
+   "பெயரெச்சம்",
+   "வினையெச்சம்",
+   "வினைமுற்று",
+   "தொழிற்பெயர்"
+  ],
+  "o_en": [
+   "Adjectival participle",
+   "Adverbial participle",
+   "Finite verb",
+   "Verbal noun"
+  ],
+  "ans": "B",
+  "exp_en": "வந்து is incomplete and completes with a verb (vantu pōṉāṉ) – a viṉaiyechcham.",
+  "exp_ta": "வந்து என்பது வினைச்சொல்லைக் கொண்டு முடிவதால் வினையெச்சம் (வந்து போனான்)."
+ },
+ {
+  "n": 11,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – தொகைநிலைத் தொடர்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) செந்தாமரை – 1) உம்மைத்தொகை\nb) தேர்ப்பாகன் – 2) உவமைத்தொகை\nc) தாய்தந்தை – 3) பண்புத்தொகை\nd) மதிமுகம் – 4) வேற்றுமைத்தொகை",
+  "q_en": "Match the compounds with their type: a) centāmarai b) tērppākaṉ c) tāytantai d) matimukam.",
+  "o_ta": [
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-4, c-1, d-3",
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "o_en": [
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-4, c-1, d-3",
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "ans": "C",
+  "exp_en": "Centāmarai = quality compound; tērppākaṉ = case compound (one who drives the chariot); tāytantai = 'um' compound; matimukam = simile compound (moon-like face).",
+  "exp_ta": "செந்தாமரை – பண்புத்தொகை; தேர்ப்பாகன் – வேற்றுமைத்தொகை; தாய்தந்தை – உம்மைத்தொகை; மதிமுகம் (மதி போன்ற முகம்) – உவமைத்தொகை."
+ },
+ {
+  "n": 12,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – வினைமுற்று",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "'வாழ்க' என்பது எவ்வகை வினைமுற்று?",
+  "q_en": "'vāḻka' (may you live) is which kind of finite verb?",
+  "o_ta": [
+   "வியங்கோள் வினைமுற்று",
+   "ஏவல் வினைமுற்று",
+   "பெயரெச்சம்",
+   "வினையெச்சம்"
+  ],
+  "o_en": [
+   "Optative",
+   "Imperative",
+   "Adjectival participle",
+   "Adverbial participle"
+  ],
+  "ans": "A",
+  "exp_en": "Forms in -க expressing wish/blessing (vāḻka, vaḷarka) are viyaṅkōḷ (optative).",
+  "exp_ta": "வாழ்த்துதல், வேண்டுதல் பொருளில் 'க' விகுதி பெற்று வரும் வாழ்க வியங்கோள் வினைமுற்று."
+ },
+ {
+  "n": 13,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – செயப்பாட்டுவினை",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "செயப்பாட்டுவினைத் தொடர் எது?",
+  "q_en": "Which sentence is in the passive voice?",
+  "o_ta": [
+   "கண்ணன் பாடம் படித்தான்",
+   "பாடம் கண்ணனால் படிக்கப்பட்டது",
+   "கண்ணன் பாடம் படிப்பித்தான்",
+   "கண்ணா, பாடம் படி"
+  ],
+  "o_en": [
+   "Kaṇṇaṉ read the lesson",
+   "The lesson was read by Kaṇṇaṉ",
+   "Kaṇṇaṉ made (someone) read",
+   "Kaṇṇā, read the lesson"
+  ],
+  "ans": "B",
+  "exp_en": "Passive takes ஆல் with the doer and 'paṭu' with the verb. Option C is causative (piṟaviṉai).",
+  "exp_ta": "செய்பவர் 'ஆல்' உருபும் வினை 'படு' துணைவினையும் பெறுவது செயப்பாட்டுவினை. 'படிப்பித்தான்' பிறவினை."
+ },
+ {
+  "n": 14,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – பிரித்து எழுதுதல்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "'நிலவொளி' – பிரித்து எழுதுக.",
+  "q_en": "Split 'nilavoḷi'.",
+  "o_ta": [
+   "நிலா + ஒளி",
+   "நில + வொளி",
+   "நிலவு + ஒளி",
+   "நிலவ் + ஒளி"
+  ],
+  "o_en": [
+   "nilā + oḷi",
+   "nila + voḷi",
+   "nilavu + oḷi",
+   "nilav + oḷi"
+  ],
+  "ans": "C",
+  "exp_en": "நிலவு + ஒளி: the final உ is dropped and வ் joins ஒ to give வொ.",
+  "exp_ta": "நிலவு + ஒளி: உகரம் கெட்டு வ் + ஒ = வொ ஆகி 'நிலவொளி' ஆனது."
+ },
+ {
+  "n": 15,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – சேர்த்து எழுதுதல்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "'பணம் + பை' – சேர்த்து எழுதுக.",
+  "q_en": "Join 'paṇam + pai'.",
+  "o_ta": [
+   "பணம்பை",
+   "பணபை",
+   "பணம்ப்பை",
+   "பணப்பை"
+  ],
+  "o_en": [
+   "paṇampai",
+   "paṇapai",
+   "paṇamppai",
+   "paṇappai"
+  ],
+  "ans": "D",
+  "exp_en": "Final ம் is dropped and the hard consonant doubles: பணப்பை.",
+  "exp_ta": "நிலைமொழி இறுதி மகரம் கெட்டு வல்லினம் மிகுந்து 'பணப்பை' ஆனது."
+ },
+ {
+  "n": 16,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – விகாரம்",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "'கல் + சிலை = கற்சிலை' – இதில் நிகழ்ந்துள்ள புணர்ச்சி விகாரம்",
+  "q_en": "kal + cilai = kaṟcilai – which change has occurred?",
+  "o_ta": [
+   "திரிதல்",
+   "தோன்றல்",
+   "கெடுதல்",
+   "இயல்பு"
+  ],
+  "o_en": [
+   "Substitution",
+   "Insertion",
+   "Deletion",
+   "No change"
+  ],
+  "ans": "A",
+  "exp_en": "ல் changes to ற் – that is tiridal (substitution). No letter is added or lost.",
+  "exp_ta": "ல் என்பது ற் ஆகத் திரிந்ததால் திரிதல் விகாரம்."
+ },
+ {
+  "n": 17,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – உடம்படுமெய்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "'மணி + அடித்தது = மணியடித்தது' – இதில் தோன்றிய உடம்படுமெய்",
+  "q_en": "maṇi + aṭittatu – which glide consonant appears?",
+  "o_ta": [
+   "வ்",
+   "ம்",
+   "ய்",
+   "ந்"
+  ],
+  "o_en": [
+   "v",
+   "m",
+   "y",
+   "n"
+  ],
+  "ans": "C",
+  "exp_en": "After words ending in இ, ஈ, ஐ the glide ய் appears; after other vowels வ்.",
+  "exp_ta": "இ, ஈ, ஐ ஈற்றுக்குப் பின் 'ய்' உடம்படுமெய் தோன்றும்; பிற உயிர்களுக்கு 'வ்'."
+ },
+ {
+  "n": 18,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – வல்லினம் மிகும் இடம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "வல்லினம் சரியாகப் பயன்படுத்தப்பட்ட தொடர் எது?",
+  "q_en": "Which phrase uses the doubled hard consonant correctly?",
+  "o_ta": [
+   "வந்தப் பையன்",
+   "தம்பிப் படித்தான்",
+   "அதுப் பெரியது",
+   "அந்தப் பையன்"
+  ],
+  "o_en": [
+   "vantap paiyaṉ",
+   "tampip paṭittāṉ",
+   "atup periyatu",
+   "antap paiyaṉ"
+  ],
+  "ans": "D",
+  "exp_en": "Vallinam doubles after the demonstrative அந்த. It does not after a peyarechcham (வந்த), a subject (தம்பி) or the pronoun அது.",
+  "exp_ta": "அந்த, இந்த சுட்டுக்குப் பின் வல்லினம் மிகும். பெயரெச்சம், எழுவாய், அது ஆகியவற்றுக்குப் பின் மிகாது."
+ },
+ {
+  "n": 19,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – ஓசை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "கலிப்பாவுக்குரிய ஓசை எது?",
+  "q_en": "Which rhythm belongs to kalippā?",
+  "o_ta": [
+   "செப்பலோசை",
+   "அகவலோசை",
+   "துள்ளலோசை",
+   "தூங்கலோசை"
+  ],
+  "o_en": [
+   "Ceppal",
+   "Akaval",
+   "Tuḷḷal",
+   "Tūṅkal"
+  ],
+  "ans": "C",
+  "exp_en": "Veṇpā – ceppal; āciriyappā – akaval; kalippā – tuḷḷal; vañcippā – tūṅkal.",
+  "exp_ta": "வெண்பா – செப்பல்; ஆசிரியப்பா – அகவல்; கலிப்பா – துள்ளல்; வஞ்சிப்பா – தூங்கல்."
+ },
+ {
+  "n": 20,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – வெண்பா வகை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இரண்டு அடிகளால் ஆன வெண்பா",
+  "q_en": "A veṇpā of two lines is called …",
+  "o_ta": [
+   "குறள் வெண்பா",
+   "நேரிசை வெண்பா",
+   "சிந்தியல் வெண்பா",
+   "பஃறொடை வெண்பா"
+  ],
+  "o_en": [
+   "Kuṟaḷ veṇpā",
+   "Nēricai veṇpā",
+   "Cintiyal veṇpā",
+   "Paḵṟoṭai veṇpā"
+  ],
+  "ans": "A",
+  "exp_en": "Kuṟaḷ veṇpā has 2 lines (as in Tirukkuṟaḷ); cintiyal 3; nēricai 4.",
+  "exp_ta": "குறள் வெண்பா இரண்டு அடி; சிந்தியல் மூன்று அடி; நேரிசை நான்கு அடி."
+ }
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "History",
+  "topic": "Pallavas – Narasimhavarman I",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "சாளுக்கிய மன்னன் இரண்டாம் புலிகேசியைத் தோற்கடித்து வாதாபியைக் கைப்பற்றி 'வாதாபிகொண்டான்' என்ற பட்டம் பெற்ற பல்லவ மன்னன் யார்?",
+  "q_en": "Which Pallava king defeated the Chalukya king Pulakesin II, captured Vatapi and took the title 'Vatapikondan'?",
+  "o_ta": [
+   "முதலாம் மகேந்திரவர்மன்",
+   "இரண்டாம் நந்திவர்மன்",
+   "இரண்டாம் நரசிம்மவர்மன் (இராசசிம்மன்)",
+   "முதலாம் நரசிம்மவர்மன்"
+  ],
+  "o_en": [
+   "Mahendravarman I",
+   "Nandivarman II",
+   "Narasimhavarman II (Rajasimha)",
+   "Narasimhavarman I"
+  ],
+  "ans": "D",
+  "exp_en": "Narasimhavarman I (Mamalla) avenged his father Mahendravarman I's defeat, killed Pulakesin II and captured Vatapi (c. 642 CE). Rajasimha is known for the Shore Temple and Kailasanatha temple.",
+  "exp_ta": "முதலாம் நரசிம்மவர்மன் (மாமல்லன்) தன் தந்தை மகேந்திரவர்மனின் தோல்விக்குப் பழி தீர்த்து, இரண்டாம் புலிகேசியைக் கொன்று வாதாபியைக் கைப்பற்றினான் (கி.பி. 642). இராசசிம்மன் கடற்கரைக் கோயில், கைலாசநாதர் கோயிலுக்குப் புகழ் பெற்றவன்."
+ },
+ {
+  "n": 22,
+  "subject": "Physics",
+  "topic": "Units of energy and power – match",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na. 1 கிலோவாட்-மணி – 1. 746 W\nb. 1 குதிரைத்திறன் – 2. 3.6 × 10⁶ J\nc. 1 எர்க் – 3. 1.6 × 10⁻¹⁹ J\nd. 1 எலக்ட்ரான்-வோல்ட் – 4. 10⁻⁷ J",
+  "q_en": "Match the following:\na. 1 kilowatt-hour – 1. 746 W\nb. 1 horsepower – 2. 3.6 × 10⁶ J\nc. 1 erg – 3. 1.6 × 10⁻¹⁹ J\nd. 1 electron-volt – 4. 10⁻⁷ J",
+  "o_ta": [
+   "a-1, b-2, c-3, d-4",
+   "a-2, b-1, c-4, d-3",
+   "a-2, b-1, c-3, d-4",
+   "a-4, b-1, c-2, d-3"
+  ],
+  "o_en": [
+   "a-1, b-2, c-3, d-4",
+   "a-2, b-1, c-4, d-3",
+   "a-2, b-1, c-3, d-4",
+   "a-4, b-1, c-2, d-3"
+  ],
+  "ans": "B",
+  "exp_en": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J; 1 HP ≈ 746 W; 1 erg = 10⁻⁷ J (CGS); 1 eV = 1.6 × 10⁻¹⁹ J. Note that horsepower is a unit of power, the others of energy.",
+  "exp_ta": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J; 1 குதிரைத்திறன் ≈ 746 W; 1 எர்க் = 10⁻⁷ J; 1 eV = 1.6 × 10⁻¹⁹ J. குதிரைத்திறன் திறனின் அலகு; மற்றவை ஆற்றலின் அலகுகள்."
+ },
+ {
+  "n": 23,
+  "subject": "Biology",
+  "topic": "Pulmonary circulation",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. நுரையீரல் தமனி ஆக்சிஜன் மிகுந்த இரத்தத்தை இதயத்திலிருந்து நுரையீரலுக்குக் கொண்டு செல்கிறது.\nII. நுரையீரல் சிரைகள் ஆக்சிஜன் மிகுந்த இரத்தத்தை நுரையீரலிலிருந்து இடது ஆரிக்கிளுக்குக் கொண்டு வருகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. The pulmonary artery carries oxygenated blood from the heart to the lungs.\nII. The pulmonary veins carry oxygenated blood from the lungs to the left atrium.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "B",
+  "exp_en": "The pulmonary artery is the only artery carrying deoxygenated blood (right ventricle → lungs), so I is wrong. The pulmonary veins are the only veins carrying oxygenated blood, so II is correct.",
+  "exp_ta": "ஆக்சிஜன் குறைந்த இரத்தத்தைக் கொண்டு செல்லும் ஒரே தமனி நுரையீரல் தமனி (வலது வென்ட்ரிக்கிள் → நுரையீரல்); எனவே I தவறு. ஆக்சிஜன் மிகுந்த இரத்தத்தைக் கொண்டு செல்லும் ஒரே சிரைகள் நுரையீரல் சிரைகள்; II சரி."
+ },
+ {
+  "n": 24,
+  "subject": "Geography",
+  "topic": "Tides",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "ஓத உயர் அலைகள் (Spring tides) ஏற்படுவது",
+  "q_en": "Spring tides occur when",
+  "o_ta": [
+   "சூரியனும் சந்திரனும் புவிக்குச் செங்கோணத்தில் இருக்கும்போது",
+   "சந்திரன் புவிச்சேய்மையில் (apogee) இருக்கும்போது",
+   "புவி சூரியச்சேய்மையில் (aphelion) இருக்கும்போது",
+   "சூரியன், சந்திரன், புவி ஒரே நேர்கோட்டில் இருக்கும்போது (அமாவாசை, பௌர்ணமி)"
+  ],
+  "o_en": [
+   "the Sun and the Moon are at right angles to the Earth",
+   "the Moon is at apogee (farthest from Earth)",
+   "the Earth is at aphelion (farthest from the Sun)",
+   "the Sun, the Moon and the Earth are in a straight line (new moon and full moon)"
+  ],
+  "ans": "D",
+  "exp_en": "When the Sun, Moon and Earth align, their tidal pulls add up and give the highest high tides (spring tides). At right angles (first and third quarter) the pulls partly cancel, giving neap tides.",
+  "exp_ta": "சூரியன், சந்திரன், புவி நேர்கோட்டில் அமையும்போது ஈர்ப்பு விசைகள் கூடி மிக உயர்ந்த ஓதம் ஏற்படுகிறது. செங்கோணத்தில் இருக்கும்போது விசைகள் ஓரளவு ஒன்றையொன்று குறைப்பதால் தாழ் ஓதம் (Neap tide) ஏற்படுகிறது."
+ },
+ {
+  "n": 25,
+  "subject": "Chemistry",
+  "topic": "Bond angles – match",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "மூலக்கூறை அதன் பிணைப்புக் கோணத்துடன் பொருத்துக:\na. BeCl₂ – 1. 104.5°\nb. BF₃ – 2. 109.5°\nc. CH₄ – 3. 180°\nd. H₂O – 4. 120°",
+  "q_en": "Match the molecule with its bond angle:\na. BeCl₂ – 1. 104.5°\nb. BF₃ – 2. 109.5°\nc. CH₄ – 3. 180°\nd. H₂O – 4. 120°",
+  "o_ta": [
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-2, c-4, d-1"
+  ],
+  "o_en": [
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-2, c-4, d-1"
+  ],
+  "ans": "A",
+  "exp_en": "BeCl₂ is linear (sp, 180°), BF₃ trigonal planar (sp², 120°), CH₄ tetrahedral (sp³, 109.5°). In H₂O the two lone pairs squeeze the angle to 104.5°.",
+  "exp_ta": "BeCl₂ – நேர்கோடு (sp, 180°), BF₃ – சமதள முக்கோணம் (sp², 120°), CH₄ – நான்முகி (sp³, 109.5°). H₂O-இல் இரண்டு தனித்த எலக்ட்ரான் இணைகள் கோணத்தை 104.5° ஆகக் குறைக்கின்றன."
+ },
+ {
+  "n": 26,
+  "subject": "Polity",
+  "topic": "Election of the President",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "இந்தியக் குடியரசுத் தலைவர் தேர்தல் குறித்த பின்வரும் கூற்றுகளைக் கவனி:\nI. மாநிலங்களவையின் நியமன உறுப்பினர்கள் தேர்வாளர் குழுவில் இடம் பெறுவர்.\nII. மாநில சட்ட மேலவை உறுப்பினர்கள் தேர்வாளர் குழுவில் இடம் பெறுவர்.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements about the election of the President of India:\nI. Nominated members of the Rajya Sabha are part of the electoral college.\nII. Members of State Legislative Councils are part of the electoral college.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "D",
+  "exp_en": "Under Article 54 the electoral college has only ELECTED members of both Houses of Parliament and of the State Legislative Assemblies (including Delhi and Puducherry). Nominated members and Legislative Council members do not vote, so both statements are wrong.",
+  "exp_ta": "சரத்து 54-இன்படி நாடாளுமன்ற இரு அவைகளின் மற்றும் மாநிலச் சட்டப் பேரவைகளின் (டெல்லி, புதுச்சேரி உட்பட) தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள் மட்டுமே வாக்களிப்பர். நியமன உறுப்பினர்களும் மேலவை உறுப்பினர்களும் வாக்களிக்க இயலாது; இரண்டும் தவறு."
+ },
+ {
+  "n": 27,
+  "subject": "Physics",
+  "topic": "Work at an angle – numerical",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "20 N விசை ஒரு பெட்டியை 5 மீ நகர்த்துகிறது. விசை இயக்கத் திசையுடன் 60° கோணத்தை ஏற்படுத்துகிறது. செய்யப்பட்ட வேலை",
+  "q_en": "A force of 20 N moves a box through 5 m. The force makes an angle of 60° with the direction of motion. The work done is",
+  "o_ta": [
+   "100 J",
+   "50 J",
+   "86.6 J",
+   "25 J"
+  ],
+  "o_en": [
+   "100 J",
+   "50 J",
+   "86.6 J",
+   "25 J"
+  ],
+  "ans": "B",
+  "exp_en": "W = Fs cos θ = 20 × 5 × cos 60° = 100 × ½ = 50 J. Trap: using sin 60° gives 86.6 J; ignoring the angle gives 100 J.",
+  "exp_ta": "W = Fs cos θ = 20 × 5 × cos 60° = 100 × ½ = 50 J. sin 60° பயன்படுத்தினால் 86.6 J என்ற தவறான விடை வரும்."
+ },
+ {
+  "n": 28,
+  "subject": "Diet & Nutrition",
+  "topic": "Protein–energy malnutrition",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. கலோரி போதுமானதாக இருந்தாலும் உணவில் புரதக் குறைபாட்டால் முக்கியமாக குவாஷியோர்கர் ஏற்படுகிறது.\nII. புரதம், கலோரி இரண்டின் கடும் குறைபாட்டால் மராஸ்மஸ் ஏற்படுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. Kwashiorkor is caused mainly by a lack of protein in the diet even when calorie intake is adequate.\nII. Marasmus is caused by a severe deficiency of both proteins and calories.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Kwashiorkor = protein deficiency (swollen belly, oedema). Marasmus = protein + calorie deficiency (wasting, 'skin and bones'). Both statements are correct.",
+  "exp_ta": "குவாஷியோர்கர் = புரதக் குறைபாடு (வீங்கிய வயிறு, நீர்க்கோவை). மராஸ்மஸ் = புரதம் + கலோரி குறைபாடு (உடல் மெலிவு). இரண்டும் சரி."
+ },
+ {
+  "n": 29,
+  "subject": "History",
+  "topic": "Pallavas – Mahendravarman and Mamallapuram",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. 'மாமல்லன்' என்ற பட்டம் பெற்ற முதலாம் நரசிம்மவர்மனின் பெயரால் மாமல்லபுரம் அழைக்கப்படுகிறது.\nII. 'மத்தவிலாச பிரகசனம்' என்ற சமஸ்கிருத நகைச்சுவை நாடகத்தை இரண்டாம் நரசிம்மவர்மன் (இராசசிம்மன்) எழுதினான்.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. Mamallapuram is named after Narasimhavarman I, who bore the title 'Mamalla'.\nII. The Sanskrit farce 'Mattavilasa Prahasana' was written by Narasimhavarman II (Rajasimha).\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "Mamallapuram takes its name from Narasimhavarman I 'Mamalla' (I correct). Mattavilasa Prahasana was written by Mahendravarman I, his father, not Rajasimha (II wrong).",
+  "exp_ta": "மாமல்லபுரம் முதலாம் நரசிம்மவர்மன் 'மாமல்லன்' பெயரால் அழைக்கப்படுகிறது (I சரி). மத்தவிலாச பிரகசனத்தை எழுதியவன் அவன் தந்தை முதலாம் மகேந்திரவர்மன்; இராசசிம்மன் அல்ல (II தவறு)."
+ },
+ {
+  "n": 30,
+  "subject": "Economy",
+  "topic": "GST Council",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. GST மன்றம் சரத்து 279A-இன் கீழ் அமைக்கப்பட்ட அரசியலமைப்பு அமைப்பு ஆகும்.\nII. GST மன்றத்தின் தலைவர் மத்திய நிதி அமைச்சர் ஆவார்.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. The GST Council is a constitutional body set up under Article 279A.\nII. The GST Council is chaired by the Union Finance Minister.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Article 279A (inserted by the 101st Amendment) creates the GST Council. It is chaired by the Union Finance Minister, with State Finance/Taxation Ministers as members. Both are correct.",
+  "exp_ta": "101-ஆவது திருத்தம் சேர்த்த சரத்து 279A GST மன்றத்தை அமைக்கிறது. அதன் தலைவர் மத்திய நிதி அமைச்சர்; மாநில நிதி/வரி அமைச்சர்கள் உறுப்பினர்கள். இரண்டும் சரி."
+ },
+ {
+  "n": 31,
+  "subject": "Environment",
+  "topic": "Biomagnification",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. உயிரியப் பெருக்கம் (Biomagnification) முக்கியமாக மட்கும் பொருள்களால் நிகழ்கிறது.\nII. உணவுச் சங்கிலியின் அடுத்தடுத்த ஊட்ட நிலைகளில் DDT-இன் செறிவு அதிகரிக்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. Biomagnification occurs mainly with biodegradable substances.\nII. The concentration of DDT increases at successive trophic levels of a food chain.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "B",
+  "exp_en": "Biomagnification happens with NON-biodegradable, fat-soluble substances (DDT, mercury) that are not broken down or excreted, so I is wrong. Their concentration rises at each higher trophic level, so II is correct.",
+  "exp_ta": "மட்காத, கொழுப்பில் கரையும் பொருள்களால் (DDT, பாதரசம்) உயிரியப் பெருக்கம் நிகழ்கிறது; எனவே I தவறு. அவற்றின் செறிவு ஒவ்வொரு உயர் ஊட்ட நிலையிலும் அதிகரிக்கிறது; II சரி."
+ },
+ {
+  "n": 32,
+  "subject": "Geography",
+  "topic": "Ocean currents – North Atlantic Drift",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "ஆர்க்டிக் வட்டத்திற்கு வடக்கே இருந்தும் நார்வே துறைமுகங்கள் குளிர்காலத்தில் பெரும்பாலும் உறையாமல் இருக்கக் காரணமான கடல் நீரோட்டம்",
+  "q_en": "Which ocean current keeps the ports of Norway largely ice-free in winter even though they lie north of the Arctic Circle?",
+  "o_ta": [
+   "வட அட்லாண்டிக் நகர்வு நீரோட்டம்",
+   "லாப்ரடார் நீரோட்டம்",
+   "கேனரி நீரோட்டம்",
+   "கிழக்கு கிரீன்லாந்து நீரோட்டம்"
+  ],
+  "o_en": [
+   "North Atlantic Drift",
+   "Labrador Current",
+   "Canary Current",
+   "East Greenland Current"
+  ],
+  "ans": "A",
+  "exp_en": "The North Atlantic Drift, the warm extension of the Gulf Stream, brings warm water to north-west Europe. Labrador and East Greenland currents are cold; the Canary Current is cold and flows south along north-west Africa.",
+  "exp_ta": "வளைகுடா நீரோட்டத்தின் வெப்பத் தொடர்ச்சியான வட அட்லாண்டிக் நகர்வு நீரோட்டம் வடமேற்கு ஐரோப்பாவுக்கு வெப்ப நீரைக் கொண்டு வருகிறது. லாப்ரடார், கிழக்கு கிரீன்லாந்து, கேனரி நீரோட்டங்கள் குளிர்ந்தவை."
+ },
+ {
+  "n": 33,
+  "subject": "Current Affairs",
+  "topic": "Asian Games 2026",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "ஜப்பானின் ஐச்சி-நகோயாவில் நடைபெற்ற 2026 ஆசிய விளையாட்டுப் போட்டிகள் குறித்த பின்வரும் கூற்றுகளைக் கவனி:\nI. 21 தங்கம் உட்பட 85 பதக்கங்களுடன் இந்தியா பதக்கப் பட்டியலில் நான்காம் இடம் பெற்றது.\nII. இந்தியா 100-க்கும் மேற்பட்ட பதக்கங்கள் வென்று தனது மிகச் சிறந்த சாதனையைப் படைத்தது.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements about the 2026 Asian Games held in Aichi-Nagoya, Japan:\nI. India finished fourth in the medal table with 85 medals, including 21 gold.\nII. India won more than 100 medals, its best-ever Asian Games haul.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "India won 85 medals (21 gold, 27 silver, 37 bronze) and finished fourth behind China, Japan and South Korea, ahead of Uzbekistan (also 21 gold) on silvers. Its record remains the 100+ medals of Hangzhou 2022, so II is wrong.",
+  "exp_ta": "இந்தியா 85 பதக்கங்கள் (21 தங்கம், 27 வெள்ளி, 37 வெண்கலம்) வென்று சீனா, ஜப்பான், தென் கொரியாவுக்கு அடுத்து நான்காம் இடம் பெற்றது. அதன் சாதனை ஹாங்சோ 2022-இல் வென்ற 100-க்கும் மேற்பட்ட பதக்கங்களே; எனவே II தவறு."
+ },
+ {
+  "n": 34,
+  "subject": "Chemistry",
+  "topic": "Coordinate bond",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் ஈதல் சகப்பிணைப்பு (coordinate bond) உள்ளது எதில்?",
+  "q_en": "In which of the following species is a coordinate (dative) covalent bond present?",
+  "o_ta": [
+   "CH₄",
+   "NH₄⁺",
+   "NaCl",
+   "H₂O"
+  ],
+  "o_en": [
+   "CH₄",
+   "NH₄⁺",
+   "NaCl",
+   "H₂O"
+  ],
+  "ans": "B",
+  "exp_en": "In NH₄⁺, the lone pair on nitrogen of NH₃ is donated to H⁺, forming a coordinate bond. CH₄ and H₂O have only ordinary covalent bonds; NaCl is ionic.",
+  "exp_ta": "NH₃-இல் உள்ள நைட்ரஜனின் தனித்த எலக்ட்ரான் இணை H⁺-க்கு வழங்கப்பட்டு NH₄⁺-இல் ஈதல் பிணைப்பு உருவாகிறது. CH₄, H₂O – சாதாரண சகப்பிணைப்பு; NaCl – அயனிப் பிணைப்பு."
+ },
+ {
+  "n": 35,
+  "subject": "Polity",
+  "topic": "Ordinance power",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "சரத்து 123-இன் கீழ் குடியரசுத் தலைவர் பிறப்பிக்கும் அவசரச் சட்டம் நாடாளுமன்றம் ஒப்புதல் அளிக்காவிடில் செயலிழக்கும் காலம்",
+  "q_en": "An ordinance promulgated by the President under Article 123 ceases to operate if not approved by Parliament within",
+  "o_ta": [
+   "பிறப்பித்ததிலிருந்து ஆறு மாதங்கள்",
+   "நாடாளுமன்றம் மீண்டும் கூடியதிலிருந்து மூன்று மாதங்கள்",
+   "நாடாளுமன்றம் மீண்டும் கூடியதிலிருந்து ஆறு வாரங்கள்",
+   "பிறப்பித்ததிலிருந்து முப்பது நாள்கள்"
+  ],
+  "o_en": [
+   "six months from its promulgation",
+   "three months from the reassembly of Parliament",
+   "six weeks from the reassembly of Parliament",
+   "thirty days from its promulgation"
+  ],
+  "ans": "C",
+  "exp_en": "An ordinance lapses six weeks after Parliament reassembles unless approved. Since the gap between sessions cannot exceed six months, the maximum life is about six months + six weeks — that is why 'six months' is a tempting wrong option.",
+  "exp_ta": "நாடாளுமன்றம் மீண்டும் கூடிய ஆறு வாரங்களுக்குள் ஒப்புதல் பெறாவிடில் அவசரச் சட்டம் செயலிழக்கும். இரு கூட்டத்தொடர்களுக்கு இடையிலான இடைவெளி ஆறு மாதத்தைத் தாண்டக் கூடாது என்பதால் அதிகபட்ச ஆயுள் சுமார் ஆறு மாதம் + ஆறு வாரம்."
+ },
+ {
+  "n": 36,
+  "subject": "Biology",
+  "topic": "Rh factor",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "எரித்ரோபிளாஸ்டோசிஸ் ஃபீட்டாலிஸ் (பிறந்த குழந்தையின் இரத்தச் சிதைவு நோய்) ஏற்படக்கூடிய சூழல்",
+  "q_en": "Erythroblastosis foetalis (haemolytic disease of the newborn) can occur when",
+  "o_ta": [
+   "தாய் Rh-பாசிட்டிவ், கரு Rh-நெகட்டிவ்",
+   "தாய், கரு இருவரும் Rh-நெகட்டிவ்",
+   "தாய் Rh-நெகட்டிவ், கரு Rh-பாசிட்டிவ்",
+   "தாய், கரு இருவரும் Rh-பாசிட்டிவ்"
+  ],
+  "o_en": [
+   "the mother is Rh-positive and the foetus is Rh-negative",
+   "both mother and foetus are Rh-negative",
+   "the mother is Rh-negative and the foetus is Rh-positive",
+   "both mother and foetus are Rh-positive"
+  ],
+  "ans": "C",
+  "exp_en": "An Rh-negative mother sensitised by an Rh-positive foetus makes anti-Rh antibodies; in a later Rh-positive pregnancy these cross the placenta and destroy the foetal RBCs. The reverse combination causes no such problem.",
+  "exp_ta": "Rh-பாசிட்டிவ் கருவால் தூண்டப்பட்ட Rh-நெகட்டிவ் தாய் Rh எதிர்ப்பொருள்களை உருவாக்குகிறாள்; அடுத்த Rh-பாசிட்டிவ் கர்ப்பத்தில் அவை நஞ்சுக்கொடி வழியே சென்று கருவின் இரத்தச் சிவப்பணுக்களை அழிக்கின்றன."
+ },
+ {
+  "n": 37,
+  "subject": "Geography",
+  "topic": "India – Tropic of Cancer",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கடகரேகை இந்தியாவின் எத்தனை மாநிலங்கள் வழியாகச் செல்கிறது?",
+  "q_en": "Through how many Indian states does the Tropic of Cancer pass?",
+  "o_ta": [
+   "8",
+   "6",
+   "7",
+   "9"
+  ],
+  "o_en": [
+   "8",
+   "6",
+   "7",
+   "9"
+  ],
+  "ans": "A",
+  "exp_en": "Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram = 8. Memory: 'GRM-CJ-WTM' west to east.",
+  "exp_ta": "குஜராத், ராஜஸ்தான், மத்தியப் பிரதேசம், சத்தீஸ்கர், ஜார்க்கண்ட், மேற்கு வங்கம், திரிபுரா, மிசோரம் = 8."
+ },
+ {
+  "n": 38,
+  "subject": "History",
+  "topic": "Sangam Cholas – Karikalan",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "காவிரியின் குறுக்கே உள்ள கல்லணை எந்தச் சங்ககால மன்னனால் கட்டப்பட்டதாகக் கருதப்படுகிறது?",
+  "q_en": "The Kallanai (Grand Anicut) across the Kaveri is attributed to which Sangam-age king?",
+  "o_ta": [
+   "நெடுஞ்செழியன்",
+   "சேரன் செங்குட்டுவன்",
+   "முதலாம் இராசராச சோழன்",
+   "கரிகால் சோழன்"
+  ],
+  "o_en": [
+   "Nedunchezhiyan",
+   "Senguttuvan",
+   "Rajaraja Chola I",
+   "Karikala Chola"
+  ],
+  "ans": "D",
+  "exp_en": "Karikala Chola, the greatest early Chola, built the Kallanai. Nedunchezhiyan was a Pandya, Senguttuvan a Chera, and Rajaraja I a later imperial Chola (Brihadeeswara temple).",
+  "exp_ta": "முற்காலச் சோழரில் சிறந்தவனான கரிகால் சோழன் கல்லணையைக் கட்டினான். நெடுஞ்செழியன் – பாண்டியன், செங்குட்டுவன் – சேரன், முதலாம் இராசராசன் – பிற்காலச் சோழன் (பெருவுடையார் கோயில்)."
+ },
+ {
+  "n": 39,
+  "subject": "Physics",
+  "topic": "Kinetic energy and momentum",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு பொருளின் இயக்க ஆற்றல் 44% அதிகரித்தால் அதன் உந்தம் அதிகரிப்பது",
+  "q_en": "If the kinetic energy of a body increases by 44%, its momentum increases by",
+  "o_ta": [
+   "22%",
+   "20%",
+   "44%",
+   "12%"
+  ],
+  "o_en": [
+   "22%",
+   "20%",
+   "44%",
+   "12%"
+  ],
+  "ans": "B",
+  "exp_en": "p = √(2mK), so p ∝ √K. New K = 1.44K → new p = √1.44 p = 1.2p, an increase of 20%. Shortcut: 44% is the 'square' of a 20% rise (1.2² = 1.44).",
+  "exp_ta": "p = √(2mK), எனவே p ∝ √K. K → 1.44K எனில் p → √1.44 p = 1.2p; அதாவது 20% அதிகரிப்பு. குறுக்கு வழி: 1.2² = 1.44."
+ },
+ {
+  "n": 40,
+  "subject": "Misc",
+  "topic": "Books and authors",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அக்னிச் சிறகுகள்' (Wings of Fire) யாருடைய தன்வரலாறு?",
+  "q_en": "'Wings of Fire' is the autobiography of",
+  "o_ta": [
+   "விக்ரம் சாராபாய்",
+   "ஏ.பி.ஜே. அப்துல் கலாம்",
+   "சி.வி. ராமன்",
+   "ஹோமி ஜே. பாபா"
+  ],
+  "o_en": [
+   "Vikram Sarabhai",
+   "A.P.J. Abdul Kalam",
+   "C.V. Raman",
+   "Homi J. Bhabha"
+  ],
+  "ans": "B",
+  "exp_en": "'Wings of Fire' (1999), written with Arun Tiwari, is the autobiography of Dr A.P.J. Abdul Kalam, the 'Missile Man' and 11th President of India.",
+  "exp_ta": "'அக்னிச் சிறகுகள்' (1999, அருண் திவாரியுடன் இணைந்து) – 'ஏவுகணை நாயகன்', இந்தியாவின் 11-ஆவது குடியரசுத் தலைவர் டாக்டர் ஏ.பி.ஜே. அப்துல் கலாமின் தன்வரலாறு."
+ }
+]

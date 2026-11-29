@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – நாலாயிர திவ்விய பிரபந்தம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "நாலாயிர திவ்விய பிரபந்தத்தைத் தொகுத்தவர் –",
+  "q_en": "Who compiled the Nālāyira Tivviya Pirapantam?",
+  "o_ta": [
+   "நாதமுனிகள்",
+   "நம்பியாண்டார் நம்பி",
+   "இராமானுசர்",
+   "பெரியாழ்வார்"
+  ],
+  "o_en": [
+   "Nātamuṉikaḷ",
+   "Nampiyāṇṭār Nampi",
+   "Rāmānujar",
+   "Periyāḻvār"
+  ],
+  "ans": "A",
+  "exp_en": "Nātamuṉikaḷ compiled the Āḻvārs' hymns; Nampiyāṇṭār Nampi compiled the Śaiva Tirumuṟai (the classic trap).",
+  "exp_ta": "ஆழ்வார்களின் பாடல்களை நாதமுனிகள் தொகுத்தார். நம்பியாண்டார் நம்பி தொகுத்தது சைவத் திருமுறைகள்."
+ },
+ {
+  "n": 62,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – திருமுறைகள்",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று 1: திருவாசகம் எட்டாம் திருமுறையில் இடம்பெறுகிறது.\nகூற்று 2: பெரியபுராணம் பன்னிரண்டாம் திருமுறை.",
+  "q_en": "Statement 1: Tiruvācakam is in the 8th Tirumuṟai. Statement 2: Periyapurāṇam is the 12th Tirumuṟai.",
+  "o_ta": [
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் தவறு",
+   "இரண்டும் சரி",
+   "கூற்று 1 மட்டும் சரி"
+  ],
+  "o_en": [
+   "Only statement 2 is true",
+   "Both statements are false",
+   "Both statements are true",
+   "Only statement 1 is true"
+  ],
+  "ans": "C",
+  "exp_en": "Tiruvācakam (with Tirukkōvaiyār) forms the 8th Tirumuṟai; Cēkkiḻār's Periyapurāṇam is the 12th. Both true.",
+  "exp_ta": "மாணிக்கவாசகரின் திருவாசகமும் திருக்கோவையாரும் எட்டாம் திருமுறை; சேக்கிழாரின் பெரியபுராணம் பன்னிரண்டாம் திருமுறை. இரண்டும் சரி."
+ },
+ {
+  "n": 63,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – தேவாரம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "\"மாசில் வீணையும் மாலை மதியமும்\" எனத் தொடங்கும் தேவாரப் பாடலைப் பாடியவர் –",
+  "q_en": "Who sang the Tēvāram hymn beginning 'mācil vīṇaiyum mālai matiyamum'?",
+  "o_ta": [
+   "திருஞானசம்பந்தர்",
+   "சுந்தரர்",
+   "மாணிக்கவாசகர்",
+   "திருநாவுக்கரசர்"
+  ],
+  "o_en": [
+   "Tiruñāṉacampantar",
+   "Cuntarar",
+   "Māṇikkavācakar",
+   "Tirunāvukkaracar (Appar)"
+  ],
+  "ans": "D",
+  "exp_en": "This hymn is by Appar (Tirunāvukkaracar). Māṇikkavācakar's songs are in Tiruvācakam, not Tēvāram.",
+  "exp_ta": "இப்பாடல் திருநாவுக்கரசர் (அப்பர்) பாடியது. மாணிக்கவாசகரின் பாடல்கள் தேவாரத்தில் இல்லை; அவை திருவாசகம்."
+ },
+ {
+  "n": 64,
+  "subject": "Tamil Literature",
+  "topic": "அற இலக்கியம் – நாலடியார்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'வேளாண் வேதம்' எனச் சிறப்பிக்கப்படும் நூல் –",
+  "q_en": "Which work is honoured as 'Vēḷāṇ Vētam'?",
+  "o_ta": [
+   "ஏலாதி",
+   "நாலடியார்",
+   "பழமொழி நானூறு",
+   "திருக்குறள்"
+  ],
+  "o_en": [
+   "Ēlāti",
+   "Nālaṭiyār",
+   "Paḻamoḻi Nāṉūṟu",
+   "Tirukkuṟaḷ"
+  ],
+  "ans": "B",
+  "exp_en": "Nālaṭiyār, by Jain monks, is called Vēḷāṇ Vētam and Nālaṭi Nāṉūṟu; Tirukkuṟaḷ's titles are Potumaṟai etc.",
+  "exp_ta": "சமண முனிவர்கள் இயற்றிய நாலடியார் 'வேளாண் வேதம்', 'நாலடி நானூறு' எனப்படும். திருக்குறளுக்கு 'பொதுமறை', 'உலகப் பொதுமறை' போன்ற பெயர்கள் உண்டு."
+ },
+ {
+  "n": 65,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சுத்தானந்த பாரதியார்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கவியோகி' என அழைக்கப்படுபவர் –",
+  "q_en": "Who is called 'Kaviyogi'?",
+  "o_ta": [
+   "வாணிதாசன்",
+   "முடியரசன்",
+   "கண்ணதாசன்",
+   "சுத்தானந்த பாரதியார்"
+  ],
+  "o_en": [
+   "Vanidasan",
+   "Mudiyarasan",
+   "Kannadasan",
+   "Shuddhananda Bharati"
+  ],
+  "ans": "D",
+  "exp_en": "Shuddhananda Bharati, poet and yogi, is known as 'Kaviyogi'. Kannadasan is 'Kaviyarasu'.",
+  "exp_ta": "கவிஞரும் யோகியுமான சுத்தானந்த பாரதியார் 'கவியோகி' என அழைக்கப்படுகிறார். கண்ணதாசன் – 'கவியரசு'."
+ },
+ {
+  "n": 66,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கவிஞர்களின் இயற்பெயர்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக (புனைபெயர் – இயற்பெயர்):\nஅ) கண்ணதாசன் – 1. இராமலிங்கம்\nஆ) சுரதா – 2. முத்தையா\nஇ) கவிமணி – 3. தேசிக விநாயகம்\nஈ) நாமக்கல் கவிஞர் – 4. இராசகோபாலன்",
+  "q_en": "Match pen name with real name: a) Kannadasan b) Suratha c) Kavimani d) Namakkal Kavignar – 1. Ramalingam 2. Muthaiah 3. Desika Vinayagam 4. Rajagopalan",
+  "o_ta": [
+   "அ-2, ஆ-4, இ-3, ஈ-1",
+   "அ-4, ஆ-2, இ-3, ஈ-1",
+   "அ-2, ஆ-4, இ-1, ஈ-3",
+   "அ-2, ஆ-1, இ-3, ஈ-4"
+  ],
+  "o_en": [
+   "a-2, b-4, c-3, d-1",
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-1, c-3, d-4"
+  ],
+  "ans": "A",
+  "exp_en": "Kannadasan – Muthaiah; Suratha – Rajagopalan; Kavimani – Desika Vinayagam; Namakkal Kavignar – V. Ramalingam.",
+  "exp_ta": "கண்ணதாசன் – முத்தையா; சுரதா – இராசகோபாலன்; கவிமணி – தேசிக விநாயகம்; நாமக்கல் கவிஞர் – வெ. இராமலிங்கம்."
+ },
+ {
+  "n": 67,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதுக்கவிதை இதழ்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "புதுக்கவிதை வளர்ச்சிக்குக் களமாக அமைந்த 'எழுத்து' இதழை நடத்தியவர் –",
+  "q_en": "Who ran the magazine 'Eḻuttu' that nurtured Tamil new poetry?",
+  "o_ta": [
+   "க.நா. சுப்பிரமணியம்",
+   "வல்லிக்கண்ணன்",
+   "சி.சு. செல்லப்பா",
+   "ந. பிச்சமூர்த்தி"
+  ],
+  "o_en": [
+   "Ka.Naa. Subramanyam",
+   "Vallikannan",
+   "C.S. Chellappa",
+   "N. Pichamurthy"
+  ],
+  "ans": "C",
+  "exp_en": "C.S. Chellappa started 'Eḻuttu' (1959), the platform of puthukkavithai; Pichamurthy was a pioneer poet who wrote in it.",
+  "exp_ta": "சி.சு. செல்லப்பா 1959-இல் தொடங்கிய 'எழுத்து' இதழ் புதுக்கவிதைக்குக் களம் அமைத்தது. ந. பிச்சமூர்த்தி அதில் எழுதிய முன்னோடிக் கவிஞர்."
+ },
+ {
+  "n": 68,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – முதல் புதினம்",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: 'கமலாம்பாள் சரித்திரம்' புதினத்தை எழுதியவர் மாயூரம் வேதநாயகம் பிள்ளை.\nகூற்று 2: தமிழின் முதல் புதினம் 'பிரதாப முதலியார் சரித்திரம்'.",
+  "q_en": "Statement 1: 'Kamalambal Charithram' was written by Mayuram Vedanayagam Pillai. Statement 2: The first Tamil novel is 'Prathapa Mudaliar Charithram'.",
+  "o_ta": [
+   "இரண்டும் தவறு",
+   "கூற்று 2 மட்டும் சரி",
+   "கூற்று 1 மட்டும் சரி",
+   "இரண்டும் சரி"
+  ],
+  "o_en": [
+   "Both statements are false",
+   "Only statement 2 is true",
+   "Only statement 1 is true",
+   "Both statements are true"
+  ],
+  "ans": "B",
+  "exp_en": "Vedanayagam Pillai wrote Prathapa Mudaliar Charithram, the first Tamil novel; Kamalambal Charithram is by B.R. Rajam Iyer. Only statement 2 is true.",
+  "exp_ta": "வேதநாயகம் பிள்ளை எழுதியது பிரதாப முதலியார் சரித்திரம் – தமிழின் முதல் புதினம். கமலாம்பாள் சரித்திரத்தை எழுதியவர் பி.ஆர். இராஜம் ஐயர். எனவே கூற்று 2 மட்டும் சரி."
+ },
+ {
+  "n": 69,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கல்கியின் புதினங்கள்",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கல்கி எழுதாத புதினம் எது?",
+  "q_en": "Which novel was NOT written by Kalki?",
+  "o_ta": [
+   "பொன்னியின் செல்வன்",
+   "சிவகாமியின் சபதம்",
+   "பார்த்திபன் கனவு",
+   "வேங்கையின் மைந்தன்"
+  ],
+  "o_en": [
+   "Poṉṉiyiṉ Celvaṉ",
+   "Civakāmiyiṉ Capatam",
+   "Pārttipaṉ Kaṉavu",
+   "Vēṅkaiyiṉ Maintaṉ"
+  ],
+  "ans": "D",
+  "exp_en": "Vēṅkaiyiṉ Maintaṉ is Akilan's historical novel; the other three are Kalki's.",
+  "exp_ta": "வேங்கையின் மைந்தன் – அகிலன் எழுதிய வரலாற்றுப் புதினம். மற்ற மூன்றும் கல்கியின் வரலாற்றுப் புதினங்கள்."
+ },
+ {
+  "n": 70,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதியார்",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பாரதியாரின் 'முப்பெரும் பாடல்களுள்' அடங்காதது –",
+  "q_en": "Which is NOT one of Bharathiyar's three great poems (mupperum pāṭalkaḷ)?",
+  "o_ta": [
+   "குயில் பாட்டு",
+   "பாஞ்சாலி சபதம்",
+   "பாப்பா பாட்டு",
+   "கண்ணன் பாட்டு"
+  ],
+  "o_en": [
+   "Kuyil Pāṭṭu",
+   "Pāñcāli Capatam",
+   "Pāppā Pāṭṭu",
+   "Kaṇṇaṉ Pāṭṭu"
+  ],
+  "ans": "C",
+  "exp_en": "The three are Kaṇṇaṉ Pāṭṭu, Kuyil Pāṭṭu and Pāñcāli Capatam. Pāppā Pāṭṭu is Bharathi's too, but not one of the three.",
+  "exp_ta": "பாரதியின் முப்பெரும் பாடல்கள்: கண்ணன் பாட்டு, குயில் பாட்டு, பாஞ்சாலி சபதம். பாப்பா பாட்டும் பாரதியுடையதே எனினும் முப்பெரும் பாடல்களுள் சேராது."
+ },
+ {
+  "n": 71,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதிதாசன்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "பாரதிதாசனுக்குச் சாகித்திய அகாதெமி விருது பெற்றுத் தந்த நூல் –",
+  "q_en": "For which work did Bharathidasan receive the Sahitya Akademi award?",
+  "o_ta": [
+   "பாண்டியன் பரிசு",
+   "குடும்ப விளக்கு",
+   "அழகின் சிரிப்பு",
+   "பிசிராந்தையார்"
+  ],
+  "o_en": [
+   "Pāṇṭiyaṉ Paricu",
+   "Kuṭumpa Viḷakku",
+   "Aḻakiṉ Cirippu",
+   "Piciṟāntaiyār (play)"
+  ],
+  "ans": "D",
+  "exp_en": "His play Piciṟāntaiyār won the Sahitya Akademi award posthumously (1969).",
+  "exp_ta": "பாரதிதாசனின் 'பிசிராந்தையார்' நாடகத்துக்கு அவர் மறைவுக்குப் பின் (1969) சாகித்திய அகாதெமி விருது வழங்கப்பட்டது."
+ },
+ {
+  "n": 72,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கண்ணதாசன்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "கண்ணதாசனுக்குச் சாகித்திய அகாதெமி விருது பெற்றுத் தந்த நூல் –",
+  "q_en": "For which work did Kannadasan receive the Sahitya Akademi award?",
+  "o_ta": [
+   "மாங்கனி",
+   "சேரமான் காதலி",
+   "அர்த்தமுள்ள இந்து மதம்",
+   "இயேசு காவியம்"
+  ],
+  "o_en": [
+   "Māṅkaṉi",
+   "Cēramāṉ Kātali",
+   "Arttamuḷḷa Intu Matam",
+   "Iyēcu Kāviyam"
+  ],
+  "ans": "B",
+  "exp_en": "Kannadasan's novel Cēramāṉ Kātali won the Sahitya Akademi award (1980).",
+  "exp_ta": "கண்ணதாசனின் 'சேரமான் காதலி' புதினத்துக்கு 1980-இல் சாகித்திய அகாதெமி விருது கிடைத்தது."
+ },
+ {
+  "n": 73,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கவிமணி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'ஆசிய ஜோதி' என்ற நூலை எழுதியவர் –",
+  "q_en": "Who wrote 'Āciya Jōti' (on the life of the Buddha)?",
+  "o_ta": [
+   "கவிமணி தேசிக விநாயகம்",
+   "நாமக்கல் கவிஞர்",
+   "பாரதியார்",
+   "பாரதிதாசன்"
+  ],
+  "o_en": [
+   "Kavimani Desika Vinayagam",
+   "Namakkal Kavignar",
+   "Bharathiyar",
+   "Bharathidasan"
+  ],
+  "ans": "A",
+  "exp_en": "Kavimani adapted Edwin Arnold's 'The Light of Asia' as Āciya Jōti; Malarum Mālaiyum is also his.",
+  "exp_ta": "எட்வின் ஆர்னால்டின் 'The Light of Asia' நூலைத் தழுவி கவிமணி 'ஆசிய ஜோதி' படைத்தார். 'மலரும் மாலையும்' அவருடையதே."
+ },
+ {
+  "n": 74,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – நாமக்கல் கவிஞர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மலைக்கள்ளன்' என்ற புதினத்தை எழுதியவர் –",
+  "q_en": "Who wrote the novel 'Malaikkaḷḷaṉ'?",
+  "o_ta": [
+   "கல்கி",
+   "அகிலன்",
+   "சாண்டில்யன்",
+   "நாமக்கல் கவிஞர் வெ. இராமலிங்கம்"
+  ],
+  "o_en": [
+   "Kalki",
+   "Akilan",
+   "Sandilyan",
+   "Namakkal Kavignar V. Ramalingam"
+  ],
+  "ans": "D",
+  "exp_en": "Malaikkaḷḷaṉ is by Namakkal Kavignar; it was later made into a film.",
+  "exp_ta": "மலைக்கள்ளன் – நாமக்கல் கவிஞர் எழுதிய புதினம்; பின்னர் திரைப்படமாகவும் வந்தது."
+ },
+ {
+  "n": 75,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – மு. வரதராசன்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "மு. வரதராசனாருக்குச் சாகித்திய அகாதெமி விருது பெற்றுத் தந்த புதினம் –",
+  "q_en": "Which novel won Mu. Varadarasan the Sahitya Akademi award?",
+  "o_ta": [
+   "கரித்துண்டு",
+   "கள்ளோ காவியமோ",
+   "அல்லி",
+   "அகல் விளக்கு"
+  ],
+  "o_en": [
+   "Karittuṇṭu",
+   "Kaḷḷō Kāviyamō",
+   "Alli",
+   "Akal Viḷakku"
+  ],
+  "ans": "D",
+  "exp_en": "Akal Viḷakku won the award in 1961; the other options are also his novels (hence the difficulty).",
+  "exp_ta": "மு.வ.வின் 'அகல் விளக்கு' புதினத்துக்கு 1961-இல் சாகித்திய அகாதெமி விருது கிடைத்தது. மற்றவையும் அவருடைய புதினங்களே."
+ },
+ {
+  "n": 76,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – வைரமுத்து",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "வைரமுத்துவுக்குச் சாகித்திய அகாதெமி விருது பெற்றுத் தந்த நூல் –",
+  "q_en": "For which work did Vairamuthu receive the Sahitya Akademi award?",
+  "o_ta": [
+   "கள்ளிக்காட்டு இதிகாசம்",
+   "கருவாச்சி காவியம்",
+   "தண்ணீர் தேசம்",
+   "வில்லோடு வா நிலவே"
+  ],
+  "o_en": [
+   "Kaḷḷikkāṭṭu Itikācam",
+   "Karuvācci Kāviyam",
+   "Taṇṇīr Tēcam",
+   "Villōṭu Vā Nilavē"
+  ],
+  "ans": "A",
+  "exp_en": "Vairamuthu's Kaḷḷikkāṭṭu Itikācam won the Sahitya Akademi award (2003).",
+  "exp_ta": "'கவிப்பேரரசு' வைரமுத்துவின் 'கள்ளிக்காட்டு இதிகாசம்' 2003-ஆம் ஆண்டுக்கான சாகித்திய அகாதெமி விருது பெற்றது."
+ },
+ {
+  "n": 77,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கவிஞர்களின் சிறப்புப் பெயர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கவிக்கோ' என அழைக்கப்படுபவர் –",
+  "q_en": "Who is known as 'Kavikkō'?",
+  "o_ta": [
+   "மு. மேத்தா",
+   "வைரமுத்து",
+   "சுரதா",
+   "அப்துல் ரகுமான்"
+  ],
+  "o_en": [
+   "Mu. Metha",
+   "Vairamuthu",
+   "Suratha",
+   "Abdul Rahman"
+  ],
+  "ans": "D",
+  "exp_en": "Kavikkō = Abdul Rahman (Sahitya Akademi for Ālāpaṉai). Kavipperaracu = Vairamuthu; Uvamaik Kavignar = Suratha.",
+  "exp_ta": "கவிக்கோ – அப்துல் ரகுமான் ('ஆலாபனை' நூலுக்குச் சாகித்திய அகாதெமி விருது). கவிப்பேரரசு – வைரமுத்து; உவமைக் கவிஞர் – சுரதா."
+ },
+ {
+  "n": 78,
+  "subject": "Tamil Prose GK",
+  "topic": "தொல்லியல் – சிவகளை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சிவகளை அகழாய்வுத் தளம் அமைந்துள்ள மாவட்டம் –",
+  "q_en": "In which district is the Sivakalai excavation site?",
+  "o_ta": [
+   "மதுரை",
+   "சிவகங்கை",
+   "தூத்துக்குடி",
+   "திருநெல்வேலி"
+  ],
+  "o_en": [
+   "Madurai",
+   "Sivaganga",
+   "Thoothukudi",
+   "Tirunelveli"
+  ],
+  "ans": "C",
+  "exp_en": "Sivakalai, on the Thamirabarani near Srivaikuntam, is in Thoothukudi district, like Adichanallur. Keezhadi is in Sivaganga district.",
+  "exp_ta": "தாமிரபரணிக் கரையில் ஸ்ரீவைகுண்டம் அருகே உள்ள சிவகளை, ஆதிச்சநல்லூரைப் போலவே தூத்துக்குடி மாவட்டத்தில் உள்ளது. கீழடி – சிவகங்கை மாவட்டம்."
+ },
+ {
+  "n": 79,
+  "subject": "Tamil Prose GK",
+  "topic": "இசைக்கருவிகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் கஞ்சக் கருவி எது?",
+  "q_en": "Which of these is a metal (kañcak) instrument?",
+  "o_ta": [
+   "யாழ்",
+   "முழவு",
+   "குழல்",
+   "தாளம் (ஜால்ரா)"
+  ],
+  "o_en": [
+   "Yāḻ (stringed)",
+   "Muḻavu (drum)",
+   "Kuḻal (flute)",
+   "Tāḷam (cymbals)"
+  ],
+  "ans": "D",
+  "exp_en": "Kañcam = bronze, so cymbals (tāḷam) are kañcak karuvi. Yāḻ is stringed, muḻavu a skin drum, kuḻal a wind instrument.",
+  "exp_ta": "கஞ்சம் = வெண்கலம்; வெண்கலத்தால் ஆன தாளம் கஞ்சக் கருவி. யாழ் – நரம்புக் கருவி; முழவு – தோல் கருவி; குழல் – துளைக் கருவி."
+ },
+ {
+  "n": 80,
+  "subject": "Tamil Prose GK",
+  "topic": "சமூகச் சீர்திருத்தவாதிகள் – பெரியார்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'வைக்கம் வீரர்' எனப் போற்றப்படுபவர் –",
+  "q_en": "Who is hailed as the 'Hero of Vaikom'?",
+  "o_ta": [
+   "ப. ஜீவானந்தம்",
+   "ஈ.வெ. இராமசாமி (பெரியார்)",
+   "திரு.வி.க.",
+   "சி.என். அண்ணாதுரை"
+  ],
+  "o_en": [
+   "P. Jeevanandham",
+   "E.V. Ramasamy (Periyar)",
+   "Thiru.Vi.Ka.",
+   "C.N. Annadurai"
+  ],
+  "ans": "B",
+  "exp_en": "Periyar led the Vaikom struggle for the right of oppressed castes to use temple streets, earning the title.",
+  "exp_ta": "கேரளத்தின் வைக்கத்தில் தாழ்த்தப்பட்டோர் கோவில் தெருக்களில் நடக்கும் உரிமைக்காக நடந்த போராட்டத்தில் பெரியார் பங்கேற்றதால் 'வைக்கம் வீரர்' எனப் போற்றப்பட்டார்."
+ }
+]

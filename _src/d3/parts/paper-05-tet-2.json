@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – தொடை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "அடிதோறும் இறுதியில் எழுத்தோ, அசையோ, சீரோ ஒன்றி வருவது ______ தொடை.",
+  "q_en": "Rhyme at the END of each line is which toṭai?",
+  "o_ta": [
+   "மோனை",
+   "எதுகை",
+   "முரண்",
+   "இயைபு"
+  ],
+  "o_en": [
+   "Mōṉai",
+   "Etukai",
+   "Muraṇ",
+   "Iyaipu"
+  ],
+  "ans": "D",
+  "exp_en": "Iyaipu = end rhyme. Mōṉai = same first letter; etukai = same second letter; muraṇ = contrast.",
+  "exp_ta": "இறுதியில் ஒன்றுவது இயைபு; முதல் எழுத்து ஒன்றுவது மோனை; இரண்டாம் எழுத்து ஒன்றுவது எதுகை; முரண்பட்ட சொற்கள் வருவது முரண்."
+ },
+ {
+  "n": 22,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – தற்குறிப்பேற்றம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இயல்பாக நிகழும் நிகழ்ச்சியின் மீது கவிஞர் தம் குறிப்பை ஏற்றிக் கூறுவது ______ அணி.",
+  "q_en": "Attributing the poet's own intent to a natural event is which figure?",
+  "o_ta": [
+   "உவமை அணி",
+   "தற்குறிப்பேற்ற அணி",
+   "பின்வருநிலை அணி",
+   "வஞ்சப்புகழ்ச்சி அணி"
+  ],
+  "o_en": [
+   "Simile",
+   "Taṟkuṟippēṟṟam (poetic fancy)",
+   "Repetition",
+   "Ironic praise"
+  ],
+  "ans": "B",
+  "exp_en": "Taṟkuṟippēṟṟam: e.g. flags fluttering are imagined as waving 'do not come' (Cilappatikāram).",
+  "exp_ta": "தற்குறிப்பேற்ற அணி: கொடிகள் காற்றில் அசைவதை 'வர வேண்டாம்' எனக் கை காட்டுவதாகக் கூறுதல் (சிலப்பதிகாரம்)."
+ },
+ {
+  "n": 23,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – இரட்டுறமொழிதல்",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "ஒரு சொல்லோ தொடரோ இரண்டு பொருள்கள் தோன்றுமாறு அமைத்துப் பாடுவது ______ அணி",
+  "q_en": "When a word or phrase is so used in a verse that it yields two meanings, the figure is …",
+  "o_ta": [
+   "உவமை அணி",
+   "தற்குறிப்பேற்ற அணி",
+   "இரட்டுறமொழிதல் அணி",
+   "பின்வருநிலை அணி"
+  ],
+  "o_en": [
+   "Uvamai (simile)",
+   "Thaṟkuṟippēṟṟam (poetic fancy)",
+   "Iraṭṭuṟamozhithal (double meaning / pun)",
+   "Piṉvarunilai (repetition)"
+  ],
+  "ans": "C",
+  "exp_en": "A single word or phrase giving two meanings is iraṭṭuṟamozhithal aṇi, also called சிலேடை (e.g. Kalamegappulavar's verses). Piṉvarunilai is repetition of a word or meaning, not double meaning.",
+  "exp_ta": "ஒரு சொல் அல்லது தொடர் இரு பொருள் தருமாறு அமைவது இரட்டுறமொழிதல் அணி; இதனைச் 'சிலேடை' என்றும் கூறுவர் (எ.கா. காளமேகப் புலவர் பாடல்கள்). பின்வருநிலை என்பது சொல் அல்லது பொருள் மீண்டும் வருவது."
+ },
+ {
+  "n": 24,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – ஏகதேச உருவகம்",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "ஒரு பொருளை உருவகம் செய்து, அதனோடு தொடர்புடைய மற்றொரு பொருளை உருவகம் செய்யாமல் விடுவது",
+  "q_en": "Metaphorising one thing but leaving its related part un-metaphorised is …",
+  "o_ta": [
+   "ஏகதேச உருவக அணி",
+   "உருவக அணி",
+   "இல்பொருள் உவமை அணி",
+   "வேற்றுமை அணி"
+  ],
+  "o_en": [
+   "Partial metaphor (ēkatēca uruvakam)",
+   "Metaphor",
+   "Imaginary simile",
+   "Contrast"
+  ],
+  "ans": "A",
+  "exp_en": "Ēkatēca uruvakam = 'one-part' metaphor: only part of the related set is metaphorised.",
+  "exp_ta": "தொடர்புடைய இரு பொருள்களுள் ஒன்றை மட்டும் உருவகம் செய்வது ஏகதேச உருவக அணி."
+ },
+ {
+  "n": 25,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் – சிறுபொழுது",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "முல்லைத் திணைக்குரிய சிறுபொழுது எது?",
+  "q_en": "The time of day (ciṟupoḻutu) for mullai tiṇai?",
+  "o_ta": [
+   "யாமம்",
+   "மாலை",
+   "வைகறை",
+   "நண்பகல்"
+  ],
+  "o_en": [
+   "Midnight",
+   "Evening",
+   "Dawn",
+   "Noon"
+  ],
+  "ans": "B",
+  "exp_en": "Mullai – evening (mālai); kuṟiñci – yāmam; marutam – vaikaṟai; pālai – naṇpakal.",
+  "exp_ta": "முல்லை – மாலை; குறிஞ்சி – யாமம்; மருதம் – வைகறை; பாலை – நண்பகல்."
+ },
+ {
+  "n": 26,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் – திணையும் மக்களும்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "திணையையும் மக்களையும் பொருத்துக:\na) முல்லை – 1) உழவர்\nb) மருதம் – 2) பரதவர்\nc) நெய்தல் – 3) எயினர்\nd) பாலை – 4) ஆயர்",
+  "q_en": "Match the landscape with its people: a) mullai b) marutam c) neytal d) pālai.",
+  "o_ta": [
+   "a-4, b-1, c-3, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-4, b-2, c-1, d-3",
+   "a-4, b-1, c-2, d-3"
+  ],
+  "o_en": [
+   "a-4, b-1, c-3, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-4, b-2, c-1, d-3",
+   "a-4, b-1, c-2, d-3"
+  ],
+  "ans": "D",
+  "exp_en": "Mullai – herdsmen (āyar); marutam – farmers (uḻavar); neytal – fishermen (paratavar); pālai – eyiṉar.",
+  "exp_ta": "முல்லை – ஆயர்; மருதம் – உழவர்; நெய்தல் – பரதவர்; பாலை – எயினர்."
+ },
+ {
+  "n": 27,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் – புறத்திணை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பகைவர் நாட்டு ஆநிரைகளைக் கவர்ந்து வருவதைக் கூறும் புறத்திணை",
+  "q_en": "The puṟam theme of seizing the enemy's cattle?",
+  "o_ta": [
+   "வெட்சி",
+   "கரந்தை",
+   "வஞ்சி",
+   "உழிஞை"
+  ],
+  "o_en": [
+   "Veṭci",
+   "Karantai",
+   "Vañci",
+   "Uḻiñai"
+  ],
+  "ans": "A",
+  "exp_en": "Veṭci = seizing cattle; karantai = recovering them; vañci = invading; uḻiñai = besieging a fort.",
+  "exp_ta": "வெட்சி – ஆநிரை கவர்தல்; கரந்தை – ஆநிரை மீட்டல்; வஞ்சி – படையெடுத்தல்; உழிஞை – மதில் வளைத்தல்."
+ },
+ {
+  "n": 28,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அடவி' என்ற சொல்லின் பொருள்",
+  "q_en": "Meaning of 'aṭavi'?",
+  "o_ta": [
+   "மலை",
+   "காடு",
+   "கடல்",
+   "வயல்"
+  ],
+  "o_en": [
+   "Hill",
+   "Forest",
+   "Sea",
+   "Field"
+  ],
+  "ans": "B",
+  "exp_en": "Aṭavi means forest (kāṭu).",
+  "exp_ta": "அடவி – காடு."
+ },
+ {
+  "n": 29,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'புகழ்' என்பதன் எதிர்ச்சொல்",
+  "q_en": "Antonym of 'pukaḻ' (praise)?",
+  "o_ta": [
+   "மகிழ்",
+   "உமிழ்",
+   "இகழ்",
+   "அவிழ்"
+  ],
+  "o_en": [
+   "Rejoice",
+   "Spit",
+   "Scorn",
+   "Untie"
+  ],
+  "ans": "C",
+  "exp_en": "Pukaḻ (praise) ↔ ikaḻ (scorn). The others only rhyme.",
+  "exp_ta": "புகழ் × இகழ். மற்றவை ஓசை ஒற்றுமை மட்டுமே உடையவை."
+ },
+ {
+  "n": 30,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அண்மை' என்பதன் எதிர்ச்சொல்",
+  "q_en": "Antonym of 'aṇmai' (nearness)?",
+  "o_ta": [
+   "வாய்மை",
+   "தூய்மை",
+   "மேன்மை",
+   "சேய்மை"
+  ],
+  "o_en": [
+   "Truth",
+   "Purity",
+   "Greatness",
+   "Distance"
+  ],
+  "ans": "D",
+  "exp_en": "Aṇmai (near) ↔ cēymai (far).",
+  "exp_ta": "அண்மை × சேய்மை."
+ },
+ {
+  "n": 31,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக.",
+  "q_en": "Find the odd word out.",
+  "o_ta": [
+   "மஞ்ஞை",
+   "கிள்ளை",
+   "பிணை",
+   "புறா"
+  ],
+  "o_en": [
+   "Peacock",
+   "Parrot",
+   "Female deer",
+   "Dove"
+  ],
+  "ans": "C",
+  "exp_en": "Maññai (peacock), kiḷḷai (parrot) and puṟā (dove) are birds; piṇai is a female deer.",
+  "exp_ta": "மஞ்ஞை (மயில்), கிள்ளை (கிளி), புறா – பறவைகள்; பிணை – பெண்மான்."
+ },
+ {
+  "n": 32,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'ஞாலம்' என்பதன் பொருள்",
+  "q_en": "Meaning of 'ñālam'?",
+  "o_ta": [
+   "உலகம்",
+   "வானம்",
+   "கடல்",
+   "நெருப்பு"
+  ],
+  "o_en": [
+   "World",
+   "Sky",
+   "Sea",
+   "Fire"
+  ],
+  "ans": "A",
+  "exp_en": "Ñālam means the world/earth.",
+  "exp_ta": "ஞாலம் – உலகம்."
+ },
+ {
+  "n": 33,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கேண்மை' என்பதன் பொருள்",
+  "q_en": "Meaning of 'kēṇmai'?",
+  "o_ta": [
+   "பகை",
+   "நட்பு",
+   "அறிவு",
+   "பொறுமை"
+  ],
+  "o_en": [
+   "Enmity",
+   "Friendship",
+   "Knowledge",
+   "Patience"
+  ],
+  "ans": "B",
+  "exp_en": "Kēṇmai means friendship (naṭpu).",
+  "exp_ta": "கேண்மை – நட்பு."
+ },
+ {
+  "n": 34,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – ஒருமை பன்மை",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பிழையில்லாத தொடரைத் தேர்க.",
+  "q_en": "Choose the error-free sentence (number agreement).",
+  "o_ta": [
+   "பறவைகள் வானில் பறந்தன",
+   "பறவைகள் வானில் பறந்தது",
+   "பறவைகள் வானில் பறந்தான்",
+   "பறவை வானில் பறந்தன"
+  ],
+  "o_en": [
+   "Birds flew (pl. verb)",
+   "Birds flew (sg. verb)",
+   "Birds flew (masc. verb)",
+   "Bird flew (pl. verb)"
+  ],
+  "ans": "A",
+  "exp_en": "Plural neuter subject பறவைகள் takes the plural neuter verb பறந்தன.",
+  "exp_ta": "பலவின்பால் எழுவாய் 'பறவைகள்' பலவின்பால் வினைமுற்று 'பறந்தன' கொண்டு முடியும்."
+ },
+ {
+  "n": 35,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – எழுத்துப் பிழை",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "எழுத்துப் பிழையற்ற தொடர் எது?",
+  "q_en": "Which phrase has no spelling error?",
+  "o_ta": [
+   "மளையில் நனைந்த குலந்தை",
+   "மழையில் நணைந்த குழந்தை",
+   "மழையில் நனைந்த குழந்தை",
+   "மழையில் நனைந்த குளந்தை"
+  ],
+  "o_en": [
+   "Option 1",
+   "Option 2",
+   "Option 3",
+   "Option 4"
+  ],
+  "ans": "C",
+  "exp_en": "Correct: மழை (rain), நனைந்த (drenched), குழந்தை (child) – ழ, ன, ழ.",
+  "exp_ta": "மழை, நனைந்த, குழந்தை என்பனவே சரியான வடிவங்கள் (ழ/ள/ல, ன/ண வேறுபாடு)."
+ },
+ {
+  "n": 36,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – மரபுப் பிழை",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "மரபுப் பிழையற்ற தொடர் எது?",
+  "q_en": "Which phrase follows the correct traditional usage (marapu) for an animal's sound?",
+  "o_ta": [
+   "மயில் கூவும்",
+   "குயில் அகவும்",
+   "காகம் குரைக்கும்",
+   "யானை பிளிறும்"
+  ],
+  "o_en": [
+   "Peacock 'kūvum'",
+   "Cuckoo 'akavum'",
+   "Crow 'kuraikkum'",
+   "Elephant 'piḷiṟum'"
+  ],
+  "ans": "D",
+  "exp_en": "Only 'யானை பிளிறும்' is correct. Options A and B swap the verbs of the peacock (அகவும்) and the cuckoo (கூவும்); option C gives the dog's verb (குரைக்கும்) to the crow, which 'கரையும்'.",
+  "exp_ta": "'யானை பிளிறும்' மட்டுமே சரி. A, B-இல் மயில் (அகவும்), குயில் (கூவும்) வினைகள் இடம் மாறியுள்ளன; C-இல் நாயின் வினை (குரைக்கும்) காகத்துக்குத் தரப்பட்டுள்ளது – காகம் கரையும்."
+ },
+ {
+  "n": 37,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'Biography' என்ற ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "q_en": "Tamil equivalent of 'Biography'?",
+  "o_ta": [
+   "தன்வரலாறு",
+   "வாழ்க்கை வரலாறு",
+   "நாட்குறிப்பு",
+   "பயணக்கட்டுரை"
+  ],
+  "o_en": [
+   "Autobiography",
+   "Biography",
+   "Diary",
+   "Travelogue"
+  ],
+  "ans": "B",
+  "exp_en": "Biography = vāḻkkai varalāṟu. Taṉvaralāṟu is autobiography.",
+  "exp_ta": "Biography – வாழ்க்கை வரலாறு; Autobiography – தன்வரலாறு."
+ },
+ {
+  "n": 38,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'Manuscript' என்ற ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "q_en": "Tamil equivalent of 'Manuscript'?",
+  "o_ta": [
+   "நகல்",
+   "கையொப்பம்",
+   "அச்சுப்படி",
+   "கையெழுத்துப்படி"
+  ],
+  "o_en": [
+   "Copy",
+   "Signature",
+   "Printed copy",
+   "Manuscript"
+  ],
+  "ans": "D",
+  "exp_en": "Manuscript = kaiyeḻuttuppaṭi. Kaiyoppam is signature.",
+  "exp_ta": "Manuscript – கையெழுத்துப்படி; Signature – கையொப்பம்."
+ },
+ {
+  "n": 39,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'Irrigation' என்ற ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "q_en": "Tamil equivalent of 'Irrigation'?",
+  "o_ta": [
+   "நீர்ப்பாசனம்",
+   "அறுவடை",
+   "உழவு",
+   "உரமிடுதல்"
+  ],
+  "o_en": [
+   "Irrigation",
+   "Harvest",
+   "Ploughing",
+   "Manuring"
+  ],
+  "ans": "A",
+  "exp_en": "Irrigation = nīrppācaṉam. Aṟuvaṭai = harvest.",
+  "exp_ta": "Irrigation – நீர்ப்பாசனம்; Harvest – அறுவடை."
+ },
+ {
+  "n": 40,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சுரதா",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'உவமைக் கவிஞர்' எனப் போற்றப்படுபவர்",
+  "q_en": "Who is praised as 'Uvamaik Kavignar' (poet of similes)?",
+  "o_ta": [
+   "சுரதா",
+   "முடியரசன்",
+   "வாணிதாசன்",
+   "கண்ணதாசன்"
+  ],
+  "o_en": [
+   "Suratha",
+   "Mudiyarasan",
+   "Vanidasan",
+   "Kannadasan"
+  ],
+  "ans": "A",
+  "exp_en": "Suratha (real name Rajagopalan) is called Uvamaik Kavignar.",
+  "exp_ta": "சுரதா (இயற்பெயர் இராசகோபாலன்) 'உவமைக் கவிஞர்' எனப் போற்றப்படுகிறார்."
+ }
+]

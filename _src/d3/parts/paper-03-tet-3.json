@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – புறநானூறு",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'யாதும் ஊரே யாவரும் கேளிர்' என்று பாடியவர் யார்?",
+  "q_en": "Who sang 'Yaathum oore yaavarum kelir'?",
+  "o_ta": [
+   "நக்கீரர்",
+   "ஔவையார்",
+   "கணியன் பூங்குன்றனார்",
+   "கபிலர்"
+  ],
+  "o_en": [
+   "Nakkeerar",
+   "Avvaiyaar",
+   "Kaniyan Poongundranaar",
+   "Kapilar"
+  ],
+  "ans": "C",
+  "exp_en": "The line is from a Puranaanooru poem by Kaniyan Poongundranaar.",
+  "exp_ta": "இவ்வடி புறநானூற்றில் கணியன் பூங்குன்றனார் பாடியது."
+ },
+ {
+  "n": 42,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பத்துப்பாட்டு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "திருமுருகாற்றுப்படை, நெடுநல்வாடை ஆகிய இரண்டு நூல்களையும் இயற்றியவர் யார்?",
+  "q_en": "Who wrote both Thirumurugaatruppadai and Nedunalvaadai?",
+  "o_ta": [
+   "கடியலூர் உருத்திரங்கண்ணனார்",
+   "கபிலர்",
+   "நக்கீரர்",
+   "மாங்குடி மருதனார்"
+  ],
+  "o_en": [
+   "Kadiyalur Uruthirangannanaar",
+   "Kapilar",
+   "Nakkeerar",
+   "Maangudi Maruthanaar"
+  ],
+  "ans": "C",
+  "exp_en": "Both idylls are by Nakkeerar. Kapilar wrote Kurinjippaattu; Uruthirangannanaar wrote Pattinappaalai and Perumpaanaatruppadai; Maangudi Maruthanaar wrote Maduraikkaanji.",
+  "exp_ta": "இரண்டையும் இயற்றியவர் நக்கீரர். கபிலர் – குறிஞ்சிப்பாட்டு; உருத்திரங்கண்ணனார் – பட்டினப்பாலை, பெரும்பாணாற்றுப்படை; மாங்குடி மருதனார் – மதுரைக்காஞ்சி."
+ },
+ {
+  "n": 43,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – குறிஞ்சிப்பாட்டு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தொண்ணூற்றொன்பது வகை மலர்களின் பெயர்களைக் குறிப்பிடும் பத்துப்பாட்டு நூல் எது?",
+  "q_en": "Which idyll lists the names of 99 kinds of flowers?",
+  "o_ta": [
+   "பட்டினப்பாலை",
+   "மதுரைக்காஞ்சி",
+   "முல்லைப்பாட்டு",
+   "குறிஞ்சிப்பாட்டு"
+  ],
+  "o_en": [
+   "Pattinappaalai",
+   "Maduraikkaanji",
+   "Mullaippaattu",
+   "Kurinjippaattu"
+  ],
+  "ans": "D",
+  "exp_en": "Kapilar's Kurinjippaattu names 99 flowers of the Tamil hill country.",
+  "exp_ta": "கபிலர் இயற்றிய குறிஞ்சிப்பாட்டு 99 வகை மலர்களைக் குறிப்பிடுகிறது."
+ },
+ {
+  "n": 44,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பட்டினப்பாலை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கரிகால் பெருவளத்தான் காலத்துக் காவிரிப்பூம்பட்டினத்தின் சிறப்பைக் கூறும் நூல் எது?",
+  "q_en": "Which work describes the port city Kaveripoompattinam under Karikaalan?",
+  "o_ta": [
+   "மலைபடுகடாம்",
+   "மதுரைக்காஞ்சி",
+   "பெரும்பாணாற்றுப்படை",
+   "பட்டினப்பாலை"
+  ],
+  "o_en": [
+   "Malaipadukadaam",
+   "Maduraikkaanji",
+   "Perumpaanaatruppadai",
+   "Pattinappaalai"
+  ],
+  "ans": "D",
+  "exp_en": "Pattinappaalai by Kadiyalur Uruthirangannanaar praises Karikaal Peruvalaththaan and Kaveripoompattinam (Pugaar). Maduraikkaanji is about Madurai.",
+  "exp_ta": "கடியலூர் உருத்திரங்கண்ணனார் இயற்றிய பட்டினப்பாலை கரிகாலனையும் காவிரிப்பூம்பட்டினத்தையும் பாடுகிறது. மதுரைக்காஞ்சி மதுரையைப் பற்றியது."
+ },
+ {
+  "n": 45,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – எட்டுத்தொகை",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: ஐங்குறுநூறு ஓர் அகத்திணை நூல்.\nகூற்று 2: பதிற்றுப்பத்து பாண்டிய மன்னர்களின் சிறப்பைக் கூறுகிறது.",
+  "q_en": "Statement 1: Ainkurunooru is an akam work. Statement 2: Pathitruppaththu praises the Pandya kings.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only 1 is true",
+   "Only 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "A",
+  "exp_en": "Ainkurunooru is an akam anthology (true). Pathitruppaththu praises the Chera kings, not the Pandyas (false).",
+  "exp_ta": "ஐங்குறுநூறு அகத்திணை நூல் – சரி. பதிற்றுப்பத்து சேர மன்னர்களைப் பாடுவது; பாண்டியரை அல்ல – தவறு."
+ },
+ {
+  "n": 46,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியம் – சிலப்பதிகாரம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சிலப்பதிகாரத்தின் மூன்றாவது (இறுதிக்) காண்டம் எது?",
+  "q_en": "Which is the third (last) kaandam of Silappathikaaram?",
+  "o_ta": [
+   "கிட்கிந்தா காண்டம்",
+   "புகார்க் காண்டம்",
+   "வஞ்சிக் காண்டம்",
+   "மதுரைக் காண்டம்"
+  ],
+  "o_en": [
+   "Kitkindhaa kaandam",
+   "Pugaar kaandam",
+   "Vanji kaandam",
+   "Madurai kaandam"
+  ],
+  "ans": "C",
+  "exp_en": "Silappathikaaram has three kaandams: Pugaar, Madurai, Vanji. Kitkindhaa kaandam belongs to Kambaraamaayanam.",
+  "exp_ta": "சிலப்பதிகாரம் – புகார், மதுரை, வஞ்சி என மூன்று காண்டங்கள். கிட்கிந்தா காண்டம் கம்பராமாயணத்தில் உள்ளது."
+ },
+ {
+  "n": 47,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியம் – மணிமேகலை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மணிமேகலையின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote Manimekalai?",
+  "o_ta": [
+   "நாதகுத்தனார்",
+   "திருத்தக்கதேவர்",
+   "சீத்தலைச் சாத்தனார்",
+   "இளங்கோவடிகள்"
+  ],
+  "o_en": [
+   "Naathakuthanaar",
+   "Thiruthakka Thevar",
+   "Seethalai Saathanaar",
+   "Ilango Adigal"
+  ],
+  "ans": "C",
+  "exp_en": "Manimekalai – Seethalai Saathanaar. Silappathikaaram – Ilango Adigal; Seevaga Sinthaamani – Thiruthakka Thevar; Kundalakesi – Naathakuthanaar.",
+  "exp_ta": "மணிமேகலை – சீத்தலைச் சாத்தனார். சிலப்பதிகாரம் – இளங்கோவடிகள்; சீவகசிந்தாமணி – திருத்தக்கதேவர்; குண்டலகேசி – நாதகுத்தனார்."
+ },
+ {
+  "n": 48,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியம் – சீவகசிந்தாமணி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மணநூல்' என அழைக்கப்படும் காப்பியம் எது?",
+  "q_en": "Which epic is called 'Mananool' (book of marriages)?",
+  "o_ta": [
+   "குண்டலகேசி",
+   "வளையாபதி",
+   "மணிமேகலை",
+   "சீவகசிந்தாமணி"
+  ],
+  "o_en": [
+   "Kundalakesi",
+   "Valaiyaapathi",
+   "Manimekalai",
+   "Seevaga Sinthaamani"
+  ],
+  "ans": "D",
+  "exp_en": "Seevaga Sinthaamani narrates the hero Seevagan's many marriages, so it is called Mananool.",
+  "exp_ta": "சீவகன் பல மகளிரை மணந்த செய்திகளைக் கூறுவதால் சீவகசிந்தாமணி 'மணநூல்' எனப்படுகிறது."
+ },
+ {
+  "n": 49,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியம் – கம்பராமாயணம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கம்பர் தம் நூலுக்கு இட்ட பெயர் யாது?",
+  "q_en": "What name did Kambar give to his Ramayana?",
+  "o_ta": [
+   "இராமசரிதம்",
+   "இராமநாடகம்",
+   "இராமவிஜயம்",
+   "இராமாவதாரம்"
+  ],
+  "o_en": [
+   "Raamasaritham",
+   "Raamanaadagam",
+   "Raamavijayam",
+   "Raamaavathaaram"
+  ],
+  "ans": "D",
+  "exp_en": "Kambar named his work Raamaavathaaram (as taught in Samacheer Tamil); it is popularly called Kambaraamaayanam.",
+  "exp_ta": "கம்பர் தம் நூலுக்கு 'இராமாவதாரம்' எனப் பெயரிட்டார்; அது கம்பராமாயணம் என வழங்குகிறது."
+ },
+ {
+  "n": 50,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியம் – ஐஞ்சிறுங்காப்பியம்",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "ஐஞ்சிறுங்காப்பியங்களுள் இடம்பெறாதது எது?",
+  "q_en": "Which is NOT one of the five minor epics?",
+  "o_ta": [
+   "நீலகேசி",
+   "உதயணகுமார காவியம்",
+   "வளையாபதி",
+   "நாககுமார காவியம்"
+  ],
+  "o_en": [
+   "Neelakesi",
+   "Udhayanakumaara Kaaviyam",
+   "Valaiyaapathi",
+   "Naagakumaara Kaaviyam"
+  ],
+  "ans": "C",
+  "exp_en": "Valaiyaapathi is one of the five major epics. The minor epics are Neelakesi, Soolaamani, Yasodhara Kaaviyam, Udhayanakumaara Kaaviyam and Naagakumaara Kaaviyam.",
+  "exp_ta": "வளையாபதி ஐம்பெருங்காப்பியங்களுள் ஒன்று. ஐஞ்சிறுங்காப்பியங்கள்: நீலகேசி, சூளாமணி, யசோதர காவியம், உதயணகுமார காவியம், நாககுமார காவியம்."
+ },
+ {
+  "n": 51,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – எண்ணிக்கை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சிற்றிலக்கிய வகைகள் எத்தனை என்பது மரபு?",
+  "q_en": "Traditionally, how many types of minor literature (sitrilakkiyam) are there?",
+  "o_ta": [
+   "64",
+   "96",
+   "108",
+   "18"
+  ],
+  "o_en": [
+   "64",
+   "96",
+   "108",
+   "18"
+  ],
+  "ans": "B",
+  "exp_en": "Tradition counts 96 types (thonnootraaru vagai prabandham). 18 is the number of Pathinen Keezhkanakku works.",
+  "exp_ta": "சிற்றிலக்கியம் 96 வகை (தொண்ணூற்றாறு வகைப் பிரபந்தம்) என்பது மரபு. 18 – பதினெண் கீழ்க்கணக்கு நூல்களின் எண்ணிக்கை."
+ },
+ {
+  "n": 52,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – கலம்பகம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "பல்வேறு உறுப்புகளும் பலவகைப் பாக்களும் கலந்து பாடப்படும் சிற்றிலக்கியம் எது?",
+  "q_en": "Which minor genre mixes many components and many metres?",
+  "o_ta": [
+   "தூது",
+   "கலம்பகம்",
+   "உலா",
+   "பரணி"
+  ],
+  "o_en": [
+   "Thoothu",
+   "Kalambagam",
+   "Ulaa",
+   "Parani"
+  ],
+  "ans": "B",
+  "exp_en": "Kalambagam (kalam + bagam: a mixture) blends 18 components and varied metres, e.g. Nandhik Kalambagam.",
+  "exp_ta": "பல உறுப்புகளும் பாவகைகளும் கலந்து வருவது கலம்பகம் (எ.கா. நந்திக் கலம்பகம்)."
+ },
+ {
+  "n": 53,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – உலா",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "உலா இலக்கியத்தில் பாடப்படும் ஏழு பருவப் பெண்களுள் முதல் பருவம் எது?",
+  "q_en": "In Ulaa literature, which is the first of the seven stages of women?",
+  "o_ta": [
+   "பேதை",
+   "தெரிவை",
+   "அரிவை",
+   "மங்கை"
+  ],
+  "o_en": [
+   "Pethai",
+   "Therivai",
+   "Arivai",
+   "Mangai"
+  ],
+  "ans": "A",
+  "exp_en": "The seven stages: pethai, pethumbai, mangai, madanthai, arivai, therivai, perilampen. Pethai is first.",
+  "exp_ta": "பேதை, பெதும்பை, மங்கை, மடந்தை, அரிவை, தெரிவை, பேரிளம்பெண் – ஏழு பருவங்கள்; முதலாவது பேதை."
+ },
+ {
+  "n": 54,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – தூது",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தூது இலக்கியம் எவ்வகைப் பாவால் பாடப்படும்?",
+  "q_en": "In which metre is Thoothu literature composed?",
+  "o_ta": [
+   "வஞ்சிப்பா",
+   "கலிவெண்பா",
+   "கலிப்பா",
+   "ஆசிரியப்பா"
+  ],
+  "o_en": [
+   "Vanjippaa",
+   "Kalivenpaa",
+   "Kalippaa",
+   "Aasiriyappaa"
+  ],
+  "ans": "B",
+  "exp_en": "Thoothu (messenger poems, e.g. Thamizh Vidu Thoothu) is composed in kalivenpaa.",
+  "exp_ta": "தூது இலக்கியம் கலிவெண்பாவால் பாடப்படும் (எ.கா. தமிழ்விடு தூது)."
+ },
+ {
+  "n": 55,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – அந்தாதி",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "ஒரு பாடலின் இறுதிச் சொல் அடுத்த பாடலின் முதற்சொல்லாக அமையுமாறு பாடப்படும் சிற்றிலக்கியம் எது?",
+  "q_en": "In which genre does the last word of a verse begin the next verse?",
+  "o_ta": [
+   "மாலை",
+   "கோவை",
+   "சதகம்",
+   "அந்தாதி"
+  ],
+  "o_en": [
+   "Maalai",
+   "Kovai",
+   "Sathagam",
+   "Anthaathi"
+  ],
+  "ans": "D",
+  "exp_en": "Anthaathi = antham (end) + aadhi (beginning), e.g. Abiraami Anthaathi. Sathagam has 100 verses; kovai arranges akam themes.",
+  "exp_ta": "அந்தம் + ஆதி = அந்தாதி (எ.கா. அபிராமி அந்தாதி). சதகம் – நூறு பாடல்கள்; கோவை – அகத்துறைகளை வரிசைப்படுத்துவது."
+ },
+ {
+  "n": 56,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – நிரப்புக",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'எண்ணென்ப ஏனை எழுத்தென்ப இவ்விரண்டும்\n________ வாழும் உயிர்க்கு' – விடுபட்ட சொல் எது?",
+  "q_en": "Fill in the missing word of the Kural on numbers and letters.",
+  "o_ta": [
+   "கண்ணென்ப",
+   "மண்ணென்ப",
+   "பொன்னென்ப",
+   "உயிரென்ப"
+  ],
+  "o_en": [
+   "kannenba (eyes)",
+   "mannenba (earth)",
+   "ponnenba (gold)",
+   "uyirenba (life)"
+  ],
+  "ans": "A",
+  "exp_en": "The Kural (Kalvi chapter) says numbers and letters are the two eyes of living beings: 'கண்ணென்ப வாழும் உயிர்க்கு'.",
+  "exp_ta": "எண்ணும் எழுத்தும் உயிர்களுக்குக் கண்கள் போன்றவை: 'கண்ணென்ப வாழும் உயிர்க்கு' (கல்வி அதிகாரம்)."
+ },
+ {
+  "n": 57,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அமைப்பு",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "திருக்குறளின் பொருட்பாலில் உள்ள அதிகாரங்கள் எத்தனை?",
+  "q_en": "How many chapters are in the Porutpaal of Thirukkural?",
+  "o_ta": [
+   "133",
+   "70",
+   "25",
+   "38"
+  ],
+  "o_en": [
+   "133",
+   "70",
+   "25",
+   "38"
+  ],
+  "ans": "B",
+  "exp_en": "Aram 38, Porul 70, Inbam 25 – total 133 chapters, 1330 couplets.",
+  "exp_ta": "அறத்துப்பால் 38, பொருட்பால் 70, இன்பத்துப்பால் 25 – மொத்தம் 133 அதிகாரங்கள், 1330 குறள்கள்."
+ },
+ {
+  "n": 58,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – பொருள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'உடுக்கை இழந்தவன் கைபோல' விரைந்து வந்து இடுக்கண் களைவது எது என்கிறார் வள்ளுவர்?",
+  "q_en": "Like the hand that grabs a slipping garment, what removes distress at once?",
+  "o_ta": [
+   "செல்வம்",
+   "நட்பு",
+   "ஊக்கம்",
+   "கல்வி"
+  ],
+  "o_en": [
+   "Wealth",
+   "Friendship",
+   "Zeal",
+   "Learning"
+  ],
+  "ans": "B",
+  "exp_en": "'உடுக்கை இழந்தவன் கைபோல ஆங்கே இடுக்கண் களைவதாம் நட்பு' – true friendship acts instantly.",
+  "exp_ta": "'உடுக்கை இழந்தவன் கைபோல ஆங்கே இடுக்கண் களைவதாம் நட்பு' – உண்மை நட்பு உடனே துன்பம் நீக்கும்."
+ },
+ {
+  "n": 59,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அதிகாரம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'தொட்டனைத் தூறும் மணற்கேணி மாந்தர்க்குக்\nகற்றனைத் தூறும் அறிவு' – இக்குறள் இடம்பெறும் அதிகாரம் எது?",
+  "q_en": "The 'sand-well' Kural belongs to which chapter?",
+  "o_ta": [
+   "கல்வி",
+   "கேள்வி",
+   "அறிவுடைமை",
+   "கல்லாமை"
+  ],
+  "o_en": [
+   "Kalvi (learning)",
+   "Kelvi (listening)",
+   "Arivudaimai (wisdom)",
+   "Kallaamai (ignorance)"
+  ],
+  "ans": "A",
+  "exp_en": "This couplet is in the Kalvi chapter: knowledge grows with learning as water springs in a sand-well as it is dug.",
+  "exp_ta": "இக்குறள் 'கல்வி' அதிகாரத்தில் உள்ளது: தோண்டத் தோண்ட ஊறும் மணற்கேணி போலக் கற்கக் கற்க அறிவு பெருகும்."
+ },
+ {
+  "n": 60,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – உரையாசிரியர்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "திருக்குறளுக்கு உரை எழுதிய பதின்மருள் இடம்பெற்றவர் யார்?",
+  "q_en": "Who among these is one of the ten classical commentators of Thirukkural?",
+  "o_ta": [
+   "பரிமேலழகர்",
+   "நச்சினார்க்கினியர்",
+   "இளம்பூரணர்",
+   "அடியார்க்குநல்லார்"
+  ],
+  "o_en": [
+   "Parimelazhagar",
+   "Nachinaarkkiniyar",
+   "Ilampooranar",
+   "Adiyaarkku Nallaar"
+  ],
+  "ans": "A",
+  "exp_en": "Parimelazhagar's commentary on the Kural is the most celebrated. Adiyaarkku Nallaar commented on Silappathikaaram; Ilampooranar and Nachinaarkkiniyar on Tholkaappiyam.",
+  "exp_ta": "பரிமேலழகர் உரை திருக்குறள் உரைகளுள் சிறந்தது. அடியார்க்குநல்லார் – சிலப்பதிகார உரை; இளம்பூரணர், நச்சினார்க்கினியர் – தொல்காப்பிய உரை."
+ }
+]

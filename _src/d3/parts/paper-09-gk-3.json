@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – Ramsar sites",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வரும் ராம்சர் தளங்களில் தமிழ்நாட்டில் அமைந்துள்ளது எது?",
+  "q_en": "Which of the following Ramsar sites is located in Tamil Nadu?",
+  "o_en": [
+   "Chilika Lake",
+   "Keoladeo National Park",
+   "Point Calimere (Kodiakkarai)",
+   "Loktak Lake"
+  ],
+  "o_ta": [
+   "சிலிகா ஏரி",
+   "கேவலாதேவ் தேசியப் பூங்கா",
+   "கோடியக்கரை (பாயிண்ட் கலிமர்)",
+   "லோக்டாக் ஏரி"
+  ],
+  "ans": "C",
+  "exp_en": "Point Calimere Wildlife and Bird Sanctuary (Nagapattinam) became TN's first Ramsar site in 2002. Chilika is in Odisha, Keoladeo in Rajasthan and Loktak in Manipur.",
+  "exp_ta": "கோடியக்கரை வனவிலங்கு மற்றும் பறவைகள் சரணாலயம் (நாகப்பட்டினம்) 2002-ல் தமிழகத்தின் முதல் ராம்சர் தளம். சிலிகா – ஒடிசா; கேவலாதேவ் – ராஜஸ்தான்; லோக்டாக் – மணிப்பூர்."
+ },
+ {
+  "n": 42,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – minerals",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the mineral with its main area of occurrence in Tamil Nadu:\na. Lignite – 1. Ariyalur\nb. Magnesite – 2. Salem\nc. Limestone (cement) – 3. Manavalakurichi – Kanyakumari\nd. Beach-sand minerals (ilmenite, monazite) – 4. Neyveli – Cuddalore",
+  "q_ta": "கனிமத்தை தமிழ்நாட்டில் அது கிடைக்கும் முக்கியப் பகுதியுடன் பொருத்துக:\na. பழுப்பு நிலக்கரி – 1. அரியலூர்\nb. மேக்னசைட் – 2. சேலம்\nc. சுண்ணாம்புக்கல் (சிமெண்ட்) – 3. மணவாளக்குறிச்சி – கன்னியாகுமரி\nd. கடற்கரை மணல் கனிமங்கள் (இல்மனைட், மோனசைட்) – 4. நெய்வேலி – கடலூர்",
+  "o_en": [
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-2, d-4",
+   "a-2, b-3, c-1, d-4",
+   "a-4, b-2, c-1, d-3"
+  ],
+  "o_ta": [
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-2, d-4",
+   "a-2, b-3, c-1, d-4",
+   "a-4, b-2, c-1, d-3"
+  ],
+  "ans": "D",
+  "exp_en": "Neyveli (Cuddalore) has India's largest lignite mines; Salem is known for magnesite; Ariyalur's limestone supports many cement plants; the IREL unit at Manavalakurichi (Kanyakumari) processes beach-sand minerals.",
+  "exp_ta": "நெய்வேலி (கடலூர்) – பழுப்பு நிலக்கரி; சேலம் – மேக்னசைட்; அரியலூர் – சுண்ணாம்புக்கல், சிமெண்ட் ஆலைகள்; மணவாளக்குறிச்சி (கன்னியாகுமரி) – IREL கடற்கரை மணல் கனிமங்கள்."
+ },
+ {
+  "n": 43,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – wind energy",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியாவின் மிகப்பெரிய நிலக் காற்றாலைப் பண்ணைகளில் ஒன்றான முப்பந்தல் காற்றாலை எந்த மாவட்டத்தில் உள்ளது?",
+  "q_en": "The Muppandal wind farm, one of India's largest onshore wind farms, is located in which district?",
+  "o_en": [
+   "Theni",
+   "Coimbatore",
+   "Kanyakumari",
+   "Tirunelveli"
+  ],
+  "o_ta": [
+   "தேனி",
+   "கோயம்புத்தூர்",
+   "கன்னியாகுமரி",
+   "திருநெல்வேலி"
+  ],
+  "ans": "C",
+  "exp_en": "Muppandal (Kanyakumari) gets strong winds funnelled through the Aralvaimozhi pass in the Western Ghats. Tirunelveli and Coimbatore (Palghat gap) are other windy areas, which makes them tempting distractors.",
+  "exp_ta": "முப்பந்தல் (கன்னியாகுமரி) – மேற்குத் தொடர்ச்சி மலையின் ஆரல்வாய்மொழிக் கணவாய் வழியே வரும் வலுவான காற்றைப் பெறுகிறது. திருநெல்வேலி, கோவை (பாலக்காட்டுக் கணவாய்) ஆகியவையும் காற்று மிகுந்த பகுதிகள்."
+ },
+ {
+  "n": 44,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – agriculture",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Which of the following pairs on Tamil Nadu districts and crops/produce is NOT correctly matched?",
+  "q_ta": "தமிழ்நாட்டு மாவட்டங்கள், பயிர்கள்/விளைபொருள்கள் தொடர்பான பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+  "o_en": [
+   "The Nilgiris – cotton",
+   "Thanjavur – paddy",
+   "Erode – turmeric",
+   "Krishnagiri – mango"
+  ],
+  "o_ta": [
+   "நீலகிரி – பருத்தி",
+   "தஞ்சாவூர் – நெல்",
+   "ஈரோடு – மஞ்சள்",
+   "கிருஷ்ணகிரி – மாம்பழம்"
+  ],
+  "ans": "A",
+  "exp_en": "The Nilgiris is famous for tea (and hill vegetables), not cotton, which grows on the black soils of districts such as Virudhunagar and Perambalur. Erode is the turmeric hub, Krishnagiri the mango district and Thanjavur the 'rice bowl'.",
+  "exp_ta": "நீலகிரி தேயிலைக்குப் புகழ்பெற்றது; பருத்தி கரிசல் மண் மாவட்டங்களில் (விருதுநகர், பெரம்பலூர் போன்றவை) விளைகிறது. ஈரோடு – மஞ்சள்; கிருஷ்ணகிரி – மாம்பழம்; தஞ்சாவூர் – 'நெற்களஞ்சியம்'."
+ },
+ {
+  "n": 45,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – minor ports",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "சென்னைக்கு வடக்கே கடற்கரையில் உள்ள காட்டுப்பள்ளி துறைமுகம் எந்த மாவட்டத்தில் உள்ளது?",
+  "q_en": "Kattupalli port, on the coast north of Chennai, is located in which district?",
+  "o_en": [
+   "Cuddalore",
+   "Villupuram",
+   "Chengalpattu",
+   "Tiruvallur"
+  ],
+  "o_ta": [
+   "கடலூர்",
+   "விழுப்புரம்",
+   "செங்கல்பட்டு",
+   "திருவள்ளூர்"
+  ],
+  "ans": "D",
+  "exp_en": "Kattupalli (a private port with a shipyard) lies in Tiruvallur district, close to Kamarajar Port, Ennore. Chengalpattu district lies south of Chennai.",
+  "exp_ta": "காட்டுப்பள்ளி (தனியார் துறைமுகம், கப்பல் கட்டும் தளம்) திருவள்ளூர் மாவட்டத்தில் எண்ணூர் காமராஜர் துறைமுகம் அருகே உள்ளது. செங்கல்பட்டு சென்னைக்குத் தெற்கே உள்ளது."
+ },
+ {
+  "n": 46,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – Gulf of Mannar Marine National Park",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தூத்துக்குடிக்கும் தனுஷ்கோடிக்கும் இடையிலான மன்னார் வளைகுடா கடல் தேசியப் பூங்கா எத்தனை தீவுகளைக் கொண்டது?",
+  "q_en": "The Gulf of Mannar Marine National Park between Thoothukudi and Dhanushkodi consists of how many islands?",
+  "o_en": [
+   "21",
+   "36",
+   "7",
+   "12"
+  ],
+  "o_ta": [
+   "21",
+   "36",
+   "7",
+   "12"
+  ],
+  "ans": "A",
+  "exp_en": "The Marine National Park (declared 1986) has 21 small islands with coral reefs, seagrass beds and the dugong (sea cow). It forms the core of the Gulf of Mannar Biosphere Reserve.",
+  "exp_ta": "1986-ல் அறிவிக்கப்பட்ட இக்கடல் தேசியப் பூங்கா 21 சிறு தீவுகளைக் கொண்டது; பவளப்பாறைகள், கடல் புற்கள், கடல் பசு (ஆவுளியா) இங்கு உள்ளன. இது மன்னார் வளைகுடா உயிர்க்கோள காப்பகத்தின் மையப் பகுதி."
+ },
+ {
+  "n": 47,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – coast",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பாம்பன் (இராமேஸ்வரம்) தீவு எந்த இரண்டு நீர்ப்பரப்புகளைப் பிரிக்கிறது?",
+  "q_en": "Pamban (Rameswaram) Island separates which two water bodies?",
+  "o_en": [
+   "Gulf of Mannar and the Arabian Sea",
+   "Palk Bay and the Gulf of Mannar",
+   "Palk Strait and the Laccadive Sea",
+   "Bay of Bengal and the Arabian Sea"
+  ],
+  "o_ta": [
+   "மன்னார் வளைகுடா, அரபிக் கடல்",
+   "பாக் விரிகுடா, மன்னார் வளைகுடா",
+   "பாக் நீரிணை, இலட்சத்தீவுக் கடல்",
+   "வங்காள விரிகுடா, அரபிக் கடல்"
+  ],
+  "ans": "B",
+  "exp_en": "Pamban Island and the chain of shoals (Adam's Bridge / Rama Sethu) separate Palk Bay to the north from the Gulf of Mannar to the south.",
+  "exp_ta": "பாம்பன் தீவும் ஆதாம் பாலம்/இராம சேது மணல் திட்டுகளும் வடக்கே பாக் விரிகுடாவையும் தெற்கே மன்னார் வளைகுடாவையும் பிரிக்கின்றன."
+ },
+ {
+  "n": 48,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – industries",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பட்டாசு, தீப்பெட்டி, அச்சுத் தொழில்களுக்குப் புகழ்பெற்ற சிவகாசி எந்த மாவட்டத்தில் உள்ளது?",
+  "q_en": "Sivakasi, famous for fireworks, match and printing industries, is in which district?",
+  "o_en": [
+   "Madurai",
+   "Dindigul",
+   "Virudhunagar",
+   "Thoothukudi"
+  ],
+  "o_ta": [
+   "மதுரை",
+   "திண்டுக்கல்",
+   "விருதுநகர்",
+   "தூத்துக்குடி"
+  ],
+  "ans": "C",
+  "exp_en": "Sivakasi is in Virudhunagar district; its dry climate suits fireworks and match manufacture. Kovilpatti (Thoothukudi) is another match centre, which makes it a tempting distractor.",
+  "exp_ta": "சிவகாசி விருதுநகர் மாவட்டத்தில் உள்ளது; வறண்ட காலநிலை பட்டாசு, தீப்பெட்டித் தொழிலுக்கு ஏற்றது. கோவில்பட்டி (தூத்துக்குடி) மற்றொரு தீப்பெட்டி மையம்."
+ },
+ {
+  "n": 49,
+  "subject": "Geography",
+  "topic": "India – major ports",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "Which of the following pairs on major ports of India and their states is NOT correctly matched?",
+  "q_ta": "இந்தியப் பெருந்துறைமுகங்கள், அவை அமைந்த மாநிலங்கள் தொடர்பான பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+  "o_en": [
+   "Haldia – West Bengal",
+   "Deendayal (Kandla) – Gujarat",
+   "Paradip – Odisha",
+   "Mormugao – Karnataka"
+  ],
+  "o_ta": [
+   "ஹல்தியா – மேற்கு வங்காளம்",
+   "தீனதயாள் (காண்ட்லா) – குஜராத்",
+   "பாரதீப் – ஒடிசா",
+   "மர்மகோவா – கர்நாடகா"
+  ],
+  "ans": "D",
+  "exp_en": "Mormugao is Goa's major port (known for iron-ore exports). Karnataka's major port is New Mangalore. The other pairs are correct.",
+  "exp_ta": "மர்மகோவா கோவாவின் பெருந்துறைமுகம் (இரும்புத்தாது ஏற்றுமதி). கர்நாடகாவின் பெருந்துறைமுகம் புதிய மங்களூர். மற்ற இணைகள் சரி."
+ },
+ {
+  "n": 50,
+  "subject": "Geography",
+  "topic": "India – rivers",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The Narmada flows westward through a rift valley between the Vindhya and Satpura ranges.\nII. The Godavari, called the 'Dakshin Ganga', is the longest river of peninsular India.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. நர்மதை விந்திய, சத்புரா மலைத்தொடர்களுக்கு இடையிலான பிளவுப் பள்ளத்தாக்கு வழியே மேற்கு நோக்கிப் பாய்கிறது.\nII. 'தட்சிண கங்கை' எனப்படும் கோதாவரி தீபகற்ப இந்தியாவின் மிக நீளமான ஆறு.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "C",
+  "exp_en": "The Narmada (and the Tapi) flow west through rift valleys and form estuaries, not deltas. The Godavari (about 1,465 km) is the longest peninsular river and is called Dakshin Ganga. Both are correct.",
+  "exp_ta": "நர்மதையும் தபதியும் பிளவுப் பள்ளத்தாக்குகள் வழியே மேற்கு நோக்கிப் பாய்ந்து கழிமுகங்களை (டெல்டா அல்ல) உருவாக்குகின்றன. கோதாவரி (சுமார் 1,465 கி.மீ.) தீபகற்பத்தின் நீளமான ஆறு – தட்சிண கங்கை. இரண்டும் சரி."
+ },
+ {
+  "n": 51,
+  "subject": "Geography",
+  "topic": "Earth's interior – discontinuities",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the discontinuity with the layers it separates:\na. Conrad – 1. Crust and mantle\nb. Mohorovičić (Moho) – 2. Upper crust and lower crust\nc. Repetti – 3. Upper mantle and lower mantle\nd. Gutenberg – 4. Mantle and outer core",
+  "q_ta": "இடைவெளிப் பரப்பை (discontinuity) அது பிரிக்கும் அடுக்குகளுடன் பொருத்துக:\na. கான்ராட் – 1. புவியோடு – கவசம்\nb. மொஹரோவிசிக் (மோஹோ) – 2. மேல் புவியோடு – கீழ் புவியோடு\nc. ரெபெட்டி – 3. மேல் கவசம் – கீழ் கவசம்\nd. குட்டன்பர்க் – 4. கவசம் – வெளிக் கருவம்",
+  "o_en": [
+   "a-1, b-4, c-2, d-3",
+   "a-2, b-1, c-3, d-4",
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-4, c-3, d-2"
+  ],
+  "o_ta": [
+   "a-1, b-4, c-2, d-3",
+   "a-2, b-1, c-3, d-4",
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-4, c-3, d-2"
+  ],
+  "ans": "B",
+  "exp_en": "Conrad separates the upper (sial) and lower (sima) crust; Moho separates crust and mantle; Repetti separates upper and lower mantle; Gutenberg separates mantle and outer core (Lehmann separates outer and inner core).",
+  "exp_ta": "கான்ராட் – மேல் (சியால்), கீழ் (சிமா) புவியோடு; மோஹோ – புவியோடு, கவசம்; ரெபெட்டி – மேல், கீழ் கவசம்; குட்டன்பர்க் – கவசம், வெளிக் கருவம் (லேமன் – வெளி, உட்கருவம்)."
+ },
+ {
+  "n": 52,
+  "subject": "Geography",
+  "topic": "Atmosphere – layers",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "ஓசோன் புற ஊதாக் கதிர்களை உறிஞ்சுவதால் உயரம் அதிகரிக்கும்போது வெப்பநிலை அதிகரிக்கும் வளிமண்டல அடுக்கு எது?",
+  "q_en": "In which layer of the atmosphere does temperature INCREASE with height because ozone absorbs ultraviolet radiation?",
+  "o_en": [
+   "Stratosphere",
+   "Mesosphere",
+   "Troposphere",
+   "Exosphere"
+  ],
+  "o_ta": [
+   "அடுக்குவளி மண்டலம் (Stratosphere)",
+   "இடைவளி மண்டலம் (Mesosphere)",
+   "அடிவளி மண்டலம் (Troposphere)",
+   "வெளிவளி மண்டலம் (Exosphere)"
+  ],
+  "ans": "A",
+  "exp_en": "The ozone layer lies in the stratosphere; absorption of UV warms it, so temperature rises with height there. In the troposphere and mesosphere temperature falls with height.",
+  "exp_ta": "ஓசோன் அடுக்கு அடுக்குவளி மண்டலத்தில் உள்ளது; UV உறிஞ்சுதலால் அங்கு உயரத்துடன் வெப்பநிலை உயர்கிறது. அடிவளி, இடைவளி மண்டலங்களில் உயரத்துடன் வெப்பநிலை குறைகிறது."
+ },
+ {
+  "n": 53,
+  "subject": "Geography",
+  "topic": "Ocean currents",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Which of the following pairs on ocean currents and their nature is NOT correctly matched?",
+  "q_ta": "கடல் நீரோட்டங்கள், அவற்றின் தன்மை தொடர்பான பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+  "o_en": [
+   "Gulf Stream – cold current, Atlantic Ocean",
+   "Kuroshio – warm current, Pacific Ocean",
+   "Labrador – cold current, Atlantic Ocean",
+   "Humboldt (Peru) – cold current, Pacific Ocean"
+  ],
+  "o_ta": [
+   "வளைகுடா நீரோட்டம் – குளிர் நீரோட்டம், அட்லாண்டிக்",
+   "குரோஷியோ – வெப்ப நீரோட்டம், பசிபிக்",
+   "லாப்ரடார் – குளிர் நீரோட்டம், அட்லாண்டிக்",
+   "ஹம்போல்ட் (பெரு) – குளிர் நீரோட்டம், பசிபிக்"
+  ],
+  "ans": "A",
+  "exp_en": "The Gulf Stream is a WARM current that keeps north-western Europe's ports ice-free. Its meeting with the cold Labrador current near Newfoundland creates the Grand Banks fishing ground.",
+  "exp_ta": "வளைகுடா நீரோட்டம் ஒரு வெப்ப நீரோட்டம்; வடமேற்கு ஐரோப்பியத் துறைமுகங்களை உறையாமல் வைக்கிறது. இது குளிர்ந்த லாப்ரடாருடன் நியூஃபவுண்ட்லாந்து அருகே சந்திக்கும் இடமே கிராண்ட் பேங்க்ஸ் மீன்பிடிப் பகுதி."
+ },
+ {
+  "n": 54,
+  "subject": "Geography",
+  "topic": "India – soils",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "அதிக வெப்பம், கனமழை காரணமாக ஏற்படும் தீவிரக் கசிவால் (leaching) உருவாகும் மண் எது?",
+  "q_en": "Which soil is formed by intense leaching under high temperature and heavy rainfall?",
+  "o_en": [
+   "Desert soil",
+   "Laterite soil",
+   "Alluvial soil",
+   "Black soil"
+  ],
+  "o_ta": [
+   "பாலைவன மண்",
+   "செம்பூரான் (லேட்டரைட்) மண்",
+   "வண்டல் மண்",
+   "கரிசல் மண்"
+  ],
+  "ans": "B",
+  "exp_en": "Heavy rain washes away silica and lime, leaving iron and aluminium oxides – laterite soil (Western Ghats, Nilgiris). Black soil forms from Deccan basalt and retains moisture well.",
+  "exp_ta": "கனமழை சிலிகா, சுண்ணாம்பைக் கழுவிச் சென்று இரும்பு, அலுமினிய ஆக்சைடுகளை விட்டுச் செல்வதால் செம்பூரான் மண் உருவாகிறது. கரிசல் மண் தக்காண பசால்ட்டிலிருந்து உருவாகி ஈரத்தை நன்கு தக்கவைக்கும்."
+ },
+ {
+  "n": 55,
+  "subject": "Geography",
+  "topic": "India – Andaman and Nicobar channels",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "அந்தமான் கடலிலுள்ள டங்கன் கால்வாய் (Duncan Passage) எந்த இரு தீவுகளை/தீவுக் குழுக்களைப் பிரிக்கிறது?",
+  "q_en": "The Duncan Passage in the Andaman Sea separates which two islands/island groups?",
+  "o_en": [
+   "North Andaman and Middle Andaman",
+   "Little Andaman and Car Nicobar",
+   "South Andaman (with Rutland Island) and Little Andaman",
+   "Great Nicobar and Sumatra"
+  ],
+  "o_ta": [
+   "வடக்கு அந்தமான், மத்திய அந்தமான்",
+   "சிறு அந்தமான், கார் நிக்கோபார்",
+   "தெற்கு அந்தமான் (ரட்லண்ட் தீவு உட்பட), சிறு அந்தமான்",
+   "பெரிய நிக்கோபார், சுமத்ரா"
+  ],
+  "ans": "C",
+  "exp_en": "The Duncan Passage lies between South Andaman and Little Andaman. The Ten Degree Channel separates Little Andaman from Car Nicobar (the Andamans from the Nicobars), and the Grand Channel separates Great Nicobar from Sumatra.",
+  "exp_ta": "டங்கன் கால்வாய் தெற்கு அந்தமானுக்கும் சிறு அந்தமானுக்கும் இடையே உள்ளது. பத்து டிகிரி கால்வாய் சிறு அந்தமானை கார் நிக்கோபாரிலிருந்து (அந்தமான்–நிக்கோபார் குழுக்களை) பிரிக்கிறது; கிராண்ட் கால்வாய் பெரிய நிக்கோபாரை சுமத்ராவிலிருந்து பிரிக்கிறது."
+ },
+ {
+  "n": 56,
+  "subject": "History",
+  "topic": "INC sessions",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the Congress session with the event associated with it:\na. Surat, 1907 – 1. Purna Swaraj resolution\nb. Lucknow, 1916 – 2. Split between Moderates and Extremists\nc. Lahore, 1929 – 3. Resolution on Fundamental Rights and economic policy\nd. Karachi, 1931 – 4. Congress–League pact",
+  "q_ta": "காங்கிரஸ் மாநாட்டை அதனுடன் தொடர்புடைய நிகழ்வுடன் பொருத்துக:\na. சூரத், 1907 – 1. பூரண சுயராஜ்ய தீர்மானம்\nb. லக்னோ, 1916 – 2. மிதவாதிகள்–தீவிரவாதிகள் பிளவு\nc. லாகூர், 1929 – 3. அடிப்படை உரிமைகள், பொருளாதாரக் கொள்கைத் தீர்மானம்\nd. கராச்சி, 1931 – 4. காங்கிரஸ்–முஸ்லிம் லீக் ஒப்பந்தம்",
+  "o_en": [
+   "a-4, b-1, c-2, d-3",
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-3, c-4, d-1",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "o_ta": [
+   "a-4, b-1, c-2, d-3",
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-3, c-4, d-1",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "ans": "D",
+  "exp_en": "Surat 1907 – the Congress split; Lucknow 1916 – Lucknow Pact with the Muslim League and reunion of the two wings; Lahore 1929 (Nehru) – Purna Swaraj; Karachi 1931 (Sardar Patel) – resolution on Fundamental Rights and National Economic Programme.",
+  "exp_ta": "சூரத் 1907 – காங்கிரஸ் பிளவு; லக்னோ 1916 – முஸ்லிம் லீக்குடன் ஒப்பந்தம், இரு பிரிவுகளும் மீண்டும் இணைதல்; லாகூர் 1929 (நேரு) – பூரண சுயராஜ்யம்; கராச்சி 1931 (சர்தார் படேல்) – அடிப்படை உரிமைகள் தீர்மானம்."
+ },
+ {
+  "n": 57,
+  "subject": "History",
+  "topic": "Gandhi's early satyagrahas",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The Champaran Satyagraha (1917) was against the tinkathia system forced on indigo cultivators.\nII. The Kheda Satyagraha (1918) was a strike by mill workers demanding higher wages.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. சம்பாரண் சத்தியாகிரகம் (1917) அவுரி பயிரிடுவோர் மீது திணிக்கப்பட்ட 'தீன்கதியா' முறைக்கு எதிரானது.\nII. கேடா சத்தியாகிரகம் (1918) அதிக கூலி கோரிய ஆலைத் தொழிலாளர் வேலைநிறுத்தம்.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "A",
+  "exp_en": "Champaran (Bihar) was against European indigo planters' tinkathia system. Kheda (Gujarat) was a peasant struggle for remission of land revenue after crop failure; the mill workers' wage struggle was the Ahmedabad Mill Strike (1918).",
+  "exp_ta": "சம்பாரண் (பீகார்) – ஐரோப்பிய அவுரித் தோட்ட முதலாளிகளின் தீன்கதியா முறைக்கு எதிரானது. கேடா (குஜராத்) – பயிர் இழப்பால் நில வரி தள்ளுபடி கோரிய விவசாயிகள் போராட்டம்; கூலிக்கான போராட்டம் அகமதாபாத் ஆலை வேலைநிறுத்தம் (1918)."
+ },
+ {
+  "n": 58,
+  "subject": "History",
+  "topic": "Sangam Cholas",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "காவிரியின் குறுக்கே உள்ள கல்லணையின் மூல அமைப்பை மரபும் சங்ககாலக் குறிப்புகளும் எந்த மன்னருக்கு உரியதாகக் கூறுகின்றன?",
+  "q_en": "Tradition and Sangam-age references credit the original Kallanai (Grand Anicut) across the Kaveri to which ruler?",
+  "o_en": [
+   "Nedunchezhiyan",
+   "Mahendravarman I",
+   "Karikala Chola",
+   "Rajaraja Chola I"
+  ],
+  "o_ta": [
+   "நெடுஞ்செழியன்",
+   "முதலாம் மகேந்திரவர்மன்",
+   "கரிகால் சோழன்",
+   "முதலாம் இராசராச சோழன்"
+  ],
+  "ans": "C",
+  "exp_en": "Tradition credits the original Kallanai to the Sangam-age Chola king Karikalan; the British (Arthur Cotton, 19th century) later rebuilt and extended it. Rajaraja I (a later Chola) built the Brihadeeswarar temple at Thanjavur.",
+  "exp_ta": "மரபுப்படி கல்லணையின் மூல அமைப்பு சங்ககாலச் சோழன் கரிகாலனுடையது; 19ஆம் நூற்றாண்டில் ஆர்தர் காட்டன் அதைப் புதுப்பித்து விரிவுபடுத்தினார். முதலாம் இராசராசன் தஞ்சைப் பெரிய கோயிலைக் கட்டினார்."
+ },
+ {
+  "n": 59,
+  "subject": "Indian Polity",
+  "topic": "Election Commission of India",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The Chief Election Commissioner can be removed from office only in the same manner and on the same grounds as a judge of the Supreme Court.\nII. Other Election Commissioners cannot be removed except on the recommendation of the Chief Election Commissioner.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. தலைமைத் தேர்தல் ஆணையரை உச்ச நீதிமன்ற நீதிபதியை நீக்கும் அதே முறையிலும் அதே காரணங்களிலும் மட்டுமே பதவியிலிருந்து நீக்க முடியும்.\nII. பிற தேர்தல் ஆணையர்களைத் தலைமைத் தேர்தல் ஆணையரின் பரிந்துரையின்றி நீக்க முடியாது.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "C",
+  "exp_en": "Both safeguards are in Article 324(5): the CEC has the removal protection of a Supreme Court judge, and other Election Commissioners can be removed only on the CEC's recommendation.",
+  "exp_ta": "இரண்டும் உறுப்பு 324(5)-ல் உள்ளன: தலைமைத் தேர்தல் ஆணையருக்கு உச்ச நீதிமன்ற நீதிபதிக்கு உள்ள பாதுகாப்பு உண்டு; பிற ஆணையர்களை அவரது பரிந்துரையின்பேரில் மட்டுமே நீக்க முடியும்."
+ },
+ {
+  "n": 60,
+  "subject": "Indian Polity",
+  "topic": "Constitutional bodies – Articles",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the constitutional body/office with its Article:\na. Finance Commission – 1. Article 76\nb. Union Public Service Commission – 2. Article 315\nc. Comptroller and Auditor General – 3. Article 280\nd. Attorney General of India – 4. Article 148",
+  "q_ta": "அரசியலமைப்பு அமைப்பு/பதவியை அதன் உறுப்புடன் பொருத்துக:\na. நிதி ஆணையம் – 1. உறுப்பு 76\nb. மத்தியப் பணியாளர் தேர்வாணையம் – 2. உறுப்பு 315\nc. தலைமைக் கணக்குத் தணிக்கையாளர் – 3. உறுப்பு 280\nd. இந்தியத் தலைமை வழக்குரைஞர் – 4. உறுப்பு 148",
+  "o_en": [
+   "a-1, b-3, c-2, d-4",
+   "a-3, b-2, c-4, d-1",
+   "a-4, b-2, c-1, d-3",
+   "a-1, b-4, c-2, d-3"
+  ],
+  "o_ta": [
+   "a-1, b-3, c-2, d-4",
+   "a-3, b-2, c-4, d-1",
+   "a-4, b-2, c-1, d-3",
+   "a-1, b-4, c-2, d-3"
+  ],
+  "ans": "B",
+  "exp_en": "Finance Commission – Art. 280; UPSC – Art. 315; CAG – Art. 148; Attorney General – Art. 76 (Advocate General of a state – Art. 165).",
+  "exp_ta": "நிதி ஆணையம் – 280; UPSC – 315; CAG – 148; தலைமை வழக்குரைஞர் – 76 (மாநில அரசு தலைமை வழக்குரைஞர் – 165)."
+ }
+]

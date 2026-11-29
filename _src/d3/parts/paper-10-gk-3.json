@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Physics",
+  "topic": "Everyday electrical devices",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மாறுதிசை மின்னோட்டத்தை (AC) நேர்திசை மின்னோட்டமாக (DC) மாற்றும் கருவி எது?",
+  "q_en": "Which device converts alternating current (AC) into direct current (DC)?",
+  "o_ta": [
+   "மின்மாற்றி",
+   "இன்வெர்ட்டர்",
+   "அலையியற்றி",
+   "திருத்தி (Rectifier)"
+  ],
+  "o_en": [
+   "Transformer",
+   "Inverter",
+   "Oscillator",
+   "Rectifier"
+  ],
+  "ans": "D",
+  "exp_en": "A rectifier (using diodes) converts AC to DC, as in mobile chargers. An inverter does the reverse (DC to AC); a transformer only changes AC voltage.",
+  "exp_ta": "திருத்தி (டையோடுகள் மூலம்) AC-ஐ DC ஆக மாற்றுகிறது – எ.கா. கைபேசி சார்ஜர். இன்வெர்ட்டர் DC-ஐ AC ஆக்கும்; மின்மாற்றி AC மின்னழுத்தத்தை மட்டும் மாற்றும்."
+ },
+ {
+  "n": 42,
+  "subject": "Biology",
+  "topic": "Vaccines",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "புதிதாகப் பிறந்த குழந்தைகளுக்குப் போடப்படும் BCG தடுப்பூசி எந்த நோயிலிருந்து பாதுகாக்கிறது?",
+  "q_en": "The BCG vaccine given to new-born babies protects against",
+  "o_ta": [
+   "காசநோய்",
+   "போலியோ",
+   "தட்டம்மை",
+   "தொண்டை அடைப்பான்"
+  ],
+  "o_en": [
+   "Tuberculosis",
+   "Polio",
+   "Measles",
+   "Diphtheria"
+  ],
+  "ans": "A",
+  "exp_en": "BCG (Bacillus Calmette–Guérin) protects against tuberculosis. Polio is prevented by OPV/IPV and diphtheria by the DPT/pentavalent vaccine.",
+  "exp_ta": "BCG (பேசில்லஸ் கால்மெட்–குவெரின்) காசநோய்க்கு எதிரானது. போலியோவுக்கு OPV/IPV; தொண்டை அடைப்பானுக்கு DPT/பென்டாவேலன்ட் தடுப்பூசி."
+ },
+ {
+  "n": 43,
+  "subject": "Current Affairs",
+  "topic": "Defence – appointments 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மே 2026இல் அட்மிரல் தினேஷ் கே. திரிபாதிக்குப் பின் கடற்படைத் தலைமைத் தளபதியாக அறிவிக்கப்பட்டவர் யார்?",
+  "q_en": "Who was named Chief of the Naval Staff in May 2026, succeeding Admiral Dinesh K. Tripathi?",
+  "o_ta": [
+   "அட்மிரல் ஆர். ஹரி குமார்",
+   "வைஸ் அட்மிரல் கிருஷ்ணா சுவாமிநாதன்",
+   "ஜெனரல் என்.எஸ். ராஜா சுப்ரமணி",
+   "அட்மிரல் கரம்பீர் சிங்"
+  ],
+  "o_en": [
+   "Adm R. Hari Kumar",
+   "Vice Adm Krishna Swaminathan",
+   "Gen N.S. Raja Subramani",
+   "Adm Karambir Singh"
+  ],
+  "ans": "B",
+  "exp_en": "Vice Admiral Krishna Swaminathan was named Chief of the Naval Staff in May 2026. Gen N.S. Raja Subramani (Retd) was named India's 3rd Chief of Defence Staff at the same time; Hari Kumar and Karambir Singh are former Navy chiefs.",
+  "exp_ta": "மே 2026இல் வைஸ் அட்மிரல் கிருஷ்ணா சுவாமிநாதன் கடற்படைத் தலைமைத் தளபதியாக அறிவிக்கப்பட்டார். அதே நேரத்தில் என்.எஸ். ராஜா சுப்ரமணி 3ஆவது முப்படைத் தலைமைத் தளபதி (CDS); ஹரி குமார், கரம்பீர் சிங் – முன்னாள் கடற்படைத் தளபதிகள்."
+ },
+ {
+  "n": 44,
+  "subject": "History",
+  "topic": "Social reformers of Tamil Nadu",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'ஒரு பைசாத் தமிழன்' (1907) என்ற தமிழ் வார இதழைத் தொடங்கியவர்",
+  "q_en": "The Tamil weekly 'Oru Paisa Tamizhan' (1907) was started by",
+  "o_ta": [
+   "இரட்டைமலை சீனிவாசன்",
+   "எம்.சி. ராஜா",
+   "ஈ.வெ. ராமசாமி",
+   "அயோத்திதாசர்"
+  ],
+  "o_en": [
+   "Rettaimalai Srinivasan",
+   "M.C. Rajah",
+   "E.V. Ramasamy",
+   "Ayothee Thass"
+  ],
+  "ans": "D",
+  "exp_en": "Pandit C. Ayothee Thass started 'Oru Paisa Tamizhan' in 1907 at Royapettah, Chennai. Rettaimalai Srinivasan ran the journal 'Paraiyan'; Periyar's journal was 'Kudi Arasu'.",
+  "exp_ta": "பண்டிதர் க. அயோத்திதாசர் 1907இல் சென்னை ராயப்பேட்டையில் 'ஒரு பைசாத் தமிழன்' இதழைத் தொடங்கினார். இரட்டைமலை சீனிவாசன் – 'பறையன்'; பெரியார் – 'குடி அரசு'."
+ },
+ {
+  "n": 45,
+  "subject": "Geography",
+  "topic": "Maps – scale",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. பெரிய அளவை வரைபடம் சிறிய பரப்பை அதிக விவரங்களுடன் காட்டும்.\nII. 1 : 50,000 அளவையில் வரையப்பட்ட வரைபடம், 1 : 1,000,000 அளவை வரைபடத்தை விடச் சிறிய அளவை வரைபடம் ஆகும்.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. A large-scale map shows a small area in greater detail.\nII. A map drawn on a scale of 1 : 50,000 is a smaller-scale map than one drawn on 1 : 1,000,000.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct. II is wrong: 1/50,000 is a larger fraction than 1/1,000,000, so 1 : 50,000 is the larger-scale (more detailed) map.",
+  "exp_ta": "I சரி. II தவறு: 1/50,000 என்பது 1/1,000,000 ஐ விடப் பெரிய பின்னம்; எனவே 1 : 50,000 தான் பெரிய அளவை (அதிக விவர) வரைபடம்."
+ },
+ {
+  "n": 46,
+  "subject": "Physics",
+  "topic": "Sound – echo",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு குன்றின் முன் நிற்கும் காவலர் வெற்றுக் குண்டு சுட்டு 2 வினாடிகளில் எதிரொலியைக் கேட்கிறார். காற்றில் ஒலியின் வேகம் 340 மீ/வி எனில் குன்று எவ்வளவு தொலைவில் உள்ளது?",
+  "q_en": "A constable standing in front of a cliff fires a blank shot and hears the echo 2 seconds later. If the speed of sound in air is 340 m/s, how far is the cliff?",
+  "o_ta": [
+   "170 மீ",
+   "340 மீ",
+   "680 மீ",
+   "1360 மீ"
+  ],
+  "o_en": [
+   "170 m",
+   "340 m",
+   "680 m",
+   "1360 m"
+  ],
+  "ans": "B",
+  "exp_en": "The sound travels to the cliff and back: 2d = 340 × 2, so d = 340 m. 680 m is the total path, not the distance to the cliff.",
+  "exp_ta": "ஒலி குன்றுக்குச் சென்று திரும்புகிறது: 2d = 340 × 2, எனவே d = 340 மீ. 680 மீ என்பது மொத்தப் பாதை."
+ },
+ {
+  "n": 47,
+  "subject": "Polity",
+  "topic": "Centre–State relations",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "மாநிலங்களுக்கு இடையிலான பிணக்குகளை ஆராய்ந்து ஆலோசனை கூற மாநிலங்களிடை மன்றத்தை (Inter-State Council) குடியரசுத் தலைவர் எந்தச் சட்டப்பிரிவின் கீழ் அமைக்கலாம்?",
+  "q_en": "The President may establish an Inter-State Council to inquire into and advise on disputes between States under which Article?",
+  "o_ta": [
+   "சட்டப்பிரிவு 263",
+   "சட்டப்பிரிவு 262",
+   "சட்டப்பிரிவு 280",
+   "சட்டப்பிரிவு 249"
+  ],
+  "o_en": [
+   "Article 263",
+   "Article 262",
+   "Article 280",
+   "Article 249"
+  ],
+  "ans": "A",
+  "exp_en": "Article 263 provides for the Inter-State Council (set up in 1990 on the Sarkaria Commission's advice). Article 262 is about inter-State river water disputes.",
+  "exp_ta": "சட்டப்பிரிவு 263 – மாநிலங்களிடை மன்றம் (சர்க்காரியா ஆணையப் பரிந்துரையால் 1990இல் அமைந்தது). 262 – மாநிலங்களிடை நதிநீர்ப் பிணக்குகள்."
+ },
+ {
+  "n": 48,
+  "subject": "Chemistry",
+  "topic": "Hybridisation in hydrocarbons",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "எத்தைன் (அசிட்டிலீன், HC≡CH) மூலக்கூறில் ஒவ்வொரு கார்பன் அணுவின் இனக்கலப்பு என்ன?",
+  "q_en": "What is the hybridisation of each carbon atom in ethyne (acetylene, HC≡CH)?",
+  "o_ta": [
+   "sp³",
+   "sp²",
+   "sp",
+   "dsp²"
+  ],
+  "o_en": [
+   "sp³",
+   "sp²",
+   "sp",
+   "dsp²"
+  ],
+  "ans": "C",
+  "exp_en": "Each carbon in ethyne forms one triple bond and one single bond (two σ regions), so it is sp hybridised and the molecule is linear (180°). Ethene carbons are sp² and ethane carbons sp³.",
+  "exp_ta": "எத்தைனில் ஒவ்வொரு கார்பனும் ஒரு முப்பிணைப்பு, ஒரு ஒற்றைப் பிணைப்பு கொண்டது; எனவே sp இனக்கலப்பு, நேர்கோட்டு வடிவம் (180°). எத்தீன் – sp², ஈத்தேன் – sp³."
+ },
+ {
+  "n": 49,
+  "subject": "Misc",
+  "topic": "Books and authors",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கோதான்' என்ற இந்திப் புதினத்தை எழுதியவர்",
+  "q_en": "The Hindi novel 'Godaan' was written by",
+  "o_ta": [
+   "ரவீந்திரநாத் தாகூர்",
+   "பங்கிம் சந்திர சட்டர்ஜி",
+   "சரத் சந்திர சட்டோபாத்யாய்",
+   "முன்ஷி பிரேம்சந்த்"
+  ],
+  "o_en": [
+   "Rabindranath Tagore",
+   "Bankim Chandra Chatterjee",
+   "Sarat Chandra Chattopadhyay",
+   "Munshi Premchand"
+  ],
+  "ans": "D",
+  "exp_en": "'Godaan' (1936), on the life of a poor farmer, is Munshi Premchand's best-known novel. Bankim Chandra wrote 'Anandamath'.",
+  "exp_ta": "ஏழை விவசாயியின் வாழ்வைக் கூறும் 'கோதான்' (1936) முன்ஷி பிரேம்சந்தின் புகழ்பெற்ற புதினம். பங்கிம் சந்திரர் – 'ஆனந்தமடம்'."
+ },
+ {
+  "n": 50,
+  "subject": "Environment",
+  "topic": "Pollution – biomagnification",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "DDT போன்ற மட்காத பூச்சிக்கொல்லிகளின் செறிவு உணவுச் சங்கிலியின் அடுத்தடுத்த நிலைகளில் அதிகரிப்பது",
+  "q_en": "The increase in concentration of non-biodegradable pesticides such as DDT at successive levels of a food chain is called",
+  "o_ta": [
+   "உயிரிப் பெருக்கம்",
+   "ஊட்டமிகைப்பு",
+   "உயிரியத் தீர்வு",
+   "உயிரிய ஆக்ஸிஜனேற்றம்"
+  ],
+  "o_en": [
+   "Biomagnification",
+   "Eutrophication",
+   "Bioremediation",
+   "Biological oxidation"
+  ],
+  "ans": "A",
+  "exp_en": "Biomagnification makes top predators (e.g. fish-eating birds) carry the highest DDT load. Eutrophication is nutrient enrichment of water bodies.",
+  "exp_ta": "உயிரிப் பெருக்கத்தால் உச்ச வேட்டையாடிகளில் (எ.கா. மீன் உண்ணும் பறவைகள்) DDT அதிகம் சேரும். ஊட்டமிகைப்பு என்பது நீர்நிலைகளில் ஊட்டச்சத்து மிகுதல்."
+ },
+ {
+  "n": 51,
+  "subject": "Geography",
+  "topic": "Transport – airports",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பின்வருவனவற்றுள் (விமான நிலையம் – நகரம்) தவறாகப் பொருந்திய இணை எது?",
+  "q_en": "Which of the following pairs (airport – city) is NOT correctly matched?",
+  "o_ta": [
+   "சத்ரபதி சிவாஜி மகாராஜ் பன்னாட்டு – மும்பை",
+   "ராஜீவ் காந்தி பன்னாட்டு – சென்னை",
+   "கெம்பேகவுடா பன்னாட்டு – பெங்களூரு",
+   "நேதாஜி சுபாஷ் சந்திர போஸ் பன்னாட்டு – கொல்கத்தா"
+  ],
+  "o_en": [
+   "Chhatrapati Shivaji Maharaj International – Mumbai",
+   "Rajiv Gandhi International – Chennai",
+   "Kempegowda International – Bengaluru",
+   "Netaji Subhas Chandra Bose International – Kolkata"
+  ],
+  "ans": "B",
+  "exp_en": "Rajiv Gandhi International Airport is at Hyderabad (Shamshabad). Chennai's airport is Chennai International Airport (Meenambakkam).",
+  "exp_ta": "ராஜீவ் காந்தி பன்னாட்டு விமான நிலையம் ஹைதராபாத்தில் (ஷம்ஷாபாத்) உள்ளது. சென்னை விமான நிலையம் மீனம்பாக்கத்தில் உள்ளது."
+ },
+ {
+  "n": 52,
+  "subject": "Biology",
+  "topic": "Blood cells",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் முதிர்ந்த நிலையில் உட்கரு இல்லாத மனித செல் எது?",
+  "q_en": "Which of the following mature human cells do NOT have a nucleus?",
+  "o_ta": [
+   "வெள்ளை இரத்த அணுக்கள்",
+   "நியூரான்கள்",
+   "சிவப்பு இரத்த அணுக்கள்",
+   "கல்லீரல் செல்கள்"
+  ],
+  "o_en": [
+   "White blood cells",
+   "Neurons",
+   "Red blood cells",
+   "Liver cells"
+  ],
+  "ans": "C",
+  "exp_en": "Mature human RBCs lose their nucleus, leaving more room for haemoglobin; they are biconcave and live about 120 days. WBCs have a nucleus.",
+  "exp_ta": "முதிர்ந்த மனித சிவப்பணுக்களில் உட்கரு இல்லை; அதனால் ஹீமோகுளோபினுக்கு அதிக இடம். இவை இருபுறக் குழிவானவை, சுமார் 120 நாள் வாழும். வெள்ளையணுக்களில் உட்கரு உண்டு."
+ },
+ {
+  "n": 53,
+  "subject": "Economy",
+  "topic": "Central schemes – social security",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. அடல் ஓய்வூதியத் திட்டம் முக்கியமாக ஒழுங்கமைக்கப்பட்ட துறையின் நிரந்தர அரசு ஊழியர்களுக்கானது.\nII. 10 வயதுக்குட்பட்ட பெண் குழந்தைக்குச் சுகன்யா சம்ரித்தி கணக்கைத் தொடங்கலாம்.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. Atal Pension Yojana is meant mainly for regular government employees in the organised sector.\nII. A Sukanya Samriddhi account can be opened for a girl child below 10 years of age.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "B",
+  "exp_en": "I is wrong: Atal Pension Yojana (2015) targets workers in the unorganised sector (age 18–40). II is correct.",
+  "exp_ta": "I தவறு: அடல் ஓய்வூதியத் திட்டம் (2015) அமைப்புசாராத் துறைத் தொழிலாளர்களுக்கானது (வயது 18–40). II சரி."
+ },
+ {
+  "n": 54,
+  "subject": "Physics",
+  "topic": "Sound – propagation",
+  "diff": "E",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஒலி வெற்றிடத்தின் வழியே பரவும்.\nII. எஃகை விடக் காற்றில் ஒலி வேகமாகப் பரவும்.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. Sound can travel through a vacuum.\nII. Sound travels faster in air than in steel.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "D",
+  "exp_en": "Both are wrong. Sound needs a material medium, so it cannot pass through vacuum; it travels fastest in solids (about 5,000 m/s in steel vs 340 m/s in air).",
+  "exp_ta": "இரண்டும் தவறு. ஒலி பரவ ஊடகம் தேவை; வெற்றிடத்தில் பரவாது. திண்மங்களில் வேகம் அதிகம் (எஃகில் ~5,000 மீ/வி, காற்றில் 340 மீ/வி)."
+ },
+ {
+  "n": 55,
+  "subject": "History",
+  "topic": "British expansion",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பிளாசிப் போர் (1757) ஆங்கிலக் கிழக்கிந்திய கம்பெனிக்கும் யாருக்கும் இடையே நடந்தது?",
+  "q_en": "The Battle of Plassey (1757) was fought between the English East India Company and",
+  "o_ta": [
+   "சிராஜ்-உத்-தௌலா",
+   "மீர் காசிம்",
+   "ஷுஜா-உத்-தௌலா",
+   "திப்பு சுல்தான்"
+  ],
+  "o_en": [
+   "Siraj-ud-Daulah",
+   "Mir Qasim",
+   "Shuja-ud-Daulah",
+   "Tipu Sultan"
+  ],
+  "ans": "A",
+  "exp_en": "Robert Clive defeated Siraj-ud-Daulah, Nawab of Bengal, at Plassey in 1757. Mir Qasim and Shuja-ud-Daulah fought the Company at Buxar (1764).",
+  "exp_ta": "1757இல் பிளாசியில் ராபர்ட் கிளைவ் வங்க நவாப் சிராஜ்-உத்-தௌலாவை வென்றார். மீர் காசிம், ஷுஜா-உத்-தௌலா ஆகியோர் பக்சார் போரில் (1764) போரிட்டனர்."
+ },
+ {
+  "n": 56,
+  "subject": "Misc",
+  "topic": "National awards – Bharat Ratna",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. பாரத ரத்னா விருது முதன்முதலில் 1954இல் வழங்கப்பட்டது.\nII. அறிவியலாளர் சி.வி. ராமன் பாரத ரத்னாவின் முதல் விருதாளர்களில் ஒருவர்.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. The Bharat Ratna was first awarded in 1954.\nII. Scientist C.V. Raman was among the first recipients of the Bharat Ratna.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. The first Bharat Ratna awards (1954) went to C. Rajagopalachari, S. Radhakrishnan and C.V. Raman.",
+  "exp_ta": "இரண்டும் சரி. 1954இல் முதல் பாரத ரத்னா விருதுகள் சி. ராஜகோபாலாச்சாரி, எஸ். ராதாகிருஷ்ணன், சி.வி. ராமன் ஆகியோருக்கு வழங்கப்பட்டன."
+ },
+ {
+  "n": 57,
+  "subject": "Geography",
+  "topic": "Population – sex ratio",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "2011 மக்கள்தொகைக் கணக்கெடுப்பின்படி இந்தியாவின் பாலின விகிதம் (1000 ஆண்களுக்குப் பெண்கள்)",
+  "q_en": "According to Census 2011, the sex ratio of India (females per 1000 males) was",
+  "o_ta": [
+   "933",
+   "940",
+   "927",
+   "943"
+  ],
+  "o_en": [
+   "933",
+   "940",
+   "927",
+   "943"
+  ],
+  "ans": "D",
+  "exp_en": "Census 2011 recorded 943 females per 1000 males (Kerala highest at 1084). 933 was the 2001 figure and 927 the 1991 figure.",
+  "exp_ta": "2011 கணக்கெடுப்பு: 1000 ஆண்களுக்கு 943 பெண்கள் (கேரளா அதிகம் – 1084). 933 – 2001; 927 – 1991."
+ },
+ {
+  "n": 58,
+  "subject": "Chemistry",
+  "topic": "Fuels",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "அழுத்தப்பட்ட இயற்கை எரிவாயு (CNG) முக்கியமாக எதனால் ஆனது?",
+  "q_en": "Compressed Natural Gas (CNG) consists mainly of",
+  "o_ta": [
+   "பியூட்டேன்",
+   "புரோப்பேன்",
+   "மீத்தேன்",
+   "ஈத்தேன்"
+  ],
+  "o_en": [
+   "Butane",
+   "Propane",
+   "Methane",
+   "Ethane"
+  ],
+  "ans": "C",
+  "exp_en": "CNG is mostly methane. LPG, by contrast, is mainly butane and propane.",
+  "exp_ta": "CNG பெரும்பாலும் மீத்தேன். LPG முக்கியமாகப் பியூட்டேன், புரோப்பேன் கலவை."
+ },
+ {
+  "n": 59,
+  "subject": "Current Affairs",
+  "topic": "Economy – RBI monetary policy 2026",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "அக்டோபர் 2026இல் இந்திய ரிசர்வ் வங்கியின் நிதிக் கொள்கைக் குழு ரெப்போ விகிதத்தை 25 அடிப்படைப் புள்ளிகள் உயர்த்தி எத்தனை சதவீதமாக்கியது?",
+  "q_en": "In October 2026, the RBI's Monetary Policy Committee raised the repo rate by 25 basis points to",
+  "o_ta": [
+   "5.50%",
+   "5.25%",
+   "5.75%",
+   "6.00%"
+  ],
+  "o_en": [
+   "5.50%",
+   "5.25%",
+   "5.75%",
+   "6.00%"
+  ],
+  "ans": "A",
+  "exp_en": "The MPC (5–7 October 2026) raised the repo rate by 25 bps to 5.50%, its first hike after the 2025 cuts. 5.25% was the rate before the hike.",
+  "exp_ta": "நிதிக் கொள்கைக் குழு (5–7 அக்டோபர் 2026) ரெப்போ விகிதத்தை 25 அடிப்படைப் புள்ளிகள் உயர்த்தி 5.50% ஆக்கியது – 2025 குறைப்புகளுக்குப் பின் முதல் உயர்வு. உயர்வுக்கு முன் 5.25%."
+ },
+ {
+  "n": 60,
+  "subject": "Biology",
+  "topic": "Microbes and medicines",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஜலதோஷம் போன்ற வைரஸ் தொற்றுகளைக் குணப்படுத்த நுண்ணுயிர் எதிர்ப்பிகள் பயனுள்ளவை.\nII. பெனிசிலினைக் கண்டுபிடித்தவர் அலெக்சாண்டர் ஃபிளெமிங்.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. Antibiotics are effective in curing viral infections such as the common cold.\nII. Penicillin was discovered by Alexander Fleming.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "B",
+  "exp_en": "I is wrong: antibiotics act on bacteria, not viruses; misuse promotes antibiotic resistance. II is correct (1928).",
+  "exp_ta": "I தவறு: நுண்ணுயிர் எதிர்ப்பிகள் பாக்டீரியாக்களுக்கு எதிராக மட்டுமே செயல்படும்; வைரஸ்களுக்கு அல்ல. II சரி (1928)."
+ }
+]

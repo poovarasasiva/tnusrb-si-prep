@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கவிமணி",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: எட்வின் அர்னால்டின் 'Light of Asia' நூலைத் தழுவிக் கவிமணி 'ஆசிய ஜோதி'யை இயற்றினார்.\nகூற்று 2: 'மருமக்கள்வழி மான்மியம்' நாமக்கல் கவிஞர் இயற்றிய நூல்.",
+  "q_en": "Statement 1: Kavimani wrote 'Asiya Jothi' based on Edwin Arnold's 'Light of Asia'. Statement 2: 'Marumakkalvazhi Maanmiyam' was written by Namakkal Kavignar.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "A",
+  "exp_en": "Statement 1 is correct. Statement 2 is wrong: Marumakkalvazhi Maanmiyam is also by Kavimani Desika Vinayagam Pillai.",
+  "exp_ta": "ஆசிய ஜோதி – கவிமணி (Light of Asia தழுவல்) – சரி. மருமக்கள்வழி மான்மியமும் கவிமணியின் நூலே; எனவே கூற்று 2 தவறு."
+ },
+ {
+  "n": 42,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – நாமக்கல் கவிஞர் (வரி அடையாளம்)",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கத்தியின்றி ரத்தமின்றி யுத்தமொன்று வருகுது' – என்று பாடியவர்",
+  "q_en": "Who wrote the line 'kaththiyindri raththamindri yuththamondru varuguthu'?",
+  "o_ta": [
+   "பாரதியார்",
+   "பாரதிதாசன்",
+   "கவிமணி",
+   "நாமக்கல் கவிஞர் வெ. இராமலிங்கம்"
+  ],
+  "o_en": [
+   "Bharathiyar",
+   "Bharathidasan",
+   "Kavimani",
+   "Namakkal Kavignar V. Ramalingam"
+  ],
+  "ans": "D",
+  "exp_en": "This line on Gandhi's non-violent struggle is by Namakkal Kavignar, who became Tamil Nadu's first Arasavai (court) poet.",
+  "exp_ta": "காந்தியடிகளின் அறவழிப் போராட்டத்தைப் போற்றும் இவ்வரி நாமக்கல் கவிஞருடையது; இவர் தமிழ்நாட்டின் முதல் அரசவைக் கவிஞர்."
+ },
+ {
+  "n": 43,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதியார் (வரி அடையாளம்)",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'யாமறிந்த மொழிகளிலே தமிழ்மொழி போல் இனிதாவது எங்கும் காணோம்' – என்று பாடியவர்",
+  "q_en": "Who wrote 'Yaamarindha mozhigalile thamizhmozhi pol inidhaavadhu engum kaanom'?",
+  "o_ta": [
+   "பாரதிதாசன்",
+   "நாமக்கல் கவிஞர்",
+   "பாரதியார்",
+   "கவிமணி"
+  ],
+  "o_en": [
+   "Bharathidasan",
+   "Namakkal Kavignar",
+   "Bharathiyar",
+   "Kavimani"
+  ],
+  "ans": "C",
+  "exp_en": "This famous line praising Tamil is by Subramania Bharathiyar.",
+  "exp_ta": "தமிழின் இனிமையைப் போற்றும் இவ்வரி மகாகவி பாரதியாருடையது."
+ },
+ {
+  "n": 44,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – நாமக்கல் கவிஞர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சென்னை மாகாணத்தின் முதல் அரசவைக் கவிஞராக நியமிக்கப்பட்டவர்",
+  "q_en": "Who was appointed the first Asthana Kavignar (Poet Laureate) of Madras State?",
+  "o_ta": [
+   "கண்ணதாசன்",
+   "நாமக்கல் கவிஞர் வெ. இராமலிங்கம் பிள்ளை",
+   "சுரதா",
+   "வாணிதாசன்"
+  ],
+  "o_en": [
+   "Kannadasan",
+   "Namakkal Kavignar V. Ramalingam Pillai",
+   "Suratha",
+   "Vanidasan"
+  ],
+  "ans": "B",
+  "exp_en": "Namakkal Kavignar V. Ramalingam Pillai, the Gandhian poet, became the first Asthana Kavignar of Madras State in 1949. Kannadasan held the post later.",
+  "exp_ta": "காந்தியக் கவிஞர் நாமக்கல் வெ. இராமலிங்கம் பிள்ளை 1949-ல் முதல் அரசவைக் கவிஞர் ஆனார்; கண்ணதாசன் பின்னாளில் அப்பதவி வகித்தார்."
+ },
+ {
+  "n": 45,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கண்ணதாசன்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "கண்ணதாசன் சாகித்திய அகாதெமி விருது பெற்ற நூல்",
+  "q_en": "For which work did Kannadasan receive the Sahitya Akademi award?",
+  "o_ta": [
+   "சேரமான் காதலி",
+   "அர்த்தமுள்ள இந்து மதம்",
+   "இயேசு காவியம்",
+   "ஆட்டனத்தி ஆதிமந்தி"
+  ],
+  "o_en": [
+   "Seraman Kaadhali",
+   "Arthamulla Indhu Madham",
+   "Yesu Kaaviyam",
+   "Aattanaththi Aadhimanthi"
+  ],
+  "ans": "A",
+  "exp_en": "Kannadasan won the Sahitya Akademi award for the novel 'Seraman Kaadhali'. The other three are also his works, which makes them strong traps.",
+  "exp_ta": "'சேரமான் காதலி' புதினத்துக்காகக் கண்ணதாசன் சாகித்திய அகாதெமி விருது பெற்றார். மற்றவையும் அவருடைய நூல்களே."
+ },
+ {
+  "n": 46,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சிறப்புப் பெயர்கள்",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) கவிமணி\nb) பாவேந்தர்\nc) உவமைக் கவிஞர்\nd) கவியரசு\n1) கண்ணதாசன்\n2) சுரதா\n3) தேசிக விநாயகம் பிள்ளை\n4) பாரதிதாசன்",
+  "q_en": "Match the titles with the poets:\na) Kavimani b) Paavendhar c) Uvamaik Kavignar d) Kaviyarasu\n1) Kannadasan 2) Suratha 3) Desika Vinayagam Pillai 4) Bharathidasan",
+  "o_ta": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "o_en": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "ans": "D",
+  "exp_en": "Kavimani – Desika Vinayagam Pillai; Paavendhar – Bharathidasan; Uvamaik Kavignar – Suratha; Kaviyarasu – Kannadasan.",
+  "exp_ta": "கவிமணி – தேசிக விநாயகம் பிள்ளை; பாவேந்தர் – பாரதிதாசன்; உவமைக் கவிஞர் – சுரதா; கவியரசு – கண்ணதாசன்."
+ },
+ {
+  "n": 47,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – வாணிதாசன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'தமிழ்நாட்டின் வேர்ட்ஸ்வொர்த்' என்று அழைக்கப்படுபவர்",
+  "q_en": "Who is called 'the Wordsworth of Tamil Nadu'?",
+  "o_ta": [
+   "சுரதா",
+   "முடியரசன்",
+   "வாணிதாசன்",
+   "கண்ணதாசன்"
+  ],
+  "o_en": [
+   "Suratha",
+   "Mudiyarasan",
+   "Vanidasan",
+   "Kannadasan"
+  ],
+  "ans": "C",
+  "exp_en": "Vanidasan, a disciple of Bharathidasan known for nature poems, is called the Wordsworth of Tamil Nadu.",
+  "exp_ta": "இயற்கையைப் பாடிய பாரதிதாசன் பரம்பரைக் கவிஞர் வாணிதாசன் 'தமிழ்நாட்டின் வேர்ட்ஸ்வொர்த்' எனப்படுகிறார்."
+ },
+ {
+  "n": 48,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – ஜெயகாந்தன்",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: ஜெயகாந்தன் ஞானபீட விருது பெற்ற தமிழ் எழுத்தாளர்.\nகூற்று 2: ஜெயகாந்தனின் 'சில நேரங்களில் சில மனிதர்கள்' புதினம் சாகித்திய அகாதெமி விருது பெற்றது.",
+  "q_en": "Statement 1: Jayakanthan is a Tamil writer who received the Jnanpith award. Statement 2: His novel 'Sila Nerangalil Sila Manidhargal' won the Sahitya Akademi award.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct: Jayakanthan received the Jnanpith award (2002) and the Sahitya Akademi award for 'Sila Nerangalil Sila Manidhargal'.",
+  "exp_ta": "இரண்டும் சரி: ஜெயகாந்தன் ஞானபீட விருது (2002) பெற்றவர்; 'சில நேரங்களில் சில மனிதர்கள்' சாகித்திய அகாதெமி விருது பெற்றது."
+ },
+ {
+  "n": 49,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதுமைப்பித்தன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "புதுமைப்பித்தனின் இயற்பெயர்",
+  "q_en": "The real name of Pudhumaippiththan:",
+  "o_ta": [
+   "சொ. விருத்தாசலம்",
+   "ரா. கிருஷ்ணமூர்த்தி",
+   "வ.வே.சு. ஐயர்",
+   "சுப்புரத்தினம்"
+  ],
+  "o_en": [
+   "So. Viruthachalam",
+   "Ra. Krishnamurthy",
+   "V.V.S. Iyer",
+   "Subburathinam"
+  ],
+  "ans": "A",
+  "exp_en": "Pudhumaippiththan = So. Viruthachalam. Ra. Krishnamurthy is Kalki; Subburathinam is Bharathidasan.",
+  "exp_ta": "புதுமைப்பித்தன் – சொ. விருத்தாசலம். ரா. கிருஷ்ணமூர்த்தி – கல்கி; சுப்புரத்தினம் – பாரதிதாசன்."
+ },
+ {
+  "n": 50,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதினம் / ஆசிரியர்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) பொன்னியின் செல்வன்\nb) அகல் விளக்கு\nc) கோபல்லபுரத்து மக்கள்\nd) குறிஞ்சித் தேன்\n1) மு. வரதராசனார்\n2) ராஜம் கிருஷ்ணன்\n3) கல்கி\n4) கி. ராஜநாராயணன்",
+  "q_en": "Match the novels with their authors:\na) Ponniyin Selvan b) Agal Vilakku c) Gopallapurathu Makkal d) Kurinji Then\n1) Mu. Varadarasanar 2) Rajam Krishnan 3) Kalki 4) Ki. Rajanarayanan",
+  "o_ta": [
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-4, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-4, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "B",
+  "exp_en": "Ponniyin Selvan – Kalki; Agal Vilakku – Mu. Va.; Gopallapurathu Makkal – Ki. Ra.; Kurinji Then – Rajam Krishnan.",
+  "exp_ta": "பொன்னியின் செல்வன் – கல்கி; அகல் விளக்கு – மு.வ.; கோபல்லபுரத்து மக்கள் – கி.ரா.; குறிஞ்சித் தேன் – ராஜம் கிருஷ்ணன்."
+ },
+ {
+  "n": 51,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சிறுகதை முன்னோடி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தமிழின் முதல் சிறுகதையாகக் கருதப்படும் 'குளத்தங்கரை அரசமரம்' கதையை எழுதியவர்",
+  "q_en": "Who wrote 'Kulaththangarai Arasamaram', regarded as the first Tamil short story?",
+  "o_ta": [
+   "புதுமைப்பித்தன்",
+   "கு.ப. ராஜகோபாலன்",
+   "வ.வே.சு. ஐயர்",
+   "மௌனி"
+  ],
+  "o_en": [
+   "Pudhumaippiththan",
+   "Ku.Pa. Rajagopalan",
+   "V.V.S. Iyer",
+   "Mouni"
+  ],
+  "ans": "C",
+  "exp_en": "V.V.S. Iyer's 'Kulaththangarai Arasamaram' is regarded as the first modern Tamil short story. Pudhumaippiththan is called the king of the short story but came later.",
+  "exp_ta": "வ.வே.சு. ஐயரின் 'குளத்தங்கரை அரசமரம்' தமிழின் முதல் சிறுகதையாகக் கருதப்படுகிறது. புதுமைப்பித்தன் 'சிறுகதை மன்னன்' – பிற்காலத்தவர்."
+ },
+ {
+  "n": 52,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதுக்கவிதை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கவிக்கோ' என்று அழைக்கப்படுபவர்",
+  "q_en": "Who is known as 'Kavikko'?",
+  "o_ta": [
+   "மு. மேத்தா",
+   "அப்துல் ரகுமான்",
+   "ஈரோடு தமிழன்பன்",
+   "வைரமுத்து"
+  ],
+  "o_en": [
+   "Mu. Metha",
+   "Abdul Rahman",
+   "Erode Thamizhanban",
+   "Vairamuthu"
+  ],
+  "ans": "B",
+  "exp_en": "The modern poet Abdul Rahman is called Kavikko. Vairamuthu is known as Kaviperarasu.",
+  "exp_ta": "புதுக்கவிஞர் அப்துல் ரகுமான் 'கவிக்கோ' என அழைக்கப்படுகிறார். வைரமுத்து – கவிப்பேரரசு."
+ },
+ {
+  "n": 53,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பத்துப்பாட்டு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பத்துப்பாட்டில் இடம்பெறாத நூல் எது?",
+  "q_en": "Which work is NOT part of Pathuppaattu?",
+  "o_ta": [
+   "கலித்தொகை",
+   "முல்லைப்பாட்டு",
+   "நெடுநல்வாடை",
+   "பட்டினப்பாலை"
+  ],
+  "o_en": [
+   "Kaliththogai",
+   "Mullaippaattu",
+   "Nedunalvaadai",
+   "Pattinappaalai"
+  ],
+  "ans": "A",
+  "exp_en": "Kaliththogai is one of the Ettuththogai anthologies. The other three belong to Pathuppaattu.",
+  "exp_ta": "கலித்தொகை எட்டுத்தொகை நூல். முல்லைப்பாட்டு, நெடுநல்வாடை, பட்டினப்பாலை – பத்துப்பாட்டு."
+ },
+ {
+  "n": 54,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – ஆற்றுப்படை நூல்கள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "ஆற்றுப்படை நூலையும் பாட்டுடைத் தலைவனையும் பொருத்துக:\na) பொருநராற்றுப்படை\nb) சிறுபாணாற்றுப்படை\nc) பெரும்பாணாற்றுப்படை\nd) திருமுருகாற்றுப்படை\n1) தொண்டைமான் இளந்திரையன்\n2) கரிகால் பெருவளத்தான்\n3) முருகன்\n4) நல்லியக்கோடன்",
+  "q_en": "Match each Aatruppadai with its hero:\na) Porunaraatruppadai b) Sirupaanaatruppadai c) Perumpaanaatruppadai d) Thirumurugaatruppadai\n1) Thondaiman Ilanthiraiyan 2) Karikaal Peruvalaththaan 3) Murugan 4) Nalliyakkodan",
+  "o_ta": [
+   "a-4, b-2, c-1, d-3",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-1, c-4, d-3",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "o_en": [
+   "a-4, b-2, c-1, d-3",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-1, c-4, d-3",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "ans": "D",
+  "exp_en": "Porunar – Karikaalan; Sirupaan – Nalliyakkodan; Perumpaan – Thondaiman Ilanthiraiyan; Thirumurugu – Lord Murugan.",
+  "exp_ta": "பொருநராற்றுப்படை – கரிகாலன்; சிறுபாணாற்றுப்படை – நல்லியக்கோடன்; பெரும்பாணாற்றுப்படை – தொண்டைமான் இளந்திரையன்; திருமுருகாற்றுப்படை – முருகன்."
+ },
+ {
+  "n": 55,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – வரி அடையாளம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'உண்பது நாழி உடுப்பவை இரண்டே ... செல்வத்துப் பயனே ஈதல்' – இவ்வரிகள் இடம்பெறும் நூல்",
+  "q_en": "The lines 'unbadhu naazhi uduppavai irande ... selvaththup payane eedhal' are from",
+  "o_ta": [
+   "அகநானூறு",
+   "நற்றிணை",
+   "புறநானூறு",
+   "குறுந்தொகை"
+  ],
+  "o_en": [
+   "Agananooru",
+   "Natrinai",
+   "Purananooru",
+   "Kurunthogai"
+  ],
+  "ans": "C",
+  "exp_en": "These lines on the purpose of wealth (giving) are from Purananooru (attributed to Nakkeerar). The theme is puram (public life), not agam.",
+  "exp_ta": "செல்வத்தின் பயன் ஈதல் என்னும் புறப்பொருட் கருத்து – புறநானூறு (நக்கீரர்)."
+ },
+ {
+  "n": 56,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – வரி அடையாளம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'நிலத்தினும் பெரிதே வானினும் உயர்ந்தன்று' – என்று தொடங்கும் பாடல் இடம்பெறும் நூல்",
+  "q_en": "The poem beginning 'nilaththinum perithe vaaninum uyarndhandru' is from",
+  "o_ta": [
+   "நற்றிணை",
+   "குறுந்தொகை",
+   "ஐங்குறுநூறு",
+   "அகநானூறு"
+  ],
+  "o_en": [
+   "Natrinai",
+   "Kurunthogai",
+   "Ainkurunooru",
+   "Agananooru"
+  ],
+  "ans": "B",
+  "exp_en": "This love poem comparing love to the earth, sky and sea is in Kurunthogai (by Devakulaththaar).",
+  "exp_ta": "நட்பை (காதலை) நிலம், வானம், கடலோடு ஒப்பிடும் இப்பாடல் குறுந்தொகையில் உள்ளது (தேவகுலத்தார்)."
+ },
+ {
+  "n": 57,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – எட்டுத்தொகை",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: பதிற்றுப்பத்து பாண்டிய மன்னர்களின் சிறப்பைப் பாடுகிறது.\nகூற்று 2: ஐங்குறுநூறு நானூறு பாடல்களைக் கொண்டது.",
+  "q_en": "Statement 1: Pathitruppaththu praises the Pandya kings. Statement 2: Ainkurunooru has 400 poems.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "D",
+  "exp_en": "Both are wrong: Pathitruppaththu praises the Chera kings, and Ainkurunooru has 500 poems (aim-kuru-nooru = five hundred short poems).",
+  "exp_ta": "பதிற்றுப்பத்து சேர மன்னர்களைப் பாடுவது; ஐங்குறுநூறு ஐந்நூறு பாடல்கள் கொண்டது. எனவே இரண்டும் தவறு."
+ },
+ {
+  "n": 58,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பத்துப்பாட்டு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பத்துப்பாட்டு நூல்களுள் அடிகளால் மிக நீளமானது",
+  "q_en": "The longest work (in lines) of Pathuppaattu is",
+  "o_ta": [
+   "முல்லைப்பாட்டு",
+   "பட்டினப்பாலை",
+   "நெடுநல்வாடை",
+   "மதுரைக்காஞ்சி"
+  ],
+  "o_en": [
+   "Mullaippaattu",
+   "Pattinappaalai",
+   "Nedunalvaadai",
+   "Maduraikkaanji"
+  ],
+  "ans": "D",
+  "exp_en": "Maduraikkaanji by Maangudi Marudhanaar is the longest (782 lines); Mullaippaattu is the shortest.",
+  "exp_ta": "மாங்குடி மருதனாரின் மதுரைக்காஞ்சி (782 அடிகள்) மிக நீளமானது; முல்லைப்பாட்டு மிகச் சிறியது."
+ },
+ {
+  "n": 59,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – ஐம்பெருங்காப்பியம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஐம்பெருங்காப்பியங்களுள் இடம்பெறாத நூல் எது?",
+  "q_en": "Which is NOT one of the five great epics (Aimperunkaappiyam)?",
+  "o_ta": [
+   "சூளாமணி",
+   "மணிமேகலை",
+   "சீவகசிந்தாமணி",
+   "வளையாபதி"
+  ],
+  "o_en": [
+   "Choolamani",
+   "Manimegalai",
+   "Seevaka Chinthamani",
+   "Valaiyaapathi"
+  ],
+  "ans": "A",
+  "exp_en": "Choolamani is one of the five minor epics (Aimsiru kaappiyam). The five great epics are Silappathikaram, Manimegalai, Seevaka Chinthamani, Valaiyaapathi and Kundalakesi.",
+  "exp_ta": "சூளாமணி ஐஞ்சிறுகாப்பியங்களுள் ஒன்று. ஐம்பெருங்காப்பியங்கள்: சிலப்பதிகாரம், மணிமேகலை, சீவகசிந்தாமணி, வளையாபதி, குண்டலகேசி."
+ },
+ {
+  "n": 60,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – சிலப்பதிகாரம்",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: சிலப்பதிகாரத்தின் இறுதிக் காண்டம் மதுரைக் காண்டம்.\nகூற்று 2: சிலப்பதிகாரம் முப்பது காதைகளைக் கொண்டது.",
+  "q_en": "Statement 1: The last kaandam of Silappathikaram is Madurai Kaandam. Statement 2: Silappathikaram has 30 kaathais.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "B",
+  "exp_en": "Statement 1 is wrong: the order is Pugar, Madurai, Vanji, so Vanji Kaandam is last. Statement 2 is correct (30 kaathais).",
+  "exp_ta": "காண்ட வரிசை: புகார், மதுரை, வஞ்சி – இறுதிக் காண்டம் வஞ்சிக் காண்டம்; கூற்று 1 தவறு. முப்பது காதைகள் – கூற்று 2 சரி."
+ }
+]

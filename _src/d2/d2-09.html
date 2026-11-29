@@ -1,0 +1,238 @@
+<h2>18. Think Like a Mathematician: Probability for Exam Decisions</h2>
+
+<div class="callout official"><div><span class="ct">How to read the labels in this section</span><p>🏛️ official · 📊 counted from the real past papers on this site (2022 Main, 2022 TET, 2023 Main, 2025 Main, 2025 TET: 585 questions) · 🧮 mathematics (exact once the assumptions are stated) · 🔮 estimate or advice. Every number marked 📊 or 🧮 was computed, not guessed. Where a pattern is weak, it says so.</p></div></div>
+
+<div class="callout ta" lang="ta"><div><span class="ct">எளிய தமிழில்</span><p>தேர்வில் ஒவ்வொரு கேள்வியும் ஒரு சிறிய "பந்தயம்". உங்களுக்குத் தெரிந்ததை வைத்து சரியாக இருக்கும் வாய்ப்பை (probability) மதிப்பிடுங்கள். நிச்சயமாகத் தவறு என்று தெரிந்த விடைகளை மட்டும் நீக்குங்கள். நீக்கிய பிறகு மீதமுள்ள விடைகளில் சிறந்ததைத் தேர்வு செய்யுங்கள். தெரியாத கேள்வியையும் காலி விடாமல் நீக்குதல் முறையால் நிரப்புங்கள் (எதிர்மறை மதிப்பெண் இல்லை என்றால்).</p></div></div>
+
+<h3>The one idea behind everything: maximise expected marks</h3>
+<p>Your Main score is the sum, over 140 questions, of (probability you are right) × ½. So every decision in the hall (answer now, skip, eliminate, guess, double-check) has one test: <b>does it raise the expected number of marks per minute?</b> Knowledge raises the probabilities. Strategy decides how well you convert them. Both are trainable.</p>
+<table>
+<tr><th>Fact</th><th>Number</th><th>What it means for you</th></tr>
+<tr><td>Main: expected score if you guess all 140 blindly (4 options) 🧮</td><td>35 correct = 17.5 / 70, spread (standard deviation) ≈ 2.6 marks</td><td>The pass line of 25 / 70 🏛️ is far above luck.</td></tr>
+<tr><td>Chance of reaching 50 correct (25 / 70) by blind guessing alone 🧮</td><td>about 0.3% (roughly 1 in 320)</td><td>Guessing never qualifies you. Knowledge does; guessing only adds the last few marks.</td></tr>
+<tr><td>One blank left blank, versus guessed with no deduction 🧮</td><td>0 versus 0.25 × ½ = <b>+0.125</b></td><td>20 blanks guessed blind ≈ +2.5 marks. After removing 2 options ≈ +5 marks.</td></tr>
+<tr><td>Time available 🏛️ 🧮</td><td>150 min ÷ 140 ≈ 64 s per question; 70 marks ÷ 150 min ≈ 0.47 marks per minute on average</td><td>A question that has eaten 3 minutes has cost you about 3 average questions.</td></tr>
+</table>
+<div class="callout warn"><div><span class="ct">Negative marking: check the notification</span><p>The exam covers seen so far show no deduction 📊 (secondary, 🏛️ unconfirmed for your hall ticket). If a deduction of ⅓ of a mark ever applies, the break-even is: attempt a question only if your chance of being right is above 25% (¼ deduction: above 20%). Read the instructions on the day; this section's "always shade" advice depends on it.</p></div></div>
+
+<h3>Elimination arithmetic: when does crossing out an option help?</h3>
+<p>Suppose you cross out <i>e</i> options and each crossing is right (the option really is wrong) with reliability <i>r</i>. The true answer survives with probability r<sup>e</sup>, and you then pick one of the 4 − e survivors, so <b>P(correct) = r<sup>e</sup> ÷ (4 − e)</b>. 🧮</p>
+<table>
+<tr><th>Reliability r of each elimination</th><th>1 option cut</th><th>2 options cut</th><th>3 options cut</th></tr>
+<tr><td>95% sure</td><td>31.7%</td><td>45.1%</td><td>85.7%</td></tr>
+<tr><td>90% sure</td><td>30.0%</td><td>40.5%</td><td>72.9%</td></tr>
+<tr><td>80% sure</td><td>26.7%</td><td>32.0%</td><td>51.2%</td></tr>
+<tr><td>70% sure</td><td><b>23.3%</b></td><td><b>24.5%</b></td><td>34.3%</td></tr>
+<tr><td>Blind guess for comparison</td><td colspan="3">25.0%</td></tr>
+</table>
+<div class="callout tip"><div><span class="ct">The 75% rule</span><p>Cut an option only when you are about 75% sure or more it is wrong (break-even r: 0.75 for one cut, 0.71 for two, 0.63 for three). Below that, a "hunch elimination" does <b>worse than closing your eyes</b>. Cross out what you can <i>prove</i> wrong (unit mismatch, impossible size, wrong category, an absolute word you know is false), not what merely "feels odd".</p></div></div>
+
+<h3>Partial knowledge is worth a lot: the "one sure fact" principle</h3>
+<table>
+<tr><th>Question type</th><th>You are certain of…</th><th>Options left</th><th>Chance if you guess the rest 🧮</th></tr>
+<tr><td>Statement I / II (options: only I, only II, both, neither)</td><td>one statement is true (or false)</td><td>2 of 4</td><td>50%</td></tr>
+<tr><td>Statement I / II</td><td>both statements</td><td>1</td><td>100%</td></tr>
+<tr><td>Match four pairs (typical 4 options)</td><td>one pair</td><td>usually 2 of 4</td><td>50%</td></tr>
+<tr><td>Match four pairs</td><td>two pairs</td><td>usually 1</td><td>≈ 100%</td></tr>
+<tr><td>Wrong pair / "NOT"</td><td>one pair that is clearly false</td><td>1</td><td>100%: stop reading</td></tr>
+<tr><td>Chronology (arrange events)</td><td>the earliest or the latest event</td><td>usually 2 of 4</td><td>50%</td></tr>
+</table>
+<p>So you do not need to "know the topic". You need <b>one anchor fact</b> per question. This is exactly why the handbook and the study pages repeat facts as pairs and anchors (see section 14 for worked examples).</p>
+
+<h3>Bayes in 60 seconds: updating a hunch with clues</h3>
+<p>Start at 25% for each option. Every clue multiplies an option's weight (a clue "3 times more likely if this is right" gives it ×3; a 90%-reliable elimination gives the removed option ×0.1). Then divide by the total. 🧮</p>
+<table>
+<tr><th>Step</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+<tr><td>Start (equal)</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Clue 1: "I have seen B in this topic" (×3)</td><td>1</td><td>3</td><td>1</td><td>1</td></tr>
+<tr><td>Clue 2: "D contradicts the stem" (90% sure, ×0.1)</td><td>1</td><td>3</td><td>1</td><td>0.1</td></tr>
+<tr><td>Result (divide by 5.1)</td><td>19.6%</td><td><b>58.8%</b></td><td>19.6%</td><td>2.0%</td></tr>
+</table>
+<p>Two weak clues turned a blind 25% into a 59% pick. Lesson: <b>collect several weak clues; do not wait for one certain one.</b></p>
+
+<h3>Calibrate yourself: are your "sure" answers really sure?</h3>
+<p>In every practice paper tag each answer with one letter before you check the key.</p>
+<table>
+<tr><th>Tag</th><th>Meaning</th><th>Should be right about</th></tr>
+<tr><td><b>S</b> sure</td><td>I can say why, and I recall the source</td><td>90% or more</td></tr>
+<tr><td><b>L</b> likely</td><td>Strong feeling plus one clue</td><td>about 70%</td></tr>
+<tr><td><b>H</b> half</td><td>Two options left</td><td>about 50%</td></tr>
+<tr><td><b>G</b> guess</td><td>No real information</td><td>about 25%</td></tr>
+</table>
+<p>After the paper, count the hit-rate per tag. If your S answers are right only 75% of the time, you are over-confident (and your "sure" eliminations violate the 75% rule). If your G answers hit 40%, you know more than you think: attempt more of them without fear. A single number: <b>Brier score = average of (confidence − outcome)²</b>, with confidence S = 0.9, L = 0.7, H = 0.5, G = 0.25 and outcome 1 (right) or 0 (wrong). A candidate who tags everything 0.25 and is right a quarter of the time scores 0.1875 🧮; lower is better, 0 is perfect. 🔮 Aim to bring it below about 0.15 before the exam.</p>
+
+<h3>Time is a budget: the marks-per-minute test</h3>
+<ul>
+<li><b>First pass:</b> a question that you can finish within about 40 seconds is cheaper than average: do it now. A question that has no path after 90 seconds is more expensive than average: mark it and leave. 🔮 (the 90-second cap is also in section 15)</li>
+<li><b>Second pass order:</b> go to the marked questions with the best (chance you can still crack it) ÷ (time it needs). A 2-option-left question that needs 20 seconds beats a calculation that needs 3 minutes.</li>
+<li><b>Final 7 minutes:</b> shade everything still blank (an average +0.125 each, section 15).</li>
+</ul>
+
+<h3>Where to study: expected marks per hour</h3>
+<p>For each topic: <b>marks per hour = (questions per paper × ½ × rise in your chance of being right) ÷ hours needed.</b> 🧮 Use the frequency table of section 3 and your own mock results. Illustrative numbers (🔮, replace with yours):</p>
+<table>
+<tr><th>Topic</th><th>Questions / paper</th><th>Your chance now → after study</th><th>Hours</th><th>Marks per hour</th></tr>
+<tr><td>A: frequent, half-known</td><td>4</td><td>40% → 80%</td><td>6</td><td><b>0.133</b></td></tr>
+<tr><td>C: very frequent, mostly known</td><td>8</td><td>60% → 75%</td><td>10</td><td>0.060</td></tr>
+<tr><td>B: rare, hard</td><td>1</td><td>30% → 90%</td><td>8</td><td>0.038</td></tr>
+</table>
+<p>The rare, glamorous topic B gives a third of the return of A. Weak-but-frequent topics come first; strong topics need only maintenance; rare hard topics come last (and the last-15-day plan in section 16 already follows this order).</p>
+
+<h2>19. The New-Question Playbook: What to Do With a Question You Have Never Seen</h2>
+
+<div class="callout ta" lang="ta"><div><span class="ct">எளிய தமிழில்</span><p>புதிய கேள்வி வந்தால் பதற வேண்டாம். ஆறு படிகள்: 1) கேள்வி எந்த வகை என்று பாருங்கள். 2) கேள்வியின் முக்கிய வினைச்சொல்லை (NOT, wrong, correct) வட்டமிடுங்கள். 3) உங்களுக்குத் தெரிந்த ஒரு உண்மையுடன் இணையுங்கள். 4) 75% உறுதியுடன் தவறு என்று தெரிந்தவற்றை நீக்குங்கள். 5) மீதமுள்ளவற்றில் சிறந்ததைத் தேர்ந்து ஷேடு செய்யுங்கள். 6) சந்தேகம் இருந்தால் குறியிட்டுப் பிறகு திரும்பி வாருங்கள்.</p></div></div>
+
+<h3>The six-step triage (about 45 seconds for a new question)</h3>
+<table>
+<tr><th>Step</th><th>What you do</th><th>Why (the maths)</th></tr>
+<tr><td><b>1. Sort</b></td><td>Name the type in 3 seconds: fact · concept · calculation · reasoning puzzle · language rule · statement/match.</td><td>The type tells you which tool (anchor, derive, compute, rule, elimination) has the highest success chance.</td></tr>
+<tr><td><b>2. Read the verb</b></td><td>Circle NOT / except / wrong / incorrect / correct. Read the stem once <i>before</i> the options.</td><td>A reversed condition turns a 90% sure answer into a sure miss. 📊 statement and wrong-pair items were 22 of 80 GK questions in 2025 (section 14).</td></tr>
+<tr><td><b>3. Link</b></td><td>Connect the question to anything you do know: same topic, same place, same period, same formula, same unit.</td><td>One anchor fact halves the options (section 18).</td></tr>
+<tr><td><b>4. Cut</b></td><td>Strike only what you can prove wrong: wrong unit, impossible size, wrong category, wrong century, wrong state. Apply the 75% rule.</td><td>Unreliable cuts do worse than a blind guess.</td></tr>
+<tr><td><b>5. Bet</b></td><td>Among the survivors use the "tie-breakers" below, then shade. Never leave the OMR row empty if there is no deduction.</td><td>+0.125 marks per blank at worst.</td></tr>
+<tr><td><b>6. Mark</b></td><td>If the bet is below about 50% and time remains, mark it for the second pass; if you have already spent 90 seconds, stop.</td><td>Marks per minute: a long fight over one question costs several others.</td></tr>
+</table>
+
+<h3>Five worked examples (original questions, solved by method, not by memory)</h3>
+<div class="callout tip"><div><span class="ct">1. Unknown fact: bridge from something you know</span>
+<p>"The Hirakud Dam is built across the river: (A) Godavari (B) Mahanadi (C) Krishna (D) Cauvery". Suppose Hirakud is unfamiliar. Link: the name sounds eastern, and you remember Odisha's main river is the Mahanadi. Cut: Cauvery is a southern river (TN / Karnataka), Krishna is mostly Maharashtra–Karnataka–Andhra. 2 cuts at about 85% each → 0.72 ÷ 2 = 36% before the Odisha link, and well above 60% with it. Answer: <b>B (Mahanadi)</b>.</p></div></div>
+<div class="callout tip"><div><span class="ct">2. Unknown concept: derive it from a formula you know</span>
+<p>"The SI unit of Planck's constant h is: (A) J/s (B) J·s (C) J·m (D) J/m". You may never have memorised it. Link: photon energy E = hν. So h = E/ν. E is in joules, ν in 1/s, so h = J ÷ (1/s) = <b>J·s (B)</b>. Units and formulas let you derive facts that were never memorised. (Use the same trick for the unit of power, pressure, resistivity and specific heat.)</p></div></div>
+<div class="callout tip"><div><span class="ct">3. Unknown calculation: estimate first, then verify cheaply</span>
+<p>"A train 150 m long crosses a pole in 10 s. Its speed in km/h is: (A) 36 (B) 54 (C) 72 (D) 90". Speed = 150 ÷ 10 = 15 m/s. To convert, multiply by 18/5: 15 × 18/5 = <b>54 (B)</b>. Second route as a check: 1 m/s = 3.6 km/h, so 15 × 3.6 = 54. Two routes agree, so it is safe to move on. See "casting out nines" in section 20 for multiplication checks.</p></div></div>
+<div class="callout tip"><div><span class="ct">4. New reasoning format: find the shared element</span>
+<p>"In a code, 'blue sky' = 'sa ki', 'sky high' = 'ki mo', 'high tide' = 'mo ru'. What is the code for 'tide'?" The word in two sentences is the same code: sky = ki (first and second), high = mo (second and third). In the third sentence 'high' = mo, so 'tide' = <b>ru</b>. Whenever a format is new, ask "which element repeats?".</p></div></div>
+<div class="callout tip"><div><span class="ct">5. Tamil grammar you have not seen: classify before you recall</span>
+<p>Read all four options and ask what kind of difference the question is built on: a category (திணை / பால் / எண்), a spelling pattern (ர / ற, ன / ண / ந), or a meaning pair. Three options usually share a property and one does not (look-alike distractors, section 14). Cut the three that behave alike when the stem asks for the odd one; otherwise cut the one that breaks the rule. Then check against the rules in the Tamil Grammar tables (section 9 and study page 02).</p></div></div>
+
+<h3>Tie-breakers when you truly have no clue (and how weak they are)</h3>
+<p>The table below uses the real papers. These effects are small. Use them <b>only</b> when you have no clue at all, never over a real reason.</p>
+<table>
+<tr><th>Rule of thumb</th><th>What the real papers show 📊</th><th>Verdict</th></tr>
+<tr><td>Prefer the answer letter that was more common</td><td>Across 585 questions the key letters were A 163, B 140, C 167, D 115 (A 27.9%, B 23.9%, C 28.5%, D 19.7%). Main papers alone (420): A 121, B 101, C 117, D 81 (D = 19.3%). Pure chance is 25% each.</td><td>D was <b>under-used</b> (statistically unlikely to be chance: p ≈ 0.008 for all, 0.024 for Main). But setters change; the edge is tiny: about +0.015 marks per blind guess. Tie-breaker only: lean A or C over D.</td></tr>
+<tr><td>"The answer can't be the same letter again"</td><td>An answer had the same letter as the question before it in 146 of 580 cases (25.2%); chance is 25%.</td><td>No streak pattern. <b>Do not avoid a letter because it "came last time"</b>.</td></tr>
+<tr><td>Pick the longest option</td><td>Where one option was uniquely longest (236 questions), it was correct 73 times (30.9%).</td><td>Weak tilt (+6 points over chance). Useful only as a final tie-break.</td></tr>
+<tr><td>Look-alike pair: the answer is one of the twins</td><td>Where two options were near-identical text (205 questions), the answer was in the twin pair 113 times (55%; chance 50%).</td><td>No real edge. Treat twins as "must read letter by letter", not as "pick one".</td></tr>
+<tr><td>Numerical options: pick a middle value</td><td>In the 73 numerical questions with four distinct numeric options, the answer was the 2nd or 3rd smallest in 44 (60.3%; chance 50%).</td><td>Weak but consistent with how setters build wrong options around the right one. Use after you have tried an estimate.</td></tr>
+<tr><td>"All / both / none of the above"</td><td>15 questions had such an option; it was the answer in 3 (20%).</td><td>Not a safe default. Check each part.</td></tr>
+</table>
+<div class="callout note"><div><span class="ct">Honest conclusion</span><p>There is no hidden trick in the key. At best, blind guessing gains a fraction of a mark. The real gains in this handbook come from <b>knowledge, anchors, elimination you can prove, and time control</b>. Anything that sounds like a magic rule ("C is always right when…") is not supported by 585 real questions.</p></div></div>
+
+<h2>20. Wow-Factor Toolkit: Techniques Most Candidates Never Use</h2>
+
+<h3>1. The three-colour first pass</h3>
+<table>
+<tr><th>Colour</th><th>Meaning</th><th>Rule</th></tr>
+<tr><td>🟢 Green</td><td>I know it or can finish in about 40 s</td><td>Answer and shade at once.</td></tr>
+<tr><td>🟡 Amber</td><td>Doable with 1–3 minutes (calculation, set, long statement)</td><td>Make a small tick next to the question number in the booklet (if the instructions allow marks there); shade your best current guess now so the row is never blank.</td></tr>
+<tr><td>🔴 Red</td><td>No path after 90 s</td><td>Guess by elimination, shade, mark, never return before the amber ones.</td></tr>
+</table>
+<p>Shading a provisional answer immediately is the safest policy: it removes the end-of-paper panic and the risk of leaving a row empty. 🔮</p>
+
+<h3>2. Cover the options</h3>
+<p>For recall questions (facts, dates, places), read the stem, cover the options with your hand or the answer sheet, and say the answer in your mind first. Then look. This blocks the pull of a clever wrong option and tests real recall. If your own answer is among the options, take it.</p>
+
+<h3>3. Casting out nines and other 10-second checks</h3>
+<table>
+<tr><th>Check</th><th>How</th><th>Example</th></tr>
+<tr><td>Digit sum (mod 9) for + − ×</td><td>Reduce each number to the sum of its digits until one digit remains; do the same operation on the digits; the result must match the answer's digit sum.</td><td>47 × 36 = 1692. 47 → 11 → 2; 36 → 9 → 0; so the product ≡ 0. 1692 → 18 → 0 ✓. A wrong option 1682 → 17 → 8 ✗.</td></tr>
+<tr><td>Last digit</td><td>The last digit of a product depends only on the last digits.</td><td>The product of …7 and …6 ends in 2.</td></tr>
+<tr><td>Size and sign</td><td>Round to 1–2 digits and compare with the options.</td><td>29 × 51 ≈ 30 × 50 = 1500, so an option near 15 or 150 is out.</td></tr>
+<tr><td>Units and dimensions</td><td>Result must carry the unit asked for.</td><td>Speed in km/h cannot come out as a pure 15.</td></tr>
+</table>
+<p>🧮 Digit-sum checks catch most slips but not a swap of two digits, nor an error that is a multiple of 9, so use them with a size check.</p>
+
+<h3>4. The mistake autopsy (the most valuable 15 minutes you will spend)</h3>
+<p>After every mock or topic test, label each wrong or guessed answer with one cause:</p>
+<table>
+<tr><th>Cause</th><th>Fix</th></tr>
+<tr><td>Never studied</td><td>Add to the weekly topic list; read the study page once more.</td></tr>
+<tr><td>Studied but forgot</td><td>Flashcard it; revise on the spaced schedule (technique 7).</td></tr>
+<tr><td>Misread (NOT, except, units)</td><td>Circle the verb; slow the first 10 seconds.</td></tr>
+<tr><td>Fell for a trap (look-alike option)</td><td>Write the twin pair in your trap notebook.</td></tr>
+<tr><td>Calculation slip</td><td>Use the checks above; write steps vertically.</td></tr>
+<tr><td>Ran out of time</td><td>Practise the 90-second cap and the colour system.</td></tr>
+</table>
+<p>Count the causes each week. The biggest bucket is your next week's plan. This is how weak candidates become strong ones in a month.</p>
+
+<h3>5. Think like the question-setter</h3>
+<p>For every fact you study, ask: "How could a paper turn this into a wrong pair, a look-alike pair, a statement with an absolute word, or a match?" Then write that question yourself in one line. The patterns in sections 4 and 5 are exactly what real papers did, so you are rehearsing the exam itself. Setters also like the 'neighbour' error (right fact, wrong district or century): train yourself to check the <i>neighbour</i> of every fact.</p>
+
+<h3>6. Read both languages</h3>
+<p>The question paper carries Tamil and English versions for the GK and reasoning parts. If a stem is confusing, read the other language: the wording often makes the intended meaning clear (🔮 advice; the communication-skill items are single-language, so this does not apply there).</p>
+
+<h3>7. Spaced recall beats re-reading</h3>
+<p>Testing yourself and spreading revision over time are two of the best-supported learning methods in cognitive science (the "testing effect" and the "spacing effect"). A practical schedule: revise a new topic after <b>1 day, 3 days, 7 days, 21 days, 60 days</b> (🔮 a common heuristic, not an exact law). On the site use Revise mode, the flashcards page and the dashboard's due list. Close the book and recall first; only then look.</p>
+
+<h3>8. Interleave</h3>
+<p>Instead of studying one subject for four hours, mix: for example, 40 min Polity + 40 min numericals + 40 min Tamil grammar + 40 min geography. Mixed practice feels harder but trains you to pick the right method, which is what a mixed exam demands. Keep one block of single-topic study for new, difficult chapters.</p>
+
+<h3>9. If-then plans (pre-decide the hard moments)</h3>
+<table>
+<tr><th>If…</th><th>Then…</th></tr>
+<tr><td>I am stuck for 90 seconds</td><td>I eliminate, shade, mark, and move on.</td></tr>
+<tr><td>The first 10 questions all look unfamiliar</td><td>I take 3 slow breaths; I remind myself the paper has about 140 questions and that unfamiliar-looking items are still solvable by method (section 19).</td></tr>
+<tr><td>I find my answer is not among the options</td><td>I re-read the stem for a missed word, re-check the units, then take the nearest option by elimination.</td></tr>
+<tr><td>I want to change an answer</td><td>I change it only if I can name the specific mistake. A vague doubt is not a reason.</td></tr>
+<tr><td>Ten minutes remain</td><td>I stop solving and audit the OMR: every row has exactly one bubble.</td></tr>
+</table>
+
+<h3>10. Full-dress rehearsals</h3>
+<ul>
+<li>Take a full mock (the site's Paper-01…10, and the real 2022, 2023 and 2025 papers) at the same time of day as the real exam, on paper, with a pen and no phone. 🔮</li>
+<li>Shade a printed answer sheet instead of clicking, at least for two mocks: shading speed and neatness are skills.</li>
+<li>Alternate "knowledge" mocks (full time) with "speed" mocks (30 questions in 30 minutes).</li>
+<li>Take the three real papers <b>last</b> (the final 30 days): they are the best predictor of the true style.</li>
+</ul>
+
+<h3>11. Slow-learner and fast-learner variants</h3>
+<table>
+<tr><th>If you…</th><th>Do this</th></tr>
+<tr><td>Learn slowly or are returning after a gap</td><td>Master the high-priority topics only (section 6). Use Learn mode (Tamil explanations on). Daily: 20 questions with the autopsy habit. Aim for solid 90% of S-tagged answers rather than breadth.</td></tr>
+<tr><td>Learn fast</td><td>Finish the 60-day plan, then spend the saved days on the booster pages 15–21, three real papers and the calibration record.</td></tr>
+<tr><td>Strong in GK, weak in reasoning</td><td>Give reasoning 60% of your daily time: it rewards method, and the marks are easy to gain (section 8 and study pages 10, 11, 14).</td></tr>
+<tr><td>Strong in numbers, weak in Tamil / English</td><td>Switch to short daily sessions of grammar rules (page 20 for English, page 02 for Tamil): rule-based questions repay quickly.</td></tr>
+</table>
+
+<h2>21. Exam Day and the Week Before</h2>
+
+<h3>Last 7 days</h3>
+<ul>
+<li>No new topics after day 3 before the exam. Revise your trap notebook, formula sheet and flashcards (section 17).</li>
+<li>One full mock on day 5, with a full autopsy; a half mock on day 3; light recall on day 1.</li>
+<li>Check the hall ticket: venue, time, reporting time, the list of allowed items, photo ID. Visit or plan the route. 🏛️ rules differ by notification; follow yours.</li>
+<li>Fix sleep timing a week ahead. A tired mind misreads "NOT".</li>
+</ul>
+
+<h3>In the hall: a fixed routine</h3>
+<ol>
+<li>Fill the details and the series carefully (a wrong or missing series can leave the sheet unevaluated 📊, section 15).</li>
+<li>Skim the booklet for printing faults; ask the invigilator at once if pages are missing.</li>
+<li>Follow the clock plan of section 15. Do English and short rule-based items first for momentum.</li>
+<li>Shade each answer as you go (do not postpone it to the end).</li>
+<li>Apply the six-step triage to every unfamiliar question; apply the 90-second cap.</li>
+<li>In the last 10 minutes: audit the OMR, then guess every blank by elimination.</li>
+</ol>
+
+<div class="callout warn"><div><span class="ct">What not to do</span><ul>
+<li>Do not argue with a question after 90 seconds.</li>
+<li>Do not "balance" the answer letters (no streak rule; section 19).</li>
+<li>Do not change an answer on feeling alone.</li>
+<li>Do not discuss answers with others during any break; it only raises anxiety and cannot change the paper.</li>
+<li>Do not trust magic tricks (for example "C is the most common"): the real papers do not support them.</li>
+</ul></div></div>
+
+<h2>22. One-Page Decision Card (print this)</h2>
+<table>
+<tr><th>Situation</th><th>Decision</th></tr>
+<tr><td>I know it</td><td>Shade it, move on (aim: under 40 s).</td></tr>
+<tr><td>New question, I can name its type</td><td>Run the six steps: Sort → Read the verb → Link → Cut (≥ 75% sure only) → Bet → Mark.</td></tr>
+<tr><td>Two options left</td><td>You have 50%: shade, mark if time remains.</td></tr>
+<tr><td>Statement I / II or match</td><td>Find one certain fact; it halves the options.</td></tr>
+<tr><td>Calculation</td><td>Estimate size and unit, solve, check with digit sum or a second route.</td></tr>
+<tr><td>No information at all</td><td>Shade a tie-breaker (A or C over D; a middle numeric value; the longest option), never a blank (unless negative marking applies).</td></tr>
+<tr><td>90 seconds gone</td><td>Shade, mark, move on.</td></tr>
+<tr><td>Last 10 minutes</td><td>OMR audit; fill blanks.</td></tr>
+<tr><td>Negative marking in the notification</td><td>Attempt only if your chance is above the break-even (25% for a ⅓ deduction).</td></tr>
+</table>
+<div class="callout memory"><div><span class="ct">Remember</span><p><b>Anchor, cut only what you can prove, bet, move.</b> Score = Σ (chance × ½). Raise the chances by study; protect them with method; never waste minutes on one question.</p></div></div>

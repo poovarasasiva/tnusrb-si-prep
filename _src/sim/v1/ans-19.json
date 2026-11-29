@@ -1,0 +1,778 @@
+[
+ {
+  "id": "09-001",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-002",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-003",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-004",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-005",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-006",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-007",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-008",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-009",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-010",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-011",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-012",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-013",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-014",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-015",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-016",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-017",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-018",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-019",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-020",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-021",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-022",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-023",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-024",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-025",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-026",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-027",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-028",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-029",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-030",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-031",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-032",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-033",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Post-cutoff fact; repo level unverifiable"
+ },
+ {
+  "id": "09-034",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-035",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-036",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-037",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-038",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-039",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-040",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-041",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-042",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-043",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-044",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-045",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-046",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-047",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-048",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-049",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-050",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-051",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-052",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-053",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-054",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-055",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-056",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-057",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-058",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-059",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-060",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-061",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-062",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-063",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-064",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-065",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-066",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-067",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-068",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-069",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Post-cutoff; target figure unverifiable"
+ },
+ {
+  "id": "09-070",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-071",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-072",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-073",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-074",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-075",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-076",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-077",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-078",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-079",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-080",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-081",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-082",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-083",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-084",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-085",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Post-cutoff; renaming unverifiable"
+ },
+ {
+  "id": "09-086",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-087",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-088",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-089",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-090",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-091",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-092",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-093",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-094",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-095",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Post-cutoff; state unverifiable"
+ },
+ {
+  "id": "09-096",
+  "pick": "C",
+  "flag": "flaw",
+  "note": "Post-cutoff; appointee unverifiable"
+ },
+ {
+  "id": "09-097",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Post-cutoff; appointee unverifiable"
+ },
+ {
+  "id": "09-098",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-099",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-100",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-101",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-102",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Post-cutoff; seat count unverifiable"
+ },
+ {
+  "id": "09-103",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-104",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Post-cutoff; new governor unverifiable"
+ },
+ {
+  "id": "09-105",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-106",
+  "pick": "C",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-107",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-108",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-109",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-110",
+  "pick": "C",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-111",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-112",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-113",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-114",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "BRICS member count ambiguous (10 full members; Saudi Arabia status unclear)"
+ },
+ {
+  "id": "09-115",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-116",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-117",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-118",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-119",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-120",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-121",
+  "pick": "C",
+  "flag": "flaw",
+  "note": "Post-cutoff; 2026 laureate unverifiable"
+ },
+ {
+  "id": "09-122",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-123",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-124",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-125",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-126",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-127",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-128",
+  "pick": "D",
+  "flag": "flaw",
+  "note": "Depends on whether any 2025/2026 Bharat Ratna conferred; unverifiable"
+ },
+ {
+  "id": "09-129",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-130",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-131",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-132",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-133",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-134",
+  "pick": "C",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-135",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-136",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Post-cutoff; medal count unverifiable"
+ },
+ {
+  "id": "09-137",
+  "pick": "A",
+  "flag": "flaw",
+  "note": "Post-cutoff; unverifiable"
+ },
+ {
+  "id": "09-138",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-139",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-140",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-141",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-142",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-143",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-144",
+  "pick": "B",
+  "flag": "flaw",
+  "note": "Post-cutoff; GHI 2026 rank unverifiable"
+ },
+ {
+  "id": "09-145",
+  "pick": "C",
+  "flag": "ok"
+ },
+ {
+  "id": "09-146",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-147",
+  "pick": "D",
+  "flag": "ok"
+ },
+ {
+  "id": "09-148",
+  "pick": "B",
+  "flag": "ok"
+ },
+ {
+  "id": "09-149",
+  "pick": "A",
+  "flag": "ok"
+ },
+ {
+  "id": "09-150",
+  "pick": "C",
+  "flag": "ok"
+ }
+]

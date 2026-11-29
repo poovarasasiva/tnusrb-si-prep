@@ -1,0 +1,842 @@
+[
+ {
+  "id": "GK-1",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Magnetic flux: SI unit weber (Wb) ; CGS unit maxwell. Magnetic field (flux density) B: SI unit tesla (T = Wb m⁻²); CGS unit gauss; 1 T = 10⁴ G."
+ },
+ {
+  "id": "GK-2",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Sound is a mechanical, longitudinal wave made by vibrating bodies. It needs a medium and cannot travel through vacuum. It is fastest in solids, slower in liquids and slowest in gases."
+ },
+ {
+  "id": "GK-3",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "A capacitor stores charge: Q = CV, unit farad. Used in ceiling-fan starters, camera flash, tuning circuits; capacitive touch screens and some keyboards sense a change in capacitance"
+ },
+ {
+  "id": "GK-4",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "If light inside a denser medium hits the surface at more than the critical angle , it is totally reflected"
+ },
+ {
+  "id": "GK-5",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Escape velocity from Earth = 11.2 km/s. Orbital velocity close to Earth's surface ≈ 7.9 km/s (≈ 8 km/s)."
+ },
+ {
+  "id": "GK-6",
+  "pick": "A",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-7",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "GK-8",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "GK-9",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-10",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Seismograph Records earthquake waves Fathometer (echo sounder) Depth of the sea SONAR Locates underwater objects"
+ },
+ {
+  "id": "GK-11",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-12",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "17 Cl Chlorine / குளோரின் 35.5 2, 8, 7 Halogen 18 Ar Argon / ஆர்கான்"
+ },
+ {
+  "id": "GK-13",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "GK-14",
+  "pick": "A",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-15",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Mercury Cinnabar HgS Tin Cassiterite (tinstone) SnO₂ Silver Argentite (silver glance) Ag₂S Sodium Rock salt"
+ },
+ {
+  "id": "GK-16",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-17",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-18",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "GK-19",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Mitochondria Power house – aerobic respiration, ATP Krebs cycle in the matrix; has own DNA"
+ },
+ {
+  "id": "GK-20",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Pancreas – islets of Langerhans Insulin (β-cells), glucagon (α-cells) Insulin lowers blood sugar; glucagon raises it Insulin lack → diabetes mellitus"
+ },
+ {
+  "id": "GK-21",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Dengue / Chikungunya Dengue / chikungunya viruses Blood (platelets fall) / joints Aedes aegypti mosquito (day-biter, clean stagnant water)"
+ },
+ {
+  "id": "GK-22",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Universal donor is strictly O negative; universal recipient AB positive. In MCQs \"O\" and \"AB\" are enough unless Rh is mentioned."
+ },
+ {
+  "id": "GK-23",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-24",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-25",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-26",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "B12 Water Cyanocobalamin (contains cobalt) Milk, egg, meat, fish (animal foods) Pernicious anaemia Fatigue, nerve damage"
+ },
+ {
+  "id": "GK-27",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Retina: rods (dim light, black-and-white vision) and cones (bright light, colour). Rhodopsin in rods needs vitamin A – deficiency causes night blindness."
+ },
+ {
+  "id": "GK-28",
+  "pick": "A",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-29",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Ramsar Convention on wetlands: signed 2 February 1971 at Ramsar, Iran (World Wetlands Day 2 Feb)."
+ },
+ {
+  "id": "GK-30",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Bandipur, Nagarhole Karnataka Tigers, elephants (part of Nilgiri Biosphere) Dachigam J&K Hangul (Kashmir stag) Hemis"
+ },
+ {
+  "id": "GK-31",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Montreal Protocol 1987 Phase out ozone-depleting substances (CFCs); Kigali Amendment (2016) – phase down HFCs"
+ },
+ {
+  "id": "GK-32",
+  "pick": "A",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-33",
+  "pick": "B",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-34",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-35",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-36",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Tropic of Cancer crosses 8 states : Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram."
+ },
+ {
+  "id": "GK-37",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Trimbakeshwar near Nashik. Mahabaleshwar – Krishna; Amarkantak – Narmada/Son; Talakaveri – Kaveri."
+ },
+ {
+  "id": "GK-38",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "From basalt (Deccan lava); clayey, holds moisture, cracks when dry (\"self-ploughing\"); rich in lime, iron, magnesia, potash"
+ },
+ {
+  "id": "GK-39",
+  "pick": "B",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-40",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-41",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Highest peak of TN: Doddabetta (2,637 m, Nilgiris). Hill stations: Ooty (Udhagamandalam) – \"Queen of"
+ },
+ {
+  "id": "GK-42",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Thamirabarani Pothigai hills (Agasthiyarkoodam) Tirunelveli → Thoothukudi → Gulf of Mannar; perennial Papanasam , Manimuthar"
+ },
+ {
+  "id": "GK-43",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Yercaud – \"Jewel of the South\" / \"Poor Man's Ooty\" ( Shevaroy hills , Salem); Yelagiri (Tirupattur district); Kolli hills (Namakkal"
+ },
+ {
+  "id": "GK-44",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Mettur (Stanley Reservoir, Salem, 1934); Kallanai (Grand Anicut) – Karikala Chola; Mukkombu; Lower Anicut Bhavani"
+ },
+ {
+  "id": "GK-45",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Pulicat (AP–TN) is second; Wular is a freshwater lake. 9. The southernmost (outer) range of"
+ },
+ {
+  "id": "GK-46",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Aralvaimozhi Tamil Nadu Southern end of Western Ghats, Kanyakumari district; strong winds → Muppandal wind farms"
+ },
+ {
+  "id": "GK-47",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Lothal Bhogavo – Gujarat Dockyard, bead-making Kalibangan Ghaggar – Rajasthan Ploughed field, fire altars Dholavira"
+ },
+ {
+  "id": "GK-48",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-49",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Wandiwash (Vandavasi) 1760 – Eyre Coote defeated Count de Lally ; Pondicherry fell 1761 Treaty"
+ },
+ {
+  "id": "GK-50",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "\"Poona Pact was signed between?\" → Gandhi (through Malaviya and others) and Ambedkar."
+ },
+ {
+  "id": "GK-51",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "After 1857, the Government of India Act 1858 gave the title Viceroy as the Crown's representative (Canning)."
+ },
+ {
+  "id": "GK-52",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "985–1014 – Rajaraja I; Kandalur Salai; northern Sri Lanka; Maldives; Big Temple completed 1010"
+ },
+ {
+  "id": "GK-53",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Palayakkarar Resistance & the Vellore Mutiny (1755–1806) High priority Samacheer 10th Std Social Science –"
+ },
+ {
+  "id": "GK-54",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Periyar (Vaikom, Self-Respect, script reform), Ayothee Thass, and Tamil freedom fighters (V.O.C., Bharati, Kattabomman, Velu"
+ },
+ {
+  "id": "GK-55",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "86th (2002) Art 21A (free and compulsory education 6–14); Art 45 changed; FD 51A(k)"
+ },
+ {
+  "id": "GK-56",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Fundamental Duties (added by 42nd Amdt, 1976) follow the former USSR model."
+ },
+ {
+  "id": "GK-57",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Nominated members and Legislative Council members do NOT vote. Qualifications (Art 58): citizen, 35 years"
+ },
+ {
+  "id": "GK-58",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Attorney General of India 76 Qualified to be an SC judge; holds office during President's pleasure"
+ },
+ {
+  "id": "GK-59",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Art 40 (DPSP) asked States to organise village panchayats; the 73rd Amendment (1992) gave Panchayats constitutional status ( Part IX, 11th Schedule – 29 subjects )"
+ },
+ {
+  "id": "GK-60",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Certiorari / நெறிமுறை உணர்த்தும் நீதிப்பேராணை \"To be certified / informed\" Higher court quashes an order already passed by a lower court/tribunal without jurisdiction"
+ },
+ {
+  "id": "GK-61",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "10th Anti-defection (disqualification on ground of defection) Added by 52nd Amdt, 1985"
+ },
+ {
+  "id": "GK-62",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "Art 40 (DPSP) asked States to organise village panchayats; the 73rd Amendment (1992) gave Panchayats constitutional status"
+ },
+ {
+  "id": "GK-63",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "nationalised 1 Jan 1949 ; HQ first in Kolkata, moved to Mumbai in 1937."
+ },
+ {
+  "id": "GK-64",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-65",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Match plan number with model/theme: 2nd–Mahalanobis, 5th–Garibi Hatao, 8th–HRD. How it's asked Statement I/II: \"I:"
+ },
+ {
+  "id": "GK-66",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "It was replaced on 1 January 2015 by NITI Aayog (National Institution for Transforming India), a think tank"
+ },
+ {
+  "id": "GK-67",
+  "pick": "A",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-68",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-69",
+  "pick": "A",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-70",
+  "pick": "A",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-71",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "D. Gukesh Chess; became World Champion in December 2024 aged 18 Abhinav Bindra Shooting; India's"
+ },
+ {
+  "id": "GK-72",
+  "pick": "A",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-73",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Group Captain Shubhanshu Shukla flew on Axiom-4 – first Indian to visit the International Space Station."
+ },
+ {
+  "id": "GK-74",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "ILO, WTO, UNHCR, WMO, ITU, WIPO Geneva WWF Gland, Switzerland IMF, World Bank Washington D.C."
+ },
+ {
+  "id": "GK-75",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Indian Nobel laureates Rabindranath Tagore (Literature 1913, Gitanjali; first Asian), C.V. Raman (Physics 1930), H.G."
+ },
+ {
+  "id": "GK-76",
+  "pick": "C",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "GK-77",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "largest lake – Caspian Sea; deepest lake – Baikal; largest freshwater lake by area – Superior"
+ },
+ {
+  "id": "GK-78",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "Myanmar Kyat Naypyidaw Vietnam Dong Hanoi Exam points Sri Lanka's currency is the Sri Lankan"
+ },
+ {
+  "id": "GK-79",
+  "pick": "B",
+  "basis": "C",
+  "evidence": "First recipients (1954): C. Rajagopalachari, S. Radhakrishnan, C.V. Raman (all Tamils). First posthumous: Lal Bahadur"
+ },
+ {
+  "id": "GK-80",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "World's highest waterfall: Angel Falls (Venezuela). India: Kunchikal (Karnataka) is highest; Jog Falls on the"
+ },
+ {
+  "id": "PSY-81",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-82",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "Benevolent kind malevolent நன்மை செய்யும் Blunt dull sharp மழுங்கிய Bold brave timid துணிச்சலான Brief short"
+ },
+ {
+  "id": "PSY-83",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-84",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "Burn the midnight oil work or study late at night Bury the hatchet make peace"
+ },
+ {
+  "id": "PSY-85",
+  "pick": "D",
+  "basis": "C",
+  "evidence": "One who speaks two languages Bilingual One who speaks many languages Polyglot"
+ },
+ {
+  "id": "PSY-86",
+  "pick": "A",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-87",
+  "pick": "C",
+  "basis": "C",
+  "evidence": "since = point, for = period absconding since two weeks absconding for two weeks"
+ },
+ {
+  "id": "PSY-88",
+  "pick": "D",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-89",
+  "pick": "A",
+  "basis": "C",
+  "evidence": "prefer tea to coffee superior / inferior to senior / junior to"
+ },
+ {
+  "id": "PSY-90",
+  "pick": "B",
+  "basis": "G",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-91",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-92",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-93",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-94",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-95",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-96",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-97",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-98",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-99",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-100",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-101",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-102",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-103",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-104",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-105",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-106",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-107",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-108",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-109",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-110",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-111",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-112",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-113",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-114",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-115",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-116",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-117",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-118",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-119",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-120",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-121",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-122",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-123",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-124",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-125",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-126",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-127",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-128",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-129",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-130",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-131",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-132",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-133",
+  "pick": "B",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-134",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-135",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-136",
+  "pick": "A",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-137",
+  "pick": "C",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-138",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-139",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ },
+ {
+  "id": "PSY-140",
+  "pick": "D",
+  "basis": "M",
+  "evidence": ""
+ }
+]

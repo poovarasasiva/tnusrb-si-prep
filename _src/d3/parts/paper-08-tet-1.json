@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – ஐகாரக் குறுக்கம் / ஔகாரக் குறுக்கம்",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: ஐகாரக் குறுக்கம் சொல்லின் முதலில் ஒன்றரை மாத்திரையும், இடையிலும் கடையிலும் ஒரு மாத்திரையும் பெறும்.\nகூற்று 2: ஔகாரக் குறுக்கம் சொல்லின் முதல், இடை, கடை ஆகிய மூன்று இடங்களிலும் வரும்.",
+  "q_en": "Statement 1: Aikara-kurukkam has 1½ maatthirai at the beginning of a word and 1 in the middle/end. Statement 2: Aukara-kurukkam occurs at the beginning, middle and end of a word.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "A",
+  "exp_en": "Statement 1 is the textbook rule. Statement 2 is wrong: aukara-kurukkam occurs only at the beginning of a word (e.g. ஔவை) and gets 1½ maatthirai.",
+  "exp_ta": "கூற்று 1 சரி. ஔகாரக் குறுக்கம் சொல்லின் முதலில் மட்டுமே வரும் (எ.கா. ஔவை); ஆகவே கூற்று 2 தவறு."
+ },
+ {
+  "n": 2,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – குற்றியலுகர வகைகள்",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) நாகு\nb) எஃகு\nc) வரகு\nd) பாக்கு\n1) வன்தொடர்க் குற்றியலுகரம்\n2) நெடில்தொடர்க் குற்றியலுகரம்\n3) உயிர்த்தொடர்க் குற்றியலுகரம்\n4) ஆய்தத்தொடர்க் குற்றியலுகரம்",
+  "q_en": "Match the words with the type of kutriyalukaram:\na) naaku b) ekku c) varaku d) paakku\n1) vanthodar 2) nedilthodar 3) uyirthodar 4) aaythathodar",
+  "o_ta": [
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "o_en": [
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "ans": "C",
+  "exp_en": "நாகு – long vowel before கு (nedil); எஃகு – aaytham before கு; வரகு – ர (vowel-bearing) before கு (uyir); பாக்கு – hard consonant க் before கு (van).",
+  "exp_ta": "நாகு – நெடில்தொடர்; எஃகு – ஆய்தத்தொடர்; வரகு – உயிர்த்தொடர் (ர = ர்+அ); பாக்கு – வன்தொடர் (க் என்ற வல்லின மெய்யை அடுத்து வருவதால்)."
+ },
+ {
+  "n": 3,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – குற்றியலிகரம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "நாகு + யாது → நாகியாது. இதில் 'கி' குற்றியலிகரமாக ஒலிப்பதற்குக் காரணம் யாது?",
+  "q_en": "naaku + yaathu → naakiyaathu. Why is 'ki' here a kutriyalikaram?",
+  "o_ta": [
+   "ஆய்த எழுத்தின் முன் உயிர் எழுத்து வருதல்",
+   "ஐகாரம் சொல்லின் இடையில் வருதல்",
+   "குற்றியலுகர ஈற்றுச் சொல்லின் முன் யகர முதல் சொல் வருதல்",
+   "மகர ஈற்றின் முன் வகரம் வருதல்"
+  ],
+  "o_en": [
+   "A vowel follows aaytham",
+   "ஐ occurs in mid-word",
+   "A kutriyalukaram-ending word is followed by a word beginning with ய",
+   "வ follows a ம-ending word"
+  ],
+  "ans": "C",
+  "exp_en": "When a word ending in kutriyalukaram is followed by a word starting with ய, the உ changes to a shortened இ (kutriyalikaram), as in நாகியாது.",
+  "exp_ta": "குற்றியலுகரச் சொல்லின் முன் யகர முதல் சொல் வரும்போது உகரம் இகரமாகத் திரிந்து தன் மாத்திரையில் குறைந்து ஒலிக்கும்; இதுவே குற்றியலிகரம்."
+ },
+ {
+  "n": 4,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – அளபெடை வகைகள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) ஓஒதல்\nb) கெடுப்பதூஉம்\nc) உரனசைஇ\nd) எஃஃகு\n1) சொல்லிசை அளபெடை\n2) ஒற்றளபெடை\n3) செய்யுளிசை அளபெடை\n4) இன்னிசை அளபெடை",
+  "q_en": "Match the words with the type of alapedai:\na) oodhal b) keduppathoom c) uranasaii d) ekhkhu\n1) sollisai 2) otru-alapedai 3) seyyulisai 4) innisai",
+  "o_ta": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "ans": "B",
+  "exp_en": "ஓஒதல் lengthens to fill the metre (seyyulisai); கெடுப்பதூஉம் lengthens only for sweetness of sound (innisai); நசை → நசைஇ changes a noun into a verbal form (sollisai); ஃஃ is a lengthened consonant (otru-alapedai).",
+  "exp_ta": "ஓஒதல் – செய்யுளில் ஓசை நிறைக்க (செய்யுளிசை); கெடுப்பதூஉம் – இனிய ஓசைக்காக (இன்னிசை); நசைஇ – பெயர்ச்சொல் வினையெச்சமாக மாற (சொல்லிசை); எஃஃகு – மெய் அளபெடுத்தது (ஒற்றளபெடை)."
+ },
+ {
+  "n": 5,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – இன எழுத்துகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இன எழுத்துகள் தொடர்பான பொருந்தாத இணையைக் கண்டறிக.",
+  "q_en": "Find the WRONG pair of 'ina ezhuthu' (nasal – hard consonant).",
+  "o_ta": [
+   "ந் – ப்",
+   "ங் – க்",
+   "ஞ் – ச்",
+   "ண் – ட்"
+  ],
+  "o_en": [
+   "ந் – ப்",
+   "ங் – க்",
+   "ஞ் – ச்",
+   "ண் – ட்"
+  ],
+  "ans": "A",
+  "exp_en": "The correct pairs are ங்-க், ஞ்-ச், ண்-ட், ந்-த், ம்-ப், ன்-ற். So ந்-ப் is wrong; ப் pairs with ம்.",
+  "exp_ta": "சரியான இணைகள்: ங்-க், ஞ்-ச், ண்-ட், ந்-த், ம்-ப், ன்-ற். எனவே ந்-ப் பொருந்தாது; ப்-க்கு இனம் ம்."
+ },
+ {
+  "n": 6,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – எழுத்துகளின் பிறப்பு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இதழ்கள் குவிவதால் பிறக்கும் உயிர் எழுத்துகள் எவை?",
+  "q_en": "Which vowels are produced by rounding the lips?",
+  "o_ta": [
+   "இ, ஈ, எ, ஏ, ஐ",
+   "அ, ஆ",
+   "அ, இ, உ, எ, ஒ",
+   "உ, ஊ, ஒ, ஓ, ஔ"
+  ],
+  "o_en": [
+   "இ, ஈ, எ, ஏ, ஐ",
+   "அ, ஆ",
+   "அ, இ, உ, எ, ஒ",
+   "உ, ஊ, ஒ, ஓ, ஔ"
+  ],
+  "ans": "D",
+  "exp_en": "Per Nannool: அ, ஆ – opening the mouth; இ, ஈ, எ, ஏ, ஐ – tongue edge touching the gums near the teeth; உ, ஊ, ஒ, ஓ, ஔ – rounding of the lips.",
+  "exp_ta": "அ, ஆ – வாயைத் திறத்தல்; இ, ஈ, எ, ஏ, ஐ – அண்பல் அடியை நா விளிம்பு உறுதல்; உ, ஊ, ஒ, ஓ, ஔ – இதழ் குவிதல் (நன்னூல்)."
+ },
+ {
+  "n": 7,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – பகுபத உறுப்பிலக்கணம்",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "'பார்த்தனர்' என்னும் பகுபதத்தில் 'அன்' என்பது",
+  "q_en": "In the word 'paartthanar', the element 'an' is the",
+  "o_ta": [
+   "இடைநிலை",
+   "விகுதி",
+   "சாரியை",
+   "சந்தி"
+  ],
+  "o_en": [
+   "idainilai (tense marker)",
+   "viguthi (suffix)",
+   "saariyai (connective)",
+   "santhi"
+  ],
+  "ans": "C",
+  "exp_en": "பார் (root) + த் (santhi) + த் (past-tense idainilai) + அன் (saariyai) + அர் (plural suffix). 'அன்' only links, so it is saariyai.",
+  "exp_ta": "பார்த்தனர் = பார் (பகுதி) + த் (சந்தி) + த் (இறந்தகால இடைநிலை) + அன் (சாரியை) + அர் (பலர்பால் விகுதி)."
+ },
+ {
+  "n": 8,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – வினையெச்சம் (தெரிநிலை / குறிப்பு)",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "குறிப்பு வினையெச்சம் இடம்பெற்றுள்ள தொடர் எது?",
+  "q_en": "Which phrase contains a 'kurippu vinaiyecham' (implicit adverbial participle)?",
+  "o_ta": [
+   "ஓடி வந்தான்",
+   "மெல்ல நடந்தான்",
+   "படித்துச் சென்றான்",
+   "பாடிச் சிரித்தான்"
+  ],
+  "o_en": [
+   "odi vanthaan",
+   "mella nadanthaan",
+   "padiththu sendraan",
+   "paadi siriththaan"
+  ],
+  "ans": "B",
+  "exp_en": "'மெல்ல' shows manner but not action or tense, so it is a kurippu vinaiyecham. ஓடி, படித்து, பாடி show action and tense (therinilai vinaiyecham).",
+  "exp_ta": "'மெல்ல' தொழிலையோ காலத்தையோ வெளிப்படையாகக் காட்டாமல் பண்பை உணர்த்துவதால் குறிப்பு வினையெச்சம். ஓடி, படித்து, பாடி – தெரிநிலை வினையெச்சங்கள்."
+ },
+ {
+  "n": 9,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – ஆகுபெயர்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) ஊர் சிரித்தது\nb) கார் அறுத்தான்\nc) வெள்ளை அடித்தான்\nd) பொரியல் உண்டான்\n1) பண்பாகுபெயர்\n2) தொழிலாகுபெயர்\n3) இடவாகுபெயர்\n4) காலவாகுபெயர்",
+  "q_en": "Match the phrases with the type of aagupeyar:\na) oor siriththathu b) kaar aruththaan c) vellai adiththaan d) poriyal undaan\n1) panbu 2) thozhil 3) idam 4) kaalam",
+  "o_ta": [
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "o_en": [
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "ஊர் = people of the town (place); கார் = crop of the rainy season (time); வெள்ளை = white lime (quality); பொரியல் = the fried dish (action).",
+  "exp_ta": "ஊர் – ஊர் மக்கள் (இடவாகுபெயர்); கார் – கார்காலத்தில் விளைந்த பயிர் (காலவாகுபெயர்); வெள்ளை – வெண்மை நிறச் சுண்ணாம்பு (பண்பாகுபெயர்); பொரியல் – பொரித்தல் தொழிலால் ஆன உணவு (தொழிலாகுபெயர்)."
+ },
+ {
+  "n": 10,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – வேற்றுமை உருபுகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கண்' என்னும் உருபு எந்த வேற்றுமைக்கு உரியது?",
+  "q_en": "The case marker 'kan' belongs to which case (vetrumai)?",
+  "o_ta": [
+   "ஆறாம் வேற்றுமை",
+   "மூன்றாம் வேற்றுமை",
+   "ஐந்தாம் வேற்றுமை",
+   "ஏழாம் வேற்றுமை"
+  ],
+  "o_en": [
+   "Sixth case",
+   "Third case",
+   "Fifth case",
+   "Seventh case"
+  ],
+  "ans": "D",
+  "exp_en": "'கண்' denotes place (idapporul) and is the seventh-case marker. 'அது' is sixth, 'ஆல்/ஒடு' third, 'இன்/இல்' fifth.",
+  "exp_ta": "'கண்' இடப்பொருளை உணர்த்தும் ஏழாம் வேற்றுமை உருபு. அது – ஆறாம்; ஆல், ஒடு – மூன்றாம்; இன், இல் – ஐந்தாம்."
+ },
+ {
+  "n": 11,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – தொகைநிலைத் தொடர் (அன்மொழித்தொகை)",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "அன்மொழித்தொகைக்கு எடுத்துக்காட்டு எது?",
+  "q_en": "Which is an example of anmozhiththogai?",
+  "o_ta": [
+   "மலர்க்கை",
+   "செந்தாமரை",
+   "பொற்றொடி",
+   "ஊறுகாய்"
+  ],
+  "o_en": [
+   "malarkkai",
+   "senthaamarai",
+   "porrodi",
+   "oorukaai"
+  ],
+  "ans": "C",
+  "exp_en": "பொற்றொடி means 'the woman wearing gold bangles' – a word outside the phrase is implied, so it is anmozhiththogai. மலர்க்கை = uvamaiththogai, செந்தாமரை = panbuththogai, ஊறுகாய் = vinaiththogai.",
+  "exp_ta": "பொற்றொடி – பொன்னால் ஆன தொடியை அணிந்த பெண்; தொடரில் இல்லாத வேறு சொல் (பெண்) குறிப்பால் தோன்றுவதால் அன்மொழித்தொகை. மலர்க்கை – உவமைத்தொகை; செந்தாமரை – பண்புத்தொகை; ஊறுகாய் – வினைத்தொகை."
+ },
+ {
+  "n": 12,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – தொகாநிலைத் தொடர்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) கண்ணா வா\nb) வந்தான் கண்ணன்\nc) சாலச் சிறந்தது\nd) வருக வருக\n1) அடுக்குத் தொடர்\n2) விளித் தொடர்\n3) உரிச்சொல் தொடர்\n4) வினைமுற்றுத் தொடர்",
+  "q_en": "Match the phrases with the type of thogaanilai thodar:\na) kanna vaa b) vanthaan kannan c) saalach sirandhathu d) varuga varuga\n1) adukku 2) vili 3) urichol 4) vinaimutru",
+  "o_ta": [
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "o_en": [
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "ans": "B",
+  "exp_en": "கண்ணா = vocative (vili); வந்தான் (finite verb) comes first (vinaimutru thodar); சால is an urichol; வருக வருக is a repetition (adukku thodar).",
+  "exp_ta": "கண்ணா வா – விளித் தொடர்; வந்தான் கண்ணன் – வினைமுற்று முதலில் வருவதால் வினைமுற்றுத் தொடர்; சால – உரிச்சொல்; வருக வருக – அடுக்குத் தொடர்."
+ },
+ {
+  "n": 13,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – தன்வினை / பிறவினை, செய்வினை / செயப்பாட்டுவினை",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று 1: 'பாடம் ஆசிரியரால் நடத்தப்பட்டது' என்பது செய்வினை வாக்கியம்.\nகூற்று 2: 'திருந்து' என்பது தன்வினை; 'திருத்து' என்பது பிறவினை.",
+  "q_en": "Statement 1: 'The lesson was taught by the teacher' (paadam aasiriyaraal nadaththappattathu) is an active-voice sentence. Statement 2: 'thirundhu' is thanvinai and 'thiruththu' is piravinai.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "B",
+  "exp_en": "Statement 1 is wrong: with 'ஆல்' + 'படு' it is passive (seyappaattu vinai). Statement 2 is right: திருந்து (to reform oneself) is thanvinai; திருத்து (to correct another) is piravinai.",
+  "exp_ta": "'ஆல்' உருபும் 'படு' துணைவினையும் வருவதால் கூற்று 1 செயப்பாட்டுவினை வாக்கியம்; எனவே தவறு. திருந்து – தன்வினை, திருத்து – பிறவினை; கூற்று 2 சரி."
+ },
+ {
+  "n": 14,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – பிரித்து எழுதுதல்",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "'பாசிலை' – பிரித்து எழுதுக.",
+  "q_en": "Split 'paasilai' into its parts.",
+  "o_ta": [
+   "பாசி + இலை",
+   "பாசு + இலை",
+   "பசு + இலை",
+   "பசுமை + இலை"
+  ],
+  "o_en": [
+   "paasi + ilai",
+   "paasu + ilai",
+   "pasu + ilai",
+   "pasumai + ilai"
+  ],
+  "ans": "D",
+  "exp_en": "பசுமை + இலை: the 'மை' ending drops (pasu), the first vowel lengthens (paasu), the உ drops before a vowel → பாசிலை. 'பாசி' (moss) is a meaning trap.",
+  "exp_ta": "பசுமை + இலை → ஈறுபோதல் (பசு + இலை) → ஆதிநீடல் (பாசு + இலை) → உயிர்வரின் உக்குறள் மெய்விட்டோடும் (பாச் + இலை) → பாசிலை."
+ },
+ {
+  "n": 15,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – பண்புப்பெயர்ப் புணர்ச்சி விதிகள்",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "செம்மை + தமிழ் → செந்தமிழ். இப்புணர்ச்சியில் பொருந்தும் விதிகள் எவை?",
+  "q_en": "semmai + thamizh → senthamizh. Which sandhi rules apply?",
+  "o_ta": [
+   "ஈறுபோதல், முன்நின்ற மெய் திரிதல்",
+   "ஈறுபோதல், ஆதிநீடல்",
+   "ஈறுபோதல், இனமிகல்",
+   "ஈறுபோதல், தன்னொற்றிரட்டல்"
+  ],
+  "o_en": [
+   "Final 'mai' drops; preceding consonant changes",
+   "Final 'mai' drops; first vowel lengthens",
+   "Final 'mai' drops; homorganic nasal added",
+   "Final 'mai' drops; consonant doubles"
+  ],
+  "ans": "A",
+  "exp_en": "செம்மை → செம் (ஈறுபோதல்); ம் before த changes to its homorganic ந் (முன்நின்ற மெய் திரிதல்) → செந்தமிழ். No lengthening or doubling occurs.",
+  "exp_ta": "செம்மை + தமிழ் → ஈறுபோதல் (செம் + தமிழ்) → முன்நின்ற மெய் திரிதல் (ம் → ந்) → செந்தமிழ். ஆதிநீடலோ தன்னொற்றிரட்டலோ இல்லை."
+ },
+ {
+  "n": 16,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – உடம்படுமெய்",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "வகர உடம்படுமெய் பெற்றுப் புணர்ந்த சொல் எது?",
+  "q_en": "Which word is formed with the glide 'v' (vakara udambadumei)?",
+  "o_ta": [
+   "மணியடி",
+   "பூவழகு",
+   "தீயணை",
+   "கலையழகு"
+  ],
+  "o_en": [
+   "maniyadi",
+   "poovazhagu",
+   "theeyanai",
+   "kalaiyazhagu"
+  ],
+  "ans": "B",
+  "exp_en": "After இ, ஈ, ஐ the glide is ய்; after other vowels it is வ். பூ (ஊ) + அழகு → பூவழகு takes வ். The others end in இ, ஈ, ஐ and take ய்.",
+  "exp_ta": "இ, ஈ, ஐ ஈற்றின் பின் யகரமும், ஏனைய உயிர்களின் பின் வகரமும் உடம்படுமெய்யாக வரும். பூ + அழகு = பூவழகு (வ்). மணி, தீ, கலை – யகர உடம்படுமெய்."
+ },
+ {
+  "n": 17,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – சேர்த்து எழுதுதல்",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "பொன் + குடம் – சேர்த்து எழுதுக.",
+  "q_en": "Join: pon + kudam.",
+  "o_ta": [
+   "பொற்குடம்",
+   "பொன்குடம்",
+   "பொங்குடம்",
+   "பொட்குடம்"
+  ],
+  "o_en": [
+   "porkudam",
+   "ponkudam",
+   "pongudam",
+   "potkudam"
+  ],
+  "ans": "A",
+  "exp_en": "A ன் ending changes to ற் before a hard consonant: பொன் + குடம் → பொற்குடம் (like பொன் + காசு → பொற்காசு).",
+  "exp_ta": "னகர ஈறு வல்லினம் வரும்போது றகரமாகத் திரியும்: பொன் + குடம் → பொற்குடம் (திரிதல் விகாரம்)."
+ },
+ {
+  "n": 18,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – விகாரப் புணர்ச்சி வகை",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "மரம் + வேர் → மரவேர். இது எவ்வகைப் புணர்ச்சி?",
+  "q_en": "maram + ver → maraver. What kind of sandhi is this?",
+  "o_ta": [
+   "தோன்றல் விகாரம்",
+   "திரிதல் விகாரம்",
+   "இயல்புப் புணர்ச்சி",
+   "கெடுதல் விகாரம்"
+  ],
+  "o_en": [
+   "Insertion (thondral)",
+   "Change (thirithal)",
+   "No change (iyalbu)",
+   "Deletion (keduthal)"
+  ],
+  "ans": "D",
+  "exp_en": "The final ம் of மரம் is lost, so it is keduthal vigaaram. Thondral adds a letter (வாழைப்பழம்); thirithal changes one (பற்பொடி).",
+  "exp_ta": "மரம் என்பதன் ஈற்று மகர மெய் கெட்டதால் கெடுதல் விகாரம். தோன்றல் – எழுத்து தோன்றுதல் (வாழைப்பழம்); திரிதல் – எழுத்து மாறுதல் (பற்பொடி)."
+ },
+ {
+  "n": 19,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – வெண்பா ஈற்றுச்சீர்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "வெண்பாவின் ஈற்றுச்சீராக வர இயலாத வாய்பாடு எது?",
+  "q_en": "Which pattern can NOT be the last foot (eetruch seer) of a venba?",
+  "o_ta": [
+   "நாள்",
+   "காசு",
+   "கூவிளம்",
+   "பிறப்பு"
+  ],
+  "o_en": [
+   "naal",
+   "kaasu",
+   "koovilam",
+   "pirappu"
+  ],
+  "ans": "C",
+  "exp_en": "A venba must end in one of naal, malar, kaasu or pirappu. Koovilam is a two-syllable (iyarseer) pattern, not an ending pattern.",
+  "exp_ta": "வெண்பா 'நாள், மலர், காசு, பிறப்பு' என்னும் வாய்பாடுகளுள் ஒன்றில் முடியும். கூவிளம் ஈரசைச் சீர்; ஈற்றுச்சீர் வாய்பாடு அன்று."
+ },
+ {
+  "n": 20,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – தொடை",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: சீர்தோறும் இரண்டாம் எழுத்து ஒன்றி வருவது சீர் மோனை.\nகூற்று 2: அடிதோறும் இறுதி எழுத்து ஒன்றி வருவது முரண் தொடை.",
+  "q_en": "Statement 1: When the second letter of each foot rhymes, it is seer monai. Statement 2: When the last letter of each line rhymes, it is muran thodai.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is correct",
+   "Only statement 2 is correct",
+   "Both are correct",
+   "Both are wrong"
+  ],
+  "ans": "D",
+  "exp_en": "Both are wrong. Matching second letters is ethugai (not monai; monai is the first letter). Matching endings is iyaibu; muran is the use of opposite words.",
+  "exp_ta": "இரண்டாம் எழுத்து ஒன்றுவது எதுகை (முதல் எழுத்து ஒன்றுவதே மோனை). இறுதி ஒன்றுவது இயைபு; முரண் என்பது எதிர்ச்சொற்கள் அமைவது. எனவே இரண்டும் தவறு."
+ }
+]

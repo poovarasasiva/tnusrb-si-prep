@@ -1,0 +1,602 @@
+[
+{
+"id": "P01-TET-1",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-2",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-3",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-4",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-5",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-6",
+"pick": "A",
+"conf": "medium",
+"note": "Innisai vs seyyulisai; textbook says innisai but key may differ."
+},
+{
+"id": "P01-TET-7",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-8",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-9",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-10",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-11",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-12",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-13",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-14",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-15",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-16",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-17",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-18",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-19",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-20",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-21",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-22",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-23",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-24",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-25",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-26",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-27",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-28",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-29",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-30",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-31",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-32",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-33",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-34",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-35",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-36",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-37",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-38",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-39",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-40",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-41",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-42",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-43",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-44",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-45",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-46",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-47",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-48",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-49",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-50",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-51",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-52",
+"pick": "A",
+"conf": "medium",
+"note": "Wordsworth epithet usually Vanidasan; some sources attribute to others."
+},
+{
+"id": "P01-TET-53",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-54",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-55",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-56",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-57",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-58",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-59",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-60",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-61",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-62",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-63",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-64",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-65",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-66",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-67",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-68",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-69",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-70",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-71",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-72",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-73",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-74",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-75",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-76",
+"pick": "B",
+"conf": "medium",
+"note": "Velaan Vedham usually Naaladiyaar; some sources give Thirukkural, not offered."
+},
+{
+"id": "P01-TET-77",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-78",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-79",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-80",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-81",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-82",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-83",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-84",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-85",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-86",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-87",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-88",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-89",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-90",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-91",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-92",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-93",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-94",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-95",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-96",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-97",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-98",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-TET-99",
+"pick": "B",
+"conf": "high",
+"note": "Option spelled 'திரு.வி.' lacks 'க.' initial; minor."
+},
+{
+"id": "P01-TET-100",
+"pick": "D",
+"conf": "high",
+"note": ""
+}
+]

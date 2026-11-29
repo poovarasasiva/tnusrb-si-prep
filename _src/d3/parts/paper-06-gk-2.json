@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Physics",
+  "topic": "Concave mirror – mirror formula",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "வளைவு ஆரம் 30 cm உள்ள ஒரு குழி ஆடியின் முன் 20 cm தொலைவில் ஒரு பொருள் வைக்கப்படுகிறது. பிம்பம் எங்கு தோன்றும்?",
+  "q_en": "An object is placed 20 cm in front of a concave mirror of radius of curvature 30 cm. Where is the image formed?",
+  "o_ta": [
+   "ஆடியின் முன் 12 cm",
+   "ஆடியின் முன் 60 cm",
+   "ஆடியின் பின் 60 cm",
+   "ஆடியின் முன் 30 cm"
+  ],
+  "o_en": [
+   "12 cm in front of the mirror",
+   "60 cm in front of the mirror",
+   "60 cm behind the mirror",
+   "30 cm in front of the mirror"
+  ],
+  "ans": "B",
+  "exp_en": "f = R/2 = −15 cm, u = −20 cm. 1/v = 1/f − 1/u = −1/15 + 1/20 = −1/60, so v = −60 cm: a real image 60 cm in front of the mirror (object between F and C).",
+  "exp_ta": "f = R/2 = −15 cm, u = −20 cm. 1/v = −1/15 + 1/20 = −1/60; v = −60 cm. ஆடியின் முன் 60 cm-இல் மெய்ப் பிம்பம் (பொருள் F, C-க்கு இடையே)."
+ },
+ {
+  "n": 22,
+  "subject": "Geography",
+  "topic": "Monsoon and Tamil Nadu rainfall",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. தமிழ்நாடு தனது ஆண்டு மழையின் பெரும்பகுதியைத் தென்மேற்குப் பருவக்காற்றிலிருந்து பெறுகிறது.\nII. சோழமண்டலக் கடற்கரை அக்டோபர்–டிசம்பரில் வடகிழக்குப் பருவக்காற்றால் மழை பெறுகிறது.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. Tamil Nadu gets most of its annual rainfall from the south-west monsoon.\nII. The Coromandel coast receives rain from the north-east monsoon during October–December.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "B",
+  "exp_en": "Tamil Nadu lies in the rain shadow of the Western Ghats during the south-west monsoon and gets most of its rain from the north-east (retreating) monsoon in Oct–Dec. So only II is correct.",
+  "exp_ta": "தென்மேற்குப் பருவக்காற்றின்போது தமிழ்நாடு மேற்குத் தொடர்ச்சி மலையின் மழைமறைவுப் பகுதியில் உள்ளது; அக்டோபர்–டிசம்பர் வடகிழக்குப் பருவக்காற்றே அதிக மழை தருகிறது. II மட்டும் சரி."
+ },
+ {
+  "n": 23,
+  "subject": "History",
+  "topic": "Delhi Sultanate – rulers and events",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na. முகமது பின் துக்ளக்\nb. பால்பன்\nc. ஃபிரோஸ் ஷா துக்ளக்\nd. இப்ராஹிம் லோடி\n1. முதல் பானிபட் போர்\n2. தலைநகரைத் தௌலதாபாத்துக்கு மாற்றியது\n3. 'சிஜ்தா', 'பைபோஸ்' வழக்கம்\n4. பாசனக் கால்வாய்கள் அமைத்தது",
+  "q_en": "Match:\na. Muhammad bin Tughlaq\nb. Balban\nc. Firoz Shah Tughlaq\nd. Ibrahim Lodi\n1. First Battle of Panipat\n2. Shifting the capital to Daulatabad\n3. 'Sijda' and 'Paibos' at court\n4. Building irrigation canals",
+  "o_ta": [
+   "a-2, b-3, c-4, d-1",
+   "a-3, b-2, c-1, d-4",
+   "a-2, b-4, c-3, d-1",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "o_en": [
+   "a-2, b-3, c-4, d-1",
+   "a-3, b-2, c-1, d-4",
+   "a-2, b-4, c-3, d-1",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "ans": "A",
+  "exp_en": "Muhammad bin Tughlaq moved the capital to Daulatabad; Balban introduced sijda (prostration) and paibos (kissing the feet); Firoz Shah built canals; Ibrahim Lodi lost the First Battle of Panipat (1526) to Babur.",
+  "exp_ta": "முகமது பின் துக்ளக் – தௌலதாபாத் தலைநகர் மாற்றம்; பால்பன் – சிஜ்தா, பைபோஸ்; ஃபிரோஸ் ஷா – கால்வாய்கள்; இப்ராஹிம் லோடி – முதல் பானிபட் போரில் (1526) பாபரிடம் தோல்வி."
+ },
+ {
+  "n": 24,
+  "subject": "Chemistry",
+  "topic": "Acid–base indicators",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "அமிலக் கரைசலில் மெத்தில் ஆரஞ்சு நிறங்காட்டி என்ன நிறம் காட்டும்?",
+  "q_en": "What colour does methyl orange indicator show in an acidic solution?",
+  "o_ta": [
+   "மஞ்சள்",
+   "நிறமற்றது",
+   "இளஞ்சிவப்பு",
+   "சிவப்பு"
+  ],
+  "o_en": [
+   "Yellow",
+   "Colourless",
+   "Pink",
+   "Red"
+  ],
+  "ans": "D",
+  "exp_en": "Methyl orange turns red in acid and yellow in base. 'Colourless in acid, pink in base' describes phenolphthalein.",
+  "exp_ta": "மெத்தில் ஆரஞ்சு அமிலத்தில் சிவப்பு, காரத்தில் மஞ்சள். 'அமிலத்தில் நிறமற்றது, காரத்தில் இளஞ்சிவப்பு' என்பது பினாப்தலீனுக்குரியது."
+ },
+ {
+  "n": 25,
+  "subject": "Polity",
+  "topic": "Supreme Court judges – tenure",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "உச்ச நீதிமன்ற நீதிபதிகள் எந்த வயது வரை பதவி வகிக்கலாம்?",
+  "q_en": "Up to what age can a judge of the Supreme Court of India hold office?",
+  "o_ta": [
+   "60 வயது",
+   "62 வயது",
+   "65 வயது",
+   "70 வயது"
+  ],
+  "o_en": [
+   "60 years",
+   "62 years",
+   "65 years",
+   "70 years"
+  ],
+  "ans": "C",
+  "exp_en": "Supreme Court judges retire at 65 (Art. 124). High Court judges retire at 62.",
+  "exp_ta": "உச்ச நீதிமன்ற நீதிபதிகள் 65 வயதில் ஓய்வு பெறுவர் (உறுப்பு 124). உயர் நீதிமன்ற நீதிபதிகள் 62 வயதில்."
+ },
+ {
+  "n": 26,
+  "subject": "Biology",
+  "topic": "Vector-borne diseases",
+  "diff": "M",
+  "type": "wrong-pair",
+  "q_ta": "தவறாகப் பொருத்தப்பட்ட இணை எது? (நோய் – கடத்தி)",
+  "q_en": "Which pair is wrongly matched? (Disease – Vector)",
+  "o_ta": [
+   "மலேரியா – பெண் அனோபிலிஸ் கொசு",
+   "டெங்கு – ஏடிஸ் கொசு",
+   "யானைக்கால் நோய் – கியூலெக்ஸ் கொசு",
+   "காலா-அசார் – செட்சி ஈ"
+  ],
+  "o_en": [
+   "Malaria – female Anopheles mosquito",
+   "Dengue – Aedes mosquito",
+   "Filariasis – Culex mosquito",
+   "Kala-azar – Tsetse fly"
+  ],
+  "ans": "D",
+  "exp_en": "Kala-azar (visceral leishmaniasis) is spread by the sandfly (Phlebotomus). The tsetse fly spreads African sleeping sickness.",
+  "exp_ta": "காலா-அசார் மணல் ஈயால் (Phlebotomus) பரவுகிறது. செட்சி ஈ ஆப்பிரிக்கத் தூக்க நோயைப் பரப்புகிறது."
+ },
+ {
+  "n": 27,
+  "subject": "Geography",
+  "topic": "Laterite soil",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. அதிக வெப்பமும் அதிக மழையும் உள்ள பகுதிகளில் தீவிரக் கழுவுதல் (leaching) மூலம் சரளை மண் உருவாகிறது.\nII. சரளை மண்ணில் நைட்ரஜனும் கால்சியமும் மிகுதியாக உள்ளன.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. Laterite soil develops through intense leaching in areas of high temperature and heavy rainfall.\nII. Laterite soil is rich in nitrogen and calcium.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "Leaching washes away lime and silica, leaving iron and aluminium oxides; so laterite is poor in nitrogen, calcium and humus. Only I is correct.",
+  "exp_ta": "கழுவுதலால் சுண்ணாம்பும் சிலிகாவும் அடித்துச் செல்லப்பட்டு இரும்பு, அலுமினிய ஆக்சைடுகள் தங்குகின்றன; ஆகவே சரளை மண்ணில் நைட்ரஜன், கால்சியம் குறைவு. I மட்டும் சரி."
+ },
+ {
+  "n": 28,
+  "subject": "Current Affairs",
+  "topic": "Kerala renamed Keralam (2026)",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "2026 ஆகஸ்டில் நாடாளுமன்றம் 'கேரளா' மாநிலத்தின் பெயரைக் 'கேரளம்' (Keralam) என மாற்றும் சட்டத்தை நிறைவேற்றியது. மாநிலங்களின் பெயரை மாற்ற நாடாளுமன்றத்திற்கு அதிகாரம் அளிக்கும் அரசியலமைப்பு உறுப்பு எது?",
+  "q_en": "In August 2026 Parliament passed the law renaming the state of Kerala as 'Keralam'. Which Article of the Constitution empowers Parliament to alter the name of a state?",
+  "o_ta": [
+   "உறுப்பு 1",
+   "உறுப்பு 2",
+   "உறுப்பு 3",
+   "உறுப்பு 368"
+  ],
+  "o_en": [
+   "Article 1",
+   "Article 2",
+   "Article 3",
+   "Article 368"
+  ],
+  "ans": "C",
+  "exp_en": "Article 3 lets Parliament form new states and alter the areas, boundaries or names of existing states. The Kerala (Alteration of Name) Bill, 2026 passed the Lok Sabha on 11 Aug and the Rajya Sabha on 12 Aug 2026. Such laws are not Art. 368 amendments. (Source: newsonair.gov.in, 12 Aug 2026; Onmanorama, 26 Aug 2026 – Act in force from 25 Aug 2026)",
+  "exp_ta": "புதிய மாநிலங்களை உருவாக்கவும் மாநிலங்களின் பரப்பு, எல்லை, பெயரை மாற்றவும் உறுப்பு 3 நாடாளுமன்றத்திற்கு அதிகாரம் தருகிறது. கேரளா (பெயர் மாற்றம்) மசோதா 2026 மக்களவையில் 11 ஆகஸ்ட், மாநிலங்களவையில் 12 ஆகஸ்ட் 2026 அன்று நிறைவேறியது. இது உறுப்பு 368 திருத்தம் அல்ல. (ஆதாரம்: newsonair.gov.in, 12 ஆக. 2026; ஆன்மனோரமா, 26 ஆக. 2026 – 25 ஆக. 2026 முதல் நடைமுறை)"
+ },
+ {
+  "n": 29,
+  "subject": "Physics",
+  "topic": "Defects of vision",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "கிட்டப்பார்வை (Myopia) குறைபாட்டைச் சரிசெய்ய எந்த லென்ஸ் பயன்படுகிறது?",
+  "q_en": "Which lens is used to correct myopia (short-sightedness)?",
+  "o_ta": [
+   "குழி லென்ஸ்",
+   "குவி லென்ஸ்",
+   "உருளை லென்ஸ்",
+   "இருகுவிய (bifocal) லென்ஸ்"
+  ],
+  "o_en": [
+   "Concave lens",
+   "Convex lens",
+   "Cylindrical lens",
+   "Bifocal lens"
+  ],
+  "ans": "A",
+  "exp_en": "In myopia the image forms in front of the retina; a concave (diverging) lens moves it back onto the retina. Convex lenses correct hypermetropia; cylindrical lenses correct astigmatism.",
+  "exp_ta": "கிட்டப்பார்வையில் பிம்பம் விழித்திரைக்கு முன் விழுகிறது; குழி (விரிக்கும்) லென்ஸ் அதைச் சரிசெய்யும். குவி லென்ஸ் – தூரப்பார்வை; உருளை லென்ஸ் – அஸ்டிக்மாட்டிசம்."
+ },
+ {
+  "n": 30,
+  "subject": "Economy",
+  "topic": "Antyodaya Anna Yojana",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "அந்தியோதயா அன்ன யோஜனா (AAY) திட்டத்தின் கீழ் ஒரு குடும்பத்திற்கு மாதம் எத்தனை கிலோ உணவு தானியம் வழங்கப்படுகிறது?",
+  "q_en": "Under the Antyodaya Anna Yojana (AAY), how many kilograms of foodgrains are given per family per month?",
+  "o_ta": [
+   "5 கிலோ",
+   "20 கிலோ",
+   "25 கிலோ",
+   "35 கிலோ"
+  ],
+  "o_en": [
+   "5 kg",
+   "20 kg",
+   "25 kg",
+   "35 kg"
+  ],
+  "ans": "D",
+  "exp_en": "AAY (launched 2000) targets the poorest households with 35 kg per family per month; the NFSA 2013 retained this entitlement. 5 kg is the per-person entitlement of priority households.",
+  "exp_ta": "2000-இல் தொடங்கப்பட்ட AAY மிக ஏழைக் குடும்பங்களுக்கு மாதம் 35 கிலோ வழங்குகிறது; 2013 தேசிய உணவுப் பாதுகாப்புச் சட்டமும் இதைத் தொடர்ந்தது. 5 கிலோ என்பது முன்னுரிமைக் குடும்ப நபர் ஒருவருக்கானது."
+ },
+ {
+  "n": 31,
+  "subject": "History",
+  "topic": "Vijayanagar – Krishnadevaraya",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கிருஷ்ணதேவராயர் எழுதிய 'ஆமுக்தமால்யதா' எந்த மொழியில் இயற்றப்பட்டது?",
+  "q_en": "In which language did Krishnadevaraya write 'Amuktamalyada'?",
+  "o_ta": [
+   "கன்னடம்",
+   "தெலுங்கு",
+   "சமஸ்கிருதம்",
+   "தமிழ்"
+  ],
+  "o_en": [
+   "Kannada",
+   "Telugu",
+   "Sanskrit",
+   "Tamil"
+  ],
+  "ans": "B",
+  "exp_en": "Amuktamalyada, a Telugu poem on the Tamil saint Andal, was written by Krishnadevaraya of the Tuluva dynasty.",
+  "exp_ta": "ஆண்டாளைப் பற்றிய தெலுங்குக் காவியமான 'ஆமுக்தமால்யதா'வை துளுவ மரபின் கிருஷ்ணதேவராயர் இயற்றினார்."
+ },
+ {
+  "n": 32,
+  "subject": "Misc",
+  "topic": "International organisations – headquarters",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பன்னாட்டு நீதிமன்றத்தின் (International Court of Justice) தலைமையகம் எங்குள்ளது?",
+  "q_en": "Where is the headquarters of the International Court of Justice?",
+  "o_ta": [
+   "ஜெனீவா",
+   "நியூயார்க்",
+   "தி ஹேக்",
+   "வியன்னா"
+  ],
+  "o_en": [
+   "Geneva",
+   "New York",
+   "The Hague",
+   "Vienna"
+  ],
+  "ans": "C",
+  "exp_en": "The ICJ, the principal judicial organ of the UN, sits at the Peace Palace in The Hague (Netherlands). It is the only main UN organ not based in New York.",
+  "exp_ta": "ஐ.நா.வின் முதன்மை நீதி அமைப்பான பன்னாட்டு நீதிமன்றம் நெதர்லாந்தின் தி ஹேக் நகரில் உள்ளது; நியூயார்க்கில் இல்லாத ஒரே ஐ.நா. முதன்மை உறுப்பு இதுவே."
+ },
+ {
+  "n": 33,
+  "subject": "Physics",
+  "topic": "Scattering of light",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. காற்று மூலக்கூறுகளால் ஒளி சிதறடிக்கப்படுவதால் வானம் நீலமாகத் தெரிகிறது.\nII. சிவப்பு ஒளி மிக அதிகமாகச் சிதறடிக்கப்படுவதால் அபாய அறிவிப்புகள் சிவப்பு நிறத்தில் உள்ளன.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. The sky looks blue because air molecules scatter light.\nII. Danger signals are red because red light is scattered the most.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "Scattering ∝ 1/λ⁴, so blue is scattered most and colours the sky. Red is scattered the LEAST, so it travels farthest through fog and smoke – that is why danger signals are red.",
+  "exp_ta": "சிதறல் ∝ 1/λ⁴; நீலம் அதிகம் சிதறி வானத்தை நீலமாக்குகிறது. சிவப்பு மிகக் குறைவாகச் சிதறுவதால் புகை, பனியிலும் தொலைவு செல்லும்; அதனாலேயே அபாய அறிவிப்புகள் சிவப்பு."
+ },
+ {
+  "n": 34,
+  "subject": "Chemistry",
+  "topic": "Salts – Plaster of Paris",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பாரிஸ் சாந்தின் (Plaster of Paris) வேதி வாய்பாடு எது?",
+  "q_en": "What is the chemical formula of Plaster of Paris?",
+  "o_ta": [
+   "CaSO₄·2H₂O",
+   "CaSO₄·½H₂O",
+   "CaCO₃",
+   "Ca(OH)₂"
+  ],
+  "o_en": [
+   "CaSO₄·2H₂O",
+   "CaSO₄·½H₂O",
+   "CaCO₃",
+   "Ca(OH)₂"
+  ],
+  "ans": "B",
+  "exp_en": "Plaster of Paris is calcium sulphate hemihydrate, CaSO₄·½H₂O. On mixing with water it sets back into gypsum, CaSO₄·2H₂O.",
+  "exp_ta": "பாரிஸ் சாந்து கால்சியம் சல்பேட் ஹெமிஹைட்ரேட் (CaSO₄·½H₂O). நீருடன் சேர்ந்து மீண்டும் ஜிப்சமாக (CaSO₄·2H₂O) இறுகும்."
+ },
+ {
+  "n": 35,
+  "subject": "Biology",
+  "topic": "Immunoglobulins",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "தாயிடமிருந்து நஞ்சுக்கொடி (placenta) வழியாகக் கருவுக்குச் செல்லக்கூடிய எதிர்ப்பொருள் (immunoglobulin) எது?",
+  "q_en": "Which immunoglobulin can cross the placenta from the mother to the foetus?",
+  "o_ta": [
+   "IgA",
+   "IgM",
+   "IgG",
+   "IgE"
+  ],
+  "o_en": [
+   "IgA",
+   "IgM",
+   "IgG",
+   "IgE"
+  ],
+  "ans": "C",
+  "exp_en": "IgG is the only antibody that crosses the placenta, giving the newborn natural passive immunity. IgA is the main antibody in colostrum (breast milk).",
+  "exp_ta": "நஞ்சுக்கொடியைக் கடக்கும் ஒரே எதிர்ப்பொருள் IgG; இது பிறந்த குழந்தைக்கு இயற்கை மந்தமான நோய்த்தடைக்காப்பு அளிக்கும். சீம்பாலில் அதிகம் இருப்பது IgA."
+ },
+ {
+  "n": 36,
+  "subject": "Geography",
+  "topic": "Rain-shadow region",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மேற்குத் தொடர்ச்சி மலையின் மழைமறைவுப் பகுதியில் அமைந்துள்ளது எது?",
+  "q_en": "Which region lies in the rain-shadow of the Western Ghats?",
+  "o_ta": [
+   "கொங்கண் கடற்கரை",
+   "மலபார் கடற்கரை",
+   "கனரா கடற்கரை",
+   "உள்தக்காணப் பீடபூமி (மராத்வாடா)"
+  ],
+  "o_en": [
+   "Konkan coast",
+   "Malabar coast",
+   "Kanara coast",
+   "Interior Deccan plateau (Marathwada)"
+  ],
+  "ans": "D",
+  "exp_en": "Moist south-west monsoon winds shed most of their rain on the windward (western) slopes and coast; after crossing the Ghats they descend dry, so the interior Deccan (e.g. Marathwada) gets little rain.",
+  "exp_ta": "தென்மேற்குப் பருவக்காற்று காற்றுமுகப் பக்கமான மேற்குச் சரிவு, கடற்கரையில் அதிக மழை பொழிகிறது; மலையைக் கடந்தபின் வறண்டு இறங்குவதால் உள்தக்காணம் (மராத்வாடா) குறைந்த மழை பெறுகிறது."
+ },
+ {
+  "n": 37,
+  "subject": "Polity",
+  "topic": "Writ jurisdiction – Art. 226",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. உறுப்பு 226-இன் கீழ் உயர் நீதிமன்றம் அடிப்படை உரிமைகளுக்காக மட்டுமின்றி 'பிற எந்த நோக்கத்திற்காகவும்' நீதிப்பேராணைகளைப் பிறப்பிக்கலாம்.\nII. 'தகுதிமுறை வினவும் நீதிப்பேராணை' (Quo Warranto) தனியார் நிறுவனப் பதவிகளுக்கு எதிராகவும் பிறப்பிக்கப்படலாம்.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. Under Article 226, a High Court can issue writs not only for Fundamental Rights but also 'for any other purpose'.\nII. The writ of Quo Warranto can be issued against offices in private organisations too.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "Art. 226 is wider than Art. 32: High Courts can issue writs for legal rights too ('any other purpose'). Quo Warranto lies only against a substantive PUBLIC office created by law, not a private office.",
+  "exp_ta": "உறுப்பு 226 உறுப்பு 32-ஐ விடப் பரந்தது; சட்ட உரிமைகளுக்கும் நீதிப்பேராணை பிறப்பிக்கலாம். Quo Warranto சட்டத்தால் உருவான பொதுப் பதவிக்கு எதிராக மட்டுமே; தனியார் பதவிக்கு அல்ல."
+ },
+ {
+  "n": 38,
+  "subject": "Environment",
+  "topic": "Water pollution – BOD",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "ஒரு நீர்நிலையில் உயிர்வேதி ஆக்சிஜன் தேவை (BOD) அதிகமாக இருப்பது எதைக் குறிக்கிறது?",
+  "q_en": "A high Biochemical Oxygen Demand (BOD) in a water body indicates:",
+  "o_ta": [
+   "தூய்மையான நீர்",
+   "அதிகக் கரிமக் கழிவு மாசு",
+   "அதிகக் கரைந்த ஆக்சிஜன்",
+   "குறைந்த பாக்டீரியா எண்ணிக்கை"
+  ],
+  "o_en": [
+   "Clean water",
+   "Heavy organic pollution",
+   "High dissolved oxygen",
+   "Low bacterial load"
+  ],
+  "ans": "B",
+  "exp_en": "BOD is the oxygen microbes need to decompose organic matter. More organic waste means higher BOD and lower dissolved oxygen – a sign of pollution.",
+  "exp_ta": "கரிமப் பொருட்களைச் சிதைக்க நுண்ணுயிர்களுக்குத் தேவையான ஆக்சிஜனே BOD. கரிமக் கழிவு அதிகமானால் BOD கூடும், கரைந்த ஆக்சிஜன் குறையும் – இது மாசுபாட்டின் அறிகுறி."
+ },
+ {
+  "n": 39,
+  "subject": "History",
+  "topic": "Delhi Sultanate – Qutb Minar",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "குதுப்மினார் கட்டுமானத்தைக் குதுபுதீன் ஐபக் தொடங்கினார். அதை நிறைவு செய்தவர் யார்?",
+  "q_en": "Qutbuddin Aibak began building the Qutb Minar. Who completed it?",
+  "o_ta": [
+   "அலாவுதீன் கில்ஜி",
+   "குதுபுதீன் ஐபக்",
+   "பால்பன்",
+   "இல்துத்மிஷ்"
+  ],
+  "o_en": [
+   "Alauddin Khalji",
+   "Qutbuddin Aibak",
+   "Balban",
+   "Iltutmish"
+  ],
+  "ans": "D",
+  "exp_en": "Aibak built the first storey; his successor and son-in-law Iltutmish completed the Qutb Minar.",
+  "exp_ta": "ஐபக் முதல் அடுக்கைக் கட்டினார்; அவரது மருமகனும் வாரிசுமான இல்துத்மிஷ் குதுப்மினாரை நிறைவு செய்தார்."
+ },
+ {
+  "n": 40,
+  "subject": "Current Affairs",
+  "topic": "18th BRICS Summit (2026)",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "செப்டம்பர் 2026-இல் 18-ஆவது BRICS உச்சி மாநாடு எந்த நகரில் நடைபெற்றது?",
+  "q_en": "Which city hosted the 18th BRICS Summit in September 2026?",
+  "o_ta": [
+   "புது தில்லி",
+   "ரியோ டி ஜெனிரோ",
+   "கசான்",
+   "ஜோகன்னஸ்பர்க்"
+  ],
+  "o_en": [
+   "New Delhi",
+   "Rio de Janeiro",
+   "Kazan",
+   "Johannesburg"
+  ],
+  "ans": "A",
+  "exp_en": "India chaired BRICS in 2026 and hosted the 18th Summit at Bharat Mandapam, New Delhi on 12–13 September 2026, where the New Delhi Declaration was adopted. Rio (2025), Kazan (2024) and Johannesburg (2023) hosted earlier summits.",
+  "exp_ta": "2026-இல் BRICS தலைமை வகித்த இந்தியா, 12–13 செப்டம்பர் 2026 அன்று புது தில்லி பாரத் மண்டபத்தில் 18-ஆவது உச்சி மாநாட்டை நடத்தியது; 'புது தில்லி பிரகடனம்' ஏற்கப்பட்டது. ரியோ (2025), கசான் (2024), ஜோகன்னஸ்பர்க் (2023) முந்தைய மாநாடுகள்."
+ }
+]

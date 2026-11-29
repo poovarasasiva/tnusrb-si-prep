@@ -1,0 +1,482 @@
+[
+ {
+  "n": 81,
+  "subject": "Tamil Prose GK",
+  "topic": "விடுதலைப் போராட்டம் – வ.உ.சி.",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கப்பலோட்டிய தமிழர்' என அழைக்கப்படுபவர்",
+  "q_en": "Who is called 'Kappalottiya Thamizhar' (the Tamil who sailed the ship)?",
+  "o_ta": [
+   "சுப்பிரமணிய சிவா",
+   "வ.உ. சிதம்பரனார்",
+   "பாரதியார்",
+   "வாஞ்சிநாதன்"
+  ],
+  "o_en": [
+   "Subramaniya Siva",
+   "V.O. Chidambaranar",
+   "Bharathiyar",
+   "Vanchinathan"
+  ],
+  "ans": "B",
+  "exp_ta": "ஆங்கிலேயரின் கப்பல் வணிகத்தை எதிர்த்துச் சுதேசி கப்பல் நிறுவனத்தைத் தொடங்கியவர் வ.உ. சிதம்பரனார்.",
+  "exp_en": "V.O. Chidambaranar started the Swadeshi shipping company against British shipping."
+ },
+ {
+  "n": 82,
+  "subject": "Tamil Prose GK",
+  "topic": "தலைவர்கள் – காமராசர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கல்விக் கண் திறந்தவர்' எனப் போற்றப்படுபவர்",
+  "q_en": "Who is praised as 'the one who opened the eyes of education'?",
+  "o_ta": [
+   "காமராசர்",
+   "அண்ணா",
+   "பெரியார்",
+   "இராஜாஜி"
+  ],
+  "o_en": [
+   "Kamarajar",
+   "Anna",
+   "Periyar",
+   "Rajaji"
+  ],
+  "ans": "A",
+  "exp_ta": "முதலமைச்சராக இருந்தபோது பல பள்ளிகளைத் திறந்து, மதிய உணவுத் திட்டத்தை விரிவுபடுத்திய காமராசர் 'கல்விக் கண் திறந்தவர்' எனப்படுகிறார்.",
+  "exp_en": "As Chief Minister, Kamarajar opened many schools and expanded the midday meal scheme."
+ },
+ {
+  "n": 83,
+  "subject": "Tamil Prose GK",
+  "topic": "பெண் சாதனையாளர்கள் – முத்துலட்சுமி ரெட்டி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சென்னை அடையாறு புற்றுநோய் மருத்துவமனையை நிறுவியவர்",
+  "q_en": "Who founded the Cancer Institute at Adyar, Chennai?",
+  "o_ta": [
+   "மூவலூர் இராமாமிர்தம் அம்மையார்",
+   "அன்னை தெரசா",
+   "டாக்டர் முத்துலட்சுமி ரெட்டி",
+   "தில்லையாடி வள்ளியம்மை"
+  ],
+  "o_en": [
+   "Moovalur Ramamirtham",
+   "Mother Teresa",
+   "Dr. Muthulakshmi Reddy",
+   "Thillaiyadi Valliammai"
+  ],
+  "ans": "C",
+  "exp_ta": "இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினரான டாக்டர் முத்துலட்சுமி ரெட்டி அடையாறு புற்றுநோய் மருத்துவமனையை நிறுவினார்.",
+  "exp_en": "Dr. Muthulakshmi Reddy, India's first woman legislator, founded the Adyar Cancer Institute."
+ },
+ {
+  "n": 84,
+  "subject": "Tamil Prose GK",
+  "topic": "அறிவியல் அறிஞர்கள் – அப்துல் கலாம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அக்னிச் சிறகுகள்' என்னும் தன்வரலாற்று நூலுக்கு உரியவர்",
+  "q_en": "Whose autobiography is 'Agni Siragugal' (Wings of Fire)?",
+  "o_ta": [
+   "சி.வி. இராமன்",
+   "மயில்சாமி அண்ணாதுரை",
+   "விக்ரம் சாராபாய்",
+   "ஏ.பி.ஜே. அப்துல் கலாம்"
+  ],
+  "o_en": [
+   "C.V. Raman",
+   "Mylswamy Annadurai",
+   "Vikram Sarabhai",
+   "A.P.J. Abdul Kalam"
+  ],
+  "ans": "D",
+  "exp_ta": "'Wings of Fire' என்னும் ஆங்கில நூலின் தமிழாக்கமே 'அக்னிச் சிறகுகள்'; இது அப்துல் கலாமின் தன்வரலாறு.",
+  "exp_en": "Agni Siragugal is the Tamil version of Wings of Fire, Abdul Kalam's autobiography."
+ },
+ {
+  "n": 85,
+  "subject": "Tamil Prose GK",
+  "topic": "பெண் சாதனையாளர்கள் – மூவலூர் இராமாமிர்தம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'தாசிகள் மோசவலை அல்லது மதிபெற்ற மைனர்' என்னும் புதினத்தை எழுதியவர்",
+  "q_en": "Who wrote the novel 'Dasigal Mosavalai allathu Mathipetra Minor'?",
+  "o_ta": [
+   "டாக்டர் முத்துலட்சுமி ரெட்டி",
+   "வை.மு. கோதைநாயகி அம்மாள்",
+   "மூவலூர் இராமாமிர்தம் அம்மையார்",
+   "தில்லையாடி வள்ளியம்மை"
+  ],
+  "o_en": [
+   "Dr. Muthulakshmi Reddy",
+   "Vai.Mu. Kothainayaki",
+   "Moovalur Ramamirtham Ammaiyar",
+   "Thillaiyadi Valliammai"
+  ],
+  "ans": "C",
+  "exp_ta": "தேவதாசி முறை ஒழிப்புக்குப் பாடுபட்ட மூவலூர் இராமாமிர்தம் அம்மையார் இப்புதினத்தை எழுதினார். அவர் பெயரில் தமிழக அரசு திருமண உதவித் திட்டம் உள்ளது.",
+  "exp_en": "Moovalur Ramamirtham, who fought the devadasi system, wrote it; a TN marriage-assistance scheme bears her name."
+ },
+ {
+  "n": 86,
+  "subject": "Tamil Prose GK",
+  "topic": "விடுதலைப் போராட்டம் – தில்லையாடி வள்ளியம்மை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தென்னாப்பிரிக்காவில் காந்தியடிகளுடன் அறப்போராட்டத்தில் ஈடுபட்டுச் சிறை சென்று, இளம் வயதிலேயே உயிர் நீத்த தமிழ்ப் பெண்",
+  "q_en": "The young Tamil girl who joined Gandhi's satyagraha in South Africa, was jailed and died young",
+  "o_ta": [
+   "வேலுநாச்சியார்",
+   "தில்லையாடி வள்ளியம்மை",
+   "அஞ்சலை அம்மாள்",
+   "ருக்மணி லட்சுமிபதி"
+  ],
+  "o_en": [
+   "Velu Nachiyar",
+   "Thillaiyadi Valliammai",
+   "Anjalai Ammal",
+   "Rukmini Lakshmipathi"
+  ],
+  "ans": "B",
+  "exp_ta": "தில்லையாடி வள்ளியம்மை தென்னாப்பிரிக்க அறப்போரில் சிறை சென்று, உடல்நலம் குன்றி இளம் வயதில் இறந்தார். காந்தியடிகள் அவரைப் போற்றினார்.",
+  "exp_en": "Thillaiyadi Valliammai was jailed in Gandhi's South African struggle and died young; Gandhi praised her."
+ },
+ {
+  "n": 87,
+  "subject": "Tamil Prose GK",
+  "topic": "வீர விளையாட்டுகள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'சல்லிக்கட்டு' என்னும் வீர விளையாட்டின் இலக்கியப் பெயர்",
+  "q_en": "The literary name of the sport Jallikattu",
+  "o_ta": [
+   "வடம் இழுத்தல்",
+   "சிலம்பாட்டம்",
+   "உறியடி",
+   "ஏறுதழுவுதல்"
+  ],
+  "o_en": [
+   "Tug of war",
+   "Silambam",
+   "Uriyadi",
+   "Eruthazhuvuthal"
+  ],
+  "ans": "D",
+  "exp_ta": "காளையை (ஏறு) தழுவி அடக்கும் வீர விளையாட்டு இலக்கியங்களில் 'ஏறுதழுவுதல்' எனக் குறிக்கப்படுகிறது.",
+  "exp_en": "Embracing and taming the bull is called eruthazhuvuthal in literature."
+ },
+ {
+  "n": 88,
+  "subject": "Tamil Prose GK",
+  "topic": "அறிவியல் அறிஞர்கள் – மயில்சாமி அண்ணாதுரை",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "சந்திரயான்-1 திட்டத்தின் இயக்குநராகப் பணியாற்றிய தமிழர்",
+  "q_en": "The Tamil scientist who was project director of Chandrayaan-1",
+  "o_ta": [
+   "மயில்சாமி அண்ணாதுரை",
+   "ஏ.பி.ஜே. அப்துல் கலாம்",
+   "கே. சிவன்",
+   "பி. வீரமுத்துவேல்"
+  ],
+  "o_en": [
+   "Mylswamy Annadurai",
+   "A.P.J. Abdul Kalam",
+   "K. Sivan",
+   "P. Veeramuthuvel"
+  ],
+  "ans": "A",
+  "exp_ta": "சந்திரயான்-1 திட்ட இயக்குநர் மயில்சாமி அண்ணாதுரை. சந்திரயான்-3 திட்ட இயக்குநர் வீரமுத்துவேல்; கே. சிவன் இஸ்ரோ தலைவராக இருந்தவர்.",
+  "exp_en": "Mylswamy Annadurai led Chandrayaan-1; Veeramuthuvel led Chandrayaan-3; K. Sivan was ISRO chairman."
+ },
+ {
+  "n": 89,
+  "subject": "Tamil Prose GK",
+  "topic": "விடுதலைப் போராட்டம் – வேலுநாச்சியார்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஆங்கிலேயரை எதிர்த்துப் போரிட்டுச் சிவகங்கையை மீட்ட அரசி",
+  "q_en": "The queen who fought the British and recovered Sivagangai",
+  "o_ta": [
+   "இராணி மங்கம்மாள்",
+   "ஜான்சி இராணி",
+   "அஞ்சலை அம்மாள்",
+   "வேலுநாச்சியார்"
+  ],
+  "o_en": [
+   "Rani Mangammal",
+   "Rani of Jhansi",
+   "Anjalai Ammal",
+   "Velu Nachiyar"
+  ],
+  "ans": "D",
+  "exp_ta": "சிவகங்கை அரசி வேலுநாச்சியார் மருது சகோதரர்களின் துணையுடன் ஆங்கிலேயரை வென்று சிவகங்கையை மீட்டார்.",
+  "exp_en": "Velu Nachiyar of Sivagangai, aided by the Marudhu brothers, recovered her kingdom from the British."
+ },
+ {
+  "n": 90,
+  "subject": "Tamil Prose GK",
+  "topic": "கலைகளும் சிற்பங்களும் – மாமல்லபுரம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பல்லவர் காலத்து 'ஐந்து இரதங்கள்' அமைந்துள்ள இடம்",
+  "q_en": "Where are the Pallava-era 'Five Rathas'?",
+  "o_ta": [
+   "தஞ்சாவூர்",
+   "காஞ்சிபுரம்",
+   "மாமல்லபுரம்",
+   "மதுரை"
+  ],
+  "o_en": [
+   "Thanjavur",
+   "Kanchipuram",
+   "Mamallapuram",
+   "Madurai"
+  ],
+  "ans": "C",
+  "exp_ta": "ஒற்றைக் கல்லில் செதுக்கப்பட்ட ஐந்து இரதங்கள் மாமல்லபுரத்தில் உள்ளன.",
+  "exp_en": "The monolithic Pancha Rathas are at Mamallapuram."
+ },
+ {
+  "n": 91,
+  "subject": "Tamil Language History",
+  "topic": "இலக்கண நூல்கள் – தொல்காப்பியம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தொல்காப்பியத்தில் உள்ள அதிகாரங்கள் எத்தனை?",
+  "q_en": "How many adhigaarams (books) are in Tholkaappiyam?",
+  "o_ta": [
+   "மூன்று",
+   "நான்கு",
+   "ஐந்து",
+   "ஒன்பது"
+  ],
+  "o_en": [
+   "Three",
+   "Four",
+   "Five",
+   "Nine"
+  ],
+  "ans": "A",
+  "exp_ta": "எழுத்ததிகாரம், சொல்லதிகாரம், பொருளதிகாரம் – மூன்று அதிகாரங்கள்; ஒவ்வொன்றிலும் ஒன்பது இயல்கள்.",
+  "exp_en": "Ezhuthu, Sol and Porul – three adhigaarams, each with nine iyals."
+ },
+ {
+  "n": 92,
+  "subject": "Tamil Language History",
+  "topic": "இலக்கண நூல்கள் – நன்னூல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'நன்னூல்' – என்னும் இலக்கண நூலின் ஆசிரியர்",
+  "q_en": "Who wrote the grammar 'Nannool'?",
+  "o_ta": [
+   "தொல்காப்பியர்",
+   "பவணந்தி முனிவர்",
+   "ஐயனாரிதனார்",
+   "புத்தமித்திரர்"
+  ],
+  "o_en": [
+   "Tholkaappiyar",
+   "Pavananthi Munivar",
+   "Aiyanaarithanaar",
+   "Buddhamitrar"
+  ],
+  "ans": "B",
+  "exp_ta": "நன்னூல் – பவணந்தி முனிவர்; புறப்பொருள் வெண்பாமாலை – ஐயனாரிதனார்; வீரசோழியம் – புத்தமித்திரர்.",
+  "exp_en": "Nannool – Pavananthi; Purapporul Venbaamaalai – Aiyanaarithanaar; Veerasozhiyam – Buddhamitrar."
+ },
+ {
+  "n": 93,
+  "subject": "Tamil Language History",
+  "topic": "திராவிட மொழிகள் – கால்டுவெல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'திராவிட மொழிகளின் ஒப்பிலக்கணம்' என்னும் நூலை எழுதியவர்",
+  "q_en": "Who wrote 'A Comparative Grammar of the Dravidian Languages'?",
+  "o_ta": [
+   "இராபர்ட் கால்டுவெல்",
+   "ஜி.யு. போப்",
+   "வீரமாமுனிவர்",
+   "சீகன்பால்கு"
+  ],
+  "o_en": [
+   "Robert Caldwell",
+   "G.U. Pope",
+   "Veeramamunivar",
+   "Ziegenbalg"
+  ],
+  "ans": "A",
+  "exp_ta": "தமிழ், தெலுங்கு, கன்னடம், மலையாளம் முதலியவை ஒரே மொழிக்குடும்பம் என நிறுவியவர் கால்டுவெல்.",
+  "exp_en": "Caldwell showed that Tamil, Telugu, Kannada, Malayalam etc. form one family (Dravidian)."
+ },
+ {
+  "n": 94,
+  "subject": "Tamil Language History",
+  "topic": "செம்மொழி",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இந்திய அரசு தமிழைச் செம்மொழியாக அறிவித்த ஆண்டு",
+  "q_en": "In which year did the Government of India declare Tamil a classical language?",
+  "o_ta": [
+   "2000",
+   "2004",
+   "2008",
+   "2010"
+  ],
+  "o_en": [
+   "2000",
+   "2004",
+   "2008",
+   "2010"
+  ],
+  "ans": "B",
+  "exp_ta": "2004 ஆம் ஆண்டு தமிழ் இந்தியாவின் முதல் செம்மொழியாக அறிவிக்கப்பட்டது.",
+  "exp_en": "In 2004 Tamil became the first language declared classical by India."
+ },
+ {
+  "n": 95,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – உ.வே.சா.",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'தமிழ்த் தாத்தா' எனப் போற்றப்படுபவர்",
+  "q_en": "Who is revered as 'Tamil Thaatha' (grandfather of Tamil)?",
+  "o_ta": [
+   "மறைமலை அடிகள்",
+   "திரு.வி.க.",
+   "தேவநேயப் பாவாணர்",
+   "உ.வே. சாமிநாதையர்"
+  ],
+  "o_en": [
+   "Maraimalai Adigal",
+   "Thiru.Vi.Ka.",
+   "Devaneya Pavanar",
+   "U.Ve. Saminathaiyar"
+  ],
+  "ans": "D",
+  "exp_ta": "ஓலைச்சுவடிகளைத் தேடிச் சங்க நூல்களையும் காப்பியங்களையும் பதிப்பித்த உ.வே. சாமிநாதையர் 'தமிழ்த் தாத்தா' எனப்படுகிறார்.",
+  "exp_en": "U.Ve. Saminathaiyar collected palm-leaf manuscripts and printed Sangam works and epics."
+ },
+ {
+  "n": 96,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – மறைமலை அடிகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்த மறைமலை அடிகளின் இயற்பெயர்",
+  "q_en": "Real name of Maraimalai Adigal, founder of the Pure Tamil movement",
+  "o_ta": [
+   "சூரியநாராயண சாஸ்திரி",
+   "கல்யாணசுந்தரம்",
+   "வேதாசலம்",
+   "விருத்தாசலம்"
+  ],
+  "o_en": [
+   "Suryanarayana Sastri",
+   "Kalyanasundaram",
+   "Vedachalam",
+   "Viruthachalam"
+  ],
+  "ans": "C",
+  "exp_ta": "மறைமலை அடிகள் – வேதாசலம். சூரியநாராயண சாஸ்திரி – பரிதிமாற்கலைஞர்; கல்யாணசுந்தரம் – திரு.வி.க.; விருத்தாசலம் – புதுமைப்பித்தன்.",
+  "exp_en": "Maraimalai Adigal = Vedachalam; the others are Parithimaar Kalaignar, Thiru.Vi.Ka. and Pudhumaipithan."
+ },
+ {
+  "n": 97,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – தேவநேயப் பாவாணர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மொழிஞாயிறு' என அழைக்கப்படுபவர்",
+  "q_en": "Who is called 'Mozhignaayiru' (sun of linguistics)?",
+  "o_ta": [
+   "உ.வே. சாமிநாதையர்",
+   "மறைமலை அடிகள்",
+   "தேவநேயப் பாவாணர்",
+   "பரிதிமாற்கலைஞர்"
+  ],
+  "o_en": [
+   "U.Ve. Saminathaiyar",
+   "Maraimalai Adigal",
+   "Devaneya Pavanar",
+   "Parithimaar Kalaignar"
+  ],
+  "ans": "C",
+  "exp_ta": "சொல்லாராய்ச்சியில் சிறந்து விளங்கிய ஞா. தேவநேயப் பாவாணர் 'மொழிஞாயிறு' எனப் போற்றப்படுகிறார்.",
+  "exp_en": "G. Devaneya Pavanar, the great etymologist, is called Mozhignaayiru."
+ },
+ {
+  "n": 98,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ்த் தொண்டு – ஜி.யு. போப்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தம் கல்லறையில் 'தமிழ் மாணவன்' எனப் பொறிக்க விரும்பிய அயல்நாட்டு அறிஞர்",
+  "q_en": "Which foreign scholar wished 'a Tamil student' to be inscribed on his tomb?",
+  "o_ta": [
+   "ஜி.யு. போப்",
+   "இராபர்ட் கால்டுவெல்",
+   "வீரமாமுனிவர்",
+   "சீகன்பால்கு"
+  ],
+  "o_en": [
+   "G.U. Pope",
+   "Robert Caldwell",
+   "Veeramamunivar",
+   "Ziegenbalg"
+  ],
+  "ans": "A",
+  "exp_ta": "திருக்குறள், திருவாசகம், நாலடியார் ஆகியவற்றை ஆங்கிலத்தில் மொழிபெயர்த்த ஜி.யு. போப் தம்மைத் 'தமிழ் மாணவன்' என்று குறிப்பிட விரும்பினார்.",
+  "exp_en": "G.U. Pope, translator of the Kural, Thiruvasagam and Naaladiyaar, wished to be remembered as a Tamil student."
+ },
+ {
+  "n": 99,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – திரு.வி.க.",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'தமிழ்த் தென்றல்' என அழைக்கப்படுபவர்",
+  "q_en": "Who is called 'Tamil Thendral' (the Tamil breeze)?",
+  "o_ta": [
+   "மறைமலை அடிகள்",
+   "திரு.வி.க.",
+   "பாரதிதாசன்",
+   "உ.வே. சாமிநாதையர்"
+  ],
+  "o_en": [
+   "Maraimalai Adigal",
+   "Thiru.Vi.Ka.",
+   "Bharathidasan",
+   "U.Ve. Saminathaiyar"
+  ],
+  "ans": "B",
+  "exp_ta": "இனிய எளிய நடையில் எழுதியும் பேசியும் வந்த திரு.வி.க. (திரு.வி. கல்யாணசுந்தரனார்) 'தமிழ்த் தென்றல்' எனப்படுகிறார்.",
+  "exp_en": "Thiru.Vi.Ka. (Thiru.Vi. Kalyanasundaranar), known for his gentle, lucid prose and speech, is called Tamil Thendral."
+ },
+ {
+  "n": 100,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – பரிதிமாற்கலைஞர்",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்றுகளை ஆராய்க:\n1. பரிதிமாற்கலைஞரின் இயற்பெயர் வி.கோ. சூரியநாராயண சாஸ்திரி.\n2. தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்தவர் பரிதிமாற்கலைஞர்.",
+  "q_en": "Consider: 1. Parithimaar Kalaignar's real name was V.G. Suryanarayana Sastri. 2. He founded the Pure Tamil (Thanithamizh) movement.",
+  "o_ta": [
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு",
+   "2 மட்டும் சரி",
+   "1 மட்டும் சரி"
+  ],
+  "o_en": [
+   "Both true",
+   "Both false",
+   "Only 2 true",
+   "Only 1 true"
+  ],
+  "ans": "D",
+  "exp_ta": "கூற்று 1 சரி; தமிழைச் செம்மொழி என முதலில் நிறுவ முயன்றவர் அவர். தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்தவர் மறைமலை அடிகள்; எனவே கூற்று 2 தவறு.",
+  "exp_en": "Statement 1 is true (he first argued Tamil is a classical language). The Pure Tamil movement was founded by Maraimalai Adigal, so 2 is false."
+ }
+]

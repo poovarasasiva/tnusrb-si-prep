@@ -1,0 +1,482 @@
+[
+ {
+  "n": 101,
+  "subject": "Numerical",
+  "topic": "Pipes and cisterns – filling and emptying",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "Pipe A can fill a tank in 6 hours and pipe B can empty the full tank in 9 hours. If both are opened together when the tank is empty, how long will it take to fill the tank?",
+  "q_ta": "குழாய் A ஒரு தொட்டியை 6 மணி நேரத்தில் நிரப்பும்; குழாய் B நிறைந்த தொட்டியை 9 மணி நேரத்தில் காலி செய்யும். காலியான தொட்டியில் இரண்டையும் ஒரே நேரத்தில் திறந்தால், தொட்டி நிரம்ப எவ்வளவு நேரமாகும்?",
+  "o_en": [
+   "18 hours",
+   "15 hours",
+   "3.6 hours",
+   "12 hours"
+  ],
+  "o_ta": [
+   "18 மணி",
+   "15 மணி",
+   "3.6 மணி",
+   "12 மணி"
+  ],
+  "ans": "A",
+  "exp_en": "Net filling per hour = 1/6 − 1/9 = (3 − 2)/18 = 1/18, so the tank fills in 18 hours. 3.6 h is the trap of adding the two rates.",
+  "exp_ta": "ஒரு மணி நேர நிகர நிரப்புதல் = 1/6 − 1/9 = 1/18; எனவே 18 மணி. இரண்டையும் கூட்டினால் வரும் 3.6 மணி தவறு."
+ },
+ {
+  "n": 102,
+  "subject": "Logical",
+  "topic": "Syllogism – universal negative",
+  "diff": "E",
+  "type": "analytical",
+  "q_en": "Statements: All pens are books. No book is a chair.\nConclusions:\nI. No pen is a chair.\nII. Some chairs are pens.\nWhich conclusion(s) follow(s)?",
+  "q_ta": "கூற்றுகள்: எல்லாப் பேனாக்களும் புத்தகங்கள். எந்தப் புத்தகமும் நாற்காலி அல்ல.\nமுடிவுகள்:\nI. எந்தப் பேனாவும் நாற்காலி அல்ல.\nII. சில நாற்காலிகள் பேனாக்கள்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது/கின்றன?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "A",
+  "exp_en": "Pens lie entirely inside books, and books are wholly separate from chairs, so no pen is a chair (I follows). II contradicts I.",
+  "exp_ta": "பேனா முழுவதும் புத்தகத்துக்குள்; புத்தகமும் நாற்காலியும் முற்றிலும் தனி; எனவே எந்தப் பேனாவும் நாற்காலி அல்ல (I சரி). II, I-க்கு முரண்."
+ },
+ {
+  "n": 103,
+  "subject": "Mental Ability",
+  "topic": "Number series",
+  "diff": "E",
+  "type": "analytical",
+  "q_en": "Find the next term: 3, 8, 15, 24, 35, ?",
+  "q_ta": "அடுத்த எண்ணைக் கண்டறிக: 3, 8, 15, 24, 35, ?",
+  "o_en": [
+   "46",
+   "49",
+   "42",
+   "48"
+  ],
+  "o_ta": [
+   "46",
+   "49",
+   "42",
+   "48"
+  ],
+  "ans": "D",
+  "exp_en": "The terms are n² − 1 for n = 2, 3, 4…: 4−1, 9−1, 16−1, 25−1, 36−1, so next is 49 − 1 = 48. (The differences are 5, 7, 9, 11, 13.)",
+  "exp_ta": "n² − 1 (n = 2, 3, …): அடுத்தது 7² − 1 = 48. (வேறுபாடுகள் 5, 7, 9, 11, 13.)"
+ },
+ {
+  "n": 104,
+  "subject": "Information Handling",
+  "topic": "Venn diagram – numbers",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "In a batch of 60 police trainees, 35 can swim, 28 can drive and 10 can do both. How many trainees can neither swim nor drive?",
+  "q_ta": "60 காவல் பயிற்சியாளர்கள் கொண்ட ஒரு குழுவில் 35 பேருக்கு நீச்சல் தெரியும், 28 பேருக்கு வாகனம் ஓட்டத் தெரியும், 10 பேருக்கு இரண்டும் தெரியும். இரண்டுமே தெரியாதவர் எத்தனை பேர்?",
+  "o_en": [
+   "5",
+   "7",
+   "10",
+   "3"
+  ],
+  "o_ta": [
+   "5",
+   "7",
+   "10",
+   "3"
+  ],
+  "ans": "B",
+  "exp_en": "n(S ∪ D) = 35 + 28 − 10 = 53, so neither = 60 − 53 = 7.",
+  "exp_ta": "n(S ∪ D) = 35 + 28 − 10 = 53; இரண்டும் தெரியாதவர் = 60 − 53 = 7."
+ },
+ {
+  "n": 105,
+  "subject": "Numerical",
+  "topic": "Time and work – men and days",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "12 men can complete a work in 15 days. How many men are needed to complete the same work in 10 days?",
+  "q_ta": "12 ஆண்கள் ஒரு வேலையை 15 நாள்களில் முடிப்பர். அதே வேலையை 10 நாள்களில் முடிக்க எத்தனை ஆண்கள் தேவை?",
+  "o_en": [
+   "18",
+   "20",
+   "10",
+   "24"
+  ],
+  "o_ta": [
+   "18",
+   "20",
+   "10",
+   "24"
+  ],
+  "ans": "A",
+  "exp_en": "M₁D₁ = M₂D₂ → 12 × 15 = M₂ × 10 → M₂ = 18 (fewer days need more men).",
+  "exp_ta": "M₁D₁ = M₂D₂ → 12 × 15 = M₂ × 10 → M₂ = 18."
+ },
+ {
+  "n": 106,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding – letter shift",
+  "diff": "E",
+  "type": "analytical",
+  "q_en": "In a certain code, POLICE is written as QPMJDF. How is STATION written in that code?",
+  "q_ta": "ஒரு குறியீட்டில் POLICE என்பது QPMJDF என எழுதப்படுகிறது. அதே குறியீட்டில் STATION எவ்வாறு எழுதப்படும்?",
+  "o_en": [
+   "TUBUJNO",
+   "TUBUJPN",
+   "TUBUJPO",
+   "UTBUJPO"
+  ],
+  "o_ta": [
+   "TUBUJNO",
+   "TUBUJPN",
+   "TUBUJPO",
+   "UTBUJPO"
+  ],
+  "ans": "C",
+  "exp_en": "Each letter moves one step forward (P→Q, O→P …). So S→T, T→U, A→B, T→U, I→J, O→P, N→O gives TUBUJPO.",
+  "exp_ta": "ஒவ்வோர் எழுத்தும் ஒரு படி முன்னேறுகிறது: S→T, T→U, A→B, T→U, I→J, O→P, N→O = TUBUJPO."
+ },
+ {
+  "n": 107,
+  "subject": "Logical",
+  "topic": "Syllogism – particular + universal",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "Statements: Some cars are buses. All buses are trucks.\nConclusions:\nI. Some cars are trucks.\nII. Some trucks are cars.\nWhich conclusion(s) follow(s)?",
+  "q_ta": "கூற்றுகள்: சில கார்கள் பேருந்துகள். எல்லாப் பேருந்துகளும் லாரிகள்.\nமுடிவுகள்:\nI. சில கார்கள் லாரிகள்.\nII. சில லாரிகள் கார்கள்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது/கின்றன?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "C",
+  "exp_en": "The cars that are buses are also trucks, so some cars are trucks (I). II is the converse of I, so it also follows.",
+  "exp_ta": "பேருந்தாக உள்ள கார்கள் லாரிகளும் ஆகும்; எனவே I பின்பற்றும். II, I-இன் மறுதலை; அதுவும் பின்பற்றும்."
+ },
+ {
+  "n": 108,
+  "subject": "Numerical",
+  "topic": "Time and work – sharing wages",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "A can do a work in 6 days and B in 8 days. They finish it together and receive ₹2,800. What is A's share?",
+  "q_ta": "ஒரு வேலையை A 6 நாள்களிலும் B 8 நாள்களிலும் முடிப்பர். இருவரும் சேர்ந்து வேலையை முடித்து ₹2,800 பெறுகின்றனர். A-யின் பங்கு எவ்வளவு?",
+  "o_en": [
+   "₹1,200",
+   "₹1,400",
+   "₹1,500",
+   "₹1,600"
+  ],
+  "o_ta": [
+   "₹1,200",
+   "₹1,400",
+   "₹1,500",
+   "₹1,600"
+  ],
+  "ans": "D",
+  "exp_en": "Wages are shared in the ratio of work done, i.e. of efficiencies: 1/6 : 1/8 = 4 : 3. A's share = 2800 × 4/7 = ₹1,600. ₹1,200 is B's share (the trap).",
+  "exp_ta": "கூலி திறன் விகிதத்தில்: 1/6 : 1/8 = 4 : 3. A-யின் பங்கு = 2800 × 4/7 = ₹1,600. ₹1,200 B-யின் பங்கு."
+ },
+ {
+  "n": 109,
+  "subject": "Mental Ability",
+  "topic": "Blood relations",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "Pointing to a man, Meena says, \"He is the son of my mother's only brother.\" How is the man related to Meena?",
+  "q_ta": "ஒருவரைச் சுட்டிக்காட்டி மீனா, \"இவர் என் தாயின் ஒரே சகோதரரின் மகன்\" என்கிறாள். அவர் மீனாவுக்கு என்ன உறவு?",
+  "o_en": [
+   "Brother",
+   "Cousin",
+   "Nephew",
+   "Uncle"
+  ],
+  "o_ta": [
+   "சகோதரன்",
+   "மாமன் மகன் (ஒன்றுவிட்ட சகோதரன்)",
+   "மருமகன் (உடன்பிறந்தாரின் மகன்)",
+   "மாமா"
+  ],
+  "ans": "B",
+  "exp_en": "Her mother's only brother is Meena's maternal uncle, and his son is Meena's cousin. 'Uncle' is the trap: that is the father, not the son.",
+  "exp_ta": "தாயின் ஒரே சகோதரர் = மீனாவின் மாமா; அவரது மகன் = மாமன் மகன் (ஒன்றுவிட்ட சகோதரன்). 'மாமா' என்பது தந்தையைக் குறிக்கும்."
+ },
+ {
+  "n": 110,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency – age",
+  "diff": "H",
+  "type": "analytical",
+  "q_en": "Question: What is Ravi's present age?\nStatement I: Ravi is 4 years older than Kumar.\nStatement II: Kumar's present age is half of 32 years.\nWhich statement(s) is/are sufficient to answer the question?",
+  "q_ta": "வினா: ரவியின் தற்போதைய வயது என்ன?\nகூற்று I: ரவி குமாரைவிட 4 வயது மூத்தவன்.\nகூற்று II: குமாரின் தற்போதைய வயது 32-இல் பாதி.\nவினாவுக்கு விடையளிக்க எந்தக் கூற்று(கள்) போதுமானது/வை?",
+  "o_en": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both statements together are needed"
+  ],
+  "o_ta": [
+   "கூற்று I மட்டுமே போதும்",
+   "கூற்று II மட்டுமே போதும்",
+   "ஏதேனும் ஒரு கூற்று தனியாகவே போதும்",
+   "இரண்டு கூற்றுகளும் சேர்ந்து தேவை"
+  ],
+  "ans": "D",
+  "exp_en": "I alone gives only a relation, and II alone gives only Kumar's age (16). Together, Ravi = 16 + 4 = 20 years.",
+  "exp_ta": "I உறவை மட்டும் தருகிறது; II குமாரின் வயதை (16) மட்டும் தருகிறது. இரண்டும் சேர்ந்தால் ரவி = 20 வயது."
+ },
+ {
+  "n": 111,
+  "subject": "Numerical",
+  "topic": "Time and work – efficiency",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "A is twice as efficient as B. Together they finish a work in 12 days. In how many days can A alone finish it?",
+  "q_ta": "A, B-யைவிட இரு மடங்கு திறமையானவர். இருவரும் சேர்ந்து ஒரு வேலையை 12 நாள்களில் முடிப்பர். A தனியாக எத்தனை நாள்களில் முடிப்பார்?",
+  "o_en": [
+   "18 days",
+   "24 days",
+   "36 days",
+   "9 days"
+  ],
+  "o_ta": [
+   "18 நாள்கள்",
+   "24 நாள்கள்",
+   "36 நாள்கள்",
+   "9 நாள்கள்"
+  ],
+  "ans": "A",
+  "exp_en": "Let B's rate be x and A's rate 2x. Then 3x × 12 = 1, so x = 1/36 and A's rate = 1/18. A alone takes 18 days (B alone takes 36).",
+  "exp_ta": "B-யின் திறன் x, A-யின் திறன் 2x. 3x × 12 = 1 → x = 1/36; A = 1/18 → 18 நாள்கள் (B தனியாக 36)."
+ },
+ {
+  "n": 112,
+  "subject": "Mental Ability",
+  "topic": "Direction sense",
+  "diff": "H",
+  "type": "analytical",
+  "q_en": "A patrol officer walks 10 km north, turns right and walks 6 km, then turns right again and walks 18 km. How far is he from the starting point, and in which direction?",
+  "q_ta": "ஒரு ரோந்து அதிகாரி வடக்கே 10 கி.மீ நடந்து, வலப்புறம் திரும்பி 6 கி.மீ நடந்து, மீண்டும் வலப்புறம் திரும்பி 18 கி.மீ நடக்கிறார். தொடக்கப் புள்ளியிலிருந்து அவர் எவ்வளவு தொலைவில், எந்தத் திசையில் உள்ளார்?",
+  "o_en": [
+   "14 km, North-East",
+   "8 km, South",
+   "6 km, East",
+   "10 km, South-East"
+  ],
+  "o_ta": [
+   "14 கி.மீ, வடகிழக்கு",
+   "8 கி.மீ, தெற்கு",
+   "6 கி.மீ, கிழக்கு",
+   "10 கி.மீ, தென்கிழக்கு"
+  ],
+  "ans": "D",
+  "exp_en": "North 10, then right = east 6, then right = south 18. His net position is 6 km east and 18 − 10 = 8 km south, so the distance = √(6² + 8²) = 10 km, towards the south-east.",
+  "exp_ta": "வடக்கு 10 → வலம் = கிழக்கு 6 → வலம் = தெற்கு 18. நிகரம்: கிழக்கே 6, தெற்கே 8; தொலைவு = √(36 + 64) = 10 கி.மீ, தென்கிழக்கு."
+ },
+ {
+  "n": 113,
+  "subject": "Logical",
+  "topic": "Syllogism – three conclusions",
+  "diff": "H",
+  "type": "analytical",
+  "q_en": "Statements: All roses are flowers. Some flowers are red. No red thing is blue.\nConclusions:\nI. Some roses are red.\nII. Some flowers are not blue.\nIII. No rose is blue.\nWhich conclusion(s) follow(s)?",
+  "q_ta": "கூற்றுகள்: எல்லா ரோஜாக்களும் மலர்கள். சில மலர்கள் சிவப்பு. எந்தச் சிவப்புப் பொருளும் நீலம் அல்ல.\nமுடிவுகள்:\nI. சில ரோஜாக்கள் சிவப்பு.\nII. சில மலர்கள் நீலம் அல்ல.\nIII. எந்த ரோஜாவும் நீலம் அல்ல.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது/கின்றன?",
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Only II and III follow",
+   "All I, II and III follow"
+  ],
+  "o_ta": [
+   "I மட்டும் பின்பற்றுகிறது",
+   "II மட்டும் பின்பற்றுகிறது",
+   "II, III மட்டும் பின்பற்றுகின்றன",
+   "I, II, III மூன்றும் பின்பற்றுகின்றன"
+  ],
+  "ans": "B",
+  "exp_en": "The red flowers cannot be blue, so some flowers are not blue (II follows). The red flowers need not include roses (I fails), and roses outside the red region could be blue (III fails).",
+  "exp_ta": "சிவப்பு மலர்கள் நீலமாக இருக்க இயலாது; எனவே II பின்பற்றும். சிவப்பு மலர்களில் ரோஜா இருக்க வேண்டியதில்லை (I இல்லை); சிவப்பல்லாத ரோஜாக்கள் நீலமாக இருக்கலாம் (III இல்லை)."
+ },
+ {
+  "n": 114,
+  "subject": "Numerical",
+  "topic": "Time and work – one person leaves",
+  "diff": "H",
+  "type": "numerical",
+  "q_en": "A and B can do a work in 20 days and 30 days respectively. They start together, but A leaves after 5 days. In how many more days will B finish the remaining work?",
+  "q_ta": "ஒரு வேலையை A 20 நாள்களிலும் B 30 நாள்களிலும் முடிப்பர். இருவரும் சேர்ந்து தொடங்குகின்றனர்; 5 நாள்களுக்குப் பின் A விலகுகிறார். மீதி வேலையை B இன்னும் எத்தனை நாள்களில் முடிப்பார்?",
+  "o_en": [
+   "12 days",
+   "15 days",
+   "17½ days",
+   "20 days"
+  ],
+  "o_ta": [
+   "12 நாள்கள்",
+   "15 நாள்கள்",
+   "17½ நாள்கள்",
+   "20 நாள்கள்"
+  ],
+  "ans": "C",
+  "exp_en": "In 5 days they do 5 × (1/20 + 1/30) = 5 × 5/60 = 5/12. Remaining = 7/12, and B needs (7/12) × 30 = 17.5 days.",
+  "exp_ta": "5 நாள்களில் செய்தது = 5 × (1/20 + 1/30) = 5/12. மீதி 7/12; B-க்கு (7/12) × 30 = 17.5 நாள்கள்."
+ },
+ {
+  "n": 115,
+  "subject": "Mental Ability",
+  "topic": "Ranking – position in a row",
+  "diff": "E",
+  "type": "analytical",
+  "q_en": "In a row of 40 candidates, Ravi is 15th from the left end. What is his position from the right end?",
+  "q_ta": "40 தேர்வர்கள் கொண்ட ஒரு வரிசையில் ரவி இடமிருந்து 15-ஆவது இடத்தில் உள்ளான். வலமிருந்து அவன் இடம் எது?",
+  "o_en": [
+   "25th",
+   "26th",
+   "24th",
+   "27th"
+  ],
+  "o_ta": [
+   "25-ஆவது",
+   "26-ஆவது",
+   "24-ஆவது",
+   "27-ஆவது"
+  ],
+  "ans": "B",
+  "exp_en": "Position from the right = Total − Position from the left + 1 = 40 − 15 + 1 = 26th.",
+  "exp_ta": "வலமிருந்து இடம் = மொத்தம் − இடமிருந்து இடம் + 1 = 40 − 15 + 1 = 26."
+ },
+ {
+  "n": 116,
+  "subject": "Information Handling",
+  "topic": "Inference from a passage",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "Passage: Since January 2024, all market areas in a district have been covered by police CCTV cameras. Reported thefts in these market areas in 2025 were 30% lower than in 2024.\nWhich of the following can be concluded with certainty from the passage?",
+  "q_ta": "பகுதி: ஜனவரி 2024 முதல் ஒரு மாவட்டத்தின் எல்லாச் சந்தைப் பகுதிகளும் காவல்துறை CCTV கேமராக்களால் கண்காணிக்கப்படுகின்றன. 2024-ஐவிட 2025-இல் அச்சந்தைப் பகுதிகளில் பதிவான திருட்டுகள் 30% குறைந்தன.\nபகுதியிலிருந்து உறுதியாக முடிவு செய்யக்கூடியது எது?",
+  "o_en": [
+   "CCTV cameras alone caused the fall in thefts",
+   "Thefts in the market areas will fall further in 2026",
+   "Fewer thefts were reported in the market areas in 2025 than in 2024",
+   "Other districts have no CCTV cameras in their markets"
+  ],
+  "o_ta": [
+   "CCTV கேமராக்கள் மட்டுமே திருட்டுக் குறைவுக்குக் காரணம்",
+   "2026-இல் சந்தைப் பகுதித் திருட்டுகள் மேலும் குறையும்",
+   "2024-ஐவிட 2025-இல் சந்தைப் பகுதிகளில் குறைவான திருட்டுகள் பதிவாயின",
+   "பிற மாவட்டச் சந்தைகளில் CCTV கேமராக்கள் இல்லை"
+  ],
+  "ans": "C",
+  "exp_en": "A 30% fall means fewer thefts were reported in 2025 than in 2024; this follows directly. The cause (CCTV alone), a future trend and other districts are not stated in the passage.",
+  "exp_ta": "30% குறைவு என்பதிலிருந்து 2025-இல் குறைவான திருட்டுகள் பதிவானது நேரடியாகப் பெறப்படும். காரணம் (CCTV மட்டுமே), எதிர்காலப் போக்கு, பிற மாவட்டங்கள் பற்றிப் பகுதியில் தகவல் இல்லை."
+ },
+ {
+  "n": 117,
+  "subject": "Numerical",
+  "topic": "Pipes and cisterns – three pipes",
+  "diff": "H",
+  "type": "numerical",
+  "q_en": "Two pipes can fill a tank in 20 minutes and 30 minutes respectively, and a third pipe can empty it in 15 minutes. If all three are opened together on an empty tank, in how much time will it be filled?",
+  "q_ta": "இரு குழாய்கள் ஒரு தொட்டியை முறையே 20 நிமிடம், 30 நிமிடங்களில் நிரப்பும்; மூன்றாவது குழாய் அதை 15 நிமிடங்களில் காலி செய்யும். காலியான தொட்டியில் மூன்றையும் ஒரே நேரத்தில் திறந்தால், தொட்டி எவ்வளவு நேரத்தில் நிரம்பும்?",
+  "o_en": [
+   "12 minutes",
+   "30 minutes",
+   "45 minutes",
+   "60 minutes"
+  ],
+  "o_ta": [
+   "12 நிமிடம்",
+   "30 நிமிடம்",
+   "45 நிமிடம்",
+   "60 நிமிடம்"
+  ],
+  "ans": "D",
+  "exp_en": "Net rate = 1/20 + 1/30 − 1/15 = (3 + 2 − 4)/60 = 1/60 per minute, so the tank fills in 60 minutes. 12 minutes is the trap of ignoring the outlet.",
+  "exp_ta": "நிகர வீதம் = 1/20 + 1/30 − 1/15 = 1/60; எனவே 60 நிமிடம். வெளியேற்றும் குழாயை மறந்தால் 12 நிமிடம் என்ற தவறு வரும்."
+ },
+ {
+  "n": 118,
+  "subject": "Mental Ability",
+  "topic": "Letter series",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "Find the next letter: Z, X, U, Q, ?",
+  "q_ta": "அடுத்த எழுத்தைக் கண்டறிக: Z, X, U, Q, ?",
+  "o_en": [
+   "L",
+   "M",
+   "K",
+   "N"
+  ],
+  "o_ta": [
+   "L",
+   "M",
+   "K",
+   "N"
+  ],
+  "ans": "A",
+  "exp_en": "The positions are 26, 24, 21, 17, with gaps of −2, −3, −4, so the next gap is −5: 17 − 5 = 12, which is L.",
+  "exp_ta": "இட எண்கள் 26, 24, 21, 17 (இடைவெளி −2, −3, −4); அடுத்தது −5 → 12 = L."
+ },
+ {
+  "n": 119,
+  "subject": "Logical",
+  "topic": "Syllogism – negative premise",
+  "diff": "H",
+  "type": "analytical",
+  "q_en": "Statements: No doctor is a lawyer. Some lawyers are singers.\nConclusions:\nI. No singer is a doctor.\nII. Some singers are not doctors.\nWhich conclusion(s) follow(s)?",
+  "q_ta": "கூற்றுகள்: எந்த மருத்துவரும் வழக்கறிஞர் அல்லர். சில வழக்கறிஞர்கள் பாடகர்கள்.\nமுடிவுகள்:\nI. எந்தப் பாடகரும் மருத்துவர் அல்லர்.\nII. சில பாடகர்கள் மருத்துவர் அல்லர்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது/கின்றன?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "B",
+  "exp_en": "The singers who are lawyers can never be doctors, so some singers are not doctors (II follows). I fails: a singer who is not a lawyer could be a doctor, since nothing rules it out. Only II follows.",
+  "exp_ta": "வழக்கறிஞராக உள்ள பாடகர்கள் மருத்துவர் ஆக முடியாது; எனவே II பின்பற்றும். வழக்கறிஞர் அல்லாத ஒரு பாடகர் மருத்துவராக இருக்கலாம் (தடை இல்லை); எனவே I பின்பற்றாது. II மட்டுமே சரி."
+ },
+ {
+  "n": 120,
+  "subject": "Numerical",
+  "topic": "Percentage",
+  "diff": "E",
+  "type": "numerical",
+  "q_en": "What is 15% of 240?",
+  "q_ta": "240-இன் 15% எவ்வளவு?",
+  "o_en": [
+   "32",
+   "36",
+   "40",
+   "24"
+  ],
+  "o_ta": [
+   "32",
+   "36",
+   "40",
+   "24"
+  ],
+  "ans": "B",
+  "exp_en": "15% of 240 = 10% (24) + 5% (12) = 36.",
+  "exp_ta": "240-இன் 10% = 24, 5% = 12; மொத்தம் 36."
+ }
+]

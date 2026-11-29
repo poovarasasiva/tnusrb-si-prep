@@ -1,0 +1,842 @@
+[
+{
+"id": "P09-GK-1",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-2",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-3",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-4",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-5",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-6",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-7",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-8",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-9",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-10",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-11",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-12",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-13",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-14",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-15",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-16",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-17",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-18",
+"pick": "B",
+"conf": "medium",
+"note": "Statement II true in gas phase (3°>2°>1°); I false. Ordering depends on gas-phase vs aqueous; ok."
+},
+{
+"id": "P09-GK-19",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-20",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-21",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-22",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-23",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-24",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-25",
+"pick": "B",
+"conf": "medium",
+"note": "Tertiary consumer = 4th trophic level = 10 J; ambiguous if producers counted as level 0."
+},
+{
+"id": "P09-GK-26",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-27",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-28",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-29",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-30",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-31",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-32",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-33",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-34",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-35",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-36",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-37",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-38",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-39",
+"pick": "B",
+"conf": "high",
+"note": "Statement I false: Nilgiri (1986) was first biosphere reserve, not Gulf of Mannar."
+},
+{
+"id": "P09-GK-40",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-41",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-42",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-43",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-44",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-45",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-46",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-47",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-48",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-49",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-50",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-51",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-52",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-53",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-54",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-55",
+"pick": "C",
+"conf": "medium",
+"note": "Duncan Passage separates South Andaman (Rutland) and Little Andaman; option wording acceptable."
+},
+{
+"id": "P09-GK-56",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-57",
+"pick": "A",
+"conf": "high",
+"note": "Statement II false: Kheda was farmers revenue-remission, not mill workers (that was Ahmedabad)."
+},
+{
+"id": "P09-GK-58",
+"pick": "C",
+"conf": "medium",
+"note": "Kallanai attribution to Karikala is traditional; some sources dispute."
+},
+{
+"id": "P09-GK-59",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-60",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-61",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-62",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-63",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-64",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-65",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-66",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-67",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-68",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-69",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-70",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-71",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-72",
+"pick": "D",
+"conf": "high",
+"note": "Question stem embeds the fact; correct location South Pole."
+},
+{
+"id": "P09-GK-73",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-74",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-75",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-76",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-77",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-78",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-79",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-GK-80",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-81",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-82",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-83",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-84",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-85",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-86",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-87",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-88",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-89",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-90",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-91",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-92",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-93",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-94",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-95",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-96",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-97",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-98",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-99",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-100",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-101",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-102",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-103",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-104",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-105",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-106",
+"pick": "A",
+"conf": "medium",
+"note": "Conclusion I needs existence of dogs; standard answer A."
+},
+{
+"id": "P09-PSY-107",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-108",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-109",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-110",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-111",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-112",
+"pick": "B",
+"conf": "medium",
+"note": "Option set: II follows from \"only a few\"; I does not."
+},
+{
+"id": "P09-PSY-113",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-114",
+"pick": "C",
+"conf": "medium",
+"note": "Possibility conclusions; both consistent with Venn models."
+},
+{
+"id": "P09-PSY-115",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-116",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-117",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-118",
+"pick": "D",
+"conf": "high",
+"note": "Increase is 275%; 375% is the ratio distractor."
+},
+{
+"id": "P09-PSY-119",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-120",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-121",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-122",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-123",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-124",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-125",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-126",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-127",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-128",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-129",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-130",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-131",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-132",
+"pick": "D",
+"conf": "medium",
+"note": "Count 12 assumes PQ forms 6 extra small triangles (figure not shown)."
+},
+{
+"id": "P09-PSY-133",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-134",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-135",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-136",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-137",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-138",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-139",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P09-PSY-140",
+"pick": "D",
+"conf": "high",
+"note": ""
+}
+]

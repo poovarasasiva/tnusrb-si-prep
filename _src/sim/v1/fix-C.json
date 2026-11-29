@@ -1,0 +1,422 @@
+[
+ {
+  "id": "09-033",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff fact; repo level unverifiable",
+  "q": "3. In its October 2026 policy, the RBI's MPC set the repo rate at:"
+ },
+ {
+  "id": "09-069",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; target figure unverifiable",
+  "q": "9. The TVK government's 2026-27 budget aims to make Tamil Nadu an economy of what size by 2031?"
+ },
+ {
+  "id": "09-085",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; renaming unverifiable",
+  "q": "5. In 2026 the Tamil Nadu Chief Minister's Breakfast Scheme was renamed after:"
+ },
+ {
+  "id": "09-086",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; unverifiable",
+  "q": "6. On 22 September 2026 the breakfast scheme was extended to students of:"
+ },
+ {
+  "id": "09-089",
+  "key": "D",
+  "solver_pick": "B",
+  "note": "Post-cutoff; unverifiable",
+  "q": "9. Among his first orders on 10 May 2026, CM C. Joseph Vijay announced free electricity for households using up to:"
+ },
+ {
+  "id": "09-093",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; unverifiable",
+  "q": "3. From 25 August 2026 the state of Kerala is officially known as:"
+ },
+ {
+  "id": "09-095",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; state unverifiable",
+  "q": "5. In the May 2026 Assembly elections, the BJP formed its first-ever government in:"
+ },
+ {
+  "id": "09-096",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; appointee unverifiable",
+  "q": "6. Who was appointed India's third Chief of Defence Staff in May 2026?"
+ },
+ {
+  "id": "09-097",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; appointee unverifiable",
+  "q": "7. Who was named Chief of the Naval Staff in May 2026?"
+ },
+ {
+  "id": "09-102",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; seat count unverifiable",
+  "q": "2. How many seats did the TVK win in the 2026 TN Assembly election?"
+ },
+ {
+  "id": "09-104",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; new governor unverifiable",
+  "q": "4. Who administered the oath of office to Chief Minister C. Joseph Vijay on 10 May 2026?"
+ },
+ {
+  "id": "09-105",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; unverifiable",
+  "q": "5. Who was elected Speaker of the Tamil Nadu Legislative Assembly in May 2026?"
+ },
+ {
+  "id": "09-106",
+  "key": "A",
+  "solver_pick": "C",
+  "note": "Post-cutoff; unverifiable",
+  "q": "6. Who presented the TVK government's first budget on 5 August 2026?"
+ },
+ {
+  "id": "09-107",
+  "key": "C",
+  "solver_pick": "B",
+  "note": "",
+  "q": "7. The size of Tamil Nadu's Interim Budget 2026-27 (17 Feb 2026) was about:"
+ },
+ {
+  "id": "09-108",
+  "key": "D",
+  "solver_pick": "B",
+  "note": "Post-cutoff; unverifiable",
+  "q": "8. The \"Vettri Thamizhagam\" vision document approved at the first TVK Cabinet meeting contains how many schemes?"
+ },
+ {
+  "id": "09-109",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; unverifiable",
+  "q": "9. In March 2026, former TN Governor R.N. Ravi was moved to which state as Governor?"
+ },
+ {
+  "id": "09-110",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; unverifiable",
+  "q": "10. The fiscal deficit estimated in Tamil Nadu's budget of 5 Aug 2026 for 2026-27 is:"
+ },
+ {
+  "id": "09-114",
+  "key": null,
+  "solver_pick": null,
+  "note": "BRICS member count ambiguous (10 full members; Saudi Arabia status unclear)",
+  "q": "4. How many full members did BRICS have at the 2026 New Delhi summit?"
+ },
+ {
+  "id": "09-121",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; 2026 laureate unverifiable",
+  "q": "1. Who was awarded the Nobel Peace Prize 2026?"
+ },
+ {
+  "id": "09-123",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; unverifiable",
+  "q": "3. The 2026 Nobel Memorial Prize in Economic Sciences was awarded to:"
+ },
+ {
+  "id": "09-128",
+  "key": null,
+  "solver_pick": null,
+  "note": "Depends on whether any 2025/2026 Bharat Ratna conferred; unverifiable",
+  "q": "8. In which year was the Bharat Ratna last conferred (as of Nov 2026)?"
+ },
+ {
+  "id": "09-130",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; unverifiable",
+  "q": "10. The 2026 Nobel Prize in Physiology or Medicine was for discoveries related to:"
+ },
+ {
+  "id": "09-134",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; unverifiable",
+  "q": "4. Which country won the FIFA World Cup 2026?"
+ },
+ {
+  "id": "09-135",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; unverifiable",
+  "q": "5. Who won the Golden Ball at the FIFA World Cup 2026?"
+ },
+ {
+  "id": "09-136",
+  "key": "A",
+  "solver_pick": "B",
+  "note": "Post-cutoff; medal count unverifiable",
+  "q": "6. At the 2026 Commonwealth Games in Glasgow, India won:"
+ },
+ {
+  "id": "09-137",
+  "key": "D",
+  "solver_pick": "A",
+  "note": "Post-cutoff; unverifiable",
+  "q": "7. India's total medal count at the 2026 Asian Games was:"
+ },
+ {
+  "id": "09-144",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-cutoff; GHI 2026 rank unverifiable",
+  "q": "4. India's rank in the Global Hunger Index 2026 is:"
+ },
+ {
+  "id": "18-019",
+  "key": "B",
+  "solver_pick": "C",
+  "note": "'in athletics only' ambiguous",
+  "q": "9. I. India's 29 medals were its highest ever at a Paralympics. II. India won the maximum number of golds in athletics only."
+ },
+ {
+  "id": "18-035",
+  "key": null,
+  "solver_pick": null,
+  "note": "IPL 2026 final venue shift not verifiable",
+  "q": "5. I. The IPL 2026 final venue was shifted from Bengaluru to Ahmedabad. II. RCB's 2026 win was its first IPL title."
+ },
+ {
+  "id": "18-046",
+  "key": null,
+  "solver_pick": null,
+  "note": "2026 Women's Candidates winner uncertain",
+  "q": "6. Who won the 2026 Women's Candidates to challenge Ju Wenjun?"
+ },
+ {
+  "id": "18-048",
+  "key": null,
+  "solver_pick": null,
+  "note": "2026 Olympiad result beyond reliable knowledge",
+  "q": "8. India's results at the 2026 Samarkand Olympiad:"
+ },
+ {
+  "id": "18-049",
+  "key": null,
+  "solver_pick": null,
+  "note": "Statement II (match finished by 27 Nov 2026) unverifiable",
+  "q": "9. I. Gukesh and R. Vaishali are both from Chennai. II. The 2026 world title match between Gukesh and Sindarov had finished by 27 Nov 2026."
+ },
+ {
+  "id": "18-050",
+  "key": null,
+  "solver_pick": null,
+  "note": "2026 Olympiad Open winner beyond reliable knowledge",
+  "q": "10. Which team won the Open section at Samarkand 2026?"
+ },
+ {
+  "id": "18-059",
+  "key": null,
+  "solver_pick": null,
+  "note": "2026 Winter Olympics flag-bearer uncertain",
+  "q": "9. India's flag-bearer at the 2026 Winter Olympics opening ceremony:"
+ },
+ {
+  "id": "18-093",
+  "key": null,
+  "solver_pick": null,
+  "note": "Premise wrong: old new-regime exemption was Rs 3 lakh, not 2.5",
+  "q": "3. The basic exemption limit under the new regime was raised in 2025-26 from ₹2.5 lakh to:"
+ },
+ {
+  "id": "18-106",
+  "key": null,
+  "solver_pick": null,
+  "note": "UPI single-day record date uncertain",
+  "q": "6. The single-day UPI record of about 754 million transactions was on:"
+ },
+ {
+  "id": "18-110",
+  "key": "A",
+  "solver_pick": "B",
+  "note": "Oct 2026 repo move beyond reliable knowledge",
+  "q": "10. Which statement on the 2026 policy move is correct?"
+ },
+ {
+  "id": "18-139",
+  "key": null,
+  "solver_pick": null,
+  "note": "Maha Kumbh began 13 Jan (Paush Purnima); first Amrit Snan was Makar Sankranti 14 Jan - ambiguous",
+  "q": "9. The first day of the 2025 Maha Kumbh coincided with:"
+ },
+ {
+  "id": "18-185",
+  "key": null,
+  "solver_pick": null,
+  "note": "Post-2026 event; cannot verify straw-poll leader",
+  "q": "5. Who led the first informal UNSC straw poll for the next UN chief (30 Jul 2026)?"
+ },
+ {
+  "id": "18-186",
+  "key": null,
+  "solver_pick": null,
+  "note": "Item II unverifiable/doubtful; selection status as of 27 Nov 2026 unknown",
+  "q": "6. I. Grynspan heads UNCTAD. II. The selection of the next UNSG was finalised by 27 Nov 2026 (in the sources found)."
+ },
+ {
+  "id": "18-197",
+  "key": null,
+  "solver_pick": null,
+  "note": "Item I (G1 flown by Nov 2026) unverifiable",
+  "q": "7. I. Gaganyaan G1 had flown successfully by 27 Nov 2026. II. A crewed Gaganyaan flight is planned for 2027."
+ },
+ {
+  "id": "18-199",
+  "key": null,
+  "solver_pick": null,
+  "note": "Option text garbled ('Failed - PSLV-C61 / EOS-09' merged into option D)",
+  "q": "9. ISRO's 101st mission (May 2025):"
+ },
+ {
+  "id": "18-217",
+  "key": null,
+  "solver_pick": null,
+  "note": "2026 Padma total unverified (131 assumed)",
+  "q": "7. The Padma awards for 2026 total:"
+ },
+ {
+  "id": "18-219",
+  "key": null,
+  "solver_pick": null,
+  "note": "Item II (no Bharat Ratna in 2026) unverifiable",
+  "q": "9. I. Two Padma Vibhushan awardees of 2024 were from Tamil Nadu. II. There was no Bharat Ratna announced in 2026 (as of Nov 2026)."
+ },
+ {
+  "id": "18-221",
+  "key": "C",
+  "solver_pick": "A",
+  "note": "60th Jnanpith winner unverifiable from my knowledge; Vairamuthu assumed from sibling Qs",
+  "q": "1. Who won the 60th Jnanpith Award?"
+ },
+ {
+  "id": "18-225",
+  "key": "C",
+  "solver_pick": "B",
+  "note": "2025 Tamil Sahitya Akademi winner unverifiable",
+  "q": "5. The Tamil Sahitya Akademi Award for 2025 (announced Mar 2026) went to:"
+ },
+ {
+  "id": "18-236",
+  "key": null,
+  "solver_pick": null,
+  "note": "Unverifiable: 2024 Phalke winner announced Sep 2026 beyond reliable knowledge",
+  "q": "6. The Dadasaheb Phalke Award for 2024 (announced Sep 2026) went to:"
+ },
+ {
+  "id": "18-273",
+  "key": null,
+  "solver_pick": null,
+  "note": "Governor appointment of 12 Oct 2026 unverifiable",
+  "q": "3. Which Governor holds full-time charge of Tamil Nadu (appointed 12 Oct 2026)?"
+ },
+ {
+  "id": "18-274",
+  "key": null,
+  "solver_pick": null,
+  "note": "Venue of Vijay swearing-in unverifiable",
+  "q": "4. Chief Minister Vijay was sworn in at:"
+ },
+ {
+  "id": "18-275",
+  "key": null,
+  "solver_pick": null,
+  "note": "Number of schemes in Vettri Thamizhagam unverifiable",
+  "q": "5. The \"Vettri Thamizhagam\" vision has how many schemes in 32 departments?"
+ },
+ {
+  "id": "18-278",
+  "key": "B",
+  "solver_pick": "A",
+  "note": "TVK outright majority/Speaker unverifiable",
+  "q": "8. I. TVK won an outright majority in 2026. II. J.C.D. Prabhakar became Speaker."
+ },
+ {
+  "id": "18-279",
+  "key": null,
+  "solver_pick": null,
+  "note": "Aug 2026 TN fiscal deficit figure unverifiable",
+  "q": "9. The TN fiscal deficit in the Aug 2026 Budget was:"
+ },
+ {
+  "id": "18-282",
+  "key": "D",
+  "solver_pick": "B",
+  "note": "",
+  "q": "2. The State Economic Survey projects a $1 trillion Tamil Nadu economy by:"
+ },
+ {
+  "id": "18-288",
+  "key": null,
+  "solver_pick": null,
+  "note": "Survey tabling date unverifiable (II is false: 11.19% is real growth)",
+  "q": "8. I. The Economic Survey was tabled on 16 Feb 2026. II. The 11.19% figure refers to nominal growth."
+ },
+ {
+  "id": "18-296",
+  "key": "C",
+  "solver_pick": "A",
+  "note": "",
+  "q": "6. S. Tamilselvan's Sahitya Akademi Award (2025) was for:"
+ },
+ {
+  "id": "18-323",
+  "key": null,
+  "solver_pick": null,
+  "note": "Burnham PM date unverifiable",
+  "q": "3. Starmer's resignation was announced on 22 June 2026; Andy Burnham became PM on:"
+ },
+ {
+  "id": "18-329",
+  "key": null,
+  "solver_pick": null,
+  "note": "Gukesh-Sindarov match start date unverifiable",
+  "q": "9. I. COP31 was held at Antalya in Nov 2026. II. The Gukesh–Sindarov match began on 24 Nov 2026."
+ },
+ {
+  "id": "18-331",
+  "key": null,
+  "solver_pick": null,
+  "note": "3rd CDS identity unverifiable",
+  "q": "1. Who is India's 3rd Chief of Defence Staff?"
+ },
+ {
+  "id": "18-335",
+  "key": null,
+  "solver_pick": null,
+  "note": "Governor appointment of 12 Oct 2026 unverifiable",
+  "q": "5. Who is the Governor of Tamil Nadu (appointed full-time on 12 Oct 2026)?"
+ },
+ {
+  "id": "18-339",
+  "key": null,
+  "solver_pick": null,
+  "note": "Match end date 12 Dec 2026 unverifiable",
+  "q": "9. I. Gukesh's title match against Sindarov was scheduled to end on 12 December 2026. II. Pope Leo XIV is the first pope from the USA."
+ }
+]

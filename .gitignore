@@ -1,0 +1,12 @@
+.DS_Store
+__MACOSX/
+Thumbs.db
+__pycache__/
+*.pyc
+_site/
+.claude/
+# Never publish plain past papers, their extracted text, or the access phrase
+_private/
+D4-Question-Papers/**/*.pdf
+_src/pyq_text/
+_src/pyq_ocr/

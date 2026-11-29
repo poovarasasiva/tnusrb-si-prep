@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Current Affairs",
+  "topic": "National – key numbers of 2025–26",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the 2025–26 item with the correct figure or fact:\n(a) Host of the 18th BRICS Summit (Sept 2026) – (1) 4.3% of GDP\n(b) RBI repo rate after the October 2026 policy – (2) 125 days\n(c) Wage employment guaranteed per rural household per year under the VB-G RAM G Act, 2025 – (3) 5.50%\n(d) Fiscal deficit target in Union Budget 2026-27 – (4) India (New Delhi)",
+  "q_ta": "2025–26 நிகழ்வை உரிய எண்ணிக்கை/தகவலுடன் பொருத்துக:\n(a) 18ஆவது பிரிக்ஸ் உச்சி மாநாட்டை (செப். 2026) நடத்திய நாடு – (1) GDP-இல் 4.3%\n(b) அக்டோபர் 2026 கொள்கைக்குப் பின் ரிசர்வ் வங்கியின் ரெப்போ விகிதம் – (2) 125 நாள்கள்\n(c) VB-G RAM G சட்டம், 2025இன்படி ஒரு கிராமக் குடும்பத்துக்கு ஆண்டுக்கு உறுதிசெய்யப்படும் வேலை நாள்கள் – (3) 5.50%\n(d) மத்திய பட்ஜெட் 2026-27இன் நிதிப் பற்றாக்குறை இலக்கு – (4) இந்தியா (புது தில்லி)",
+  "o_en": [
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-1, d-2",
+   "a-4, b-3, c-2, d-1",
+   "a-4, b-2, c-3, d-1"
+  ],
+  "o_ta": [
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-1, d-2",
+   "a-4, b-3, c-2, d-1",
+   "a-4, b-2, c-3, d-1"
+  ],
+  "ans": "C",
+  "exp_en": "The 18th BRICS Summit was held at Bharat Mandapam, New Delhi (12–13 Sep 2026). The RBI MPC raised the repo rate by 25 bps to 5.50% on 7 Oct 2026. The VB-G RAM G Act (Dec 2025) replaced MGNREGA and guarantees 125 days instead of 100. Budget 2026-27 set a fiscal deficit target of 4.3% of GDP.",
+  "exp_ta": "18ஆவது பிரிக்ஸ் மாநாடு புது தில்லி பாரத் மண்டபத்தில் (12–13 செப். 2026). 7.10.2026இல் ரெப்போ 25 அடிப்படைப் புள்ளி உயர்ந்து 5.50%. VB-G RAM G சட்டம் (டிச. 2025) MGNREGA-வுக்குப் பதிலாக 100-க்குப் பதில் 125 நாள்கள். பட்ஜெட் 2026-27 நிதிப் பற்றாக்குறை இலக்கு 4.3%."
+ },
+ {
+  "n": 42,
+  "subject": "Chemistry",
+  "topic": "Organic – structural isomerism",
+  "diff": "H",
+  "type": "conceptual",
+  "q_en": "How many structural (chain) isomers are possible for pentane, C₅H₁₂?",
+  "q_ta": "பென்டேன் (C₅H₁₂)-க்கு எத்தனை அமைப்பு (சங்கிலி) மாற்றியங்கள் சாத்தியம்?",
+  "o_en": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "o_ta": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "ans": "B",
+  "exp_en": "Three: n-pentane, isopentane (2-methylbutane) and neopentane (2,2-dimethylpropane). Butane, C₄H₁₀, has only 2.",
+  "exp_ta": "மூன்று: n-பென்டேன், ஐசோபென்டேன் (2-மெத்தில்பியூட்டேன்), நியோபென்டேன் (2,2-டைமெத்தில்புரொப்பேன்). பியூட்டேனுக்கு 2 மட்டுமே."
+ },
+ {
+  "n": 43,
+  "subject": "Physics",
+  "topic": "Waves – longitudinal and transverse",
+  "diff": "E",
+  "type": "conceptual",
+  "q_en": "Which of the following is a longitudinal wave?",
+  "q_ta": "பின்வருவனவற்றுள் நெட்டலை எது?",
+  "o_en": [
+   "Sound wave in air",
+   "Light wave",
+   "Radio wave",
+   "X-ray"
+  ],
+  "o_ta": [
+   "காற்றில் ஒலி அலை",
+   "ஒளி அலை",
+   "ரேடியோ அலை",
+   "X-கதிர்"
+  ],
+  "ans": "A",
+  "exp_en": "In air, sound travels as compressions and rarefactions, with particles vibrating along the direction of travel, so it is longitudinal. Light, radio waves and X-rays are transverse electromagnetic waves.",
+  "exp_ta": "காற்றில் ஒலி இறுக்கங்களும் நெகிழ்வுகளுமாகப் பரவுகிறது; துகள்கள் பரவும் திசையிலேயே அதிர்கின்றன; எனவே அது நெட்டலை. ஒளி, ரேடியோ அலை, X-கதிர் ஆகியவை குறுக்கலை மின்காந்த அலைகள்."
+ },
+ {
+  "n": 44,
+  "subject": "Geography",
+  "topic": "India – fibre crops",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Which crop is known as the 'Golden Fibre' of India?",
+  "q_ta": "இந்தியாவின் 'தங்க இழை' என்று அழைக்கப்படும் பயிர் எது?",
+  "o_en": [
+   "Cotton",
+   "Silk",
+   "Coir",
+   "Jute"
+  ],
+  "o_ta": [
+   "பருத்தி",
+   "பட்டு",
+   "தென்னை நார்",
+   "சணல்"
+  ],
+  "ans": "D",
+  "exp_en": "Jute is called the Golden Fibre because of its colour and cash value. It grows best in the hot, humid Ganga–Brahmaputra delta, and West Bengal is the top producer.",
+  "exp_ta": "நிறமும் பண மதிப்பும் காரணமாகச் சணல் 'தங்க இழை' எனப்படுகிறது; கங்கை–பிரம்மபுத்திரா டெல்டாவில் செழித்து வளர்கிறது; மேற்கு வங்காளம் முதலிடம்."
+ },
+ {
+  "n": 45,
+  "subject": "Polity",
+  "topic": "State legislature – qualifications",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "What is the minimum age prescribed by the Constitution for becoming a member of a State Legislative Council?",
+  "q_ta": "மாநிலச் சட்ட மேலவை உறுப்பினராவதற்கு அரசியலமைப்பு நிர்ணயித்துள்ள குறைந்தபட்ச வயது",
+  "o_en": [
+   "21 years",
+   "25 years",
+   "30 years",
+   "35 years"
+  ],
+  "o_ta": [
+   "21 வயது",
+   "25 வயது",
+   "30 வயது",
+   "35 வயது"
+  ],
+  "ans": "C",
+  "exp_en": "Article 173: 30 years for the Legislative Council and 25 years for the Legislative Assembly. 35 years is the minimum age for the Governor (Art. 157).",
+  "exp_ta": "சரத்து 173: சட்ட மேலவைக்கு 30 வயது; சட்டப் பேரவைக்கு 25 வயது. ஆளுநருக்கு 35 வயது (சரத்து 157)."
+ },
+ {
+  "n": 46,
+  "subject": "History",
+  "topic": "Mughal administration",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "The Mansabdari system, under which officers were given ranks (zat and sawar), was introduced by",
+  "q_ta": "அதிகாரிகளுக்கு 'ஜாட்', 'சவார்' தரநிலைகள் வழங்கப்பட்ட மன்சப்தாரி முறையை அறிமுகப்படுத்தியவர்",
+  "o_en": [
+   "Akbar",
+   "Babur",
+   "Sher Shah Suri",
+   "Aurangzeb"
+  ],
+  "o_ta": [
+   "அக்பர்",
+   "பாபர்",
+   "ஷெர்ஷா சூரி",
+   "ஔரங்கசீப்"
+  ],
+  "ans": "A",
+  "exp_en": "Akbar introduced the Mansabdari system to organise the nobility and army. Zat fixed personal rank and pay; sawar fixed the number of horsemen to be maintained. Sher Shah is known for land-revenue and road reforms.",
+  "exp_ta": "பிரபுக்களையும் படையையும் ஒழுங்குபடுத்த அக்பர் மன்சப்தாரி முறையை அறிமுகப்படுத்தினார். 'ஜாட்' – தனிப்பட்ட தரம், ஊதியம்; 'சவார்' – பராமரிக்க வேண்டிய குதிரை வீரர்கள். ஷெர்ஷா நில வருவாய், சாலைச் சீர்திருத்தங்களுக்குப் பெயர் பெற்றவர்."
+ },
+ {
+  "n": 47,
+  "subject": "Biology",
+  "topic": "Evolution – theories",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the scientist with the theory:\n(a) Lamarck – (1) Germplasm theory\n(b) Charles Darwin – (2) Mutation theory\n(c) Hugo de Vries – (3) Natural selection\n(d) August Weismann – (4) Inheritance of acquired characters",
+  "q_ta": "அறிவியலாளரை அவரது கொள்கையுடன் பொருத்துக:\n(a) லாமார்க் – (1) இனக்கூறு கணிகக் (ஜெர்ம்பிளாசம்) கொள்கை\n(b) சார்லஸ் டார்வின் – (2) திடீர் மாற்றக் கொள்கை\n(c) ஹ்யூகோ டி விரிஸ் – (3) இயற்கைத் தேர்வு\n(d) ஆகஸ்ட் வீஸ்மேன் – (4) பெறப்பட்ட பண்புகள் மரபுவழிக் கடத்தல்",
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "o_ta": [
+   "a-4, b-3, c-1, d-2",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "ans": "B",
+  "exp_en": "Lamarck – inheritance of acquired characters; Darwin – natural selection (Origin of Species, 1859); de Vries – mutation theory (Oenothera); Weismann – germplasm theory, which challenged Lamarck by cutting the tails of mice for generations.",
+  "exp_ta": "லாமார்க் – பெறப்பட்ட பண்புகள்; டார்வின் – இயற்கைத் தேர்வு (1859); டி விரிஸ் – திடீர் மாற்றம் (ஈனோதீரா); வீஸ்மேன் – ஜெர்ம்பிளாசம் கொள்கை (எலிகளின் வாலை வெட்டிச் சோதித்து லாமார்க்கை மறுத்தார்)."
+ },
+ {
+  "n": 48,
+  "subject": "Environment",
+  "topic": "Ecosystem – energy flow",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "The '10 per cent law' of energy transfer between trophic levels was proposed by",
+  "q_ta": "ஊட்ட நிலைகளுக்கிடையே ஆற்றல் கடத்தலின் '10 சதவீத விதி'யை முன்மொழிந்தவர்",
+  "o_en": [
+   "A.G. Tansley",
+   "E.P. Odum",
+   "Ernst Haeckel",
+   "R.L. Lindeman"
+  ],
+  "o_ta": [
+   "ஏ.ஜி. டான்ஸ்லி",
+   "இ.பி. ஓடம்",
+   "எர்ன்ஸ்ட் ஹெக்கல்",
+   "ஆர்.எல். லிண்டெமான்"
+  ],
+  "ans": "D",
+  "exp_en": "Lindeman (1942) proposed that only about 10% of energy passes to the next trophic level. Tansley coined the term 'ecosystem'; Haeckel coined 'ecology'.",
+  "exp_ta": "லிண்டெமான் (1942): ஏறத்தாழ 10% ஆற்றலே அடுத்த ஊட்ட நிலைக்குச் செல்லும். 'சூழல் மண்டலம்' – டான்ஸ்லி; 'சூழ்நிலையியல்' – ஹெக்கல்."
+ },
+ {
+  "n": 49,
+  "subject": "Geography",
+  "topic": "India – petroleum",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Digboi, home to one of the oldest oil refineries in Asia, is located in",
+  "q_ta": "ஆசியாவின் மிகப் பழமையான எண்ணெய் சுத்திகரிப்பு ஆலைகளில் ஒன்றைக் கொண்ட திக்பாய் அமைந்துள்ள மாநிலம்",
+  "o_en": [
+   "Assam",
+   "Gujarat",
+   "Maharashtra",
+   "Arunachal Pradesh"
+  ],
+  "o_ta": [
+   "அசாம்",
+   "குஜராத்",
+   "மகாராஷ்டிரா",
+   "அருணாச்சலப் பிரதேசம்"
+  ],
+  "ans": "A",
+  "exp_en": "The Digboi refinery in Assam began in 1901. Mumbai High (offshore) is Maharashtra's oilfield; Ankleshwar is in Gujarat.",
+  "exp_ta": "அசாமின் திக்பாய் சுத்திகரிப்பு ஆலை 1901-இல் தொடங்கியது. மும்பை ஹை – மகாராஷ்டிரா கடல் எண்ணெய் வயல்; அங்கலேஷ்வர் – குஜராத்."
+ },
+ {
+  "n": 50,
+  "subject": "Misc",
+  "topic": "Awards – Bharat Ratna",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Who among the following was NOT one of the first recipients of the Bharat Ratna in 1954?",
+  "q_ta": "1954-இல் முதன்முதலில் பாரத ரத்னா பெற்றவர்களில் இடம்பெறாதவர் யார்?",
+  "o_en": [
+   "C. Rajagopalachari",
+   "S. Radhakrishnan",
+   "C.V. Raman",
+   "K. Kamaraj"
+  ],
+  "o_ta": [
+   "சி. இராஜகோபாலாச்சாரி",
+   "எஸ். இராதாகிருஷ்ணன்",
+   "சி.வி. இராமன்",
+   "கு. காமராஜர்"
+  ],
+  "ans": "D",
+  "exp_en": "The first Bharat Ratna awards (1954) went to Rajaji, Dr S. Radhakrishnan and Sir C.V. Raman. K. Kamaraj received it posthumously in 1976.",
+  "exp_ta": "1954-இல் முதல் பாரத ரத்னா பெற்றவர்கள்: இராஜாஜி, டாக்டர் எஸ். இராதாகிருஷ்ணன், சர் சி.வி. இராமன். காமராஜருக்கு 1976-இல் மறைவுக்குப் பின் வழங்கப்பட்டது."
+ },
+ {
+  "n": 51,
+  "subject": "Physics",
+  "topic": "Waves – Doppler effect",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Radar speed guns used by traffic police measure the speed of a moving vehicle from the change in frequency of the reflected wave. This principle is the",
+  "q_ta": "போக்குவரத்துக் காவலர் பயன்படுத்தும் ரேடார் வேகமானிகள், எதிரொளிக்கும் அலையின் அதிர்வெண் மாற்றத்தைக் கொண்டு வாகனத்தின் வேகத்தை அளக்கின்றன. இந்தத் தத்துவம்",
+  "o_en": [
+   "Raman effect",
+   "Doppler effect",
+   "Tyndall effect",
+   "Photoelectric effect"
+  ],
+  "o_ta": [
+   "இராமன் விளைவு",
+   "டாப்ளர் விளைவு",
+   "டிண்டால் விளைவு",
+   "ஒளிமின் விளைவு"
+  ],
+  "ans": "B",
+  "exp_en": "The Doppler effect is the apparent change in frequency due to relative motion between source and observer (e.g. a siren sounds higher as it approaches). The Raman effect is a change in the frequency of light scattered by molecules, not by motion.",
+  "exp_ta": "மூலத்துக்கும் கேட்பவருக்கும் இடையிலான சார்பு இயக்கத்தால் அதிர்வெண் மாறித் தோன்றுவது டாப்ளர் விளைவு (நெருங்கும் சைரன் உயர் சுருதியில் கேட்கும்). இராமன் விளைவு மூலக்கூறுகளால் சிதறும் ஒளியின் அதிர்வெண் மாற்றம்; இயக்கத்தால் அல்ல."
+ },
+ {
+  "n": 52,
+  "subject": "Economy",
+  "topic": "Agriculture – revolutions",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "The revolution associated with increasing fish production is the",
+  "q_ta": "மீன் உற்பத்திப் பெருக்கத்துடன் தொடர்புடைய புரட்சி",
+  "o_en": [
+   "Yellow Revolution",
+   "White Revolution",
+   "Blue Revolution",
+   "Golden Revolution"
+  ],
+  "o_ta": [
+   "மஞ்சள் புரட்சி",
+   "வெண்மைப் புரட்சி",
+   "நீலப் புரட்சி",
+   "பொன் புரட்சி"
+  ],
+  "ans": "C",
+  "exp_en": "Blue Revolution = fisheries. Yellow = oilseeds, White = milk, Golden = horticulture/honey.",
+  "exp_ta": "நீலப் புரட்சி – மீன்வளம்; மஞ்சள் – எண்ணெய்வித்துகள்; வெண்மை – பால்; பொன் – தோட்டக்கலை/தேன்."
+ },
+ {
+  "n": 53,
+  "subject": "Chemistry",
+  "topic": "Carbon compounds – ethanoic acid and esters",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. Vinegar is a dilute (about 5–8%) solution of ethanoic acid in water.\nII. The alkaline hydrolysis of an ester (oil or fat) with sodium hydroxide to form soap is called saponification.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. வினிகர் என்பது எத்தனாயிக் அமிலத்தின் நீர்த்த (சுமார் 5–8%) கரைசல்.\nII. எஸ்டரை (எண்ணெய்/கொழுப்பு) சோடியம் ஹைட்ராக்சைடுடன் காரநீராற்பகுத்து சோப்பு உருவாக்குவது சோப்பாக்கல் எனப்படும்.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Do not confuse saponification with esterification, the reaction of an alcohol with a carboxylic acid that forms an ester.",
+  "exp_ta": "இரண்டும் சரி. ஆல்கஹாலும் கார்பாக்சிலிக் அமிலமும் வினைபுரிந்து எஸ்டர் உருவாவது எஸ்டராக்கல்; அதனைச் சோப்பாக்கலுடன் குழப்பக் கூடாது."
+ },
+ {
+  "n": 54,
+  "subject": "Geography",
+  "topic": "India – types of farming",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "'Jhum' cultivation, a form of shifting (slash-and-burn) agriculture, is mainly practised in",
+  "q_ta": "இடம்பெயர் (வெட்டி எரிக்கும்) வேளாண்மையின் ஒரு வடிவமான 'ஜூம்' சாகுபடி பெரும்பாலும் எங்குக் கடைப்பிடிக்கப்படுகிறது?",
+  "o_en": [
+   "The north-eastern States",
+   "Punjab and Haryana",
+   "The Kerala coast",
+   "The Thar Desert"
+  ],
+  "o_ta": [
+   "வடகிழக்கு மாநிலங்கள்",
+   "பஞ்சாப், ஹரியானா",
+   "கேரளக் கடற்கரை",
+   "தார் பாலைவனம்"
+  ],
+  "ans": "A",
+  "exp_en": "Jhum is practised by hill tribes in the north-east (Assam, Meghalaya, Mizoram, Nagaland). Forest patches are cleared and burnt, cultivated for a few years and then abandoned.",
+  "exp_ta": "வடகிழக்கு மலைவாழ் பழங்குடியினர் (அசாம், மேகாலயா, மிசோரம், நாகாலாந்து) ஜூம் சாகுபடி செய்கின்றனர்: காட்டை வெட்டி எரித்துச் சில ஆண்டுகள் பயிரிட்டு, பின் கைவிடுவர்."
+ },
+ {
+  "n": 55,
+  "subject": "Polity",
+  "topic": "State – Advocate General",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "The office of the Advocate General of a State is provided for under",
+  "q_ta": "மாநில அட்வகேட் ஜெனரல் (தலைமை வழக்குரைஞர்) பதவி எந்தச் சரத்தின் கீழ் வழங்கப்பட்டுள்ளது?",
+  "o_en": [
+   "Article 76",
+   "Article 165",
+   "Article 148",
+   "Article 243"
+  ],
+  "o_ta": [
+   "சரத்து 76",
+   "சரத்து 165",
+   "சரத்து 148",
+   "சரத்து 243"
+  ],
+  "ans": "B",
+  "exp_en": "Article 165: the Governor appoints the Advocate General, the highest law officer of the State. Art. 76 = Attorney General of India; Art. 148 = CAG; Art. 243 = definitions for panchayats.",
+  "exp_ta": "சரத்து 165: மாநிலத்தின் உயர் சட்ட அதிகாரியான அட்வகேட் ஜெனரலை ஆளுநர் நியமிக்கிறார். 76 – இந்திய அட்டர்னி ஜெனரல்; 148 – CAG; 243 – ஊராட்சி வரையறைகள்."
+ },
+ {
+  "n": 56,
+  "subject": "Diet & Nutrition",
+  "topic": "Minerals – iodine",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Goitre, an enlargement of the thyroid gland, is mainly caused by a deficiency of",
+  "q_ta": "தைராய்டு சுரப்பி வீங்கும் முன்கழுத்துக் கழலை (காய்டர்) முக்கியமாக எதன் குறைபாட்டால் ஏற்படுகிறது?",
+  "o_en": [
+   "Iron",
+   "Calcium",
+   "Zinc",
+   "Iodine"
+  ],
+  "o_ta": [
+   "இரும்பு",
+   "கால்சியம்",
+   "துத்தநாகம்",
+   "அயோடின்"
+  ],
+  "ans": "D",
+  "exp_en": "Iodine is needed to make the thyroid hormone thyroxine; its deficiency causes goitre, which is why salt is iodised. Iron deficiency causes anaemia.",
+  "exp_ta": "தைராக்சின் உற்பத்திக்கு அயோடின் தேவை; அதன் குறைபாடு காய்டரை உண்டாக்கும்; எனவே உப்பில் அயோடின் சேர்க்கப்படுகிறது. இரும்புக் குறைபாடு இரத்தசோகை."
+ },
+ {
+  "n": 57,
+  "subject": "Current Affairs",
+  "topic": "National – Census 2027",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Phase I (Houselisting and Housing Census) of Census 2027, India's first digital census, began on",
+  "q_ta": "இந்தியாவின் முதல் டிஜிட்டல் மக்கள்தொகைக் கணக்கெடுப்பான 'கணக்கெடுப்பு 2027'இன் முதல் கட்டம் (வீட்டுப் பட்டியல் மற்றும் வீட்டுவசதிக் கணக்கெடுப்பு) தொடங்கிய நாள்",
+  "o_en": [
+   "1 April 2026",
+   "1 March 2027",
+   "26 January 2026",
+   "1 October 2026"
+  ],
+  "o_ta": [
+   "1 ஏப்ரல் 2026",
+   "1 மார்ச் 2027",
+   "26 ஜனவரி 2026",
+   "1 அக்டோபர் 2026"
+  ],
+  "ans": "A",
+  "exp_en": "Phase I ran from 1 Apr to 30 Sep 2026, with an optional self-enumeration facility. Phase II, population enumeration including caste, is scheduled for Feb 2027, so '1 March 2027' (the reference date) is the trap.",
+  "exp_ta": "முதல் கட்டம் 1 ஏப்ரல் – 30 செப்டம்பர் 2026 (சுய கணக்கெடுப்பு வசதியுடன்). சாதி உட்பட மக்கள் எண்ணிக்கைக் கட்டம் பிப்ரவரி 2027இல்; '1 மார்ச் 2027' (குறிப்பு நாள்) தவறான விடை."
+ },
+ {
+  "n": 58,
+  "subject": "Physics",
+  "topic": "Sound – intensity level",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "The intensity level (loudness) of sound is commonly measured in",
+  "q_ta": "ஒலியின் செறிவு மட்டம் (உரப்பு) பொதுவாக எந்த அலகில் அளக்கப்படுகிறது?",
+  "o_en": [
+   "Hertz",
+   "Newton",
+   "Decibel",
+   "Tesla"
+  ],
+  "o_ta": [
+   "ஹெர்ட்ஸ்",
+   "நியூட்டன்",
+   "டெசிபல்",
+   "டெஸ்லா"
+  ],
+  "ans": "C",
+  "exp_en": "Sound intensity level is measured in decibels (dB); sound above about 80 dB is harmful. Hertz is the unit of frequency, the newton of force and the tesla of magnetic field.",
+  "exp_ta": "ஒலிச் செறிவு மட்டம் டெசிபலில் (dB) அளக்கப்படுகிறது; சுமார் 80 dB-க்கு மேல் தீங்கு. ஹெர்ட்ஸ் – அதிர்வெண்; நியூட்டன் – விசை; டெஸ்லா – காந்தப்புலம்."
+ },
+ {
+  "n": 59,
+  "subject": "History",
+  "topic": "Marathas – Third Battle of Panipat",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "In the Third Battle of Panipat (1761), the Marathas were defeated by the forces of",
+  "q_ta": "மூன்றாம் பானிபட் போரில் (1761) மராட்டியர்களைத் தோற்கடித்தவர்",
+  "o_en": [
+   "Nadir Shah",
+   "Ahmad Shah Abdali",
+   "Ibrahim Lodi",
+   "Muhammad Ghori"
+  ],
+  "o_ta": [
+   "நாதிர் ஷா",
+   "அகமது ஷா அப்தாலி",
+   "இப்ராஹிம் லோடி",
+   "முகமது கோரி"
+  ],
+  "ans": "B",
+  "exp_en": "Ahmad Shah Abdali (Durrani) of Afghanistan defeated the Marathas under Sadashivrao Bhau. Nadir Shah invaded in 1739; Ibrahim Lodi lost the First Battle of Panipat (1526) to Babur.",
+  "exp_ta": "ஆப்கானிஸ்தானின் அகமது ஷா அப்தாலி (துர்ரானி) சதாசிவராவ் பாவ் தலைமையிலான மராட்டியர்களைத் தோற்கடித்தார். நாதிர் ஷா 1739-இல் படையெடுத்தார்; இப்ராஹிம் லோடி முதல் பானிபட்டில் (1526) பாபரிடம் தோற்றார்."
+ },
+ {
+  "n": 60,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – ports",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "V.O. Chidambaranar Port, one of India's major ports, is located at",
+  "q_ta": "இந்தியாவின் பெரிய துறைமுகங்களில் ஒன்றான வ.உ. சிதம்பரனார் துறைமுகம் அமைந்துள்ள இடம்",
+  "o_en": [
+   "Chennai",
+   "Ennore",
+   "Nagapattinam",
+   "Thoothukudi"
+  ],
+  "o_ta": [
+   "சென்னை",
+   "எண்ணூர்",
+   "நாகப்பட்டினம்",
+   "தூத்துக்குடி"
+  ],
+  "ans": "D",
+  "exp_en": "The Thoothukudi (Tuticorin) port was renamed after V.O. Chidambaranar, who started the Swadeshi Steam Navigation Company in 1906. Ennore's port is Kamarajar Port.",
+  "exp_ta": "1906-இல் சுதேசி கப்பல் நிறுவனம் தொடங்கிய வ.உ.சி.யின் பெயர் தூத்துக்குடி துறைமுகத்துக்குச் சூட்டப்பட்டது. எண்ணூர் துறைமுகம் – காமராஜர் துறைமுகம்."
+ }
+]

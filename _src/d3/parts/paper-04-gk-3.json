@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Physics",
+  "topic": "Energy conversion (wrong pair)",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பின்வருவனவற்றுள் கருவி – ஆற்றல் மாற்றம் என்ற இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+  "q_en": "Which of the following pairs of device and energy conversion is NOT correctly matched?",
+  "o_ta": [
+   "மின் மோட்டார் – மின்னாற்றல் → இயந்திர ஆற்றல்",
+   "டைனமோ – இயந்திர ஆற்றல் → மின்னாற்றல்",
+   "சூரிய மின்கலம் – ஒளி ஆற்றல் → மின்னாற்றல்",
+   "ஒலிபெருக்கி – ஒலி ஆற்றல் → மின்னாற்றல்"
+  ],
+  "o_en": [
+   "Electric motor – electrical energy to mechanical energy",
+   "Dynamo – mechanical energy to electrical energy",
+   "Solar cell – light energy to electrical energy",
+   "Loudspeaker – sound energy to electrical energy"
+  ],
+  "ans": "D",
+  "exp_en": "A loudspeaker converts electrical energy into sound energy. It is the microphone that converts sound into electrical energy.",
+  "exp_ta": "ஒலிபெருக்கி மின்னாற்றலை ஒலி ஆற்றலாக மாற்றுகிறது. ஒலியை மின்னாற்றலாக மாற்றுவது ஒலிவாங்கி (மைக்ரோஃபோன்)."
+ },
+ {
+  "n": 42,
+  "subject": "Geography",
+  "topic": "World grasslands – match",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "மிதவெப்பப் புல்வெளியை அதன் பகுதியுடன் பொருத்துக:\na. பாம்பாஸ் – 1. வட அமெரிக்கா\nb. பிரெய்ரி – 2. அர்ஜென்டினா\nc. ஸ்டெப்பி – 3. தென்னாப்பிரிக்கா\nd. வெல்டு – 4. மத்திய யூரேசியா",
+  "q_en": "Match the temperate grassland with its region:\na. Pampas – 1. North America\nb. Prairies – 2. Argentina\nc. Steppes – 3. South Africa\nd. Veld – 4. Central Eurasia",
+  "o_ta": [
+   "a-1, b-2, c-4, d-3",
+   "a-2, b-1, c-3, d-4",
+   "a-2, b-1, c-4, d-3",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "o_en": [
+   "a-1, b-2, c-4, d-3",
+   "a-2, b-1, c-3, d-4",
+   "a-2, b-1, c-4, d-3",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "ans": "C",
+  "exp_en": "Pampas – Argentina; Prairies – USA/Canada; Steppes – Ukraine to Mongolia; Veld – South Africa. (Downs are in Australia, Canterbury in New Zealand.)",
+  "exp_ta": "பாம்பாஸ் – அர்ஜென்டினா; பிரெய்ரி – அமெரிக்கா/கனடா; ஸ்டெப்பி – உக்ரைன் முதல் மங்கோலியா வரை; வெல்டு – தென்னாப்பிரிக்கா. (டவுன்ஸ் – ஆஸ்திரேலியா.)"
+ },
+ {
+  "n": 43,
+  "subject": "Chemistry",
+  "topic": "Fajans' rules",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஃபாஜன் விதிகளின்படி, சிறிய நேர் அயனியும் பெரிய எதிர் அயனியும் அயனிச் சேர்மத்தில் சகப்பிணைப்புத் தன்மையை அதிகரிக்கின்றன.\nII. LiF, LiCl, LiBr, LiI ஆகியவற்றுள் LiI மிக அதிக சகப்பிணைப்புத் தன்மை கொண்டது.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. According to Fajans' rules, a small cation and a large anion favour covalent character in an ionic compound.\nII. Among LiF, LiCl, LiBr and LiI, LiI has the greatest covalent character.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "A small, highly charged cation polarises a large, easily deformed anion, increasing covalent character (I true). With the same cation Li⁺, the largest anion I⁻ is most polarisable, so LiI is the most covalent (II true).",
+  "exp_ta": "சிறிய, அதிக மின்னூட்ட நேர் அயனி பெரிய எதிர் அயனியை முனைவாக்குவதால் சகப்பிணைப்புத் தன்மை கூடுகிறது (I சரி). Li⁺ பொதுவாக இருக்க, மிகப் பெரிய I⁻ அதிகம் முனைவாகும்; எனவே LiI மிக அதிக சகப்பிணைப்புத் தன்மை கொண்டது (II சரி)."
+ },
+ {
+  "n": 44,
+  "subject": "Biology",
+  "topic": "Blood components – match",
+  "diff": "E",
+  "type": "match",
+  "q_ta": "இரத்தக் கூறை அதன் முக்கியப் பணியுடன் பொருத்துக:\na. இரத்தச் சிவப்பணுக்கள் – 1. இரத்தம் உறைதல்\nb. இரத்த வெள்ளையணுக்கள் – 2. ஆக்சிஜன் கடத்தல்\nc. இரத்தத் தட்டுகள் – 3. ஊட்டப்பொருள், ஹார்மோன்களைக் கடத்தும் திரவப் பகுதி\nd. பிளாஸ்மா – 4. நோய்த்தொற்றுக்கு எதிரான பாதுகாப்பு",
+  "q_en": "Match the blood component with its main function:\na. Erythrocytes – 1. Blood clotting\nb. Leucocytes – 2. Transport of oxygen\nc. Thrombocytes – 3. Fluid matrix carrying nutrients and hormones\nd. Plasma – 4. Defence against infection",
+  "o_ta": [
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-1, c-4, d-3",
+   "a-4, b-2, c-1, d-3",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-1, c-4, d-3",
+   "a-4, b-2, c-1, d-3",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "RBCs carry O₂ (haemoglobin), WBCs defend the body, platelets help clotting, and plasma (about 55% of blood) is the fluid that transports nutrients, hormones and wastes.",
+  "exp_ta": "சிவப்பணுக்கள் – ஆக்சிஜன் (ஹீமோகுளோபின்), வெள்ளையணுக்கள் – பாதுகாப்பு, தட்டுகள் – உறைதல், பிளாஸ்மா (இரத்தத்தில் சுமார் 55%) – ஊட்டப்பொருள், ஹார்மோன், கழிவுகளைக் கடத்தும் திரவம்."
+ },
+ {
+  "n": 45,
+  "subject": "Current Affairs",
+  "topic": "FIFA World Cup 2026",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "48 அணிகள் பங்கேற்ற முதல் உலகக் கோப்பையான FIFA உலகக் கோப்பை 2026-ஐ வென்ற நாடு",
+  "q_en": "Which country won the FIFA World Cup 2026, the first World Cup with 48 teams?",
+  "o_ta": [
+   "அர்ஜென்டினா",
+   "பிரான்ஸ்",
+   "இங்கிலாந்து",
+   "ஸ்பெயின்"
+  ],
+  "o_en": [
+   "Argentina",
+   "France",
+   "England",
+   "Spain"
+  ],
+  "ans": "D",
+  "exp_en": "Spain beat Argentina 1–0 after extra time in the final at MetLife Stadium, New Jersey (USA) on 19 July 2026 — their second title after 2010. England beat France in the third-place match.",
+  "exp_ta": "2026 ஜூலை 19 அன்று நியூ ஜெர்சி மெட்லைஃப் மைதானத்தில் நடந்த இறுதிப் போட்டியில் ஸ்பெயின் கூடுதல் நேரத்தில் அர்ஜென்டினாவை 1–0 என வென்றது; 2010-க்குப் பின் இது அதன் இரண்டாவது பட்டம்."
+ },
+ {
+  "n": 46,
+  "subject": "Physics",
+  "topic": "Electrical energy – units consumed",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "100 W மின்விளக்கு தினமும் 10 மணி நேரம் எரிகிறது. 30 நாள்களில் அது செலவழிக்கும் மின் அலகுகள் (kWh) எத்தனை?",
+  "q_en": "A 100 W bulb is used for 10 hours every day. How many units (kWh) of electricity does it consume in 30 days?",
+  "o_ta": [
+   "300",
+   "30",
+   "3",
+   "3000"
+  ],
+  "o_en": [
+   "300",
+   "30",
+   "3",
+   "3000"
+  ],
+  "ans": "B",
+  "exp_en": "Units = (W × h × days) / 1000 = 100 × 10 × 30 / 1000 = 30 kWh. Trap: forgetting to divide by 1000 gives 30000 Wh.",
+  "exp_ta": "அலகுகள் = (W × மணி × நாள்) / 1000 = 100 × 10 × 30 / 1000 = 30 kWh."
+ },
+ {
+  "n": 47,
+  "subject": "History",
+  "topic": "Sangam ports (wrong pair)",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பின்வருவனவற்றுள் சங்ககாலத் துறைமுகம் – மரபு என்ற இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+  "q_en": "Which of the following pairs of Sangam-age port and dynasty is NOT correctly matched?",
+  "o_ta": [
+   "முசிறி – சேரர்",
+   "தொண்டி – சேரர்",
+   "கொற்கை – சோழர்",
+   "புகார் (காவிரிப்பூம்பட்டினம்) – சோழர்"
+  ],
+  "o_en": [
+   "Muziri – Cheras",
+   "Tondi – Cheras",
+   "Korkai – Cholas",
+   "Puhar (Kaveripoompattinam) – Cholas"
+  ],
+  "ans": "C",
+  "exp_en": "Korkai, famous for pearl fishery, was the chief port of the Pandyas. Muziri and Tondi were Chera ports; Puhar was the Chola port.",
+  "exp_ta": "முத்துக்குளிப்புக்குப் புகழ்பெற்ற கொற்கை பாண்டியரின் முக்கியத் துறைமுகம். முசிறி, தொண்டி – சேரர்; புகார் – சோழர் துறைமுகங்கள்."
+ },
+ {
+  "n": 48,
+  "subject": "Polity",
+  "topic": "Impeachment of the President",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சரத்து 61-இன் கீழ் குடியரசுத் தலைவரைப் பதவி நீக்கம் (impeachment) செய்யக்கூடிய ஒரே காரணம்",
+  "q_en": "The President of India can be removed from office by impeachment under Article 61 only on the ground of",
+  "o_ta": [
+   "நிரூபிக்கப்பட்ட தவறான நடத்தை அல்லது இயலாமை",
+   "மக்களவையின் நம்பிக்கையை இழத்தல்",
+   "உச்ச நீதிமன்றத்தால் தண்டனை பெறுதல்",
+   "அரசியலமைப்பை மீறுதல்"
+  ],
+  "o_en": [
+   "proved misbehaviour or incapacity",
+   "loss of confidence of the Lok Sabha",
+   "conviction by the Supreme Court",
+   "violation of the Constitution"
+  ],
+  "ans": "D",
+  "exp_en": "Article 61: the only ground is 'violation of the Constitution'; the charge needs a two-thirds majority of the total membership of each House. 'Proved misbehaviour or incapacity' is the ground for removing Supreme Court and High Court judges.",
+  "exp_ta": "சரத்து 61-இன்படி ஒரே காரணம் 'அரசியலமைப்பை மீறுதல்'; ஒவ்வொரு அவையின் மொத்த உறுப்பினர்களில் மூன்றில் இரண்டு பங்கு பெரும்பான்மை தேவை. 'நிரூபிக்கப்பட்ட தவறான நடத்தை அல்லது இயலாமை' – நீதிபதிகளை நீக்குவதற்கான காரணம்."
+ },
+ {
+  "n": 49,
+  "subject": "Geography",
+  "topic": "Oceans – salinity",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கடல் நீரின் சராசரி உவர்ப்பியம் (salinity) ஏறத்தாழ",
+  "q_en": "The average salinity of ocean water is about",
+  "o_ta": [
+   "ஆயிரத்திற்கு 3.5 பங்கு",
+   "ஆயிரத்திற்கு 35 பங்கு",
+   "ஆயிரத்திற்கு 350 பங்கு",
+   "ஆயிரத்திற்கு 15 பங்கு"
+  ],
+  "o_en": [
+   "3.5 parts per thousand",
+   "35 parts per thousand",
+   "350 parts per thousand",
+   "15 parts per thousand"
+  ],
+  "ans": "B",
+  "exp_en": "Average ocean salinity is about 35‰ (35 g of salt per kg of sea water, i.e. 3.5%). Trap: 3.5 is the percentage, not parts per thousand.",
+  "exp_ta": "கடல்நீரின் சராசரி உவர்ப்பியம் சுமார் 35‰ (ஒரு கி.கி. கடல்நீரில் 35 கி. உப்பு, அதாவது 3.5%). 3.5 என்பது சதவீதம்; ஆயிரத்திற்கான பங்கு அல்ல."
+ },
+ {
+  "n": 50,
+  "subject": "Environment",
+  "topic": "Environmental movements – match",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "சுற்றுச்சூழல் இயக்கத்தை அது நடந்த மாநிலத்துடன் பொருத்துக:\na. சிப்கோ இயக்கம் – 1. கேரளா\nb. அப்பிக்கோ இயக்கம் – 2. உத்தராகண்ட்\nc. அமைதிப் பள்ளத்தாக்கைக் காப்போம் இயக்கம் – 3. கர்நாடகா\nd. பிஷ்னோய் (கேஜர்லி) தியாகம் – 4. ராஜஸ்தான்",
+  "q_en": "Match the environmental movement with the state where it took place:\na. Chipko Movement – 1. Kerala\nb. Appiko Movement – 2. Uttarakhand\nc. Save Silent Valley Movement – 3. Karnataka\nd. Bishnoi (Khejarli) sacrifice – 4. Rajasthan",
+  "o_ta": [
+   "a-2, b-3, c-1, d-4",
+   "a-3, b-2, c-1, d-4",
+   "a-2, b-1, c-3, d-4",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "o_en": [
+   "a-2, b-3, c-1, d-4",
+   "a-3, b-2, c-1, d-4",
+   "a-2, b-1, c-3, d-4",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "ans": "A",
+  "exp_en": "Chipko (1973) – Uttarakhand Himalaya; Appiko (1983) – Karnataka's Western Ghats; Silent Valley – Kerala; Khejarli (1730) – Rajasthan, where Amrita Devi Bishnoi and others died protecting Khejri trees.",
+  "exp_ta": "சிப்கோ (1973) – உத்தராகண்ட்; அப்பிக்கோ (1983) – கர்நாடகா; அமைதிப் பள்ளத்தாக்கு – கேரளா; கேஜர்லி (1730) – ராஜஸ்தான் (அம்ரிதா தேவி பிஷ்னோய்)."
+ },
+ {
+  "n": 51,
+  "subject": "Economy",
+  "topic": "GST – taxes not subsumed",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "பின்வரும் வரிகளில் GST-இல் இணைக்கப்படாதது எது?",
+  "q_en": "Which of the following taxes was NOT subsumed into GST?",
+  "o_ta": [
+   "சேவை வரி",
+   "மாநில மதிப்புக் கூட்டு வரி (VAT)",
+   "அடிப்படைச் சுங்க வரி",
+   "மத்திய உற்பத்தி வரி (பெரும்பாலான பொருள்களுக்கு)"
+  ],
+  "o_en": [
+   "Service tax",
+   "State VAT",
+   "Basic customs duty",
+   "Central excise duty (on most goods)"
+  ],
+  "ans": "C",
+  "exp_en": "GST replaced indirect taxes such as service tax, central excise and state VAT, but Basic Customs Duty on imports continues separately (imports attract IGST on top of it).",
+  "exp_ta": "சேவை வரி, மத்திய உற்பத்தி வரி, மாநில VAT போன்ற மறைமுக வரிகளை GST மாற்றியது; ஆனால் இறக்குமதிகள் மீதான அடிப்படைச் சுங்க வரி தனியாகத் தொடர்கிறது."
+ },
+ {
+  "n": 52,
+  "subject": "Diet & Nutrition",
+  "topic": "Vitamin D",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சூரிய ஒளி படும்போது மனிதத் தோலில் உருவாகும் வைட்டமின்",
+  "q_en": "Which vitamin is synthesised in the human skin when exposed to sunlight?",
+  "o_ta": [
+   "வைட்டமின் D",
+   "வைட்டமின் A",
+   "வைட்டமின் C",
+   "வைட்டமின் K"
+  ],
+  "o_en": [
+   "Vitamin D",
+   "Vitamin A",
+   "Vitamin C",
+   "Vitamin K"
+  ],
+  "ans": "A",
+  "exp_en": "UV-B rays convert 7-dehydrocholesterol in the skin into vitamin D, the 'sunshine vitamin', needed for calcium absorption. Vitamin K is made by gut bacteria, not by sunlight.",
+  "exp_ta": "UV-B கதிர்கள் தோலில் உள்ள 7-டிஹைட்ரோகொலஸ்ட்ராலை வைட்டமின் D ஆக மாற்றுகின்றன ('சூரிய ஒளி வைட்டமின்'). கால்சியம் உறிஞ்சுதலுக்கு இது தேவை."
+ },
+ {
+  "n": 53,
+  "subject": "Geography",
+  "topic": "Coral reefs",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "உலகின் மிகப்பெரிய பவளப்பாறைத் தொகுதியான பெரும் தடுப்புப் பவளத்திட்டு அமைந்துள்ள கடற்கரை",
+  "q_en": "The Great Barrier Reef, the world's largest coral reef system, lies off the coast of",
+  "o_ta": [
+   "ஃப்ளோரிடா, அமெரிக்கா",
+   "குயின்ஸ்லாந்து, ஆஸ்திரேலியா",
+   "இலங்கை",
+   "மடகாஸ்கர்"
+  ],
+  "o_en": [
+   "Florida, USA",
+   "Queensland, Australia",
+   "Sri Lanka",
+   "Madagascar"
+  ],
+  "ans": "B",
+  "exp_en": "The Great Barrier Reef stretches over 2,000 km along the Queensland coast in the Coral Sea, north-east Australia. It is a UNESCO World Heritage Site.",
+  "exp_ta": "பெரும் தடுப்புப் பவளத்திட்டு வடகிழக்கு ஆஸ்திரேலியாவின் குயின்ஸ்லாந்து கடற்கரையில் பவளக் கடலில் 2,000 கி.மீ.க்கு மேல் நீண்டுள்ளது."
+ },
+ {
+  "n": 54,
+  "subject": "Polity",
+  "topic": "Union executive – Articles (match)",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "சரத்தை அதன் பொருளுடன் பொருத்துக:\na. சரத்து 52 – 1. இந்தியத் தலைமை வழக்குரைஞர் (Attorney General)\nb. சரத்து 63 – 2. இந்தியாவுக்கு ஒரு குடியரசுத் தலைவர் இருப்பார்\nc. சரத்து 74 – 3. இந்தியக் குடியரசுத் துணைத் தலைவர்\nd. சரத்து 76 – 4. குடியரசுத் தலைவருக்கு உதவி, ஆலோசனை வழங்கும் அமைச்சரவை",
+  "q_en": "Match the Article with its subject:\na. Article 52 – 1. Attorney General for India\nb. Article 63 – 2. There shall be a President of India\nc. Article 74 – 3. The Vice-President of India\nd. Article 76 – 4. Council of Ministers to aid and advise the President",
+  "o_ta": [
+   "a-2, b-4, c-3, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-3, c-1, d-4",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "o_en": [
+   "a-2, b-4, c-3, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-3, c-1, d-4",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "ans": "D",
+  "exp_en": "Art. 52 – the President; Art. 63 – the Vice-President; Art. 74 – Council of Ministers headed by the PM to aid and advise the President; Art. 76 – Attorney General.",
+  "exp_ta": "சரத்து 52 – குடியரசுத் தலைவர்; 63 – துணைத் தலைவர்; 74 – பிரதமர் தலைமையிலான அமைச்சரவை; 76 – தலைமை வழக்குரைஞர்."
+ },
+ {
+  "n": 55,
+  "subject": "Chemistry",
+  "topic": "Octet rule – exceptions",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "பின்வரும் மூலக்கூறுகளுள் மைய அணு முழுமையடையாத எண்ம அமைப்பு (incomplete octet) கொண்டிருப்பது எதில்?",
+  "q_en": "In which of the following molecules does the central atom have an incomplete octet?",
+  "o_ta": [
+   "CO₂",
+   "NH₃",
+   "BF₃",
+   "CH₄"
+  ],
+  "o_en": [
+   "CO₂",
+   "NH₃",
+   "BF₃",
+   "CH₄"
+  ],
+  "ans": "C",
+  "exp_en": "Boron has 3 valence electrons; after forming three B–F bonds it has only 6 electrons around it. C in CO₂ and CH₄ and N in NH₃ all complete the octet.",
+  "exp_ta": "போரானுக்கு 3 இணைதிறன் எலக்ட்ரான்கள்; மூன்று B–F பிணைப்புகளுக்குப் பின் அதைச் சுற்றி 6 எலக்ட்ரான்களே உள்ளன. CO₂, CH₄-இல் கார்பனும் NH₃-இல் நைட்ரஜனும் எண்மத்தை நிறைவு செய்கின்றன."
+ },
+ {
+  "n": 56,
+  "subject": "Geography",
+  "topic": "International Date Line",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. பன்னாட்டு நாள் கோடு பொதுவாக 180° தீர்க்கக்கோட்டைப் பின்பற்றுகிறது; ஆனால் நிலப்பகுதிகளைத் தவிர்க்க வளைந்து செல்கிறது.\nII. மேற்கிலிருந்து கிழக்காக (ஆசியாவிலிருந்து அமெரிக்காவுக்கு) நாள் கோட்டைக் கடக்கும் பயணி நாள்காட்டியை ஒரு நாள் பின்னோக்கி வைக்கிறார்.\nமேற்கண்ட கூற்றுகளில் சரியானது எது/எவை?",
+  "q_en": "Consider the following statements:\nI. The International Date Line broadly follows the 180° meridian but zig-zags to avoid land areas.\nII. A traveller crossing the Date Line from west to east (Asia to America) sets the calendar back by one day.\nWhich of the statements given above is/are correct?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "The IDL follows 180° with bends around Russia, Kiribati and other islands (I true). Going east across it you enter the 'previous' day, so the date is repeated – set back by one day (II true). Going west you skip a day.",
+  "exp_ta": "நாள் கோடு 180°-ஐப் பின்பற்றி ரஷ்யா, கிரிபாட்டி போன்ற பகுதிகளைத் தவிர்க்க வளைகிறது (I சரி). கிழக்காகக் கடந்தால் ஒரு நாள் பின்னோக்கிச் செல்லும்; மேற்காகக் கடந்தால் ஒரு நாள் கூடும் (II சரி)."
+ },
+ {
+  "n": 57,
+  "subject": "Biology",
+  "topic": "Blood (wrong pair)",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+  "q_en": "Which of the following pairs is NOT correctly matched?",
+  "o_ta": [
+   "ஹீமோகுளோபின் – இரும்பு கொண்ட நிறமி",
+   "ஹெப்பாரின் – இயற்கை இரத்த உறைவு தடுப்பான்",
+   "லிம்போசைட்டுகள் – எதிர்ப்பொருள் உற்பத்தி",
+   "ஃபைப்ரினோஜன் – ஆக்சிஜன் கடத்தி"
+  ],
+  "o_en": [
+   "Haemoglobin – iron-containing pigment",
+   "Heparin – natural anticoagulant",
+   "Lymphocytes – antibody production",
+   "Fibrinogen – oxygen carrier"
+  ],
+  "ans": "D",
+  "exp_en": "Fibrinogen is a plasma protein that forms fibrin threads during clotting; oxygen is carried by haemoglobin. The other three pairs are correct.",
+  "exp_ta": "ஃபைப்ரினோஜன் இரத்தம் உறையும்போது ஃபைப்ரின் இழைகளை உருவாக்கும் பிளாஸ்மா புரதம்; ஆக்சிஜனைக் கடத்துவது ஹீமோகுளோபின்."
+ },
+ {
+  "n": 58,
+  "subject": "Current Affairs",
+  "topic": "Nobel Peace Prize 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "2026 அமைதிக்கான நோபல் பரிசு நவநீதம் (நவி) பிள்ளைக்கு வழங்கப்பட்டது. அவர்",
+  "q_en": "The Nobel Peace Prize 2026 was awarded to Navanethem (Navi) Pillay. She is",
+  "o_ta": [
+   "தென்னாப்பிரிக்க நீதியாளர், முன்னாள் ஐ.நா. மனித உரிமைகள் உயர் ஆணையர்",
+   "இந்தியக் காலநிலைச் செயற்பாட்டாளர்",
+   "இலங்கைப் பத்திரிகையாளர்",
+   "கானாவைச் சேர்ந்த முன்னாள் ஐ.நா. பொதுச் செயலாளர்"
+  ],
+  "o_en": [
+   "a South African jurist and former UN High Commissioner for Human Rights",
+   "an Indian climate activist",
+   "a Sri Lankan journalist",
+   "a former UN Secretary-General from Ghana"
+  ],
+  "ans": "A",
+  "exp_en": "Announced on 9 October 2026, the prize went to Navi Pillay, a South African jurist of Tamil origin, for her efforts to promote peace and international law; she served as UN High Commissioner for Human Rights.",
+  "exp_ta": "2026 அக்டோபர் 9 அன்று அறிவிக்கப்பட்ட இப்பரிசு, அமைதியையும் பன்னாட்டுச் சட்டத்தையும் மேம்படுத்தியதற்காக, தமிழ் வம்சாவளியைச் சேர்ந்த தென்னாப்பிரிக்க நீதியாளரும் முன்னாள் ஐ.நா. மனித உரிமைகள் உயர் ஆணையருமான நவி பிள்ளைக்கு வழங்கப்பட்டது."
+ },
+ {
+  "n": 59,
+  "subject": "History",
+  "topic": "Vijayanagara – foundation",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கி.பி. 1336-இல் விஜயநகரப் பேரரசை நிறுவியவர்கள்",
+  "q_en": "The Vijayanagara Empire was founded in 1336 CE by",
+  "o_ta": [
+   "கிருஷ்ணதேவராயர், அச்சுதராயர்",
+   "ஹசன் கங்கு, அலாவுதீன்",
+   "ஹரிஹரர், புக்கர்",
+   "சாளுவ நரசிம்மர், துளுவ நரசர்"
+  ],
+  "o_en": [
+   "Krishnadevaraya and Achyutaraya",
+   "Hasan Gangu and Ala-ud-din",
+   "Harihara and Bukka",
+   "Saluva Narasimha and Tuluva Narasa"
+  ],
+  "ans": "C",
+  "exp_en": "Harihara I and Bukka Raya I of the Sangama dynasty founded Vijayanagara in 1336, guided by sage Vidyaranya. Hasan Gangu founded the Bahmani kingdom (1347).",
+  "exp_ta": "சங்கம மரபின் முதலாம் ஹரிஹரரும் முதலாம் புக்கரும் வித்யாரண்யரின் வழிகாட்டுதலில் 1336-இல் விஜயநகரை நிறுவினர். ஹசன் கங்கு பாமினி அரசை (1347) நிறுவினார்."
+ },
+ {
+  "n": 60,
+  "subject": "Physics",
+  "topic": "Potential energy – numerical",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "5 கி.கி. நிறையுள்ள கல் தரையிலிருந்து 4 மீ உயரத்தில் உள்ள அலமாரியில் வைக்கப்பட்டுள்ளது. அதன் நிலை ஆற்றல் (g = 9.8 மீ/வி²)",
+  "q_en": "A stone of mass 5 kg is kept on a shelf 4 m above the ground. Its potential energy is (g = 9.8 m/s²)",
+  "o_ta": [
+   "20 J",
+   "196 J",
+   "98 J",
+   "392 J"
+  ],
+  "o_en": [
+   "20 J",
+   "196 J",
+   "98 J",
+   "392 J"
+  ],
+  "ans": "B",
+  "exp_en": "PE = mgh = 5 × 9.8 × 4 = 196 J. Fast: 5 × 4 = 20, and 20 × 9.8 = 196. Trap: mh = 20 ignores g.",
+  "exp_ta": "நிலை ஆற்றல் = mgh = 5 × 9.8 × 4 = 196 J. விரைவு: 5 × 4 = 20; 20 × 9.8 = 196."
+ }
+]

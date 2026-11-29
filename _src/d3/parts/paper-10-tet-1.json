@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக.",
+  "q_en": "Find the odd word (words for 'sun').",
+  "o_ta": [
+   "ஞாயிறு",
+   "கதிரவன்",
+   "பரிதி",
+   "திங்கள்"
+  ],
+  "o_en": [
+   "Nyayiru",
+   "Kathiravan",
+   "Parithi",
+   "Thingal (moon)"
+  ],
+  "ans": "D",
+  "exp_ta": "ஞாயிறு, கதிரவன், பரிதி ஆகியவை சூரியனைக் குறிக்கும்; திங்கள் நிலவைக் குறிக்கும்.",
+  "exp_en": "Nyayiru, Kathiravan and Parithi all mean the sun; Thingal means the moon."
+ },
+ {
+  "n": 2,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "\"அகர முதல எழுத்தெல்லாம் ஆதி\n_______ முதற்றே உலகு\" – விடுபட்ட சொல்லைத் தேர்க.",
+  "q_en": "Fill in the missing word in the first Kural.",
+  "o_ta": [
+   "இறைவன்",
+   "அறிவன்",
+   "பகவன்",
+   "கடவுள்"
+  ],
+  "o_en": [
+   "Iraivan",
+   "Arivan",
+   "Bhagavan",
+   "Kadavul"
+  ],
+  "ans": "C",
+  "exp_ta": "திருக்குறளின் முதல் குறள் (கடவுள் வாழ்த்து): \"அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு\".",
+  "exp_en": "The first Kural (Kadavul Vazhthu) reads '…Aadhi Bhagavan mudhatre ulagu'."
+ },
+ {
+  "n": 3,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – மாத்திரை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "குற்றியலுகரத்திற்குரிய மாத்திரை அளவு _______.",
+  "q_en": "Duration (maathirai) of kuttriyalugaram?",
+  "o_ta": [
+   "அரை",
+   "ஒன்று",
+   "இரண்டு",
+   "கால்"
+  ],
+  "o_en": [
+   "Half",
+   "One",
+   "Two",
+   "Quarter"
+  ],
+  "ans": "A",
+  "exp_ta": "குற்றியலுகரம், குற்றியலிகரம் ஆகியவை தம் ஒரு மாத்திரையிலிருந்து குறைந்து அரை மாத்திரை அளவே ஒலிக்கும். கால் மாத்திரை மகரக்குறுக்கம், ஆய்தக்குறுக்கம் ஆகியவற்றுக்கு உரியது.",
+  "exp_en": "Kuttriyalugaram is shortened to half a maathirai; quarter maathirai belongs to magarakkurukkam/aaythakkurukkam."
+ },
+ {
+  "n": 4,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாடு – பொது",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தமிழ்நாட்டின் மாநில விலங்கு எது?",
+  "q_en": "State animal of Tamil Nadu?",
+  "o_ta": [
+   "யானை",
+   "வரையாடு",
+   "புள்ளிமான்",
+   "புலி"
+  ],
+  "o_en": [
+   "Elephant",
+   "Nilgiri tahr",
+   "Spotted deer",
+   "Tiger"
+  ],
+  "ans": "B",
+  "exp_ta": "நீலகிரி வரையாடு தமிழ்நாட்டின் மாநில விலங்கு. புலி இந்தியாவின் தேசிய விலங்கு.",
+  "exp_en": "The Nilgiri tahr (varaiyadu) is TN's state animal; the tiger is India's national animal."
+ },
+ {
+  "n": 5,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதிதாசன்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "\"தமிழுக்கும் அமுதென்று பேர் – அந்தத்\nதமிழ் இன்பத் தமிழ் எங்கள் உயிருக்கு நேர்\" – இவ்வடிகளைப் பாடியவர்?",
+  "q_en": "Who wrote 'Tamizhukkum amuthendru per…'?",
+  "o_ta": [
+   "பாரதியார்",
+   "நாமக்கல் கவிஞர்",
+   "பாரதிதாசன்",
+   "கவிமணி"
+  ],
+  "o_en": [
+   "Bharathiyar",
+   "Namakkal Kavignar",
+   "Bharathidasan",
+   "Kavimani"
+  ],
+  "ans": "C",
+  "exp_ta": "\"இன்பத் தமிழ்\" என்னும் பாடலில் இவ்வடிகளைப் பாடியவர் புரட்சிக்கவிஞர் பாரதிதாசன்.",
+  "exp_en": "These lines are from Bharathidasan's poem 'Inba Tamil'."
+ },
+ {
+  "n": 6,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – பிரித்து எழுதுதல்",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "\"மட்பாண்டம்\" – பிரித்து எழுதுக.",
+  "q_en": "Split 'matpaandam'.",
+  "o_ta": [
+   "மண் + பாண்டம்",
+   "மட் + பாண்டம்",
+   "மண்ட + பாண்டம்",
+   "மட்பா + அண்டம்"
+  ],
+  "o_en": [
+   "man + paandam",
+   "mat + paandam",
+   "manda + paandam",
+   "matpaa + andam"
+  ],
+  "ans": "A",
+  "exp_ta": "மண் + பாண்டம் = மட்பாண்டம்; வல்லினம் (ப) வரும்போது நிலைமொழி ஈற்று 'ண்' 'ட்' ஆகத் திரிந்தது (திரிதல் விகாரம்).",
+  "exp_en": "man + paandam: before the hard consonant 'p', the final 'ண்' changes to 'ட்' (thirithal vikaram)."
+ },
+ {
+  "n": 7,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – எட்டுத்தொகை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "எட்டுத்தொகை நூல்களுள் புறப்பொருள் பற்றியது எது?",
+  "q_en": "Which Ettuthogai work deals with puram?",
+  "o_ta": [
+   "நற்றிணை",
+   "குறுந்தொகை",
+   "ஐங்குறுநூறு",
+   "பதிற்றுப்பத்து"
+  ],
+  "o_en": [
+   "Natrinai",
+   "Kurunthogai",
+   "Ainkurunuru",
+   "Pathitruppathu"
+  ],
+  "ans": "D",
+  "exp_ta": "எட்டுத்தொகையுள் புறநானூறு, பதிற்றுப்பத்து ஆகிய இரண்டும் புறநூல்கள்; நற்றிணை, குறுந்தொகை, ஐங்குறுநூறு அகநூல்கள்.",
+  "exp_en": "Purananuru and Pathitruppathu are the puram works of Ettuthogai; the other three are akam works."
+ },
+ {
+  "n": 8,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – வேற்றுமை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "ஐந்தாம் வேற்றுமை உருபு எது?",
+  "q_en": "Which is the 5th-case marker?",
+  "o_ta": [
+   "ஐ",
+   "கு",
+   "கண்",
+   "இன்"
+  ],
+  "o_en": [
+   "ai",
+   "ku",
+   "kan",
+   "in"
+  ],
+  "ans": "D",
+  "exp_ta": "ஐந்தாம் வேற்றுமை உருபுகள்: இல், இன் (நீங்கல் பொருள்). ஐ – இரண்டாம், கு – நான்காம், கண் – ஏழாம் வேற்றுமை.",
+  "exp_en": "5th case (ablative): il, in. ai = 2nd, ku = 4th, kan = 7th case."
+ },
+ {
+  "n": 9,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – பாவாணர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'செந்தமிழ்ச் சொற்பிறப்பியல் அகரமுதலி' திட்டத்தின் இயக்குநராகப் பணியாற்றியவர் யார்?",
+  "q_en": "Who served as director of the 'Senthamizh Etymological Dictionary' project?",
+  "o_ta": [
+   "மறைமலை அடிகள்",
+   "உ.வே. சாமிநாதையர்",
+   "தேவநேயப் பாவாணர்",
+   "திரு.வி. கல்யாணசுந்தரனார்"
+  ],
+  "o_en": [
+   "Maraimalai Adigal",
+   "U.Ve. Swaminatha Iyer",
+   "Devaneya Pavanar",
+   "Thiru.Vi.Ka."
+  ],
+  "ans": "C",
+  "exp_ta": "தமிழக அரசு 1974இல் தொடங்கிய செந்தமிழ்ச் சொற்பிறப்பியல் அகரமுதலித் திட்டத்தின் இயக்குநர் மொழிஞாயிறு ஞா. தேவநேயப் பாவாணர்.",
+  "exp_en": "Devaneya Pavanar headed the Tamil Nadu government's etymological dictionary project begun in 1974."
+ },
+ {
+  "n": 10,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பத்துப்பாட்டு",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "முல்லைப்பாட்டின் ஆசிரியர் _______.",
+  "q_en": "Author of Mullaippattu?",
+  "o_ta": [
+   "நப்பூதனார்",
+   "கபிலர்",
+   "மாங்குடி மருதனார்",
+   "நக்கீரர்"
+  ],
+  "o_en": [
+   "Napputhanar",
+   "Kapilar",
+   "Mangudi Maruthanar",
+   "Nakkeerar"
+  ],
+  "ans": "A",
+  "exp_ta": "முல்லைப்பாட்டை இயற்றியவர் காவிரிப்பூம்பட்டினத்துப் பொன்வணிகனார் மகனார் நப்பூதனார். கபிலர் – குறிஞ்சிப்பாட்டு; மாங்குடி மருதனார் – மதுரைக்காஞ்சி; நக்கீரர் – திருமுருகாற்றுப்படை, நெடுநல்வாடை.",
+  "exp_en": "Napputhanar wrote Mullaippattu; Kapilar – Kurinjippattu; Mangudi Maruthanar – Maduraikkanchi; Nakkeerar – Thirumurugatruppadai."
+ },
+ {
+  "n": 11,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – பொழுது",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மருதத் திணைக்குரிய சிறுபொழுது எது?",
+  "q_en": "Sirupozhuthu of Marutham?",
+  "o_ta": [
+   "மாலை",
+   "யாமம்",
+   "வைகறை",
+   "நண்பகல்"
+  ],
+  "o_en": [
+   "Maalai (evening)",
+   "Yaamam (midnight)",
+   "Vaigarai (dawn)",
+   "Nanpagal (noon)"
+  ],
+  "ans": "C",
+  "exp_ta": "குறிஞ்சி – யாமம், முல்லை – மாலை, மருதம் – வைகறை, நெய்தல் – எற்பாடு, பாலை – நண்பகல்.",
+  "exp_en": "Kurinji–yaamam, Mullai–maalai, Marutham–vaigarai, Neithal–erpaadu, Paalai–nanpagal."
+ },
+ {
+  "n": 12,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – ஐஞ்சிறுகாப்பியம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "ஐஞ்சிறுகாப்பியங்களுள் ஒன்றான 'நீலகேசி' எந்தச் சமயக் கருத்துகளை நிறுவுகிறது?",
+  "q_en": "Neelakesi, a minor epic, upholds which religion?",
+  "o_ta": [
+   "பௌத்தம்",
+   "சைவம்",
+   "சமணம்",
+   "வைணவம்"
+  ],
+  "o_en": [
+   "Buddhism",
+   "Saivism",
+   "Jainism",
+   "Vaishnavism"
+  ],
+  "ans": "C",
+  "exp_ta": "நீலகேசி சமணக் காப்பியம்; பௌத்தக் காப்பியமான குண்டலகேசிக்கு மறுப்பாக எழுந்தது.",
+  "exp_en": "Neelakesi is a Jain work written as a rebuttal to the Buddhist epic Kundalakesi."
+ },
+ {
+  "n": 13,
+  "subject": "Tamil Prose GK",
+  "topic": "நாட்டுப்புறக் கலை – இசைக்கருவிகள்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் தோல் கருவி எது?",
+  "q_en": "Which is a percussion (skin) instrument?",
+  "o_ta": [
+   "நாதசுரம்",
+   "முழவு",
+   "குழல்",
+   "கொம்பு"
+  ],
+  "o_en": [
+   "Nadaswaram",
+   "Muzhavu",
+   "Kuzhal (flute)",
+   "Kombu (horn)"
+  ],
+  "ans": "B",
+  "exp_ta": "முழவு தோலால் ஆன தாளக் கருவி. நாதசுரம், குழல், கொம்பு ஆகியவை காற்றுக் கருவிகள்.",
+  "exp_en": "Muzhavu is a drum (skin instrument); the others are wind instruments."
+ },
+ {
+  "n": 14,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "\"அண்மை\" – என்பதன் எதிர்ச்சொல்?",
+  "q_en": "Antonym of 'anmai' (nearness)?",
+  "o_ta": [
+   "சேய்மை",
+   "அருகு",
+   "பக்கம்",
+   "நெருக்கம்"
+  ],
+  "o_en": [
+   "Seymai (distance)",
+   "Arugu",
+   "Pakkam",
+   "Nerukkam"
+  ],
+  "ans": "A",
+  "exp_ta": "அண்மை = அருகில் இருத்தல்; அதன் எதிர்ச்சொல் சேய்மை (தொலைவு). மற்றவை அண்மையின் பொருளையே தருவன.",
+  "exp_en": "Anmai = nearness; its opposite is seymai (distance). The other options are near-synonyms."
+ },
+ {
+  "n": 15,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – பிள்ளைத்தமிழ்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பிள்ளைத்தமிழ் இலக்கியத்தின் முதல் பருவம் எது?",
+  "q_en": "First paruvam of Pillaitamil?",
+  "o_ta": [
+   "செங்கீரை",
+   "தாலாட்டு",
+   "சப்பாணி",
+   "காப்பு"
+  ],
+  "o_en": [
+   "Sengeerai",
+   "Thaalattu",
+   "Sappaani",
+   "Kaappu"
+  ],
+  "ans": "D",
+  "exp_ta": "பிள்ளைத்தமிழின் பத்துப் பருவங்களுள் முதலாவது காப்புப் பருவம்; அதைத் தொடர்ந்து செங்கீரை, தாலாட்டு, சப்பாணி வரும்.",
+  "exp_en": "Of the ten paruvams, kaappu comes first, followed by sengeerai, thaalattu, sappaani."
+ },
+ {
+  "n": 16,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – ஓசை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "ஆசிரியப்பாவுக்குரிய ஓசை _______.",
+  "q_en": "The rhythm (osai) of Aasiriyappa is ___.",
+  "o_ta": [
+   "செப்பல்",
+   "அகவல்",
+   "துள்ளல்",
+   "தூங்கல்"
+  ],
+  "o_en": [
+   "Seppal",
+   "Agaval",
+   "Thullal",
+   "Thoongal"
+  ],
+  "ans": "B",
+  "exp_ta": "வெண்பா – செப்பல், ஆசிரியப்பா – அகவல், கலிப்பா – துள்ளல், வஞ்சிப்பா – தூங்கல்.",
+  "exp_en": "Venba–seppal, Aasiriyappa–agaval, Kalippa–thullal, Vanjippa–thoongal."
+ },
+ {
+  "n": 17,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதினம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தமிழின் முதல் புதினமான 'பிரதாப முதலியார் சரித்திரம்' நூலின் ஆசிரியர்?",
+  "q_en": "Author of 'Prathaba Mudaliar Charithiram'?",
+  "o_ta": [
+   "மாயூரம் வேதநாயகம் பிள்ளை",
+   "பி.ஆர். இராஜம் ஐயர்",
+   "அ. மாதவையா",
+   "கல்கி"
+  ],
+  "o_en": [
+   "Mayuram Vedanayagam Pillai",
+   "B.R. Rajam Iyer",
+   "A. Madhaviah",
+   "Kalki"
+  ],
+  "ans": "A",
+  "exp_ta": "தமிழின் முதல் புதினம் 'பிரதாப முதலியார் சரித்திரம்'; அதனை எழுதியவர் மாயூரம் வேதநாயகம் பிள்ளை.",
+  "exp_en": "The first Tamil novel was written by Mayuram Vedanayagam Pillai."
+ },
+ {
+  "n": 18,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – பகுபத உறுப்பிலக்கணம்",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "\"பார்க்கின்றான்\" – இச்சொல்லில் உள்ள 'க்' என்பது _______.",
+  "q_en": "In 'paarkkindraan', the 'k' is ___.",
+  "o_ta": [
+   "பகுதி",
+   "சந்தி",
+   "நிகழ்கால இடைநிலை",
+   "விகுதி"
+  ],
+  "o_en": [
+   "Paguthi (root)",
+   "Sandhi",
+   "Present-tense idainilai",
+   "Viguthi"
+  ],
+  "ans": "B",
+  "exp_ta": "பார்க்கின்றான் = பார் (பகுதி) + க் (சந்தி) + கின்று (நிகழ்கால இடைநிலை) + ஆன் (விகுதி).",
+  "exp_en": "paar (root) + k (sandhi) + kindru (present-tense marker) + aan (suffix)."
+ },
+ {
+  "n": 19,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாட்டுச் சான்றோர் – வ.உ.சி.",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "வ.உ. சிதம்பரனார் சுதேசிக் கப்பல் நிறுவனத்தைத் தொடங்கிய இடம் _______.",
+  "q_en": "Where did V.O.C. start his Swadeshi shipping company?",
+  "o_ta": [
+   "சென்னை",
+   "தூத்துக்குடி",
+   "நாகப்பட்டினம்",
+   "இராமேசுவரம்"
+  ],
+  "o_en": [
+   "Chennai",
+   "Thoothukudi",
+   "Nagapattinam",
+   "Rameswaram"
+  ],
+  "ans": "B",
+  "exp_ta": "'கப்பலோட்டிய தமிழர்' வ.உ.சி. 1906-இல் தூத்துக்குடியில் சுதேசி நாவாய்ச் சங்கத்தைத் தொடங்கினார்.",
+  "exp_en": "V.O.C. founded the Swadeshi Steam Navigation Company at Thoothukudi in 1906."
+ },
+ {
+  "n": 20,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – மரபுப் பிழை",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "மரபுப் பிழை உள்ள தொடர் எது?",
+  "q_en": "Which sentence has a marabu (usage) error?",
+  "o_ta": [
+   "யானை பிளிறும்",
+   "குயில் கூவும்",
+   "சிங்கம் முழங்கும்",
+   "நாய் கனைக்கும்"
+  ],
+  "o_en": [
+   "The elephant trumpets",
+   "The cuckoo coos",
+   "The lion roars",
+   "The dog neighs"
+  ],
+  "ans": "D",
+  "exp_ta": "நாய் குரைக்கும் என்பதே மரபு; 'கனைத்தல்' குதிரைக்கு உரியது.",
+  "exp_en": "Dogs 'kuraikkum' (bark); 'kanaithal' (neighing) belongs to the horse."
+ }
+]

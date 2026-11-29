@@ -1,0 +1,1824 @@
+{
+ "questions": [
+  {
+   "id": "GK-1",
+   "q": "A projectile is launched with the same speed at 30° and at 60° to the horizontal. The ratio of the horizontal ranges is",
+   "o": [
+    "1 : √3",
+    "1 : 1",
+    "√3 : 1",
+    "1 : 2"
+   ],
+   "ans": "B",
+   "subject": "Physics",
+   "topic": "Mechanics"
+  },
+  {
+   "id": "GK-2",
+   "q": "Consider the following statements:\nI. The escape velocity from the Earth's surface depends on the mass of the body being projected.\nII. The escape velocity from the Earth's surface is approximately 11.2 km/s.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Neither statement I nor II is correct",
+    "Both statements I and II are correct"
+   ],
+   "ans": "B",
+   "subject": "Physics",
+   "topic": "Mechanics"
+  },
+  {
+   "id": "GK-3",
+   "q": "Light of photon energy 4.5 eV falls on a metal of work function 2.5 eV. The stopping potential is",
+   "o": [
+    "4.5 V",
+    "2.0 V",
+    "1.8 V",
+    "7.0 V"
+   ],
+   "ans": "B",
+   "subject": "Physics",
+   "topic": "Modern Physics"
+  },
+  {
+   "id": "GK-4",
+   "q": "Which one of the following eye defects is wrongly matched with its corrective measure?",
+   "o": [
+    "Astigmatism – concave spherical lens",
+    "Hypermetropia – convex lens",
+    "Presbyopia – bifocal lens",
+    "Myopia – concave lens"
+   ],
+   "ans": "A",
+   "subject": "Physics",
+   "topic": "Optics"
+  },
+  {
+   "id": "GK-5",
+   "q": "A Carnot engine works between a source at 500 K and a sink at 300 K. Its efficiency is",
+   "o": [
+    "20%",
+    "40%",
+    "80%",
+    "60%"
+   ],
+   "ans": "B",
+   "subject": "Physics",
+   "topic": "Thermal Physics"
+  },
+  {
+   "id": "GK-6",
+   "q": "A 6 Ω and a 3 Ω resistor are connected in parallel, and this combination is connected in series with a 4 Ω resistor. The net resistance is",
+   "o": [
+    "9 Ω",
+    "13 Ω",
+    "4.5 Ω",
+    "6 Ω"
+   ],
+   "ans": "D",
+   "subject": "Physics",
+   "topic": "Electricity"
+  },
+  {
+   "id": "GK-7",
+   "q": "Two tuning forks of frequencies 256 Hz and 260 Hz are sounded together. The number of beats heard per second is",
+   "o": [
+    "516",
+    "4",
+    "8",
+    "2"
+   ],
+   "ans": "B",
+   "subject": "Physics",
+   "topic": "Sound"
+  },
+  {
+   "id": "GK-8",
+   "q": "A man of mass 60 kg stands in a lift moving upward with an acceleration of 2 m/s². Taking g = 10 m/s², the apparent weight of the man is",
+   "o": [
+    "720 N",
+    "480 N",
+    "600 N",
+    "120 N"
+   ],
+   "ans": "A",
+   "subject": "Physics",
+   "topic": "Mechanics"
+  },
+  {
+   "id": "GK-9",
+   "q": "A radioactive sample has a half-life of 8 days. The fraction of the sample remaining after 24 days is",
+   "o": [
+    "1/3",
+    "1/4",
+    "1/6",
+    "1/8"
+   ],
+   "ans": "D",
+   "subject": "Physics",
+   "topic": "Modern Physics"
+  },
+  {
+   "id": "GK-10",
+   "q": "Match the SI unit (List I) with the quantity (List II).\nList I: A. Henry  B. Tesla  C. Weber  D. Siemens\nList II: 1. Conductance  2. Magnetic flux  3. Inductance  4. Magnetic flux density",
+   "o": [
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-4, C-2, D-3",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "ans": "B",
+   "subject": "Physics",
+   "topic": "Electricity"
+  },
+  {
+   "id": "GK-11",
+   "q": "In Young's double-slit experiment, if the separation between the two slits is halved while everything else is unchanged, the fringe width",
+   "o": [
+    "becomes double",
+    "becomes half",
+    "becomes four times",
+    "remains the same"
+   ],
+   "ans": "A",
+   "subject": "Physics",
+   "topic": "Optics"
+  },
+  {
+   "id": "GK-12",
+   "q": "The pH of a 0.01 M aqueous solution of NaOH at 25°C is",
+   "o": [
+    "2",
+    "12",
+    "10",
+    "13"
+   ],
+   "ans": "B",
+   "subject": "Chemistry",
+   "topic": "Physical Chemistry"
+  },
+  {
+   "id": "GK-13",
+   "q": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH is negative. According to Le Chatelier's principle, the equilibrium yield of NH₃ is favoured by",
+   "o": [
+    "high pressure and high temperature",
+    "low pressure and low temperature",
+    "low pressure and high temperature",
+    "high pressure and low temperature"
+   ],
+   "ans": "D",
+   "subject": "Chemistry",
+   "topic": "Chemical Equilibrium"
+  },
+  {
+   "id": "GK-14",
+   "q": "Which one of the following ore–metal pairs is wrongly matched?",
+   "o": [
+    "Bauxite – Aluminium",
+    "Malachite – Zinc",
+    "Galena – Lead",
+    "Haematite – Iron"
+   ],
+   "ans": "B",
+   "subject": "Chemistry",
+   "topic": "Metallurgy"
+  },
+  {
+   "id": "GK-15",
+   "q": "The hybridisation of carbon atoms in graphite is",
+   "o": [
+    "sp",
+    "sp³d",
+    "sp²",
+    "sp³"
+   ],
+   "ans": "C",
+   "subject": "Chemistry",
+   "topic": "Atomic Structure & Bonding"
+  },
+  {
+   "id": "GK-16",
+   "q": "The IUPAC name of CH₃CH₂CHO is",
+   "o": [
+    "Ethanal",
+    "Propanone",
+    "Propanal",
+    "Propan-1-ol"
+   ],
+   "ans": "C",
+   "subject": "Chemistry",
+   "topic": "Organic Chemistry"
+  },
+  {
+   "id": "GK-17",
+   "q": "Match the compound (List I) with its common name (List II).\nList I: A. NaHCO₃  B. Na₂CO₃·10H₂O  C. CaOCl₂  D. CaSO₄·½H₂O\nList II: 1. Baking soda  2. Washing soda  3. Bleaching powder  4. Plaster of Paris",
+   "o": [
+    "A-1, B-2, C-3, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-3, B-2, C-1, D-4",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "ans": "A",
+   "subject": "Chemistry",
+   "topic": "Everyday Chemistry"
+  },
+  {
+   "id": "GK-18",
+   "q": "The number of moles present in 11 g of carbon dioxide (C = 12, O = 16) is",
+   "o": [
+    "0.25",
+    "0.11",
+    "2.5",
+    "0.5"
+   ],
+   "ans": "A",
+   "subject": "Chemistry",
+   "topic": "Mole Concept"
+  },
+  {
+   "id": "GK-19",
+   "q": "A man of blood group AB marries a woman of blood group O. Their children can have blood group(s)",
+   "o": [
+    "A, B, AB or O",
+    "A or B only",
+    "AB only",
+    "AB or O only"
+   ],
+   "ans": "B",
+   "subject": "Biology",
+   "topic": "Genetics"
+  },
+  {
+   "id": "GK-20",
+   "q": "The total number of chromosomes in a person with Down syndrome is",
+   "o": [
+    "48",
+    "45",
+    "46",
+    "47"
+   ],
+   "ans": "D",
+   "subject": "Biology",
+   "topic": "Genetics"
+  },
+  {
+   "id": "GK-21",
+   "q": "The first stable product of CO₂ fixation in C₄ plants is",
+   "o": [
+    "Pyruvic acid",
+    "Oxaloacetic acid",
+    "Ribulose bisphosphate",
+    "3-Phosphoglyceric acid"
+   ],
+   "ans": "B",
+   "subject": "Biology",
+   "topic": "Plant Physiology"
+  },
+  {
+   "id": "GK-22",
+   "q": "The Calvin cycle of photosynthesis in the stroma depends on which products of the light reaction?",
+   "o": [
+    "ATP and NADPH",
+    "NADH and FADH₂",
+    "ATP and O₂",
+    "Glucose and O₂"
+   ],
+   "ans": "A",
+   "subject": "Biology",
+   "topic": "Plant Physiology"
+  },
+  {
+   "id": "GK-23",
+   "q": "Consider the following statements:\nI. Erythropoietin is a hormone secreted mainly by the kidney.\nII. Erythropoietin stimulates red blood cell production in the bone marrow.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct",
+    "Only statement I is correct"
+   ],
+   "ans": "B",
+   "subject": "Biology",
+   "topic": "Human Physiology"
+  },
+  {
+   "id": "GK-24",
+   "q": "Which one of the following disease–causative agent pairs is wrongly matched?",
+   "o": [
+    "Amoebic dysentery – Shigella dysenteriae",
+    "Kala-azar – Leishmania donovani",
+    "Cholera – Vibrio cholerae",
+    "Ringworm – Trichophyton (a fungus)"
+   ],
+   "ans": "A",
+   "subject": "Biology",
+   "topic": "Microbes & Diseases"
+  },
+  {
+   "id": "GK-25",
+   "q": "In a food chain, 10,000 J of energy is fixed by the producers. According to the ten per cent law, the energy available to the tertiary consumers is",
+   "o": [
+    "10 J",
+    "100 J",
+    "1000 J",
+    "1 J"
+   ],
+   "ans": "A",
+   "subject": "Biology",
+   "topic": "Ecology"
+  },
+  {
+   "id": "GK-26",
+   "q": "Pernicious anaemia is caused by the deficiency of",
+   "o": [
+    "Vitamin B₁₂",
+    "Vitamin K",
+    "Vitamin B₁",
+    "Vitamin C"
+   ],
+   "ans": "A",
+   "subject": "Diet & Nutrition",
+   "topic": "Vitamins"
+  },
+  {
+   "id": "GK-27",
+   "q": "Which of the following vitamin–deficiency disease pairs is wrongly matched?",
+   "o": [
+    "Vitamin A – Night blindness",
+    "Vitamin B₁ – Beriberi",
+    "Vitamin C – Scurvy",
+    "Vitamin D – Pellagra"
+   ],
+   "ans": "D",
+   "subject": "Diet & Nutrition",
+   "topic": "Deficiency Diseases"
+  },
+  {
+   "id": "GK-28",
+   "q": "Consider the following statements:\nI. Marasmus is caused mainly by a deficiency of protein with adequate calorie intake.\nII. Oedema is a characteristic feature of kwashiorkor.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement II is correct",
+    "Only statement I is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "A",
+   "subject": "Diet & Nutrition",
+   "topic": "Malnutrition"
+  },
+  {
+   "id": "GK-29",
+   "q": "The Kigali Amendment to the Montreal Protocol seeks to phase down the production and use of",
+   "o": [
+    "Methane",
+    "Carbon dioxide",
+    "Chlorofluorocarbons (CFCs)",
+    "Hydrofluorocarbons (HFCs)"
+   ],
+   "ans": "D",
+   "subject": "Environment",
+   "topic": "Conventions"
+  },
+  {
+   "id": "GK-30",
+   "q": "Which one of the following is NOT a biodiversity hotspot (fully or partly) in India?",
+   "o": [
+    "Himalaya",
+    "Thar Desert",
+    "Indo-Burma",
+    "Western Ghats and Sri Lanka"
+   ],
+   "ans": "B",
+   "subject": "Environment",
+   "topic": "Biodiversity"
+  },
+  {
+   "id": "GK-31",
+   "q": "Excessive enrichment of a water body with nitrogen and phosphorus, causing algal blooms and oxygen depletion, is called",
+   "o": [
+    "Thermal stratification",
+    "Biomagnification",
+    "Eutrophication",
+    "Bioremediation"
+   ],
+   "ans": "C",
+   "subject": "Environment",
+   "topic": "Pollution"
+  },
+  {
+   "id": "GK-32",
+   "q": "Consider the following statements:\nI. Project Tiger was launched in India in 1973.\nII. Project Elephant was launched in India in 2002.\nWhich of the above is/are correct?",
+   "o": [
+    "Neither statement I nor II is correct",
+    "Both statements I and II are correct",
+    "Only statement II is correct",
+    "Only statement I is correct"
+   ],
+   "ans": "D",
+   "subject": "Environment",
+   "topic": "Conservation"
+  },
+  {
+   "id": "GK-33",
+   "q": "The Bering Strait separates",
+   "o": [
+    "Asia and Africa",
+    "North and South America",
+    "Europe and Africa",
+    "Asia and North America"
+   ],
+   "ans": "D",
+   "subject": "Geography",
+   "topic": "World Geography"
+  },
+  {
+   "id": "GK-34",
+   "q": "Which one of the following desert–country pairs is wrongly matched?",
+   "o": [
+    "Atacama – Chile",
+    "Taklamakan – China",
+    "Kalahari – Botswana",
+    "Gibson – Argentina"
+   ],
+   "ans": "D",
+   "subject": "Geography",
+   "topic": "World Geography"
+  },
+  {
+   "id": "GK-35",
+   "q": "Which one of the following is a cold ocean current?",
+   "o": [
+    "Kuroshio Current",
+    "Benguela Current",
+    "Gulf Stream",
+    "Brazil Current"
+   ],
+   "ans": "B",
+   "subject": "Geography",
+   "topic": "World Geography"
+  },
+  {
+   "id": "GK-36",
+   "q": "The Equator does NOT pass through",
+   "o": [
+    "Venezuela",
+    "Kenya",
+    "Brazil",
+    "Ecuador"
+   ],
+   "ans": "A",
+   "subject": "Geography",
+   "topic": "World Geography"
+  },
+  {
+   "id": "GK-37",
+   "q": "The number of Indian states through which the Tropic of Cancer passes is",
+   "o": [
+    "8",
+    "6",
+    "7",
+    "9"
+   ],
+   "ans": "A",
+   "subject": "Geography",
+   "topic": "Indian Geography"
+  },
+  {
+   "id": "GK-38",
+   "q": "Which one of the following river–tributary relationships is wrongly matched?",
+   "o": [
+    "Tungabhadra – Krishna",
+    "Kosi – Ganga",
+    "Son – Brahmaputra",
+    "Chambal – Yamuna"
+   ],
+   "ans": "C",
+   "subject": "Geography",
+   "topic": "Indian Geography"
+  },
+  {
+   "id": "GK-39",
+   "q": "Consider the following statements:\nI. Loktak Lake in Manipur is known for its floating phumdis.\nII. Wular Lake is located in Rajasthan.\nWhich of the above is/are correct?",
+   "o": [
+    "Both statements I and II are correct",
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "B",
+   "subject": "Geography",
+   "topic": "Indian Geography"
+  },
+  {
+   "id": "GK-40",
+   "q": "Winter rainfall in north-western India, useful for the rabi wheat crop, is caused by",
+   "o": [
+    "Local convectional storms",
+    "Western disturbances",
+    "Retreating monsoon",
+    "North-east monsoon"
+   ],
+   "ans": "B",
+   "subject": "Geography",
+   "topic": "Indian Geography"
+  },
+  {
+   "id": "GK-41",
+   "q": "Match the dam (List I) with the river (List II).\nList I: A. Mettur  B. Hirakud  C. Nagarjuna Sagar  D. Sardar Sarovar\nList II: 1. Kaveri  2. Mahanadi  3. Krishna  4. Narmada",
+   "o": [
+    "A-1, B-2, C-4, D-3",
+    "A-3, B-2, C-1, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-1, B-2, C-3, D-4"
+   ],
+   "ans": "D",
+   "subject": "Geography",
+   "topic": "Indian Geography"
+  },
+  {
+   "id": "GK-42",
+   "q": "Doddabetta, the highest peak of the Nilgiri hills, is in the district of",
+   "o": [
+    "Coimbatore",
+    "Theni",
+    "The Nilgiris",
+    "Kanniyakumari"
+   ],
+   "ans": "C",
+   "subject": "Geography",
+   "topic": "Tamil Nadu Geography"
+  },
+  {
+   "id": "GK-43",
+   "q": "Pulicat Lake, a large coastal lagoon, lies on the border of Tamil Nadu and",
+   "o": [
+    "Puducherry",
+    "Kerala",
+    "Andhra Pradesh",
+    "Odisha"
+   ],
+   "ans": "C",
+   "subject": "Geography",
+   "topic": "Tamil Nadu Geography"
+  },
+  {
+   "id": "GK-44",
+   "q": "Which one of the following place–product pairs of Tamil Nadu is wrongly matched?",
+   "o": [
+    "Ariyalur – Coffee",
+    "Neyveli – Lignite",
+    "Sivakasi – Fireworks",
+    "Tiruppur – Hosiery"
+   ],
+   "ans": "A",
+   "subject": "Geography",
+   "topic": "Tamil Nadu Geography"
+  },
+  {
+   "id": "GK-45",
+   "q": "The perennial river Thamirabarani flows mainly through which district of Tamil Nadu?",
+   "o": [
+    "Madurai",
+    "Salem",
+    "Cuddalore",
+    "Tirunelveli"
+   ],
+   "ans": "D",
+   "subject": "Geography",
+   "topic": "Tamil Nadu Geography"
+  },
+  {
+   "id": "GK-46",
+   "q": "Which of the following districts is NOT part of the Cauvery delta region?",
+   "o": [
+    "Dharmapuri",
+    "Nagapattinam",
+    "Tiruvarur",
+    "Thanjavur"
+   ],
+   "ans": "A",
+   "subject": "Geography",
+   "topic": "Tamil Nadu Geography"
+  },
+  {
+   "id": "GK-47",
+   "q": "Consider the following statements:\nI. Ashoka's Rock Edict XIII describes the Kalinga war and his remorse.\nII. All Ashokan edicts, including those in the north-west, were written only in the Brahmi script.\nWhich of the above is/are correct?",
+   "o": [
+    "Neither statement I nor II is correct",
+    "Both statements I and II are correct",
+    "Only statement I is correct",
+    "Only statement II is correct"
+   ],
+   "ans": "C",
+   "subject": "History",
+   "topic": "Ancient India"
+  },
+  {
+   "id": "GK-48",
+   "q": "The Prayag Prashasti (Allahabad Pillar inscription) praising Samudragupta was composed by",
+   "o": [
+    "Banabhatta",
+    "Kalhana",
+    "Vishakhadatta",
+    "Harisena"
+   ],
+   "ans": "D",
+   "subject": "History",
+   "topic": "Ancient India"
+  },
+  {
+   "id": "GK-49",
+   "q": "The system of 'dagh' (branding of horses) was introduced by",
+   "o": [
+    "Alauddin Khalji",
+    "Muhammad bin Tughlaq",
+    "Balban",
+    "Sher Shah Suri"
+   ],
+   "ans": "A",
+   "subject": "History",
+   "topic": "Medieval India"
+  },
+  {
+   "id": "GK-50",
+   "q": "The Battle of Talikota (1565), which led to the downfall of Vijayanagara, was fought against",
+   "o": [
+    "The Portuguese",
+    "The combined Deccan Sultanates",
+    "The Marathas",
+    "The Mughals under Akbar"
+   ],
+   "ans": "B",
+   "subject": "History",
+   "topic": "Medieval India"
+  },
+  {
+   "id": "GK-51",
+   "q": "Which one of the following event–year pairs is wrongly matched?",
+   "o": [
+    "Rowlatt Act – 1919",
+    "Champaran Satyagraha – 1917",
+    "Simon Commission appointed – 1935",
+    "Dandi March – 1930"
+   ],
+   "ans": "C",
+   "subject": "History",
+   "topic": "Modern India"
+  },
+  {
+   "id": "GK-52",
+   "q": "The Poona Pact (1932) was signed between",
+   "o": [
+    "Gandhi and Lord Irwin",
+    "Nehru and Ambedkar",
+    "Gandhi and Ambedkar",
+    "Gandhi and Jinnah"
+   ],
+   "ans": "C",
+   "subject": "History",
+   "topic": "Modern India"
+  },
+  {
+   "id": "GK-53",
+   "q": "The Uttaramerur inscriptions describing the 'kudavolai' system of village elections belong to the reign of",
+   "o": [
+    "Kulottunga I",
+    "Rajaraja I",
+    "Rajendra I",
+    "Parantaka I"
+   ],
+   "ans": "D",
+   "subject": "History",
+   "topic": "Tamil Nadu History"
+  },
+  {
+   "id": "GK-54",
+   "q": "Match the monument (List I) with the ruler (List II).\nList I: A. Kallanai  B. Shore Temple complex, Mamallapuram  C. Brihadisvara Temple, Thanjavur  D. Gangaikonda Cholapuram\nList II: 1. Karikala  2. Narasimhavarman II  3. Rajaraja I  4. Rajendra I",
+   "o": [
+    "A-1, B-2, C-3, D-4",
+    "A-3, B-2, C-1, D-4",
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-3, D-4"
+   ],
+   "ans": "A",
+   "subject": "History",
+   "topic": "Tamil Nadu History"
+  },
+  {
+   "id": "GK-55",
+   "q": "Consider the following statements:\nI. Article 21A provides free and compulsory education to children aged 6 to 14 years.\nII. Article 21A was inserted by the 86th Constitutional Amendment Act, 2002.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Neither statement I nor II is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct"
+   ],
+   "ans": "D",
+   "subject": "Polity",
+   "topic": "Fundamental Rights"
+  },
+  {
+   "id": "GK-56",
+   "q": "Which one of the following is wrongly matched?",
+   "o": [
+    "Article 280 – Finance Commission",
+    "Article 51A – Directive Principles of State Policy",
+    "Article 14 – Equality before law",
+    "Article 32 – Right to constitutional remedies"
+   ],
+   "ans": "B",
+   "subject": "Polity",
+   "topic": "Constitution Articles"
+  },
+  {
+   "id": "GK-57",
+   "q": "The Tenth Schedule (anti-defection law) was added to the Constitution by the",
+   "o": [
+    "52nd Amendment Act, 1985",
+    "42nd Amendment Act, 1976",
+    "91st Amendment Act, 2003",
+    "61st Amendment Act, 1988"
+   ],
+   "ans": "A",
+   "subject": "Polity",
+   "topic": "Amendments"
+  },
+  {
+   "id": "GK-58",
+   "q": "Whether a bill is a Money Bill is certified by",
+   "o": [
+    "The Finance Minister",
+    "The President",
+    "The Chairman of the Rajya Sabha",
+    "The Speaker of the Lok Sabha"
+   ],
+   "ans": "D",
+   "subject": "Polity",
+   "topic": "Parliament"
+  },
+  {
+   "id": "GK-59",
+   "q": "Part IX of the Constitution, inserted by the 73rd Amendment, deals with",
+   "o": [
+    "Co-operative societies",
+    "Scheduled and Tribal areas",
+    "Panchayats",
+    "Municipalities"
+   ],
+   "ans": "C",
+   "subject": "Polity",
+   "topic": "Local Government"
+  },
+  {
+   "id": "GK-60",
+   "q": "Consider the following statements:\nI. The Rajya Sabha is subject to dissolution by the President on the advice of the Prime Minister.\nII. The President nominates 12 members to the Rajya Sabha.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement II is correct",
+    "Neither statement I nor II is correct",
+    "Both statements I and II are correct",
+    "Only statement I is correct"
+   ],
+   "ans": "A",
+   "subject": "Polity",
+   "topic": "Parliament"
+  },
+  {
+   "id": "GK-61",
+   "q": "Which Constitutional Amendment replaced 'internal disturbance' by 'armed rebellion' as a ground for proclaiming national emergency?",
+   "o": [
+    "73rd Amendment",
+    "52nd Amendment",
+    "42nd Amendment",
+    "44th Amendment"
+   ],
+   "ans": "D",
+   "subject": "Polity",
+   "topic": "Emergency"
+  },
+  {
+   "id": "GK-62",
+   "q": "The Chairman of the 16th Finance Commission is",
+   "o": [
+    "Arvind Panagariya",
+    "Ajay Narayan Jha",
+    "Y. V. Reddy",
+    "N. K. Singh"
+   ],
+   "ans": "A",
+   "subject": "Polity",
+   "topic": "Constitutional Bodies"
+  },
+  {
+   "id": "GK-63",
+   "q": "GDP at market prices is obtained from GDP at factor cost by",
+   "o": [
+    "adding net factor income from abroad",
+    "adding subsidies and subtracting indirect taxes",
+    "subtracting depreciation",
+    "adding indirect taxes and subtracting subsidies"
+   ],
+   "ans": "D",
+   "subject": "Economy",
+   "topic": "National Income"
+  },
+  {
+   "id": "GK-64",
+   "q": "Consider the following statements:\nI. An increase in the repo rate generally helps in reducing inflationary pressure.\nII. The repo rate is the rate at which the RBI borrows money from commercial banks.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Neither statement I nor II is correct",
+    "Both statements I and II are correct"
+   ],
+   "ans": "A",
+   "subject": "Economy",
+   "topic": "Monetary Policy"
+  },
+  {
+   "id": "GK-65",
+   "q": "Fiscal deficit of the government is defined as",
+   "o": [
+    "total receipts minus total expenditure",
+    "total expenditure minus total receipts excluding borrowings",
+    "total revenue expenditure minus revenue receipts",
+    "fiscal deficit minus interest payments"
+   ],
+   "ans": "B",
+   "subject": "Economy",
+   "topic": "Public Finance"
+  },
+  {
+   "id": "GK-66",
+   "q": "Which of the following economic activity–sector pairs is wrongly matched?",
+   "o": [
+    "Construction – Secondary",
+    "Agriculture – Primary",
+    "Banking – Tertiary",
+    "Mining – Tertiary"
+   ],
+   "ans": "D",
+   "subject": "Economy",
+   "topic": "Sectors of Economy"
+  },
+  {
+   "id": "GK-67",
+   "q": "The Goods and Services Tax (GST) was introduced in India through the",
+   "o": [
+    "42nd Constitutional Amendment Act",
+    "73rd Constitutional Amendment Act",
+    "101st Constitutional Amendment Act",
+    "86th Constitutional Amendment Act"
+   ],
+   "ans": "C",
+   "subject": "Economy",
+   "topic": "Taxation"
+  },
+  {
+   "id": "GK-68",
+   "q": "In December 2024, D. Gukesh became the youngest undisputed World Chess Champion by defeating",
+   "o": [
+    "Ding Liren",
+    "Ian Nepomniachtchi",
+    "Magnus Carlsen",
+    "Fabiano Caruana"
+   ],
+   "ans": "A",
+   "subject": "Current Affairs",
+   "topic": "Sports"
+  },
+  {
+   "id": "GK-69",
+   "q": "The Bharatiya Nyaya Sanhita, which replaced the Indian Penal Code, came into force on",
+   "o": [
+    "26 January 2024",
+    "1 January 2025",
+    "1 July 2024",
+    "15 August 2023"
+   ],
+   "ans": "C",
+   "subject": "Current Affairs",
+   "topic": "Law"
+  },
+  {
+   "id": "GK-70",
+   "q": "Who became the first Indian astronaut to visit the International Space Station, during the Axiom-4 mission in 2025?",
+   "o": [
+    "Shubhanshu Shukla",
+    "Ajit Krishnan",
+    "Gaganyaan Prasanth Nair",
+    "Rakesh Sharma"
+   ],
+   "ans": "A",
+   "subject": "Current Affairs",
+   "topic": "Space"
+  },
+  {
+   "id": "GK-71",
+   "q": "The new Pamban Bridge inaugurated in 2025, India's first vertical-lift railway sea bridge, connects Mandapam with",
+   "o": [
+    "Dhanushkodi",
+    "Kanniyakumari",
+    "Rameswaram",
+    "Thoothukudi"
+   ],
+   "ans": "C",
+   "subject": "Current Affairs",
+   "topic": "Infrastructure"
+  },
+  {
+   "id": "GK-72",
+   "q": "India won the 2025 ICC Champions Trophy final in Dubai by defeating",
+   "o": [
+    "South Africa",
+    "Australia",
+    "Pakistan",
+    "New Zealand"
+   ],
+   "ans": "D",
+   "subject": "Current Affairs",
+   "topic": "Sports"
+  },
+  {
+   "id": "GK-73",
+   "q": "Consider the following statements:\nI. India won a total of six medals at the Paris Olympics 2024.\nII. Neeraj Chopra won the gold medal in javelin throw at Paris 2024.\nWhich of the above is/are correct?",
+   "o": [
+    "Both statements I and II are correct",
+    "Only statement II is correct",
+    "Only statement I is correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "C",
+   "subject": "Current Affairs",
+   "topic": "Sports"
+  },
+  {
+   "id": "GK-74",
+   "q": "National Science Day in India, commemorating the discovery of the Raman Effect, is observed on",
+   "o": [
+    "5 September",
+    "21 June",
+    "28 February",
+    "11 May"
+   ],
+   "ans": "C",
+   "subject": "Static GK",
+   "topic": "Days"
+  },
+  {
+   "id": "GK-75",
+   "q": "Which one of the following classical dance–state pairs is wrongly matched?",
+   "o": [
+    "Odissi – Odisha",
+    "Mohiniyattam – Kerala",
+    "Kathakali – Karnataka",
+    "Kuchipudi – Andhra Pradesh"
+   ],
+   "ans": "C",
+   "subject": "Static GK",
+   "topic": "Culture"
+  },
+  {
+   "id": "GK-76",
+   "q": "The 44th Chess Olympiad (2022) in India was hosted at",
+   "o": [
+    "Mamallapuram",
+    "Madurai",
+    "Mumbai",
+    "Visakhapatnam"
+   ],
+   "ans": "A",
+   "subject": "Static GK",
+   "topic": "Sports"
+  },
+  {
+   "id": "GK-77",
+   "q": "Which one of the following country–capital pairs is wrongly matched?",
+   "o": [
+    "Australia – Canberra",
+    "Kenya – Nairobi",
+    "Canada – Ottawa",
+    "Turkey – Istanbul"
+   ],
+   "ans": "D",
+   "subject": "Static GK",
+   "topic": "World Capitals"
+  },
+  {
+   "id": "GK-78",
+   "q": "India's first indigenously built aircraft carrier, commissioned in 2022, is",
+   "o": [
+    "INS Vikrant",
+    "INS Vikramaditya",
+    "INS Viraat",
+    "INS Arihant"
+   ],
+   "ans": "A",
+   "subject": "Static GK",
+   "topic": "Defence"
+  },
+  {
+   "id": "GK-79",
+   "q": "The historical Sanskrit chronicle 'Rajatarangini' was written by",
+   "o": [
+    "Bilhana",
+    "Kalhana",
+    "Banabhatta",
+    "Kalidasa"
+   ],
+   "ans": "B",
+   "subject": "Static GK",
+   "topic": "Literature"
+  },
+  {
+   "id": "GK-80",
+   "q": "The first Indian language to be given 'Classical Language' status, in 2004, was",
+   "o": [
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Sanskrit"
+   ],
+   "ans": "A",
+   "subject": "Static GK",
+   "topic": "Language"
+  },
+  {
+   "id": "PSY-81",
+   "q": "Choose the word closest in meaning to OBDURATE.",
+   "o": [
+    "Wicked",
+    "Obedient",
+    "Gentle",
+    "Stubborn"
+   ],
+   "ans": "D",
+   "subject": "English Usage",
+   "topic": "Synonyms"
+  },
+  {
+   "id": "PSY-82",
+   "q": "Choose the word opposite in meaning to MAGNANIMOUS.",
+   "o": [
+    "Noble",
+    "Generous",
+    "Petty",
+    "Tolerant"
+   ],
+   "ans": "C",
+   "subject": "English Usage",
+   "topic": "Antonyms"
+  },
+  {
+   "id": "PSY-83",
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Conscientous",
+    "Consciencious",
+    "Concientious",
+    "Conscientious"
+   ],
+   "ans": "D",
+   "subject": "English Usage",
+   "topic": "Spelling"
+  },
+  {
+   "id": "PSY-84",
+   "q": "The committee decided to dispense ____ the usual formalities.",
+   "o": [
+    "with",
+    "off",
+    "from",
+    "of"
+   ],
+   "ans": "A",
+   "subject": "English Usage",
+   "topic": "Prepositions"
+  },
+  {
+   "id": "PSY-85",
+   "q": "Fill in the blanks: He is ____ honest man and ____ M.A. from a reputed university.",
+   "o": [
+    "an, a",
+    "the, a",
+    "an, an",
+    "a, an"
+   ],
+   "ans": "C",
+   "subject": "English Usage",
+   "topic": "Articles"
+  },
+  {
+   "id": "PSY-86",
+   "q": "By the time we reached the theatre, the film ____.",
+   "o": [
+    "was starting",
+    "had started",
+    "has started",
+    "started"
+   ],
+   "ans": "B",
+   "subject": "English Usage",
+   "topic": "Tenses"
+  },
+  {
+   "id": "PSY-87",
+   "q": "Change into passive voice: 'They are building a bridge across the river.'",
+   "o": [
+    "A bridge is built across the river by them.",
+    "A bridge has been built across the river by them.",
+    "A bridge is being built across the river by them.",
+    "A bridge was being built across the river by them."
+   ],
+   "ans": "C",
+   "subject": "English Usage",
+   "topic": "Voice"
+  },
+  {
+   "id": "PSY-88",
+   "q": "Identify the part with the error: 'Neither of the boys / have completed / their homework / yet.'",
+   "o": [
+    "have completed",
+    "Neither of the boys",
+    "their homework",
+    "yet"
+   ],
+   "ans": "A",
+   "subject": "English Usage",
+   "topic": "Error Spotting"
+  },
+  {
+   "id": "PSY-89",
+   "q": "What does the idiom 'to bite the bullet' mean?",
+   "o": [
+    "To speak very harshly",
+    "To act in a hurry",
+    "To waste time on trifles",
+    "To face a painful situation bravely"
+   ],
+   "ans": "D",
+   "subject": "English Usage",
+   "topic": "Idioms"
+  },
+  {
+   "id": "PSY-90",
+   "q": "A person who walks in his sleep is called a",
+   "o": [
+    "Narcoleptic",
+    "Sleepwalker-lunatic",
+    "Somnambulist",
+    "Insomniac"
+   ],
+   "ans": "C",
+   "subject": "English Usage",
+   "topic": "One-word Substitution"
+  },
+  {
+   "id": "PSY-91",
+   "q": "The price of an article is first increased by 20% and then decreased by 20%. The net change in price is",
+   "o": [
+    "No change",
+    "4% decrease",
+    "4% increase",
+    "2% decrease"
+   ],
+   "ans": "B",
+   "subject": "Numerical Ability",
+   "topic": "Percentage"
+  },
+  {
+   "id": "PSY-92",
+   "q": "A 60-litre mixture contains milk and water in the ratio 2 : 1. How much water must be added to make the ratio 1 : 1?",
+   "o": [
+    "10 litres",
+    "30 litres",
+    "20 litres",
+    "15 litres"
+   ],
+   "ans": "C",
+   "subject": "Numerical Ability",
+   "topic": "Ratio & Mixture"
+  },
+  {
+   "id": "PSY-93",
+   "q": "A can finish a work in 12 days and B in 18 days. Working together, they will finish it in",
+   "o": [
+    "6 days",
+    "15 days",
+    "7.2 days",
+    "7.5 days"
+   ],
+   "ans": "C",
+   "subject": "Numerical Ability",
+   "topic": "Time & Work"
+  },
+  {
+   "id": "PSY-94",
+   "q": "A 180 m long train crosses a pole in 12 seconds. The time it takes to cross a 270 m long platform at the same speed is",
+   "o": [
+    "36 seconds",
+    "30 seconds",
+    "27 seconds",
+    "45 seconds"
+   ],
+   "ans": "B",
+   "subject": "Numerical Ability",
+   "topic": "Speed & Time"
+  },
+  {
+   "id": "PSY-95",
+   "q": "The compound interest on ₹8,000 for 2 years at 10% per annum, compounded annually, is",
+   "o": [
+    "₹1,620",
+    "₹1,600",
+    "₹1,800",
+    "₹1,680"
+   ],
+   "ans": "D",
+   "subject": "Numerical Ability",
+   "topic": "Compound Interest"
+  },
+  {
+   "id": "PSY-96",
+   "q": "The average of five numbers is 24. If one number is removed, the average of the remaining four becomes 21. The number removed is",
+   "o": [
+    "45",
+    "30",
+    "42",
+    "36"
+   ],
+   "ans": "D",
+   "subject": "Numerical Ability",
+   "topic": "Averages"
+  },
+  {
+   "id": "PSY-97",
+   "q": "An article costing ₹800 is marked at ₹1,000 and sold at 10% discount. The profit per cent is",
+   "o": [
+    "25%",
+    "10%",
+    "15%",
+    "12.5%"
+   ],
+   "ans": "D",
+   "subject": "Numerical Ability",
+   "topic": "Profit & Loss"
+  },
+  {
+   "id": "PSY-98",
+   "q": "A sum of ₹5,000 amounts to ₹6,200 in 4 years at simple interest. The rate of interest per annum is",
+   "o": [
+    "8%",
+    "7.5%",
+    "5%",
+    "6%"
+   ],
+   "ans": "D",
+   "subject": "Numerical Ability",
+   "topic": "Simple Interest"
+  },
+  {
+   "id": "PSY-99",
+   "q": "The product of two numbers is 2160 and their HCF is 12. Their LCM is",
+   "o": [
+    "360",
+    "240",
+    "144",
+    "180"
+   ],
+   "ans": "D",
+   "subject": "Numerical Ability",
+   "topic": "HCF & LCM"
+  },
+  {
+   "id": "PSY-100",
+   "q": "A boat's speed in still water is 8 km/h and the stream flows at 2 km/h. The time taken to go 30 km upstream and return is",
+   "o": [
+    "9 hours",
+    "8 hours",
+    "7.5 hours",
+    "6 hours"
+   ],
+   "ans": "B",
+   "subject": "Numerical Ability",
+   "topic": "Boats & Streams"
+  },
+  {
+   "id": "PSY-101",
+   "q": "A father is three times as old as his son. After 12 years he will be twice as old as his son. The present age of the son is",
+   "o": [
+    "15 years",
+    "12 years",
+    "10 years",
+    "8 years"
+   ],
+   "ans": "B",
+   "subject": "Numerical Ability",
+   "topic": "Ages"
+  },
+  {
+   "id": "PSY-102",
+   "q": "The curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7) is",
+   "o": [
+    "220 cm²",
+    "880 cm²",
+    "1540 cm²",
+    "440 cm²"
+   ],
+   "ans": "D",
+   "subject": "Numerical Ability",
+   "topic": "Mensuration"
+  },
+  {
+   "id": "PSY-103",
+   "q": "Two dice are thrown together. The probability that the sum of the numbers is 9 is",
+   "o": [
+    "1/12",
+    "5/36",
+    "1/9",
+    "1/6"
+   ],
+   "ans": "C",
+   "subject": "Numerical Ability",
+   "topic": "Probability"
+  },
+  {
+   "id": "PSY-104",
+   "q": "The sum of the first 20 terms of the series 5, 8, 11, 14, … is",
+   "o": [
+    "700",
+    "670",
+    "650",
+    "610"
+   ],
+   "ans": "B",
+   "subject": "Numerical Ability",
+   "topic": "Progressions"
+  },
+  {
+   "id": "PSY-105",
+   "q": "Statements: All pens are books. Some books are bags.\nConclusions: I. Some pens are bags. II. Some bags are books.",
+   "o": [
+    "Neither I nor II follows",
+    "Only conclusion II follows",
+    "Only conclusion I follows",
+    "Both I and II follow"
+   ],
+   "ans": "B",
+   "subject": "Logical Analysis",
+   "topic": "Syllogism"
+  },
+  {
+   "id": "PSY-106",
+   "q": "Pointing to a man, Radha said, \"His mother is the only daughter of my mother.\" How is Radha related to the man?",
+   "o": [
+    "Grandmother",
+    "Aunt",
+    "Sister",
+    "Mother"
+   ],
+   "ans": "D",
+   "subject": "Logical Analysis",
+   "topic": "Blood Relations"
+  },
+  {
+   "id": "PSY-107",
+   "q": "A man walks 5 km north, turns right and walks 3 km, turns right again and walks 5 km, then turns left and walks 2 km. How far and in which direction is he from the starting point?",
+   "o": [
+    "3 km east",
+    "5 km east",
+    "5 km west",
+    "2 km south"
+   ],
+   "ans": "B",
+   "subject": "Logical Analysis",
+   "topic": "Direction Sense"
+  },
+  {
+   "id": "PSY-108",
+   "q": "If TAMIL is coded as UBNJM, then CHERA is coded as",
+   "o": [
+    "DIFSB",
+    "DIFRB",
+    "BGDQZ",
+    "DIGSB"
+   ],
+   "ans": "A",
+   "subject": "Logical Analysis",
+   "topic": "Coding-Decoding"
+  },
+  {
+   "id": "PSY-109",
+   "q": "In a class of 40 students, Ravi's rank is 12th from the top. His rank from the bottom is",
+   "o": [
+    "30th",
+    "28th",
+    "29th",
+    "27th"
+   ],
+   "ans": "C",
+   "subject": "Logical Analysis",
+   "topic": "Ranking"
+  },
+  {
+   "id": "PSY-110",
+   "q": "Statement: 'Only students with at least 75% attendance will be permitted to appear in the examination.'\nAssumptions: I. Attendance is considered important for a student's performance. II. Students with less than 75% attendance are unfit for studies.",
+   "o": [
+    "Only assumption II is implicit",
+    "Both I and II are implicit",
+    "Only assumption I is implicit",
+    "Neither I nor II is implicit"
+   ],
+   "ans": "C",
+   "subject": "Logical Analysis",
+   "topic": "Statement & Assumption"
+  },
+  {
+   "id": "PSY-111",
+   "q": "Five friends P, Q, R, S and T sit in a row facing north. P is at the extreme left, R sits next to P, S sits between Q and T, and T is at the extreme right. Who sits in the middle?",
+   "o": [
+    "R",
+    "Q",
+    "T",
+    "S"
+   ],
+   "ans": "B",
+   "subject": "Logical Analysis",
+   "topic": "Seating Arrangement"
+  },
+  {
+   "id": "PSY-112",
+   "q": "If the day before yesterday was Thursday, what day will it be tomorrow?",
+   "o": [
+    "Monday",
+    "Sunday",
+    "Saturday",
+    "Friday"
+   ],
+   "ans": "B",
+   "subject": "Logical Analysis",
+   "topic": "Calendar Reasoning"
+  },
+  {
+   "id": "PSY-113",
+   "q": "In a certain code, 'sky is blue' is written as 'ka ma ta' and 'blue is deep' is written as 'ta ni ma'. What is the code for 'sky'?",
+   "o": [
+    "ka",
+    "ni",
+    "ma",
+    "ta"
+   ],
+   "ans": "A",
+   "subject": "Logical Analysis",
+   "topic": "Coding-Decoding"
+  },
+  {
+   "id": "PSY-114",
+   "q": "A is the brother of B. B is the sister of C. C is the father of D. How is D related to A?",
+   "o": [
+    "Cousin",
+    "Son or daughter",
+    "Nephew or niece",
+    "Brother or sister"
+   ],
+   "ans": "C",
+   "subject": "Logical Analysis",
+   "topic": "Blood Relations"
+  },
+  {
+   "id": "PSY-115",
+   "q": "One morning Kumar stood facing the rising Sun with no obstruction. Later in the morning his shadow fell to his right side. In which direction was he facing?",
+   "o": [
+    "West",
+    "South",
+    "East",
+    "North"
+   ],
+   "ans": "D",
+   "subject": "Logical Analysis",
+   "topic": "Direction Sense"
+  },
+  {
+   "id": "PSY-116",
+   "q": "Statement: A major fire broke out in a crowded market due to an electrical short circuit.\nCourses of action: I. The electrical wiring in all markets should be inspected. II. All shops in markets should be closed permanently.",
+   "o": [
+    "Only course of action I follows",
+    "Neither I nor II follows",
+    "Only course of action II follows",
+    "Both I and II follow"
+   ],
+   "ans": "A",
+   "subject": "Logical Analysis",
+   "topic": "Course of Action"
+  },
+  {
+   "id": "PSY-117",
+   "q": "Study the table showing vehicles sold (in thousands) by three showrooms A, B and C during 2019–2023 (hypothetical data) and answer the question.\nYear: 2019 | 2020 | 2021 | 2022 | 2023\nA: 40 | 45 | 50 | 60 | 65\nB: 35 | 50 | 45 | 55 | 70\nC: 30 | 40 | 55 | 50 | 60\nQ. The total number of vehicles sold by all three showrooms in 2022 (in thousands) was",
+   "o": [
+    "165",
+    "160",
+    "155",
+    "170"
+   ],
+   "ans": "A",
+   "subject": "Information Handling",
+   "topic": "Data Table 1"
+  },
+  {
+   "id": "PSY-118",
+   "q": "Study the table showing vehicles sold (in thousands) by three showrooms A, B and C during 2019–2023 (hypothetical data) and answer the question.\nYear: 2019 | 2020 | 2021 | 2022 | 2023\nA: 40 | 45 | 50 | 60 | 65\nB: 35 | 50 | 45 | 55 | 70\nC: 30 | 40 | 55 | 50 | 60\nQ. Which showroom had the highest total sales over the five years?",
+   "o": [
+    "A and B are equal",
+    "B",
+    "C",
+    "A"
+   ],
+   "ans": "D",
+   "subject": "Information Handling",
+   "topic": "Data Table 1"
+  },
+  {
+   "id": "PSY-119",
+   "q": "Study the table showing vehicles sold (in thousands) by three showrooms A, B and C during 2019–2023 (hypothetical data) and answer the question.\nYear: 2019 | 2020 | 2021 | 2022 | 2023\nA: 40 | 45 | 50 | 60 | 65\nB: 35 | 50 | 45 | 55 | 70\nC: 30 | 40 | 55 | 50 | 60\nQ. The percentage increase in the sales of showroom B from 2019 to 2023 was",
+   "o": [
+    "100%",
+    "75%",
+    "50%",
+    "120%"
+   ],
+   "ans": "A",
+   "subject": "Information Handling",
+   "topic": "Data Table 1"
+  },
+  {
+   "id": "PSY-120",
+   "q": "Study the table showing vehicles sold (in thousands) by three showrooms A, B and C during 2019–2023 (hypothetical data) and answer the question.\nYear: 2019 | 2020 | 2021 | 2022 | 2023\nA: 40 | 45 | 50 | 60 | 65\nB: 35 | 50 | 45 | 55 | 70\nC: 30 | 40 | 55 | 50 | 60\nQ. The average annual sales of showroom C (in thousands) was",
+   "o": [
+    "50",
+    "47",
+    "45",
+    "48"
+   ],
+   "ans": "B",
+   "subject": "Information Handling",
+   "topic": "Data Table 1"
+  },
+  {
+   "id": "PSY-121",
+   "q": "Study the table showing marks (out of 100) of five candidates in three subjects (hypothetical data) and answer the question.\nCandidate: Tamil | English | Maths\nP: 72 | 65 | 80\nQ: 85 | 70 | 75\nR: 60 | 80 | 90\nS: 78 | 55 | 66\nT: 90 | 82 | 70\nQ. Which candidate obtained the highest total marks?",
+   "o": [
+    "P",
+    "R",
+    "Q",
+    "T"
+   ],
+   "ans": "D",
+   "subject": "Information Handling",
+   "topic": "Data Table 2"
+  },
+  {
+   "id": "PSY-122",
+   "q": "Study the table showing marks (out of 100) of five candidates in three subjects (hypothetical data) and answer the question.\nCandidate: Tamil | English | Maths\nP: 72 | 65 | 80\nQ: 85 | 70 | 75\nR: 60 | 80 | 90\nS: 78 | 55 | 66\nT: 90 | 82 | 70\nQ. The average marks of the five candidates in Maths is",
+   "o": [
+    "77.0",
+    "78.6",
+    "76.2",
+    "75.4"
+   ],
+   "ans": "C",
+   "subject": "Information Handling",
+   "topic": "Data Table 2"
+  },
+  {
+   "id": "PSY-123",
+   "q": "Study the table showing marks (out of 100) of five candidates in three subjects (hypothetical data) and answer the question.\nCandidate: Tamil | English | Maths\nP: 72 | 65 | 80\nQ: 85 | 70 | 75\nR: 60 | 80 | 90\nS: 78 | 55 | 66\nT: 90 | 82 | 70\nQ. Which two candidates obtained equal total marks?",
+   "o": [
+    "P and S",
+    "R and T",
+    "Q and R",
+    "P and Q"
+   ],
+   "ans": "C",
+   "subject": "Information Handling",
+   "topic": "Data Table 2"
+  },
+  {
+   "id": "PSY-124",
+   "q": "Study the table showing marks (out of 100) of five candidates in three subjects (hypothetical data) and answer the question.\nCandidate: Tamil | English | Maths\nP: 72 | 65 | 80\nQ: 85 | 70 | 75\nR: 60 | 80 | 90\nS: 78 | 55 | 66\nT: 90 | 82 | 70\nQ. The difference between the highest and the lowest marks in English is",
+   "o": [
+    "22",
+    "30",
+    "25",
+    "27"
+   ],
+   "ans": "D",
+   "subject": "Information Handling",
+   "topic": "Data Table 2"
+  },
+  {
+   "id": "PSY-125",
+   "q": "Find the next term: 3, 8, 18, 38, 78, ?",
+   "o": [
+    "160",
+    "148",
+    "158",
+    "156"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Number Series"
+  },
+  {
+   "id": "PSY-126",
+   "q": "Find the next term: 5, 7, 11, 19, 35, ?",
+   "o": [
+    "67",
+    "63",
+    "71",
+    "59"
+   ],
+   "ans": "A",
+   "subject": "Mental Ability",
+   "topic": "Number Series"
+  },
+  {
+   "id": "PSY-127",
+   "q": "Find the next letter: A, C, F, J, O, ?",
+   "o": [
+    "T",
+    "U",
+    "S",
+    "V"
+   ],
+   "ans": "B",
+   "subject": "Mental Ability",
+   "topic": "Letter Series"
+  },
+  {
+   "id": "PSY-128",
+   "q": "Thermometer : Temperature :: Barometer : ?",
+   "o": [
+    "Wind speed",
+    "Rainfall",
+    "Humidity",
+    "Atmospheric pressure"
+   ],
+   "ans": "D",
+   "subject": "Mental Ability",
+   "topic": "Analogy"
+  },
+  {
+   "id": "PSY-129",
+   "q": "Find the odd one out: 8, 27, 64, 100, 125",
+   "o": [
+    "125",
+    "64",
+    "100",
+    "27"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Odd One Out"
+  },
+  {
+   "id": "PSY-130",
+   "q": "The angle between the hands of a clock at 3:40 is",
+   "o": [
+    "120°",
+    "130°",
+    "140°",
+    "150°"
+   ],
+   "ans": "B",
+   "subject": "Mental Ability",
+   "topic": "Clocks"
+  },
+  {
+   "id": "PSY-131",
+   "q": "15 August 2026 falls on which day of the week?",
+   "o": [
+    "Friday",
+    "Thursday",
+    "Saturday",
+    "Sunday"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Calendar"
+  },
+  {
+   "id": "PSY-132",
+   "q": "A cube painted on all its faces is cut into 64 equal small cubes. How many small cubes have exactly two faces painted?",
+   "o": [
+    "32",
+    "24",
+    "16",
+    "8"
+   ],
+   "ans": "B",
+   "subject": "Mental Ability",
+   "topic": "Cubes"
+  },
+  {
+   "id": "PSY-133",
+   "q": "The total number of squares of all sizes on an 8 × 8 chessboard is",
+   "o": [
+    "256",
+    "64",
+    "204",
+    "196"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Counting Figures"
+  },
+  {
+   "id": "PSY-134",
+   "q": "If the letters of the word PLANET are arranged in alphabetical order, which letter will be third from the left?",
+   "o": [
+    "N",
+    "L",
+    "A",
+    "E"
+   ],
+   "ans": "B",
+   "subject": "Mental Ability",
+   "topic": "Alphabet"
+  },
+  {
+   "id": "PSY-135",
+   "q": "Sound : Decibel :: Earthquake : ?",
+   "o": [
+    "Richter scale",
+    "Seismograph",
+    "Beaufort scale",
+    "Mercalli index"
+   ],
+   "ans": "A",
+   "subject": "Mental Ability",
+   "topic": "Analogy"
+  },
+  {
+   "id": "PSY-136",
+   "q": "The mirror image of a clock shows the time as 4:25. The actual time is",
+   "o": [
+    "8:35",
+    "7:25",
+    "7:35",
+    "6:35"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Mirror Images"
+  },
+  {
+   "id": "PSY-137",
+   "q": "Find the missing number: (2, 3, 13); (4, 5, 41); (6, 7, ?)",
+   "o": [
+    "85",
+    "91",
+    "65",
+    "73"
+   ],
+   "ans": "A",
+   "subject": "Mental Ability",
+   "topic": "Missing Number"
+  },
+  {
+   "id": "PSY-138",
+   "q": "How many times in a day (24 hours) do the hands of a clock coincide?",
+   "o": [
+    "24",
+    "22",
+    "23",
+    "44"
+   ],
+   "ans": "B",
+   "subject": "Mental Ability",
+   "topic": "Clocks"
+  },
+  {
+   "id": "PSY-139",
+   "q": "Find the wrong term: 2, 5, 10, 17, 26, 37, 50, 64",
+   "o": [
+    "37",
+    "17",
+    "64",
+    "26"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Number Series"
+  },
+  {
+   "id": "PSY-140",
+   "q": "If CAT = 24 (using A=1, B=2, … Z=26 and adding the letter values), then DOG = ?",
+   "o": [
+    "28",
+    "24",
+    "26",
+    "27"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Coding"
+  }
+ ]
+}

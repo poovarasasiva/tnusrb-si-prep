@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – தேவாரம்",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "தேவாரம் பாடிய மூவருள் இடம்பெறாதவர் யார்?",
+  "q_en": "Who is NOT one of the three Thevaram poets?",
+  "o_ta": [
+   "மாணிக்கவாசகர்",
+   "திருநாவுக்கரசர்",
+   "சுந்தரர்",
+   "திருஞானசம்பந்தர்"
+  ],
+  "o_en": [
+   "Maanikkavaasagar",
+   "Thirunaavukkarasar",
+   "Sundharar",
+   "Thirugnaanasambandhar"
+  ],
+  "ans": "A",
+  "exp_en": "Thevaram was sung by Sambandhar, Appar (Thirunaavukkarasar) and Sundharar. Maanikkavaasagar wrote Thiruvaasagam.",
+  "exp_ta": "தேவாரம் பாடிய மூவர்: திருஞானசம்பந்தர், திருநாவுக்கரசர், சுந்தரர். மாணிக்கவாசகர் இயற்றியது திருவாசகம்."
+ },
+ {
+  "n": 62,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – திவ்வியப் பிரபந்தம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "நாலாயிரத் திவ்வியப் பிரபந்தத்தைத் தொகுத்தவர் யார்?",
+  "q_en": "Who compiled the Naalaayira Divya Prabandham?",
+  "o_ta": [
+   "நம்பியாண்டார் நம்பி",
+   "சேக்கிழார்",
+   "இராமானுசர்",
+   "நாதமுனிகள்"
+  ],
+  "o_en": [
+   "Nambiyaandaar Nambi",
+   "Sekkizhaar",
+   "Raamaanujar",
+   "Naathamunigal"
+  ],
+  "ans": "D",
+  "exp_en": "Naathamunigal compiled the 4000 hymns of the Aazhvaars. Nambiyaandaar Nambi compiled the Saiva Thirumurai; Sekkizhaar wrote Periya Puraanam.",
+  "exp_ta": "ஆழ்வார் பாடல்களை நாதமுனிகள் தொகுத்தார். நம்பியாண்டார் நம்பி – சைவத் திருமுறைகளைத் தொகுத்தவர்; சேக்கிழார் – பெரியபுராண ஆசிரியர்."
+ },
+ {
+  "n": 63,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – ஆழ்வார்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "திருப்பாவையை இயற்றியவர் யார்?",
+  "q_en": "Who composed Thiruppaavai?",
+  "o_ta": [
+   "காரைக்கால் அம்மையார்",
+   "ஆண்டாள்",
+   "பெரியாழ்வார்",
+   "நம்மாழ்வார்"
+  ],
+  "o_en": [
+   "Kaaraikkaal Ammaiyaar",
+   "Aandaal",
+   "Periyaazhvaar",
+   "Nammaazhvaar"
+  ],
+  "ans": "B",
+  "exp_en": "Thiruppaavai (30 verses) and Naachiyaar Thirumozhi are by Aandaal. Kaaraikkaal Ammaiyaar was a Saiva Naayanmaar.",
+  "exp_ta": "திருப்பாவை, நாச்சியார் திருமொழி – ஆண்டாள். காரைக்கால் அம்மையார் – சைவ நாயன்மார்."
+ },
+ {
+  "n": 64,
+  "subject": "Tamil Literature",
+  "topic": "பிற சமய இலக்கியம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'இரட்சணிய யாத்திரிகம்' இயற்றியவரும் 'கிறித்துவக் கம்பர்' எனப் போற்றப்படுபவரும் யார்?",
+  "q_en": "Who wrote Iratchaniya Yaathirigam and is called the 'Christian Kambar'?",
+  "o_ta": [
+   "உமறுப்புலவர்",
+   "வீரமாமுனிவர்",
+   "எச்.ஏ. கிருஷ்ணப்பிள்ளை",
+   "வேதநாயகம் பிள்ளை"
+  ],
+  "o_en": [
+   "Umaruppulavar",
+   "Veeramaamunivar",
+   "H.A. Krishna Pillai",
+   "Vedhanaayagam Pillai"
+  ],
+  "ans": "C",
+  "exp_en": "H.A. Krishna Pillai wrote Iratchaniya Yaathirigam. Veeramaamunivar wrote Thembaavani; Umaruppulavar wrote Seeraappuraanam; Vedhanaayagam Pillai wrote the first Tamil novel.",
+  "exp_ta": "எச்.ஏ. கிருஷ்ணப்பிள்ளை – இரட்சணிய யாத்திரிகம். வீரமாமுனிவர் – தேம்பாவணி; உமறுப்புலவர் – சீறாப்புராணம்; வேதநாயகம் பிள்ளை – முதல் தமிழ்ப் புதினம்."
+ },
+ {
+  "n": 65,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதியார்",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "பாரதியார் இயற்றாத நூல் எது?",
+  "q_en": "Which work was NOT written by Bharathiyaar?",
+  "o_ta": [
+   "குயில் பாட்டு",
+   "அழகின் சிரிப்பு",
+   "கண்ணன் பாட்டு",
+   "பாஞ்சாலி சபதம்"
+  ],
+  "o_en": [
+   "Kuyil Paattu",
+   "Azhagin Sirippu",
+   "Kannan Paattu",
+   "Paanchaali Sabatham"
+  ],
+  "ans": "B",
+  "exp_en": "Azhagin Sirippu is by Bharathidaasan. The other three are Bharathiyaar's.",
+  "exp_ta": "அழகின் சிரிப்பு – பாரதிதாசன். மற்ற மூன்றும் பாரதியார் படைப்புகள்."
+ },
+ {
+  "n": 66,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதிதாசன்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'குடும்ப விளக்கு' நூலின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote 'Kudumba Vilakku'?",
+  "o_ta": [
+   "முடியரசன்",
+   "கவிமணி",
+   "பாரதிதாசன்",
+   "நாமக்கல் கவிஞர்"
+  ],
+  "o_en": [
+   "Mudiyarasan",
+   "Kavimani",
+   "Bharathidaasan",
+   "Naamakkal Kavignar"
+  ],
+  "ans": "C",
+  "exp_en": "Kudumba Vilakku is by Bharathidaasan, along with Paandiyan Parisu and Irunda Veedu.",
+  "exp_ta": "குடும்ப விளக்கு, பாண்டியன் பரிசு, இருண்ட வீடு – பாரதிதாசன் படைப்புகள்."
+ },
+ {
+  "n": 67,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கவிமணி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "எட்வின் ஆர்னால்டின் 'The Light of Asia' நூலைத் தழுவி 'ஆசிய ஜோதி' படைத்தவர் யார்?",
+  "q_en": "Who adapted Edwin Arnold's 'The Light of Asia' as 'Aasiya Jothi'?",
+  "o_ta": [
+   "கண்ணதாசன்",
+   "சுரதா",
+   "பாரதியார்",
+   "கவிமணி தேசிக விநாயகம் பிள்ளை"
+  ],
+  "o_en": [
+   "Kannadhaasan",
+   "Suradhaa",
+   "Bharathiyaar",
+   "Kavimani Desiga Vinaayagam Pillai"
+  ],
+  "ans": "D",
+  "exp_en": "Kavimani rendered the Buddha's life as Aasiya Jothi; he also wrote Malarum Maalaiyum.",
+  "exp_ta": "புத்தரின் வரலாற்றைக் கூறும் 'ஆசிய ஜோதி' – கவிமணி; 'மலரும் மாலையும்' அவரது மற்றொரு நூல்."
+ },
+ {
+  "n": 68,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சுரதா",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'உவமைக் கவிஞர்' என அழைக்கப்படுபவர் யார்?",
+  "q_en": "Who is called 'Uvamaik Kavignar' (poet of similes)?",
+  "o_ta": [
+   "முடியரசன்",
+   "வாணிதாசன்",
+   "கண்ணதாசன்",
+   "சுரதா"
+  ],
+  "o_en": [
+   "Mudiyarasan",
+   "Vaanidaasan",
+   "Kannadhaasan",
+   "Suradhaa"
+  ],
+  "ans": "D",
+  "exp_en": "Suradhaa (Raajagopaalan) is known as Uvamaik Kavignar for his striking similes.",
+  "exp_ta": "புதுமையான உவமைகளால் சுரதா (இராசகோபாலன்) 'உவமைக் கவிஞர்' எனப்படுகிறார்."
+ },
+ {
+  "n": 69,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கண்ணதாசன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கவிஞர் கண்ணதாசனின் இயற்பெயர் யாது?",
+  "q_en": "What was poet Kannadhaasan's original name?",
+  "o_ta": [
+   "இராசகோபாலன்",
+   "முத்தையா",
+   "கனகசுப்புரத்தினம்",
+   "துரைராசு"
+  ],
+  "o_en": [
+   "Raajagopaalan",
+   "Muthaiyaa",
+   "Kanagasupburathinam",
+   "Durairaasu"
+  ],
+  "ans": "B",
+  "exp_en": "Kannadhaasan = Muthaiyaa. Raajagopaalan = Suradhaa; Kanagasupburathinam = Bharathidaasan; Durairaasu = Mudiyarasan.",
+  "exp_ta": "கண்ணதாசன் – முத்தையா; சுரதா – இராசகோபாலன்; பாரதிதாசன் – கனகசுப்புரத்தினம்; முடியரசன் – துரைராசு."
+ },
+ {
+  "n": 70,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – ஞானபீட விருது",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தமிழில் முதன்முதலில் ஞானபீட விருது பெற்றவர் யார்?",
+  "q_en": "Who was the first Tamil writer to receive the Jnanpith Award?",
+  "o_ta": [
+   "ஜெயகாந்தன்",
+   "அகிலன்",
+   "கல்கி",
+   "மு. வரதராசனார்"
+  ],
+  "o_en": [
+   "Jayakanthan",
+   "Akilan",
+   "Kalki",
+   "Mu. Varadharaasanaar"
+  ],
+  "ans": "B",
+  "exp_en": "Akilan received the Jnanpith (1975) for the novel Chiththirappaavai. Jayakanthan was the second Tamil recipient.",
+  "exp_ta": "'சித்திரப்பாவை' புதினத்துக்காக அகிலன் ஞானபீட விருது (1975) பெற்றார். இரண்டாவதாகப் பெற்றவர் ஜெயகாந்தன்."
+ },
+ {
+  "n": 71,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கல்கி",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'சிவகாமியின் சபதம்' புதினத்தின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote the novel 'Sivagaamiyin Sabatham'?",
+  "o_ta": [
+   "சாண்டில்யன்",
+   "அகிலன்",
+   "நா. பார்த்தசாரதி",
+   "கல்கி"
+  ],
+  "o_en": [
+   "Saandilyan",
+   "Akilan",
+   "Naa. Paarthasaarathi",
+   "Kalki"
+  ],
+  "ans": "D",
+  "exp_en": "Kalki (R. Krishnamurthy) wrote Sivagaamiyin Sabatham, Ponniyin Selvan and Paarthibhan Kanavu.",
+  "exp_ta": "கல்கி (ரா. கிருஷ்ணமூர்த்தி) – சிவகாமியின் சபதம், பொன்னியின் செல்வன், பார்த்திபன் கனவு."
+ },
+ {
+  "n": 72,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பெண் எழுத்தாளர்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'வேருக்கு நீர்' புதினத்துக்காகச் சாகித்திய அகாதெமி விருது பெற்ற எழுத்தாளர் யார்?",
+  "q_en": "Which writer won the Sahitya Akademi award for the novel 'Verukku Neer'?",
+  "o_ta": [
+   "ஆர். சூடாமணி",
+   "அம்பை",
+   "இராஜம் கிருஷ்ணன்",
+   "சிவசங்கரி"
+  ],
+  "o_en": [
+   "R. Choodaamani",
+   "Ambai",
+   "Rajam Krishnan",
+   "Sivasankari"
+  ],
+  "ans": "C",
+  "exp_en": "Rajam Krishnan won the Sahitya Akademi award (1973) for Verukku Neer.",
+  "exp_ta": "'வேருக்கு நீர்' புதினத்துக்காக இராஜம் கிருஷ்ணன் சாகித்திய அகாதெமி விருது (1973) பெற்றார்."
+ },
+ {
+  "n": 73,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கரிசல் இலக்கியம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கரிசல் இலக்கியத்தின் தந்தை' எனப் போற்றப்படுபவர் யார்?",
+  "q_en": "Who is hailed as the 'father of Karisal literature'?",
+  "o_ta": [
+   "கி. ராஜநாராயணன்",
+   "நாஞ்சில் நாடன்",
+   "கு. அழகிரிசாமி",
+   "தோப்பில் முகமது மீரான்"
+  ],
+  "o_en": [
+   "Ki. Rajanarayanan",
+   "Naanjil Naadan",
+   "Ku. Azhagirisaami",
+   "Thoppil Mohamed Meeran"
+  ],
+  "ans": "A",
+  "exp_en": "Ki. Ra. wrote about the black-soil (karisal) country of the Kovilpatti region, e.g. Gopalla Graamam.",
+  "exp_ta": "கோவில்பட்டி வட்டாரக் கரிசல் மண் வாழ்க்கையை எழுதிய கி. ராஜநாராயணன் 'கரிசல் இலக்கியத்தின் தந்தை' (எ.கா. கோபல்ல கிராமம்)."
+ },
+ {
+  "n": 74,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – நாமக்கல் கவிஞர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கத்தியின்றி ரத்தமின்றி யுத்தமொன்று வருகுது' என்று பாடியவர் யார்?",
+  "q_en": "Who wrote 'A war is coming without sword, without blood'?",
+  "o_ta": [
+   "பாரதியார்",
+   "கவிமணி",
+   "பாரதிதாசன்",
+   "நாமக்கல் கவிஞர் வெ. இராமலிங்கம்"
+  ],
+  "o_en": [
+   "Bharathiyaar",
+   "Kavimani",
+   "Bharathidaasan",
+   "Naamakkal Kavignar V. Ramalingam"
+  ],
+  "ans": "D",
+  "exp_en": "This song on Gandhi's non-violent struggle is by Naamakkal Kavignar V. Ramalingam Pillai.",
+  "exp_ta": "காந்தியடிகளின் அறவழிப் போராட்டத்தைப் பாடும் இவ்வடி நாமக்கல் கவிஞர் வெ. இராமலிங்கம் பிள்ளையுடையது."
+ },
+ {
+  "n": 75,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – மக்கள் கவிஞர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மக்கள் கவிஞர்' எனப் போற்றப்படுபவர் யார்?",
+  "q_en": "Who is called 'Makkal Kavignar' (the people's poet)?",
+  "o_ta": [
+   "பட்டுக்கோட்டை கல்யாணசுந்தரம்",
+   "சுரதா",
+   "வாணிதாசன்",
+   "கண்ணதாசன்"
+  ],
+  "o_en": [
+   "Pattukkottai Kalyaanasundaram",
+   "Suradhaa",
+   "Vaanidaasan",
+   "Kannadhaasan"
+  ],
+  "ans": "A",
+  "exp_en": "Pattukkottai Kalyaanasundaram, whose songs spoke for workers and farmers, is called Makkal Kavignar. Kannadhaasan is Kaviyarasu.",
+  "exp_ta": "உழைக்கும் மக்களுக்காகப் பாடிய பட்டுக்கோட்டை கல்யாணசுந்தரம் 'மக்கள் கவிஞர்'. கண்ணதாசன் – கவியரசு."
+ },
+ {
+  "n": 76,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதுக்கவிதை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கண்ணீர்ப் பூக்கள்' என்னும் புதுக்கவிதை நூலின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote the new-poetry collection 'Kanneer Pookkal'?",
+  "o_ta": [
+   "ஈரோடு தமிழன்பன்",
+   "அப்துல் ரகுமான்",
+   "மு. மேத்தா",
+   "வைரமுத்து"
+  ],
+  "o_en": [
+   "Erode Thamizhanban",
+   "Abdul Rahman",
+   "Mu. Metha",
+   "Vairamuthu"
+  ],
+  "ans": "C",
+  "exp_en": "Kanneer Pookkal is Mu. Metha's well-known new-poetry collection.",
+  "exp_ta": "'கண்ணீர்ப் பூக்கள்' – மு. மேத்தாவின் புகழ்பெற்ற புதுக்கவிதைத் தொகுப்பு."
+ },
+ {
+  "n": 77,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சிறப்புப் பெயர்கள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "கவிஞரையும் சிறப்புப் பெயரையும் பொருத்துக.\na) பாரதியார் – 1) புரட்சிக்கவி\nb) பாரதிதாசன் – 2) மகாகவி\nc) நாமக்கல் கவிஞர் – 3) கவியரசு\nd) கண்ணதாசன் – 4) காந்தியக் கவிஞர்",
+  "q_en": "Match poet with title.\na) Bharathiyaar – 1) Puratchikkavi\nb) Bharathidaasan – 2) Mahaakavi\nc) Naamakkal Kavignar – 3) Kaviyarasu\nd) Kannadhaasan – 4) Gandhian poet",
+  "o_ta": [
+   "a-2, b-1, c-4, d-3",
+   "a-4, b-3, c-2, d-1",
+   "a-1, b-2, c-4, d-3",
+   "a-2, b-1, c-3, d-4"
+  ],
+  "o_en": [
+   "a-2, b-1, c-4, d-3",
+   "a-4, b-3, c-2, d-1",
+   "a-1, b-2, c-4, d-3",
+   "a-2, b-1, c-3, d-4"
+  ],
+  "ans": "A",
+  "exp_en": "Bharathiyaar – Mahaakavi; Bharathidaasan – Puratchikkavi; Naamakkal Kavignar – Gandhian poet; Kannadhaasan – Kaviyarasu.",
+  "exp_ta": "பாரதியார் – மகாகவி; பாரதிதாசன் – புரட்சிக்கவி; நாமக்கல் கவிஞர் – காந்தியக் கவிஞர்; கண்ணதாசன் – கவியரசு."
+ },
+ {
+  "n": 78,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – ஏறுதழுவுதல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "முல்லை நில மக்களின் ஏறுதழுவுதல் பற்றி விரிவாகக் கூறும் சங்க நூல் எது?",
+  "q_en": "Which Sangam work describes the bull-embracing sport (eruthazhuvuthal) in detail?",
+  "o_ta": [
+   "குறுந்தொகை",
+   "கலித்தொகை",
+   "ஐங்குறுநூறு",
+   "பதிற்றுப்பத்து"
+  ],
+  "o_en": [
+   "Kurunthogai",
+   "Kalithogai",
+   "Ainkurunooru",
+   "Pathitruppaththu"
+  ],
+  "ans": "B",
+  "exp_en": "The Mullaikkali section of Kalithogai describes eruthazhuvuthal, the ancestor of today's Jallikattu.",
+  "exp_ta": "கலித்தொகையின் முல்லைக்கலி ஏறுதழுவுதலை விரிவாகக் கூறுகிறது; இன்றைய சல்லிக்கட்டின் முன்னோடி இது."
+ },
+ {
+  "n": 79,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – நாட்டுப்புறக் கலைகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "விளக்கொளியில் தோலால் செய்த பாவைகளை இயக்கித் திரையில் நிழலாகக் காட்டும் கலை எது?",
+  "q_en": "Which art moves leather puppets before a lamp to cast shadows on a screen?",
+  "o_ta": [
+   "ஒயிலாட்டம்",
+   "பொம்மலாட்டம்",
+   "தோற்பாவைக் கூத்து",
+   "தெருக்கூத்து"
+  ],
+  "o_en": [
+   "Oyilaattam (folk dance)",
+   "Bommalaattam (string puppetry)",
+   "Thorpaavai kooththu (shadow puppetry)",
+   "Therukkooththu (street theatre)"
+  ],
+  "ans": "C",
+  "exp_en": "Thorpaavai kooththu is shadow-puppet theatre with leather figures. Bommalaattam uses strung wooden dolls seen directly.",
+  "exp_ta": "தோலால் ஆன பாவைகளின் நிழலைத் திரையில் காட்டுவது தோற்பாவைக் கூத்து. பொம்மலாட்டத்தில் மரப்பொம்மைகள் நூலால் இயக்கப்பட்டு நேரடியாகக் காட்டப்படும்."
+ },
+ {
+  "n": 80,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – தமிழ்நாட்டு இயற்கை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தமிழ்நாட்டின் மாநில மரம் எது?",
+  "q_en": "What is the state tree of Tamil Nadu?",
+  "o_ta": [
+   "பனை மரம்",
+   "ஆலமரம்",
+   "வேப்ப மரம்",
+   "தென்னை மரம்"
+  ],
+  "o_en": [
+   "Palmyra palm",
+   "Banyan",
+   "Neem",
+   "Coconut"
+  ],
+  "ans": "A",
+  "exp_en": "The palmyra (panai) is Tamil Nadu's state tree; every part of it is useful, and palm leaves once carried Tamil manuscripts.",
+  "exp_ta": "தமிழ்நாட்டின் மாநில மரம் பனை; அதன் எல்லாப் பாகங்களும் பயன்தரும்; பனையோலையில்தான் பண்டைய நூல்கள் எழுதப்பட்டன."
+ }
+]

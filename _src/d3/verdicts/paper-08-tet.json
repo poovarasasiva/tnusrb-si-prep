@@ -1,0 +1,602 @@
+[
+ {
+  "id": "P08-TET-1",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-2",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-3",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-4",
+  "pick": "B",
+  "conf": "medium",
+  "note": "ஓஒதல் could be classed differently; I took seyyulisai."
+ },
+ {
+  "id": "P08-TET-5",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-6",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-7",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-8",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-9",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-10",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-11",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-12",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-13",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-14",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-15",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-16",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-17",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-18",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-19",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-20",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-21",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-22",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-23",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-24",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-25",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-26",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-27",
+  "pick": "B",
+  "conf": "medium",
+  "note": "Defending wall is nochchi; uzhignai is besieging. Statement 1 wrong."
+ },
+ {
+  "id": "P08-TET-28",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-29",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-30",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-31",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-32",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-33",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-34",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-35",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-36",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-37",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-38",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-39",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-40",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-41",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-42",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-43",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-44",
+  "pick": "B",
+  "conf": "medium",
+  "note": "First Asthana Kavignar of Madras State: Namakkal Kavignar (1949)."
+ },
+ {
+  "id": "P08-TET-45",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-46",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-47",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-48",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-49",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-50",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-51",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-52",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-53",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-54",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-55",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-56",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-57",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-58",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-59",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-60",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-61",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-62",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-63",
+  "pick": "A",
+  "conf": "medium",
+  "note": "Valaiyapathi author unknown; Naathakuththanaar wrote Kundalakesi."
+ },
+ {
+  "id": "P08-TET-64",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-65",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-66",
+  "pick": "B",
+  "conf": "medium",
+  "note": "Thamizh Vidu Thoothu author unknown (not Kumaraguruparar); statement 2 true."
+ },
+ {
+  "id": "P08-TET-67",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-68",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-69",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-70",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-71",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-72",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-73",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-74",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-75",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-76",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-77",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-78",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-79",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-80",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-81",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-82",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-83",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-84",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-85",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-86",
+  "pick": "D",
+  "conf": "medium",
+  "note": "Brahui is North Dravidian; Gondi is Central. Answer Brahui."
+ },
+ {
+  "id": "P08-TET-87",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-88",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-89",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-90",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-91",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-92",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-93",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-94",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-95",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-96",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-97",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-98",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-99",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P08-TET-100",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ }
+]

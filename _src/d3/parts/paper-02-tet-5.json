@@ -1,0 +1,482 @@
+[
+{
+"n": 81,
+"subject": "Tamil Prose GK",
+"topic": "செம்மொழி – ஆய்வு நிறுவனம்",
+"diff": "E",
+"type": "factual",
+"q_ta": "செம்மொழித் தமிழாய்வு மத்திய நிறுவனம் அமைந்துள்ள நகரம்",
+"q_en": "In which city is the Central Institute of Classical Tamil located?",
+"o_ta": [
+"மதுரை",
+"சென்னை",
+"தஞ்சாவூர்",
+"கோயம்புத்தூர்"
+],
+"o_en": [
+"Madurai",
+"Chennai",
+"Thanjavur",
+"Coimbatore"
+],
+"ans": "B",
+"exp_en": "The Central Institute of Classical Tamil (CICT), set up by the Union Government after Tamil became a classical language, functions in Chennai. Thanjavur has the Tamil University.",
+"exp_ta": "செம்மொழித் தமிழாய்வு மத்திய நிறுவனம் சென்னையில் இயங்குகிறது. தஞ்சாவூரில் இருப்பது தமிழ்ப் பல்கலைக்கழகம்."
+},
+{
+"n": 82,
+"subject": "Tamil Scholars",
+"topic": "உ.வே. சாமிநாதையர்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘என் சரித்திரம்’ என்னும் தன்வரலாற்று நூலை எழுதியவர்",
+"q_en": "Who wrote the autobiography ‘En Sarithiram’?",
+"o_ta": [
+"உ.வே. சாமிநாதையர்",
+"திரு.வி. கலியாணசுந்தரனார்",
+"மறைமலை அடிகள்",
+"பரிதிமாற் கலைஞர்"
+],
+"o_en": [
+"U.Ve. Saminathaiyar",
+"Thiru.Vi. Kalyanasundaranar",
+"Maraimalai Adigal",
+"Parithimaar Kalaignar"
+],
+"ans": "A",
+"exp_en": "U.Ve.Sa., the ‘Tamil Thaathaa’ who printed Sangam works from palm leaves, wrote En Sarithiram.",
+"exp_ta": "ஓலைச்சுவடிகளிலிருந்து சங்க நூல்களைப் பதிப்பித்த ‘தமிழ்த் தாத்தா’ உ.வே.சா. எழுதியது ‘என் சரித்திரம்’."
+},
+{
+"n": 83,
+"subject": "Tamil Scholars",
+"topic": "மறைமலை அடிகள்",
+"diff": "E",
+"type": "factual",
+"q_ta": "தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்தவர்",
+"q_en": "Who founded the Thanithamizh (pure Tamil) movement?",
+"o_ta": [
+"தேவநேயப் பாவாணர்",
+"மறைமலை அடிகள்",
+"பாரதிதாசன்",
+"உ.வே. சாமிநாதையர்"
+],
+"o_en": [
+"Devaneya Paavaanar",
+"Maraimalai Adigal",
+"Bharathidasan",
+"U.Ve. Saminathaiyar"
+],
+"ans": "B",
+"exp_en": "Maraimalai Adigal (born Vedachalam) started the pure Tamil movement and changed his own name into pure Tamil.",
+"exp_ta": "வேதாசலம் என்னும் இயற்பெயரை ‘மறைமலை’ என மாற்றிக்கொண்ட மறைமலை அடிகள் தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்தார்."
+},
+{
+"n": 84,
+"subject": "Tamil Scholars",
+"topic": "தேவநேயப் பாவாணர்",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘மொழிஞாயிறு’ என்று போற்றப்படுபவர்",
+"q_en": "Who is honoured as ‘Mozhignaayiru’ (sun of languages)?",
+"o_ta": [
+"மறைமலை அடிகள்",
+"பெருஞ்சித்திரனார்",
+"திரு.வி.க.",
+"தேவநேயப் பாவாணர்"
+],
+"o_en": [
+"Maraimalai Adigal",
+"Perunchithiranar",
+"Thiru.Vi.Ka.",
+"Devaneya Paavaanar"
+],
+"ans": "D",
+"exp_en": "Devaneya Paavaanar, the etymologist of Tamil, is called Mozhignaayiru.",
+"exp_ta": "வேர்ச்சொல் ஆய்வில் சிறந்த தேவநேயப் பாவாணர் ‘மொழிஞாயிறு’ எனப் போற்றப்படுகிறார்."
+},
+{
+"n": 85,
+"subject": "Tamil Scholars",
+"topic": "வீரமாமுனிவர்",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘தேம்பாவணி’ என்னும் காப்பியத்தை இயற்றியவர்",
+"q_en": "Who composed the epic ‘Thembaavani’?",
+"o_ta": [
+"ஜி.யு. போப்",
+"கால்டுவெல்",
+"வீரமாமுனிவர்",
+"சீகன்பால்கு"
+],
+"o_en": [
+"G.U. Pope",
+"Caldwell",
+"Veeramamunivar (Beschi)",
+"Ziegenbalg"
+],
+"ans": "C",
+"exp_en": "Veeramamunivar (Constantine Joseph Beschi) wrote Thembaavani on the life of St. Joseph, and also the dictionary Sathuragaradhi.",
+"exp_ta": "வீரமாமுனிவர் (பெஸ்கி) ‘தேம்பாவணி’ காப்பியத்தையும் ‘சதுரகராதி’யையும் இயற்றினார்."
+},
+{
+"n": 86,
+"subject": "Tamil Scholars",
+"topic": "ஜி.யு. போப்",
+"diff": "M",
+"type": "factual",
+"q_ta": "தம் கல்லறையில் ‘ஒரு தமிழ் மாணவன்’ என்று எழுதச் சொன்னவர்",
+"q_en": "Who asked that ‘a Tamil student’ be written on his tomb?",
+"o_ta": [
+"இராபர்ட் கால்டுவெல்",
+"வீரமாமுனிவர்",
+"எல்லீஸ்",
+"ஜி.யு. போப்"
+],
+"o_en": [
+"Robert Caldwell",
+"Veeramamunivar",
+"Ellis",
+"G.U. Pope"
+],
+"ans": "D",
+"exp_en": "G.U. Pope, who translated Thirukkural, Thiruvasagam and Naaladiyaar into English, wished to be remembered as ‘a Tamil student’.",
+"exp_ta": "திருக்குறள், திருவாசகம், நாலடியார் ஆகியவற்றை ஆங்கிலத்தில் மொழிபெயர்த்த ஜி.யு. போப் தம்மை ‘ஒரு தமிழ் மாணவன்’ என்றே அழைத்துக்கொண்டார்."
+},
+{
+"n": 87,
+"subject": "Tamil Scholars",
+"topic": "பரிதிமாற் கலைஞர்",
+"diff": "H",
+"type": "factual",
+"q_ta": "தமிழ் செம்மொழி என முதன்முதலில் வலியுறுத்திய பரிதிமாற் கலைஞரின் இயற்பெயர்",
+"q_en": "Parithimaar Kalaignar, the first to argue that Tamil is a classical language – what was his original name?",
+"o_ta": [
+"வேதாசலம்",
+"கனகசுப்புரத்தினம்",
+"இராசகோபாலன்",
+"வி.கோ. சூரியநாராயண சாஸ்திரி"
+],
+"o_en": [
+"Vedachalam",
+"Kanagasubburathinam",
+"Rajagopalan",
+"V.G. Suryanarayana Sastri"
+],
+"ans": "D",
+"exp_en": "Parithimaar Kalaignar = V.G. Suryanarayana Sastri. Vedachalam = Maraimalai Adigal; Kanagasubburathinam = Bharathidasan; Rajagopalan = Suratha.",
+"exp_ta": "பரிதிமாற் கலைஞர் – வி.கோ. சூரியநாராயண சாஸ்திரி. வேதாசலம் – மறைமலை அடிகள்; கனகசுப்புரத்தினம் – பாரதிதாசன்; இராசகோபாலன் – சுரதா."
+},
+{
+"n": 88,
+"subject": "Tamil Prose GK",
+"topic": "இந்திய தேசிய இராணுவம்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘டெல்லி சலோ’ என்று முழங்கி இந்திய தேசிய இராணுவத்தை வழிநடத்தியவர்",
+"q_en": "Who led the Indian National Army with the call ‘Delhi Chalo’?",
+"o_ta": [
+"நேதாஜி சுபாஷ் சந்திர போஸ்",
+"ஜவகர்லால் நேரு",
+"பகத்சிங்",
+"வல்லபாய் படேல்"
+],
+"o_en": [
+"Netaji Subhas Chandra Bose",
+"Jawaharlal Nehru",
+"Bhagat Singh",
+"Vallabhbhai Patel"
+],
+"ans": "A",
+"exp_en": "Netaji Subhas Chandra Bose gave the call ‘Delhi Chalo’ to the INA.",
+"exp_ta": "இந்திய தேசிய இராணுவத்துக்கு ‘டெல்லி சலோ’ என முழக்கமிட்டவர் நேதாஜி."
+},
+{
+"n": 89,
+"subject": "Tamil Prose GK",
+"topic": "விடுதலைப் போராட்டம் – பூலித்தேவன்",
+"diff": "H",
+"type": "factual",
+"q_ta": "ஆங்கிலேயரை எதிர்த்த பூலித்தேவனின் கோட்டை அமைந்திருந்த இடம்",
+"q_en": "Where was the fort of Puli Thevar, who resisted the British?",
+"o_ta": [
+"நெற்கட்டான்செவல்",
+"பாஞ்சாலங்குறிச்சி",
+"சிவகங்கை",
+"கயத்தாறு"
+],
+"o_en": [
+"Nerkattanseval",
+"Panchalankurichi",
+"Sivagangai",
+"Kayathar"
+],
+"ans": "A",
+"exp_en": "Puli Thevar ruled from Nerkattanseval. Panchalankurichi was Kattabomman's fort.",
+"exp_ta": "பூலித்தேவன் – நெற்கட்டான்செவல். பாஞ்சாலங்குறிச்சி – கட்டபொம்மன்."
+},
+{
+"n": 90,
+"subject": "Tamil Prose GK",
+"topic": "விடுதலைப் போராட்டம் – வேலுநாச்சியார்",
+"diff": "E",
+"type": "factual",
+"q_ta": "ஆங்கிலேயரை எதிர்த்துப் போரிட்டு மீண்டும் தன் நாட்டை மீட்ட சிவகங்கை அரசி",
+"q_en": "Which Sivagangai queen fought the British and won back her kingdom?",
+"o_ta": [
+"இராணி மங்கம்மாள்",
+"வேலுநாச்சியார்",
+"ஜான்சி ராணி",
+"குயிலி"
+],
+"o_en": [
+"Rani Mangammal",
+"Velu Nachiyar",
+"Rani of Jhansi",
+"Kuyili"
+],
+"ans": "B",
+"exp_en": "Velu Nachiyar of Sivagangai recovered her kingdom with Hyder Ali's help. Kuyili was her commander, not the queen.",
+"exp_ta": "சிவகங்கை அரசி வேலுநாச்சியார் ஐதர் அலியின் உதவியுடன் நாட்டை மீட்டார். குயிலி அவரது படைத்தலைவி."
+},
+{
+"n": 91,
+"subject": "Tamil Prose GK",
+"topic": "விடுதலைப் போராட்டம் – தில்லையாடி வள்ளியம்மை",
+"diff": "M",
+"type": "factual",
+"q_ta": "தென்னாப்பிரிக்காவில் காந்தியடிகளுடன் அறப்போரில் ஈடுபட்டுச் சிறை சென்று இளவயதில் உயிர்நீத்த தமிழ்ப் பெண்",
+"q_en": "Which Tamil girl joined Gandhi's satyagraha in South Africa, was jailed and died young?",
+"o_ta": [
+"வேலுநாச்சியார்",
+"அம்புஜத்தம்மாள்",
+"தில்லையாடி வள்ளியம்மை",
+"மூவலூர் இராமாமிர்தம்"
+],
+"o_en": [
+"Velu Nachiyar",
+"Ambujathammal",
+"Thillaiyadi Valliammai",
+"Moovalur Ramamirtham"
+],
+"ans": "C",
+"exp_en": "Thillaiyadi Valliammai took part in Gandhi's struggle in South Africa and died young after imprisonment.",
+"exp_ta": "தில்லையாடி வள்ளியம்மை தென்னாப்பிரிக்காவில் காந்தியடிகளுடன் போராடிச் சிறை சென்று இளவயதில் மறைந்தார்."
+},
+{
+"n": 92,
+"subject": "Tamil Prose GK",
+"topic": "சமூகச் சீர்திருத்தம் – முத்துலட்சுமி",
+"diff": "M",
+"type": "factual",
+"q_ta": "தேவதாசி முறை ஒழிப்புக்குப் போராடிய, தமிழகத்தின் முதல் பெண் மருத்துவர்",
+"q_en": "Tamil Nadu's first woman doctor, who fought to abolish the devadasi system?",
+"o_ta": [
+"மூவலூர் இராமாமிர்தம்",
+"முத்துலட்சுமி ரெட்டி",
+"வேலுநாச்சியார்",
+"தில்லையாடி வள்ளியம்மை"
+],
+"o_en": [
+"Moovalur Ramamirtham",
+"Muthulakshmi Reddy",
+"Velu Nachiyar",
+"Thillaiyadi Valliammai"
+],
+"ans": "B",
+"exp_en": "Dr. Muthulakshmi Reddy, also the first woman legislator in British India, led the legal fight against the devadasi system. Moovalur Ramamirtham campaigned for it too but was not a doctor.",
+"exp_ta": "டாக்டர் முத்துலட்சுமி ரெட்டி சட்டமன்ற உறுப்பினராகத் தேவதாசி ஒழிப்புக்குப் பாடுபட்டார். மூவலூர் இராமாமிர்தமும் போராடினார்; ஆனால் அவர் மருத்துவர் அல்லர்."
+},
+{
+"n": 93,
+"subject": "Tamil Prose GK",
+"topic": "பெரியார்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘வைக்கம் வீரர்’ என்று அழைக்கப்படுபவர்",
+"q_en": "Who is called ‘Vaikom Veerar’ (hero of Vaikom)?",
+"o_ta": [
+"காமராசர்",
+"இராஜாஜி",
+"அண்ணா",
+"தந்தை பெரியார்"
+],
+"o_en": [
+"Kamarajar",
+"Rajaji",
+"Anna",
+"Thanthai Periyar"
+],
+"ans": "D",
+"exp_en": "Periyar led the Vaikom satyagraha (Kerala) for the right of oppressed people to use temple streets.",
+"exp_ta": "கேரளத்தின் வைக்கம் கோவில் தெருக்களில் ஒடுக்கப்பட்டோர் நடக்கும் உரிமைக்காகப் போராடியதால் பெரியார் ‘வைக்கம் வீரர்’."
+},
+{
+"n": 94,
+"subject": "Tamil Prose GK",
+"topic": "பெரியார் – சுயமரியாதை இயக்கம்",
+"diff": "M",
+"type": "factual",
+"q_ta": "பெரியார் சுயமரியாதை இயக்கத்தைத் தொடங்கிய ஆண்டு",
+"q_en": "In which year did Periyar start the Self-Respect Movement?",
+"o_ta": [
+"1925",
+"1919",
+"1938",
+"1944"
+],
+"o_en": [
+"1925",
+"1919",
+"1938",
+"1944"
+],
+"ans": "A",
+"exp_en": "The Self-Respect Movement began in 1925. In 1944 the Justice Party was renamed Dravidar Kazhagam.",
+"exp_ta": "சுயமரியாதை இயக்கம் – 1925. 1944இல் நீதிக்கட்சி திராவிடர் கழகமாக மாறியது."
+},
+{
+"n": 95,
+"subject": "Tamil Prose GK",
+"topic": "விடுதலைப் போராட்டம் – கட்டபொம்மன்",
+"diff": "M",
+"type": "factual",
+"q_ta": "வீரபாண்டிய கட்டபொம்மன் தூக்கிலிடப்பட்ட இடம்",
+"q_en": "Where was Veerapandiya Kattabomman hanged?",
+"o_ta": [
+"பாஞ்சாலங்குறிச்சி",
+"திருச்சி",
+"கயத்தாறு",
+"வேலூர்"
+],
+"o_en": [
+"Panchalankurichi",
+"Tiruchi",
+"Kayathar",
+"Vellore"
+],
+"ans": "C",
+"exp_en": "Kattabomman of Panchalankurichi was hanged at Kayathar in 1799.",
+"exp_ta": "பாஞ்சாலங்குறிச்சிப் பாளையக்காரர் கட்டபொம்மன் 1799இல் கயத்தாற்றில் தூக்கிலிடப்பட்டார்."
+},
+{
+"n": 96,
+"subject": "Tamil Prose GK",
+"topic": "விடுதலைப் போராட்டம் – மருது சகோதரர்கள்",
+"diff": "H",
+"type": "statement",
+"q_ta": "கூற்று 1: மருது சகோதரர்கள் சிவகங்கைச் சீமையை ஆண்டனர்.\nகூற்று 2: ஜம்புத்தீவுப் பிரகடனம் 1857ஆம் ஆண்டு வெளியிடப்பட்டது.",
+"q_en": "Statement 1: The Marudhu brothers ruled Sivagangai.\nStatement 2: The Jambudweep Proclamation was issued in 1857.",
+"o_ta": [
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"கூற்று 1 மட்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only 2 true",
+"Both true",
+"Only 1 true",
+"Both false"
+],
+"ans": "C",
+"exp_en": "Statement 1 is true. The Jambudweep Proclamation was issued by the Marudhu brothers at Tiruchi in 1801, not 1857.",
+"exp_ta": "கூற்று 1 சரி. ஜம்புத்தீவுப் பிரகடனம் 1801இல் திருச்சியில் மருது சகோதரர்களால் வெளியிடப்பட்டது; 1857இல் அன்று."
+},
+{
+"n": 97,
+"subject": "Tamil Prose GK",
+"topic": "விடுதலைப் போராட்டம் – வேலூர்ப் புரட்சி",
+"diff": "M",
+"type": "factual",
+"q_ta": "1806ஆம் ஆண்டு ஆங்கிலேயருக்கு எதிராகச் சிப்பாய்ப் புரட்சி நடந்த இடம்",
+"q_en": "Where did the sepoy revolt of 1806 against the British take place?",
+"o_ta": [
+"மீரட்",
+"பாளையங்கோட்டை",
+"செஞ்சி",
+"வேலூர்"
+],
+"o_en": [
+"Meerut",
+"Palayamkottai",
+"Gingee",
+"Vellore"
+],
+"ans": "D",
+"exp_en": "The Vellore Mutiny took place in 1806. Meerut is linked with the 1857 revolt.",
+"exp_ta": "வேலூர்ப் புரட்சி – 1806. மீரட் – 1857 புரட்சி."
+},
+{
+"n": 98,
+"subject": "Tamil Prose GK",
+"topic": "தலைவர்களின் சிறப்புப் பெயர்கள்",
+"diff": "M",
+"type": "match",
+"q_ta": "பொருத்துக:\na) இராஜாஜி – 1) பகுத்தறிவுப் பகலவன்\nb) வ.உ. சிதம்பரனார் – 2) மூதறிஞர்\nc) திருப்பூர் குமரன் – 3) கொடிகாத்த குமரன்\nd) பெரியார் – 4) கப்பலோட்டிய தமிழர்",
+"q_en": "Match the leader with the title:\na) Rajaji – 1) Pagutharivu Pagalavan\nb) V.O. Chidambaranar – 2) Moodharignar\nc) Tiruppur Kumaran – 3) Kodikaatha Kumaran\nd) Periyar – 4) Kappalottiya Thamizhar",
+"o_ta": [
+"a-1, b-4, c-3, d-2",
+"a-2, b-4, c-3, d-1",
+"a-2, b-3, c-4, d-1",
+"a-4, b-2, c-3, d-1"
+],
+"o_en": [
+"a-1, b-4, c-3, d-2",
+"a-2, b-4, c-3, d-1",
+"a-2, b-3, c-4, d-1",
+"a-4, b-2, c-3, d-1"
+],
+"ans": "B",
+"exp_en": "Rajaji – Moodharignar; V.O.C. – Kappalottiya Thamizhar; Tiruppur Kumaran – Kodikaatha Kumaran; Periyar – Pagutharivu Pagalavan.",
+"exp_ta": "இராஜாஜி – மூதறிஞர்; வ.உ.சி. – கப்பலோட்டிய தமிழர்; திருப்பூர் குமரன் – கொடிகாத்த குமரன்; பெரியார் – பகுத்தறிவுப் பகலவன்."
+},
+{
+"n": 99,
+"subject": "Tamil Prose GK",
+"topic": "காமராசர் – கல்வி வளர்ச்சி நாள்",
+"diff": "E",
+"type": "factual",
+"q_ta": "காமராசரின் பிறந்தநாளான ஜூலை 15 தமிழ்நாட்டில் எந்நாளாகக் கொண்டாடப்படுகிறது?",
+"q_en": "Kamarajar's birthday, 15 July, is celebrated in Tamil Nadu as",
+"o_ta": [
+"ஆசிரியர் நாள்",
+"குழந்தைகள் நாள்",
+"இளைஞர் நாள்",
+"கல்வி வளர்ச்சி நாள்"
+],
+"o_en": [
+"Teachers' Day",
+"Children's Day",
+"Youth Day",
+"Education Development Day"
+],
+"ans": "D",
+"exp_en": "Schools in Tamil Nadu celebrate 15 July as Kalvi Valarchi Naal (Education Development Day) for Kamarajar's work in spreading schooling. Teachers' Day is 5 September; Children's Day is 14 November.",
+"exp_ta": "பள்ளிக் கல்விக்கு ஆற்றிய தொண்டுக்காக ஜூலை 15 ‘கல்வி வளர்ச்சி நாள்’. ஆசிரியர் நாள் – செப்டம்பர் 5; குழந்தைகள் நாள் – நவம்பர் 14."
+},
+{
+"n": 100,
+"subject": "Tamil Prose GK",
+"topic": "தமிழ்நாடு பெயர் மாற்றம்",
+"diff": "H",
+"type": "factual",
+"q_ta": "சென்னை மாநிலத்துக்குத் ‘தமிழ்நாடு’ எனப் பெயர் சூட்டக் கோரி உண்ணாநோன்பிருந்து உயிர்நீத்தவர்",
+"q_en": "Who fasted unto death demanding that Madras State be renamed ‘Tamil Nadu’?",
+"o_ta": [
+"ம.பொ. சிவஞானம்",
+"அண்ணா",
+"சங்கரலிங்கனார்",
+"பொட்டி ஸ்ரீராமுலு"
+],
+"o_en": [
+"Ma.Po. Sivagnanam",
+"Anna",
+"Sankaralinganar",
+"Potti Sriramulu"
+],
+"ans": "C",
+"exp_en": "Thiyagi Sankaralinganar died in 1956 after a long fast for this demand; the state was renamed Tamil Nadu in 1969 under Anna. Potti Sriramulu fasted for a separate Andhra State.",
+"exp_ta": "தியாகி சங்கரலிங்கனார் 1956இல் உண்ணாநோன்பிருந்து உயிர்நீத்தார்; 1969இல் அண்ணா ஆட்சியில் ‘தமிழ்நாடு’ எனப் பெயர் மாற்றப்பட்டது. பொட்டி ஸ்ரீராமுலு – ஆந்திர மாநிலக் கோரிக்கை."
+}
+]

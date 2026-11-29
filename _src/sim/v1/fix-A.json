@@ -1,0 +1,261 @@
+[
+ {
+  "id": "02-068",
+  "key": null,
+  "solver_pick": null,
+  "note": "மதிமுகம் could be உவமைத்தொகை or உருவகம்; ambiguous",
+  "q": "4. \"மதிமுகம்\" is:"
+ },
+ {
+  "id": "02-072",
+  "key": null,
+  "solver_pick": null,
+  "note": "Options unclear; தயிர்க்குடம் is normally a 4th-case/வேற்றுமைத்தொகை, which is not offered",
+  "q": "8. \"தயிர்க்குடம்\" is:"
+ },
+ {
+  "id": "02-094",
+  "key": null,
+  "solver_pick": null,
+  "note": "Both ஓட்டினான் and ஓடுவித்தான் are valid causatives",
+  "q": "4. Causative of \"ஓடினான்\":"
+ },
+ {
+  "id": "02-110",
+  "key": null,
+  "solver_pick": null,
+  "note": "Bharathi line: could be மரபு வழு or மரபு வழுவமைதி; ambiguous",
+  "q": "8. \"கத்துங் குயிலோசை\" is:"
+ },
+ {
+  "id": "02-123",
+  "key": "B",
+  "solver_pick": "A",
+  "note": "",
+  "q": "10. Join: குரங்கு + குட்டி"
+ },
+ {
+  "id": "02-146",
+  "key": null,
+  "solver_pick": null,
+  "note": "Tense ambiguity: 'வலிக்கும்' could be உற்றது உரைத்தல் or உறுவது கூறல்.",
+  "q": "8. \"கால் வலிக்கும்\" (it will hurt) as reply is:"
+ },
+ {
+  "id": "02-218",
+  "key": null,
+  "solver_pick": null,
+  "note": "Same word, same meaning repeated: சொற்பொருள் பின்வருநிலை vs சொல் பின்வருநிலை arguable.",
+  "q": "1. \"செல்வத்துட் செல்வம் செவிச்செல்வம்…\" – figure?"
+ },
+ {
+  "id": "02-227",
+  "key": null,
+  "solver_pick": null,
+  "note": "Kural 475 cited as both பிறிதுமொழிதல் and எடுத்துக்காட்டு உவமை in sources.",
+  "q": "10. \"பீலிபெய் சாகாடும் அச்சிறும்…\" – figure?"
+ },
+ {
+  "id": "02-253",
+  "key": null,
+  "solver_pick": null,
+  "note": "பூச்சோலை is also valid; option A's 'மட்டும்' is odd.",
+  "q": "10. Join \"பூ + சோலை\"."
+ },
+ {
+  "id": "02-276",
+  "key": null,
+  "solver_pick": null,
+  "note": "All four are valid young-one maraburs (யானைக்கன்று is the strict form); no clear odd one",
+  "q": "10. Odd one out (young-one மரபு)."
+ },
+ {
+  "id": "02-292",
+  "key": null,
+  "solver_pick": null,
+  "note": "Both \"வீரரும் வென்றார்\" and \"வென்றனர்\" are acceptable",
+  "q": "3. Correct the sentence."
+ },
+ {
+  "id": "02-297",
+  "key": null,
+  "solver_pick": null,
+  "note": "Cow shelter: தொழுவம் and கொட்டில் both used",
+  "q": "8. Shelter of the cow is…"
+ },
+ {
+  "id": "02-310",
+  "key": "D",
+  "solver_pick": "A",
+  "note": "",
+  "q": "10. Correct form of the pulse \"உளுந்து\"."
+ },
+ {
+  "id": "02-312",
+  "key": "C",
+  "solver_pick": "A",
+  "note": "கடப்பாரை/கடப்பாறை and கோத்தான்/கோர்த்தான் usage disputed",
+  "q": "12. Which pair is wrong → right correctly?"
+ },
+ {
+  "id": "02-317",
+  "key": null,
+  "solver_pick": null,
+  "note": "Robot: தானியங்கி vs இயந்திர மனிதன்/எந்திரன் both defensible",
+  "q": "5. Tamil for \"Robot\"."
+ },
+ {
+  "id": "02-386",
+  "key": null,
+  "solver_pick": null,
+  "note": "Asks both meanings; A (தன்மை) and B (தண்மை) each correct",
+  "q": "9. \"தண்மை – தன்மை\" meanings."
+ },
+ {
+  "id": "03-008",
+  "key": null,
+  "solver_pick": null,
+  "note": "Tolkappiyam has 3 parts (3 defensible) vs traditional five-fold grammar (5).",
+  "q": "8. How many kinds of Tamil grammar are traditionally counted?"
+ },
+ {
+  "id": "03-072",
+  "key": null,
+  "solver_pick": null,
+  "note": "Stem garbled (NOT venba vs asiriyappa); metre of Mudumozhikkanchi doubtful; D only by elimination.",
+  "q": "11. Which கீழ்க்கணக்கு work is NOT in venba (ஆசிரியப்பா)?"
+ },
+ {
+  "id": "03-141",
+  "key": null,
+  "solver_pick": null,
+  "note": "Traditional count of thoothu subjects (10) varies by source",
+  "q": "11. How many தூதுப் பொருள்கள் traditionally?"
+ },
+ {
+  "id": "03-174",
+  "key": null,
+  "solver_pick": null,
+  "note": "Both Vanidasan and Kavimani are called Tamil Wordsworth in some sources",
+  "q": "8. Who is called \"தமிழகத்தின் வேர்ட்ஸ்வொர்த்\"?"
+ },
+ {
+  "id": "03-187",
+  "key": null,
+  "solver_pick": null,
+  "note": "Bharathi introduced haiku; Abdul Rahman popularised it - two defensible",
+  "q": "8. Who introduced haiku to Tamil?"
+ },
+ {
+  "id": "03-196",
+  "key": "D",
+  "solver_pick": "A",
+  "note": "Female infanticide novel attribution uncertain",
+  "q": "7. Novel on female infanticide?"
+ },
+ {
+  "id": "03-235",
+  "key": null,
+  "solver_pick": null,
+  "note": "UNESCO phrase is Socrates of South East Asia, not South Asia",
+  "q": "9. UNESCO called Periyar?"
+ },
+ {
+  "id": "03-264",
+  "key": null,
+  "solver_pick": null,
+  "note": "Author of lesson Sitragal Oli uncertain",
+  "q": "4. \"சிற்றகல் ஒளி\" is by?"
+ },
+ {
+  "id": "12-054",
+  "key": null,
+  "solver_pick": null,
+  "note": "'died of' vs 'died from' cholera both acceptable",
+  "q": "9. Many people died ___ cholera in the nineteenth century."
+ },
+ {
+  "id": "12-089",
+  "key": null,
+  "solver_pick": null,
+  "note": "'said what a beautiful sunrise it was' also defensible; answer relies on 'exclaimed' convention",
+  "q": "6. Change into indirect speech: She said, \"What a beautiful sunrise!\""
+ },
+ {
+  "id": "12-128",
+  "key": null,
+  "solver_pick": null,
+  "note": "Depends on unseen passage; picked by elimination/plausibility.",
+  "q": "1. What is the main idea of the passage?"
+ },
+ {
+  "id": "12-129",
+  "key": null,
+  "solver_pick": null,
+  "note": "Depends on unseen passage; picked by elimination/plausibility.",
+  "q": "2. According to the passage, how do residents begin to share information?"
+ },
+ {
+  "id": "12-131",
+  "key": null,
+  "solver_pick": null,
+  "note": "Depends on unseen passage; picked by elimination/plausibility.",
+  "q": "4. Which of the following is NOT mentioned as a quality that earns public confidence?"
+ },
+ {
+  "id": "12-132",
+  "key": null,
+  "solver_pick": null,
+  "note": "Depends on unseen passage; picked by elimination/plausibility.",
+  "q": "5. \"Trust, however, is built slowly.\" What can be inferred?"
+ },
+ {
+  "id": "12-133",
+  "key": null,
+  "solver_pick": null,
+  "note": "Depends on unseen passage; picked by elimination/plausibility.",
+  "q": "6. Why do training programmes now teach communication skills?"
+ },
+ {
+  "id": "12-134",
+  "key": null,
+  "solver_pick": null,
+  "note": "Depends on unseen passage; picked by elimination/plausibility.",
+  "q": "7. A suitable title for the passage is"
+ },
+ {
+  "id": "12-137",
+  "key": null,
+  "solver_pick": null,
+  "note": "Depends on unseen passage; picked by elimination/plausibility.",
+  "q": "10. The tone of the passage is mainly"
+ },
+ {
+  "id": "13-002",
+  "key": null,
+  "solver_pick": null,
+  "note": "Option naming varies (ஆட்டக்கரகம்/சக்திக்கரகம் is the usual pair); stage/street not standard",
+  "q": "2. The two types of karagattam are:"
+ },
+ {
+  "id": "13-032",
+  "key": null,
+  "solver_pick": null,
+  "note": "Telugu is South-Central Dravidian; textbook calls it central; classification varies",
+  "q": "10. Telugu belongs to which group?"
+ },
+ {
+  "id": "13-068",
+  "key": null,
+  "solver_pick": null,
+  "note": "Annadurai was also programme director of Mangalyaan; two defensible",
+  "q": "6. Mylswamy Annadurai led which mission as project director?"
+ },
+ {
+  "id": "13-177",
+  "key": "A",
+  "solver_pick": "B",
+  "note": "Janaki Ramachandran (1988) preceded Jayalalithaa; many sources key Jayalalithaa",
+  "q": "5. First woman Chief Minister of Tamil Nadu:"
+ }
+]

@@ -1,0 +1,842 @@
+[
+ {
+  "id": "P10-GK-1",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-2",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-3",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-4",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-5",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-6",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-7",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-8",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-9",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-10",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-11",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-12",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-13",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-14",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-15",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-16",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-17",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-18",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-19",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-20",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-21",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-22",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-23",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-24",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-25",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-26",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-27",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-28",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-29",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-30",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-31",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-32",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-33",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-34",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-35",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-36",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-37",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-38",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-39",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-40",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-41",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-42",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-43",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-44",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-45",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-46",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-47",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-48",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-49",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-50",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-51",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-52",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-53",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-54",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-55",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-56",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-57",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-58",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-59",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-60",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-61",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-62",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-63",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-64",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-65",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-66",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-67",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-68",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-69",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-70",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-71",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-72",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-73",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-74",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-75",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-76",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-77",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-78",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-79",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-GK-80",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-81",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-82",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-83",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-84",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-85",
+  "pick": "A",
+  "conf": "medium",
+  "note": "'have' with 'its' is inconsistent; British collective use makes it arguable"
+ },
+ {
+  "id": "P10-PSY-86",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-87",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-88",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-89",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-90",
+  "pick": "D",
+  "conf": "low",
+  "note": "Original is nonstandard (needs 'had seen'); no option fully correct; 'No improvement' least wrong"
+ },
+ {
+  "id": "P10-PSY-91",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-92",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-93",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-94",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-95",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-96",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-97",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-98",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-99",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-100",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-101",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-102",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-103",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-104",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-105",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-106",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-107",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-108",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-109",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-110",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-111",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-112",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-113",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-114",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-115",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-116",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-117",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-118",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-119",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-120",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-121",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-122",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-123",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-124",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-125",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-126",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-127",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-128",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-129",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-130",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-131",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-132",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-133",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-134",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-135",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-136",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-137",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-138",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-139",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P10-PSY-140",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ }
+]

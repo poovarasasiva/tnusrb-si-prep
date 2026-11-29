@@ -1,0 +1,842 @@
+[
+{
+"id": "P03-GK-1",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-2",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-3",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-4",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-5",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-6",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-7",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-8",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-9",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-10",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-11",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-12",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-13",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-14",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-15",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-16",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-17",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-18",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-19",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-20",
+"pick": "A",
+"conf": "medium",
+"note": "Fact error: RBI nationalised 1949, not 1969 (14 banks); II false"
+},
+{
+"id": "P03-GK-21",
+"pick": "C",
+"conf": "medium",
+"note": "Ionosphere spans mesosphere-thermosphere; Thermosphere best"
+},
+{
+"id": "P03-GK-22",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-23",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-24",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-25",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-26",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-27",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-28",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-29",
+"pick": "D",
+"conf": "medium",
+"note": "Nalanda founding credited to Kumaragupta I; disputed/less certain"
+},
+{
+"id": "P03-GK-30",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-31",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-32",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-33",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-34",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-35",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-36",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-37",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-38",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-39",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-40",
+"pick": "C",
+"conf": "medium",
+"note": "Ambiguous: tertiary consumers 10 J; some count levels differently"
+},
+{
+"id": "P03-GK-41",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-42",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-43",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-44",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-45",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-46",
+"pick": "D",
+"conf": "medium",
+"note": "Mawsynram vs Cherrapunji disputed; Mawsynram highest average"
+},
+{
+"id": "P03-GK-47",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-48",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-49",
+"pick": "D",
+"conf": "high",
+"note": "Loo is North Indian plains wind, not Assam"
+},
+{
+"id": "P03-GK-50",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-51",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-52",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-53",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-54",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-55",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-56",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-57",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-58",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-59",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-60",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-61",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-62",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-63",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-64",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-65",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-66",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-67",
+"pick": "B",
+"conf": "medium",
+"note": "Pillar of Chandragupta II (Gupta) - fine"
+},
+{
+"id": "P03-GK-68",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-69",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-70",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-71",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-72",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-73",
+"pick": "C",
+"conf": "medium",
+"note": "COP31 Antalya hosted by Turkiye; verified online"
+},
+{
+"id": "P03-GK-74",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-75",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-76",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-77",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-78",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-79",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-GK-80",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-81",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-82",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-83",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-84",
+"pick": "C",
+"conf": "medium",
+"note": "Jury: collective noun, plural verb (their) -> were; British usage, singular also arguable"
+},
+{
+"id": "P03-PSY-85",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-86",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-87",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-88",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-89",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-90",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-91",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-92",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-93",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-94",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-95",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-96",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-97",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-98",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-99",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-100",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-101",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-102",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-103",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-104",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-105",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-106",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-107",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-108",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-109",
+"pick": "A",
+"conf": "medium",
+"note": "Conclusion I follows by reasoning on lakes; II does not"
+},
+{
+"id": "P03-PSY-110",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-111",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-112",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-113",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-114",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-115",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-116",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-117",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-118",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-119",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-120",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-121",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-122",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-123",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-124",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-125",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-126",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-127",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-128",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-129",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-130",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-131",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-132",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-133",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-134",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-135",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-136",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-137",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-138",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-139",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P03-PSY-140",
+"pick": "D",
+"conf": "high",
+"note": ""
+}
+]

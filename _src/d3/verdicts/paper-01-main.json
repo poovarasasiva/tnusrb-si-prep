@@ -1,0 +1,842 @@
+[
+{
+"id": "P01-GK-1",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-2",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-3",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-4",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-5",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-6",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-7",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-8",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-9",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-10",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-11",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-12",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-13",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-14",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-15",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-16",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-17",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-18",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-19",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-20",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-21",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-22",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-23",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-24",
+"pick": "B",
+"conf": "medium",
+"note": "Verified: Surya Kant sworn in 24 Nov 2025 (from knowledge)"
+},
+{
+"id": "P01-GK-25",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-26",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-27",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-28",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-29",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-30",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-31",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-32",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-33",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-34",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-35",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-36",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-37",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-38",
+"pick": "D",
+"conf": "medium",
+"note": "AI Impact Summit Feb 2026 at Bharat Mandapam, from knowledge"
+},
+{
+"id": "P01-GK-39",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-40",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-41",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-42",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-43",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-44",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-45",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-46",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-47",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-48",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-49",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-50",
+"pick": "C",
+"conf": "medium",
+"note": "COP30 Belem Nov 2025, from knowledge"
+},
+{
+"id": "P01-GK-51",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-52",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-53",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-54",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-55",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-56",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-57",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-58",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-59",
+"pick": "C",
+"conf": "medium",
+"note": "Godavari longest peninsular river; 'Dakshin Ganga' also used for Godavari"
+},
+{
+"id": "P01-GK-60",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-61",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-62",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-63",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-64",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-65",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-66",
+"pick": "A",
+"conf": "medium",
+"note": "Doddabetta highest in Nilgiris/TN; Anamudi in Kerala"
+},
+{
+"id": "P01-GK-67",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-68",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-69",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-70",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-71",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-72",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-73",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-74",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-75",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-76",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-77",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-78",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-79",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-GK-80",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-81",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-82",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-83",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-84",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-85",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-86",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-87",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-88",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-89",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-90",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-91",
+"pick": "A",
+"conf": "medium",
+"note": "மரவேர் = மரம்+வேர் (புணர்ச்சி); other options clearly wrong"
+},
+{
+"id": "P01-PSY-92",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-93",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-94",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-95",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-96",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-97",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-98",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-99",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-100",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-101",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-102",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-103",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-104",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-105",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-106",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-107",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-108",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-109",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-110",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-111",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-112",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-113",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-114",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-115",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-116",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-117",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-118",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-119",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-120",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-121",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-122",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-123",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-124",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-125",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-126",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-127",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-128",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-129",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-130",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-131",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-132",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-133",
+"pick": "C",
+"conf": "medium",
+"note": "II follows by conversion; some textbooks differ"
+},
+{
+"id": "P01-PSY-134",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-135",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-136",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-137",
+"pick": "A",
+"conf": "medium",
+"note": "Conclusion I is the weak-inference; II 'only' not supported; textbook-ambiguous"
+},
+{
+"id": "P01-PSY-138",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-139",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P01-PSY-140",
+"pick": "B",
+"conf": "high",
+"note": ""
+}
+]

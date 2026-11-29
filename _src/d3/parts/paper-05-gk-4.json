@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Polity",
+  "topic": "Speaker of the Lok Sabha",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "மக்களவைச் சபாநாயகர் தமது பதவி விலகல் கடிதத்தை யாரிடம் அளிக்க வேண்டும்?",
+  "q_en": "To whom does the Speaker of the Lok Sabha address his/her letter of resignation?",
+  "o_ta": [
+   "துணைச் சபாநாயகர்",
+   "குடியரசுத் தலைவர்",
+   "பிரதமர்",
+   "துணைக் குடியரசுத் தலைவர்"
+  ],
+  "o_en": [
+   "The Deputy Speaker",
+   "The President",
+   "The Prime Minister",
+   "The Vice-President"
+  ],
+  "ans": "A",
+  "exp_en": "Under Article 94 the Speaker resigns by writing to the Deputy Speaker, and the Deputy Speaker to the Speaker. The common trap is 'the President'.",
+  "exp_ta": "சரத்து 94-இன்படி சபாநாயகர் துணைச் சபாநாயகருக்கும், துணைச் சபாநாயகர் சபாநாயகருக்கும் விலகல் கடிதம் அளிப்பர்."
+ },
+ {
+  "n": 62,
+  "subject": "Polity",
+  "topic": "Qualifications of MPs",
+  "diff": "E",
+  "type": "statement",
+  "q_ta": "கூற்று I: மாநிலங்களவை உறுப்பினராகக் குறைந்தபட்ச வயது 30.\nகூற்று II: மக்களவை உறுப்பினராகக் குறைந்தபட்ச வயது 25.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Statement I: The minimum age to become a member of the Rajya Sabha is 30 years.\nStatement II: The minimum age to become a member of the Lok Sabha is 25 years.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Both I and II are wrong"
+  ],
+  "ans": "C",
+  "exp_en": "Article 84 fixes 30 years for the Rajya Sabha and 25 years for the Lok Sabha, so both statements are correct.",
+  "exp_ta": "சரத்து 84: மாநிலங்களவை – 30 வயது, மக்களவை – 25 வயது. இரண்டும் சரி."
+ },
+ {
+  "n": 63,
+  "subject": "Polity",
+  "topic": "Pro-tem Speaker",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "புதிய மக்களவையின் தற்காலிகச் சபாநாயகரை (Pro-tem Speaker) நியமிப்பவர்",
+  "q_en": "The Pro-tem Speaker of a newly elected Lok Sabha is appointed by",
+  "o_ta": [
+   "உச்ச நீதிமன்றத் தலைமை நீதிபதி",
+   "குடியரசுத் தலைவர்",
+   "முந்தைய சபாநாயகர்",
+   "பிரதமர்"
+  ],
+  "o_en": [
+   "The Chief Justice of India",
+   "The President",
+   "The outgoing Speaker",
+   "The Prime Minister"
+  ],
+  "ans": "B",
+  "exp_en": "The President appoints a senior member as Pro-tem Speaker, who administers the oath to new members and presides until the Speaker is elected.",
+  "exp_ta": "குடியரசுத் தலைவர் மூத்த உறுப்பினர் ஒருவரைத் தற்காலிகச் சபாநாயகராக நியமிக்கிறார்; அவர் புதிய உறுப்பினர்களுக்குப் பதவிப் பிரமாணம் செய்து வைத்து, சபாநாயகர் தேர்வு வரை தலைமை தாங்குவார்."
+ },
+ {
+  "n": 64,
+  "subject": "Economy",
+  "topic": "Inflation targeting",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியாவின் நெகிழ்வான பணவீக்க இலக்கு (flexible inflation targeting) முறையில் நிர்ணயிக்கப்பட்ட நுகர்வோர் விலைக் குறியீட்டு (CPI) பணவீக்க இலக்கு",
+  "q_en": "Under India's flexible inflation targeting framework, the CPI inflation target is",
+  "o_ta": [
+   "2% (±1%)",
+   "3% (±1%)",
+   "6% (±2%)",
+   "4% (±2%)"
+  ],
+  "o_en": [
+   "2% (±1%)",
+   "3% (±1%)",
+   "6% (±2%)",
+   "4% (±2%)"
+  ],
+  "ans": "D",
+  "exp_en": "Since 2016 the target set for the RBI's Monetary Policy Committee is 4% CPI inflation with a tolerance band of 2% to 6%. 6% is only the upper limit of the band.",
+  "exp_ta": "2016 முதல் RBI நிதிக் கொள்கைக் குழுவுக்கான இலக்கு CPI பணவீக்கம் 4%; அனுமதி வரம்பு 2%–6%. 6% என்பது மேல் வரம்பு மட்டுமே."
+ },
+ {
+  "n": 65,
+  "subject": "Economy",
+  "topic": "Types of inflation",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "அதிகப் பணவீக்கமும் பொருளாதாரத் தேக்கமும் (அதிக வேலையின்மை) ஒரே நேரத்தில் நிலவும் நிலை",
+  "q_en": "A situation in which high inflation coexists with economic stagnation and high unemployment is called",
+  "o_ta": [
+   "பணச்சுருக்கம்",
+   "தேக்கப் பணவீக்கம் (ஸ்டாக்ஃப்ளேஷன்)",
+   "மிகைப் பணவீக்கம்",
+   "பணவீக்கக் குறைவு (டிஸ்இன்ஃப்ளேஷன்)"
+  ],
+  "o_en": [
+   "Deflation",
+   "Stagflation",
+   "Hyperinflation",
+   "Disinflation"
+  ],
+  "ans": "B",
+  "exp_en": "Stagflation = stagnation + inflation, as seen after the oil shocks of the 1970s. Hyperinflation is extremely rapid price rise without the stagnation condition being essential.",
+  "exp_ta": "தேக்கம் + பணவீக்கம் = ஸ்டாக்ஃப்ளேஷன் (1970களின் எண்ணெய் நெருக்கடிக்குப் பின் காணப்பட்டது)."
+ },
+ {
+  "n": 66,
+  "subject": "Economy",
+  "topic": "Causes and control of inflation",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று I: மொத்தத் தேவை மொத்த அளிப்பை விட அதிகமாகும்போது தேவை இழுப்புப் பணவீக்கம் (demand-pull) ஏற்படுகிறது.\nகூற்று II: பணவீக்கத்தைக் கட்டுப்படுத்த RBI ரொக்க இருப்பு விகிதத்தை (CRR) குறைக்கிறது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Statement I: Demand-pull inflation occurs when aggregate demand exceeds aggregate supply.\nStatement II: To control inflation, the RBI lowers the Cash Reserve Ratio (CRR).\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Both I and II are wrong"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct. Lowering CRR releases more money for lending and adds to demand, so it fuels inflation; to control inflation the RBI RAISES CRR or the repo rate (II is wrong).",
+  "exp_ta": "I சரி. CRR-ஐக் குறைத்தால் வங்கிகளிடம் கடன் வழங்கப் பணம் அதிகரித்து பணவீக்கம் கூடும்; பணவீக்கத்தைக் கட்டுப்படுத்த CRR அல்லது ரெப்போ விகிதம் உயர்த்தப்படும் (II தவறு)."
+ },
+ {
+  "n": 67,
+  "subject": "Economy",
+  "topic": "Deflation vs disinflation",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "பணச்சுருக்கம் (deflation) என்பது",
+  "q_en": "Deflation means",
+  "o_ta": [
+   "பணவீக்க விகிதம் குறைதல்",
+   "பொது விலைநிலை தொடர்ந்து உயர்தல்",
+   "பொது விலைநிலை தொடர்ந்து வீழ்ச்சியடைதல்",
+   "GDP வளர்ச்சி குறைதல்"
+  ],
+  "o_en": [
+   "a fall in the rate of inflation",
+   "a sustained rise in the general price level",
+   "a sustained fall in the general price level",
+   "a fall in GDP growth"
+  ],
+  "ans": "C",
+  "exp_en": "Deflation is a sustained fall in the general price level (negative inflation). A fall in the RATE of inflation, with prices still rising, is disinflation.",
+  "exp_ta": "பணச்சுருக்கம் = பொது விலைநிலை தொடர்ந்து குறைதல். விலைகள் உயர்ந்தபடியே பணவீக்க விகிதம் மட்டும் குறைவது டிஸ்இன்ஃப்ளேஷன்."
+ },
+ {
+  "n": 68,
+  "subject": "Economy",
+  "topic": "Price indices",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "விலைக் குறியீடுகள் தொடர்பான இணைகளில் தவறானது எது?",
+  "q_en": "Which pair related to price indices is wrong?",
+  "o_ta": [
+   "நுகர்வோர் விலைக் குறியீடு (CPI) – சில்லறை விலைகள்",
+   "GDP விலைச் சரிவுக் காரணி (deflator) – பெயரளவு GDP ÷ உண்மை GDP × 100",
+   "RBI பணவீக்க இலக்கு – CPI (ஒருங்கிணைந்த) அடிப்படையில்",
+   "மொத்த விலைக் குறியீடு (WPI) – RBI வெளியிடுகிறது"
+  ],
+  "o_en": [
+   "Consumer Price Index (CPI) – retail prices",
+   "GDP deflator – nominal GDP ÷ real GDP × 100",
+   "RBI inflation target – based on CPI (Combined)",
+   "Wholesale Price Index (WPI) – published by the RBI"
+  ],
+  "ans": "D",
+  "exp_en": "WPI is released by the Office of the Economic Adviser, DPIIT (Ministry of Commerce and Industry), not the RBI. CPI is compiled by the NSO. The other pairs are correct.",
+  "exp_ta": "WPI-ஐ வணிக-தொழில் அமைச்சகத்தின் DPIIT பொருளாதார ஆலோசகர் அலுவலகம் வெளியிடுகிறது; RBI அல்ல. மற்ற இணைகள் சரி."
+ },
+ {
+  "n": 69,
+  "subject": "Current Affairs",
+  "topic": "Asian Games 2026",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "20ஆவது ஆசிய விளையாட்டுப் போட்டிகள் (19 செப்டம்பர் – 4 அக்டோபர் 2026) ஐச்சி–நகோயாவில் நடைபெற்றன. இந்நகரம் எந்த நாட்டில் உள்ளது?",
+  "q_en": "The 20th Asian Games (19 September – 4 October 2026) were held in Aichi–Nagoya. In which country is it?",
+  "o_ta": [
+   "ஜப்பான்",
+   "சீனா",
+   "தென் கொரியா",
+   "கத்தார்"
+  ],
+  "o_en": [
+   "Japan",
+   "China",
+   "South Korea",
+   "Qatar"
+  ],
+  "ans": "A",
+  "exp_en": "Aichi–Nagoya is in Japan. India finished fourth with 85 medals (21 gold). The previous Games (2022, held in 2023) were in Hangzhou, China.",
+  "exp_ta": "ஐச்சி–நகோயா ஜப்பானில் உள்ளது. இந்தியா 85 பதக்கங்களுடன் (21 தங்கம்) நான்காம் இடம் பெற்றது. முந்தைய போட்டிகள் சீனாவின் ஹாங்சோவில் நடந்தன."
+ },
+ {
+  "n": 70,
+  "subject": "Current Affairs",
+  "topic": "Vice-President of India 2025",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "12 செப்டம்பர் 2025 அன்று இந்தியாவின் 15ஆவது துணைக் குடியரசுத் தலைவராகப் பதவியேற்றவர்",
+  "q_en": "Who was sworn in as the 15th Vice-President of India on 12 September 2025?",
+  "o_ta": [
+   "ஜக்தீப் தன்கர்",
+   "பி. சுதர்சன் ரெட்டி",
+   "சி.பி. இராதாகிருஷ்ணன்",
+   "ஓம் பிர்லா"
+  ],
+  "o_en": [
+   "Jagdeep Dhankhar",
+   "B. Sudershan Reddy",
+   "C.P. Radhakrishnan",
+   "Om Birla"
+  ],
+  "ans": "C",
+  "exp_en": "C.P. Radhakrishnan of Tamil Nadu, earlier Governor of Maharashtra, defeated B. Sudershan Reddy (452–300) after Jagdeep Dhankhar resigned in July 2025. As Vice-President he is ex officio Chairman of the Rajya Sabha.",
+  "exp_ta": "ஜூலை 2025-இல் ஜக்தீப் தன்கர் பதவி விலகியதால் நடந்த தேர்தலில் தமிழ்நாட்டைச் சேர்ந்த, மகாராஷ்டிர ஆளுநராக இருந்த சி.பி. இராதாகிருஷ்ணன் பி. சுதர்சன் ரெட்டியை (452–300) வென்றார்; அவர் மாநிலங்களவையின் அலுவல்வழித் தலைவர்."
+ },
+ {
+  "n": 71,
+  "subject": "Current Affairs",
+  "topic": "Tamil Nadu – new government 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மே 2026-இல் தமிழ்நாட்டின் முதலமைச்சராகப் பதவியேற்ற சி. ஜோசப் விஜய் எந்தக் கட்சியைச் சேர்ந்தவர்?",
+  "q_en": "C. Joseph Vijay, who was sworn in as Chief Minister of Tamil Nadu in May 2026, leads which party?",
+  "o_ta": [
+   "திராவிட முன்னேற்றக் கழகம்",
+   "தமிழக வெற்றிக் கழகம்",
+   "அனைத்திந்திய அண்ணா திராவிட முன்னேற்றக் கழகம்",
+   "நாம் தமிழர் கட்சி"
+  ],
+  "o_en": [
+   "Dravida Munnetra Kazhagam",
+   "Tamilaga Vettri Kazhagam",
+   "All India Anna Dravida Munnetra Kazhagam",
+   "Naam Tamilar Katchi"
+  ],
+  "ans": "B",
+  "exp_en": "Tamilaga Vettri Kazhagam (TVK) emerged as the single largest party in the 2026 Assembly election and Vijay took oath on 10 May 2026, ending nearly six decades of DMK/AIADMK rule.",
+  "exp_ta": "2026 சட்டமன்றத் தேர்தலில் தமிழக வெற்றிக் கழகம் (தவெக) தனிப்பெரும் கட்சியாக உருவெடுத்தது; விஜய் 10 மே 2026 அன்று பதவியேற்றார்."
+ },
+ {
+  "n": 72,
+  "subject": "Current Affairs",
+  "topic": "Nobel Peace Prize 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "2026 அமைதிக்கான நோபல் பரிசு பெற்ற நவி பிள்ளை (முன்னாள் ஐ.நா. மனித உரிமைகள் உயர் ஆணையர்) எந்த நாட்டைச் சேர்ந்த நீதியரசர்?",
+  "q_en": "Navi Pillay, awarded the Nobel Peace Prize 2026 and a former UN High Commissioner for Human Rights, is a jurist from",
+  "o_ta": [
+   "கென்யா",
+   "இந்தியா",
+   "மலேசியா",
+   "தென் ஆப்பிரிக்கா"
+  ],
+  "o_en": [
+   "Kenya",
+   "India",
+   "Malaysia",
+   "South Africa"
+  ],
+  "ans": "D",
+  "exp_en": "Navanethem (Navi) Pillay, a South African jurist of Tamil descent, was announced as the 2026 Peace laureate on 9 October 2026 for strengthening international law and accountability for war crimes and genocide.",
+  "exp_ta": "தமிழ் வம்சாவளியைச் சேர்ந்த தென் ஆப்பிரிக்க நீதியரசர் நவநீதம் (நவி) பிள்ளைக்கு 9 அக்டோபர் 2026 அன்று அமைதி நோபல் அறிவிக்கப்பட்டது."
+ },
+ {
+  "n": 73,
+  "subject": "Current Affairs",
+  "topic": "Census 2027",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: மக்கள்தொகைக் கணக்கெடுப்பு 2027 இரண்டு கட்டங்களாக நடைபெறுகிறது – வீட்டுப் பட்டியலிடல் (ஏப்ரல்–செப்டம்பர் 2026), மக்கள்தொகை எண்ணிக்கை (பிப்ரவரி 2027).\nகூற்று II: மக்கள்தொகைக் கணக்கெடுப்பு 2027-இல் சாதிவாரிக் கணக்கெடுப்பும் இடம்பெறுகிறது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Statement I: Census 2027 is being conducted in two phases – houselisting (April–September 2026) and population enumeration (February 2027).\nStatement II: Census 2027 includes caste enumeration.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Both I and II are wrong"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Census 2027, India's first digital census, began its houselisting phase on 1 April 2026; population enumeration (with caste data) is in February 2027 with reference date 00:00 hours of 1 March 2027 (1 October 2026 for snow-bound areas).",
+  "exp_ta": "இரண்டும் சரி. இந்தியாவின் முதல் எண்ணிம (டிஜிட்டல்) கணக்கெடுப்பின் வீட்டுப் பட்டியல் கட்டம் 1 ஏப்ரல் 2026 அன்று தொடங்கியது; சாதி விவரங்களுடன் மக்கள்தொகை எண்ணிக்கை பிப்ரவரி 2027-இல் (குறிப்பு நாள் 1 மார்ச் 2027; பனிப்பகுதிகளுக்கு 1 அக்டோபர் 2026)."
+ },
+ {
+  "n": 74,
+  "subject": "Current Affairs",
+  "topic": "Commonwealth Games 2026",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "2026 காமன்வெல்த் விளையாட்டுப் போட்டிகள் (23 ஜூலை – 2 ஆகஸ்ட் 2026) நடைபெற்ற நகரம்",
+  "q_en": "The 2026 Commonwealth Games (23 July – 2 August 2026) were held in",
+  "o_ta": [
+   "கிளாஸ்கோ",
+   "பர்மிங்காம்",
+   "விக்டோரியா",
+   "கோல்ட் கோஸ்ட்"
+  ],
+  "o_en": [
+   "Glasgow",
+   "Birmingham",
+   "Victoria",
+   "Gold Coast"
+  ],
+  "ans": "A",
+  "exp_en": "Glasgow, Scotland hosted a scaled-down 10-sport Games in 2026 (it also hosted in 2014). Birmingham hosted 2022 and Gold Coast 2018.",
+  "exp_ta": "ஸ்காட்லாந்தின் கிளாஸ்கோ 2026-இல் 10 விளையாட்டுகளுடன் சுருக்கமான போட்டிகளை நடத்தியது (2014-இலும் நடத்தியது). பர்மிங்காம் – 2022, கோல்ட் கோஸ்ட் – 2018."
+ },
+ {
+  "n": 75,
+  "subject": "Misc",
+  "topic": "International organisations",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சர்வதேசக் குற்றவியல் காவல் அமைப்பின் (INTERPOL) தலைமையகம் அமைந்துள்ள நகரம்",
+  "q_en": "The headquarters of the International Criminal Police Organization (INTERPOL) is in",
+  "o_ta": [
+   "ஜெனீவா",
+   "லியோன்",
+   "வியன்னா",
+   "தி ஹேக்"
+  ],
+  "o_en": [
+   "Geneva",
+   "Lyon",
+   "Vienna",
+   "The Hague"
+  ],
+  "ans": "B",
+  "exp_en": "INTERPOL's General Secretariat is in Lyon, France. The Hague hosts Europol and the International Court of Justice; Vienna hosts the IAEA.",
+  "exp_ta": "இண்டர்போல் தலைமைச் செயலகம் பிரான்சின் லியோனில் உள்ளது. தி ஹேக் – யூரோபோல், சர்வதேச நீதிமன்றம்; வியன்னா – IAEA."
+ },
+ {
+  "n": 76,
+  "subject": "Misc",
+  "topic": "Important days",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சி.வி. இராமன் 'இராமன் விளைவை' கண்டறிந்ததன் நினைவாகத் தேசிய அறிவியல் நாள் கொண்டாடப்படும் நாள்",
+  "q_en": "National Science Day, marking C.V. Raman's discovery of the Raman effect, is observed on",
+  "o_ta": [
+   "மே 11",
+   "ஜூலை 1",
+   "செப்டம்பர் 5",
+   "பிப்ரவரி 28"
+  ],
+  "o_en": [
+   "11 May",
+   "1 July",
+   "5 September",
+   "28 February"
+  ],
+  "ans": "D",
+  "exp_en": "Raman announced the effect on 28 February 1928, so National Science Day is 28 February. 11 May is National Technology Day.",
+  "exp_ta": "இராமன் 28 பிப்ரவரி 1928 அன்று தமது கண்டுபிடிப்பை அறிவித்தார்; எனவே பிப்ரவரி 28 தேசிய அறிவியல் நாள். மே 11 – தேசியத் தொழில்நுட்ப நாள்."
+ },
+ {
+  "n": 77,
+  "subject": "Misc",
+  "topic": "Books and authors",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "நூல் – ஆசிரியர் பொருத்துக:\na. Wings of Fire – 1. ஜவஹர்லால் நேரு\nb. The Discovery of India – 2. ஏ.பி.ஜே. அப்துல் கலாம்\nc. India Wins Freedom – 3. ஜான் ரஸ்கின்\nd. Unto This Last – 4. மௌலானா அபுல் கலாம் ஆசாத்",
+  "q_en": "Match the book with its author:\na. Wings of Fire – 1. Jawaharlal Nehru\nb. The Discovery of India – 2. A.P.J. Abdul Kalam\nc. India Wins Freedom – 3. John Ruskin\nd. Unto This Last – 4. Maulana Abul Kalam Azad",
+  "o_ta": [
+   "a-2, b-1, c-4, d-3",
+   "a-4, b-1, c-2, d-3",
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-1, c-3, d-4"
+  ],
+  "o_en": [
+   "a-2, b-1, c-4, d-3",
+   "a-4, b-1, c-2, d-3",
+   "a-2, b-4, c-1, d-3",
+   "a-2, b-1, c-3, d-4"
+  ],
+  "ans": "A",
+  "exp_en": "Wings of Fire – Abdul Kalam; The Discovery of India – Nehru; India Wins Freedom – Abul Kalam Azad; Unto This Last – John Ruskin (the book that inspired Gandhiji). The two 'Kalams' are the trap.",
+  "exp_ta": "Wings of Fire – அப்துல் கலாம்; The Discovery of India – நேரு; India Wins Freedom – அபுல் கலாம் ஆசாத்; Unto This Last – ஜான் ரஸ்கின் (காந்தியடிகளைக் கவர்ந்த நூல்)."
+ },
+ {
+  "n": 78,
+  "subject": "Misc",
+  "topic": "Helpline numbers",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியாவில் பெண்களுக்கான உதவி எண் (Women Helpline)",
+  "q_en": "The Women Helpline number in India is",
+  "o_ta": [
+   "100",
+   "108",
+   "181",
+   "1098"
+  ],
+  "o_en": [
+   "100",
+   "108",
+   "181",
+   "1098"
+  ],
+  "ans": "C",
+  "exp_en": "181 is the Women Helpline. 100 is police, 108 is ambulance, 1098 is Childline; 112 is the single emergency number (ERSS).",
+  "exp_ta": "181 – பெண்கள் உதவி எண். 100 – காவல், 108 – அவசர ஊர்தி, 1098 – குழந்தைகள் உதவி எண்; 112 – ஒருங்கிணைந்த அவசர எண்."
+ },
+ {
+  "n": 79,
+  "subject": "Misc",
+  "topic": "Sports trophies",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "கோப்பை – விளையாட்டு இணைகளில் தவறானது எது?",
+  "q_en": "Which trophy – sport pair is wrong?",
+  "o_ta": [
+   "டூரண்ட் கோப்பை – கால்பந்து",
+   "ரஞ்சி கோப்பை – கிரிக்கெட்",
+   "டேவிஸ் கோப்பை – டென்னிஸ்",
+   "தாமஸ் கோப்பை – மேசைப்பந்து (டேபிள் டென்னிஸ்)"
+  ],
+  "o_en": [
+   "Durand Cup – Football",
+   "Ranji Trophy – Cricket",
+   "Davis Cup – Tennis",
+   "Thomas Cup – Table tennis"
+  ],
+  "ans": "D",
+  "exp_en": "The Thomas Cup is the men's team championship in badminton (India won it in 2022). The other three pairs are correct.",
+  "exp_ta": "தாமஸ் கோப்பை இறகுப்பந்து (பேட்மிண்டன்) ஆடவர் அணிப் போட்டி; இந்தியா 2022-இல் வென்றது."
+ },
+ {
+  "n": 80,
+  "subject": "Misc",
+  "topic": "Nuclear power in India",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று I: இந்தியாவின் முதல் அணுமின் நிலையம் கல்பாக்கத்தில் அமைக்கப்பட்டது.\nகூற்று II: கூடங்குளம் அணுமின் நிலையம் ரஷ்யாவின் ஒத்துழைப்புடன் அமைக்கப்பட்டது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Statement I: India's first nuclear power station was set up at Kalpakkam.\nStatement II: The Kudankulam Nuclear Power Plant was built with Russian cooperation.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Both I and II are wrong"
+  ],
+  "ans": "B",
+  "exp_en": "India's first nuclear power station was Tarapur, Maharashtra (1969) (I is wrong). Kudankulam in Tamil Nadu uses Russian VVER reactors built with Russian cooperation (II is correct).",
+  "exp_ta": "இந்தியாவின் முதல் அணுமின் நிலையம் மகாராஷ்டிராவின் தாராப்பூர் (1969) (I தவறு). தமிழ்நாட்டின் கூடங்குளம் ரஷ்ய ஒத்துழைப்புடன் VVER உலைகளுடன் அமைக்கப்பட்டது (II சரி)."
+ }
+]

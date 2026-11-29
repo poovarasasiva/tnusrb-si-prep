@@ -1,0 +1,482 @@
+[
+ {
+  "n": 81,
+  "subject": "Tamil Prose GK",
+  "topic": "தலைவர்கள் – காமராசர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கல்விக் கண் திறந்தவர்' எனப் போற்றப்படுபவர் –",
+  "q_en": "Who is praised as 'the one who opened the eyes of education'?",
+  "o_ta": [
+   "காமராசர்",
+   "இராஜாஜி",
+   "அண்ணா",
+   "ஓமந்தூரார்"
+  ],
+  "o_en": [
+   "K. Kamaraj",
+   "Rajaji",
+   "Anna",
+   "Omandurar"
+  ],
+  "ans": "A",
+  "exp_en": "Kamaraj opened schools in every village and expanded the midday-meal scheme, earning this title.",
+  "exp_ta": "காமராசர் ஆட்சியில் ஊர்தோறும் பள்ளிகள் திறக்கப்பட்டு மதிய உணவுத் திட்டம் விரிவாக்கப்பட்டதால் அவர் 'கல்விக் கண் திறந்தவர்' எனப்பட்டார்."
+ },
+ {
+  "n": 82,
+  "subject": "Tamil Prose GK",
+  "topic": "விடுதலைப் போராட்டம் – நேதாஜி",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'டெல்லி சலோ' என்ற முழக்கத்தை முன்வைத்தவர் –",
+  "q_en": "Who gave the slogan 'Delhi Chalo'?",
+  "o_ta": [
+   "பகத் சிங்",
+   "பால கங்காதர திலகர்",
+   "மகாத்மா காந்தி",
+   "நேதாஜி சுபாஷ் சந்திர போஸ்"
+  ],
+  "o_en": [
+   "Bhagat Singh",
+   "Bal Gangadhar Tilak",
+   "Mahatma Gandhi",
+   "Netaji Subhas Chandra Bose"
+  ],
+  "ans": "D",
+  "exp_en": "Netaji gave the call 'Delhi Chalo' to the soldiers of the Indian National Army.",
+  "exp_ta": "இந்திய தேசிய இராணுவத்தின் படைவீரர்களிடம் நேதாஜி 'டெல்லி சலோ' (டெல்லி நோக்கிச் செல்வோம்) என முழங்கினார்."
+ },
+ {
+  "n": 83,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாடு – பெயர் மாற்றம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சென்னை மாநிலம் 'தமிழ்நாடு' எனப் பெயர் மாற்றம் பெற்று நடைமுறைக்கு வந்த ஆண்டு –",
+  "q_en": "In which year did Madras State officially become 'Tamil Nadu'?",
+  "o_ta": [
+   "1972",
+   "1969",
+   "1967",
+   "1956"
+  ],
+  "o_en": [
+   "1972",
+   "1969",
+   "1967",
+   "1956"
+  ],
+  "ans": "B",
+  "exp_en": "The renaming under C.N. Annadurai took effect on 14 January 1969. 1967 is when Anna came to power; 1956 is states reorganisation.",
+  "exp_ta": "அண்ணா முதலமைச்சராக இருந்தபோது கொண்டுவரப்பட்ட பெயர் மாற்றம் 14 ஜனவரி 1969 முதல் நடைமுறைக்கு வந்தது. 1967 – அண்ணா ஆட்சிக்கு வந்த ஆண்டு; 1956 – மொழிவாரி மாநிலச் சீரமைப்பு."
+ },
+ {
+  "n": 84,
+  "subject": "Tamil Prose GK",
+  "topic": "சமூகச் சீர்திருத்தவாதிகள் – இதழ்கள்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'ஒரு பைசாத் தமிழன்' என்ற இதழைத் தொடங்கியவர் –",
+  "q_en": "Who started the journal 'Oru Paisa Tamilan'?",
+  "o_ta": [
+   "அயோத்திதாசப் பண்டிதர்",
+   "இரட்டைமலை சீனிவாசன்",
+   "பெரியார்",
+   "திரு.வி.க."
+  ],
+  "o_en": [
+   "Iyothee Thass Pandithar",
+   "Rettaimalai Srinivasan",
+   "Periyar",
+   "Thiru.Vi.Ka."
+  ],
+  "ans": "A",
+  "exp_en": "Iyothee Thass started it in 1907. Rettaimalai Srinivasan ran 'Paraiyan', Periyar 'Kudi Arasu', Thiru.Vi.Ka. 'Navasakthi'.",
+  "exp_ta": "அயோத்திதாசர் 1907-இல் 'ஒரு பைசாத் தமிழன்' இதழைத் தொடங்கினார். இரட்டைமலை சீனிவாசன் – 'பறையன்'; பெரியார் – 'குடியரசு'; திரு.வி.க. – 'நவசக்தி'."
+ },
+ {
+  "n": 85,
+  "subject": "Tamil Prose GK",
+  "topic": "சமூகச் சீர்திருத்தவாதிகள் – முத்துலட்சுமி ரெட்டி",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "டாக்டர் முத்துலட்சுமி ரெட்டி குறித்து:\nகூற்று 1: இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினர் இவரே.\nகூற்று 2: சென்னை அடையாறு புற்றுநோய் மருத்துவமனையை நிறுவியவர் இவரே.",
+  "q_en": "About Dr Muthulakshmi Reddy – Statement 1: She was India's first woman legislator. Statement 2: She founded the Adyar Cancer Institute, Chennai.",
+  "o_ta": [
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் தவறு",
+   "இரண்டும் சரி",
+   "கூற்று 1 மட்டும் சரி"
+  ],
+  "o_en": [
+   "Only statement 2 is true",
+   "Both statements are false",
+   "Both statements are true",
+   "Only statement 1 is true"
+  ],
+  "ans": "C",
+  "exp_en": "She entered the Madras Legislative Council in 1927 (India's first woman legislator) and founded the Adyar Cancer Institute in 1954. Both true.",
+  "exp_ta": "1927-இல் சென்னை சட்டமன்ற மேலவை உறுப்பினரான அவர் இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினர்; 1954-இல் அடையாறு புற்றுநோய் மருத்துவமனையை நிறுவினார். தேவதாசி முறை ஒழிப்புக்கும் பாடுபட்டார்."
+ },
+ {
+  "n": 86,
+  "subject": "Tamil Prose GK",
+  "topic": "விடுதலைப் போராட்டம் – வ.உ.சி.",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "வ.உ. சிதம்பரனார் சுதேசி நாவாய்ச் சங்கத்தை (கப்பல் நிறுவனம்) தொடங்கிய ஆண்டு –",
+  "q_en": "In which year did V.O. Chidambaram start the Swadeshi Steam Navigation Company?",
+  "o_ta": [
+   "1908",
+   "1905",
+   "1911",
+   "1906"
+  ],
+  "o_en": [
+   "1908",
+   "1905",
+   "1911",
+   "1906"
+  ],
+  "ans": "D",
+  "exp_en": "VOC founded the company in 1906. 1908 is his arrest, 1905 the Partition of Bengal, 1911 the Ashe assassination.",
+  "exp_ta": "வ.உ.சி. 1906-இல் சுதேசி நாவாய்ச் சங்கத்தைத் தொடங்கினார். 1908 – அவர் கைது செய்யப்பட்ட ஆண்டு; 1905 – வங்கப் பிரிவினை; 1911 – ஆஷ் கொலை."
+ },
+ {
+  "n": 87,
+  "subject": "Tamil Prose GK",
+  "topic": "கலை, கட்டடக்கலை – மாமல்லபுரம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மாமல்லபுரத்தின் ஐந்து இரதங்கள் யாருடைய காலத்தில் உருவாக்கப்பட்டவை?",
+  "q_en": "The Five Rathas of Mamallapuram were created in whose reign?",
+  "o_ta": [
+   "முதலாம் நரசிம்மவர்மன்",
+   "முதலாம் மகேந்திரவர்மன்",
+   "இரண்டாம் நரசிம்மவர்மன் (இராசசிம்மன்)",
+   "மூன்றாம் நந்திவர்மன்"
+  ],
+  "o_en": [
+   "Narasimhavarman I",
+   "Mahendravarman I",
+   "Narasimhavarman II (Rajasimha)",
+   "Nandivarman III"
+  ],
+  "ans": "A",
+  "exp_en": "The monolithic rathas date to Narasimhavarman I 'Mamallan'. The Shore Temple is Rajasimha's; Mahendravarman built rock-cut cave temples.",
+  "exp_ta": "'மாமல்லன்' எனப் பெயர் பெற்ற முதலாம் நரசிம்மவர்மன் காலத்தில் ஒற்றைக்கல் இரதங்கள் உருவாயின. கடற்கரைக் கோவில் – இராசசிம்மன் காலம்; மகேந்திரவர்மன் – குடைவரைக் கோவில்கள்."
+ },
+ {
+  "n": 88,
+  "subject": "Tamil Prose GK",
+  "topic": "நாட்டுப்புறக் கலைகள்",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று 1: தோற்பாவைக் கூத்தில் திரைக்குப் பின்னால் விளக்கொளியில் பாவைகளின் நிழல் காட்டப்படுகிறது.\nகூற்று 2: தேவராட்டம் பெண்கள் மட்டுமே ஆடும் கலை.",
+  "q_en": "Statement 1: In tōṟpāvaik kūttu, shadows of leather puppets are shown on a screen lit from behind. Statement 2: Tēvarāṭṭam is danced only by women.",
+  "o_ta": [
+   "இரண்டும் தவறு",
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி"
+  ],
+  "o_en": [
+   "Both statements are false",
+   "Only statement 1 is true",
+   "Only statement 2 is true",
+   "Both statements are true"
+  ],
+  "ans": "B",
+  "exp_en": "Leather-puppet theatre is a shadow-play (true). Tēvarāṭṭam is performed by men, so statement 2 is false.",
+  "exp_ta": "தோற்பாவைக் கூத்து நிழல்பாவைக் கலை – கூற்று 1 சரி. தேவராட்டம் ஆண்கள் ஆடும் கலை; எனவே கூற்று 2 தவறு."
+ },
+ {
+  "n": 89,
+  "subject": "Tamil Prose GK",
+  "topic": "அறிவியல் அறிஞர்கள் – அப்துல் கலாம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அக்னிச் சிறகுகள்' (Wings of Fire) என்ற தன்வரலாற்று நூலின் ஆசிரியர் –",
+  "q_en": "Who wrote the autobiography 'Wings of Fire' (Akṉic Ciṟakukaḷ)?",
+  "o_ta": [
+   "சி.வி. இராமன்",
+   "விக்ரம் சாராபாய்",
+   "மயில்சாமி அண்ணாதுரை",
+   "ஏ.பி.ஜே. அப்துல் கலாம்"
+  ],
+  "o_en": [
+   "C.V. Raman",
+   "Vikram Sarabhai",
+   "Mylswamy Annadurai",
+   "A.P.J. Abdul Kalam"
+  ],
+  "ans": "D",
+  "exp_en": "Wings of Fire is Abdul Kalam's autobiography (written with Arun Tiwari).",
+  "exp_ta": "'அக்னிச் சிறகுகள்' – அப்துல் கலாமின் தன்வரலாறு (அருண் திவாரியுடன் இணைந்து எழுதியது)."
+ },
+ {
+  "n": 90,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாட்டின் அடையாளச் சின்னங்கள்",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக (தமிழ்நாட்டு மாநிலச் சின்னங்கள்):\nஅ) மாநில மரம் – 1. மரகதப் புறா\nஆ) மாநில விலங்கு – 2. செங்காந்தள்\nஇ) மாநிலப் பறவை – 3. பனை\nஈ) மாநில மலர் – 4. வரையாடு",
+  "q_en": "Match Tamil Nadu's state symbols: a) tree b) animal c) bird d) flower – 1. emerald dove 2. glory lily (ceṅkāntaḷ) 3. palmyra 4. Nilgiri tahr",
+  "o_ta": [
+   "அ-3, ஆ-4, இ-1, ஈ-2",
+   "அ-3, ஆ-1, இ-4, ஈ-2",
+   "அ-2, ஆ-4, இ-1, ஈ-3",
+   "அ-3, ஆ-4, இ-2, ஈ-1"
+  ],
+  "o_en": [
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-4, c-1, d-3",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "ans": "A",
+  "exp_en": "State tree – palmyra; animal – Nilgiri tahr; bird – emerald dove; flower – glory lily.",
+  "exp_ta": "மாநில மரம் – பனை; மாநில விலங்கு – வரையாடு; மாநிலப் பறவை – மரகதப் புறா; மாநில மலர் – செங்காந்தள்."
+ },
+ {
+  "n": 91,
+  "subject": "Tamil Prose GK",
+  "topic": "இலக்கண நூல்கள் – நன்னூல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நன்னூலின் ஆசிரியர் –",
+  "q_en": "Who wrote the grammar Naṉṉūl?",
+  "o_ta": [
+   "ஐயனாரிதனார்",
+   "அமிதசாகரர்",
+   "பவணந்தி முனிவர்",
+   "தொல்காப்பியர்"
+  ],
+  "o_en": [
+   "Aiyaṉāritaṉār",
+   "Amitacākarar",
+   "Pavaṇanti Muṉivar",
+   "Tolkāppiyar"
+  ],
+  "ans": "C",
+  "exp_en": "Naṉṉūl is by Pavaṇanti. Aiyaṉāritaṉār wrote Puṟapporuḷ Veṇpāmālai; Amitacākarar wrote Yāpparuṅkalakkārikai.",
+  "exp_ta": "நன்னூல் – பவணந்தி முனிவர் (சீயகங்கன் வேண்டுகோளால்). ஐயனாரிதனார் – புறப்பொருள் வெண்பாமாலை; அமிதசாகரர் – யாப்பருங்கலக்காரிகை."
+ },
+ {
+  "n": 92,
+  "subject": "Tamil Prose GK",
+  "topic": "இலக்கண நூல்கள் – பொருத்துதல்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக (நூல் – கூறும் இலக்கணம்):\nஅ) தண்டியலங்காரம் – 1. அகப்பொருள்\nஆ) யாப்பருங்கலக்காரிகை – 2. அணி\nஇ) புறப்பொருள் வெண்பாமாலை – 3. புறப்பொருள்\nஈ) நம்பியகப்பொருள் – 4. யாப்பு",
+  "q_en": "Match the grammar work with its subject: a) Taṇṭiyalaṅkāram b) Yāpparuṅkalakkārikai c) Puṟapporuḷ Veṇpāmālai d) Nampiyakapporuḷ – 1. akam 2. figures of speech 3. puṟam 4. prosody",
+  "o_ta": [
+   "அ-2, ஆ-3, இ-4, ஈ-1",
+   "அ-2, ஆ-4, இ-3, ஈ-1",
+   "அ-4, ஆ-2, இ-3, ஈ-1",
+   "அ-2, ஆ-4, இ-1, ஈ-3"
+  ],
+  "o_en": [
+   "a-2, b-3, c-4, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "ans": "B",
+  "exp_en": "Taṇṭiyalaṅkāram – figures; Yāpparuṅkalakkārikai – prosody; Puṟapporuḷ Veṇpāmālai – puṟam; Nampiyakapporuḷ – akam.",
+  "exp_ta": "தண்டியலங்காரம் – அணி; யாப்பருங்கலக்காரிகை – யாப்பு; புறப்பொருள் வெண்பாமாலை – புறப்பொருள்; நம்பியகப்பொருள் – அகப்பொருள்."
+ },
+ {
+  "n": 93,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – திராவிட மொழிகள் (தோடா)",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "திராவிட மொழிகளுள் ஒன்றான தோடா மொழி பேசும் மக்கள் வாழும் பகுதி –",
+  "q_en": "The Toda language, a Dravidian language, is spoken mainly in which hill region?",
+  "o_ta": [
+   "நீலகிரி",
+   "கொல்லிமலை",
+   "ஜவ்வாது மலை",
+   "பழனி மலை"
+  ],
+  "o_en": [
+   "The Nilgiris",
+   "Kolli Hills",
+   "Javadhu Hills",
+   "Palani Hills"
+  ],
+  "ans": "A",
+  "exp_en": "Toda (and Kota) are South Dravidian tribal languages of the Nilgiris; they have no script of their own.",
+  "exp_ta": "தோடா, கோத்தா ஆகியவை நீலகிரியில் வாழும் பழங்குடி மக்களின் தென்திராவிட மொழிகள்; இவற்றுக்குத் தனி எழுத்துவடிவம் இல்லை."
+ },
+ {
+  "n": 94,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – செம்மொழி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நடுவண் அரசு தமிழைச் செம்மொழியாக அறிவித்த ஆண்டு –",
+  "q_en": "In which year did the Union Government declare Tamil a classical language?",
+  "o_ta": [
+   "2006",
+   "2008",
+   "1996",
+   "2004"
+  ],
+  "o_en": [
+   "2006",
+   "2008",
+   "1996",
+   "2004"
+  ],
+  "ans": "D",
+  "exp_en": "Tamil was declared India's first classical language in October 2004.",
+  "exp_ta": "2004 அக்டோபரில் தமிழ் இந்தியாவின் முதல் செம்மொழியாக அறிவிக்கப்பட்டது."
+ },
+ {
+  "n": 95,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – உ.வே.சா.",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "உ.வே. சாமிநாதையர் முதன்முதலில் பதிப்பித்த காப்பியம் –",
+  "q_en": "Which epic did U.Ve. Swaminatha Iyer publish first?",
+  "o_ta": [
+   "பெருங்கதை",
+   "சீவகசிந்தாமணி",
+   "சிலப்பதிகாரம்",
+   "மணிமேகலை"
+  ],
+  "o_en": [
+   "Peruṅkatai",
+   "Cīvakacintāmaṇi",
+   "Cilappatikāram",
+   "Maṇimēkalai"
+  ],
+  "ans": "B",
+  "exp_en": "U.Ve.Sa. published Cīvakacintāmaṇi in 1887, before Cilappatikāram (1892) and Maṇimēkalai (1898).",
+  "exp_ta": "உ.வே.சா. 1887-இல் சீவகசிந்தாமணியைப் பதிப்பித்தார்; அதன் பின்னரே சிலப்பதிகாரம் (1892), மணிமேகலை (1898) வெளிவந்தன."
+ },
+ {
+  "n": 96,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – பரிதிமாற் கலைஞர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தமிழ் ஒரு செம்மொழி என முதன்முதலில் நிறுவ முயன்றவர் –",
+  "q_en": "Who first argued that Tamil is a classical language?",
+  "o_ta": [
+   "பரிதிமாற் கலைஞர்",
+   "மறைமலை அடிகள்",
+   "தேவநேயப் பாவாணர்",
+   "உ.வே. சாமிநாதையர்"
+  ],
+  "o_en": [
+   "Parithimāṟ Kalaignar",
+   "Maṟaimalai Aṭikaḷ",
+   "Dēvanēyap Pāvāṇar",
+   "U.Ve. Swaminatha Iyer"
+  ],
+  "ans": "A",
+  "exp_en": "Parithimāṟ Kalaignar (V.G. Suryanarayana Sastri) first argued that Tamil is a classical language.",
+  "exp_ta": "சூரியநாராயண சாஸ்திரி என்ற இயற்பெயர் கொண்ட பரிதிமாற் கலைஞர் தமிழ் உயர்தனிச் செம்மொழி என முதன்முதலில் நிறுவ முயன்றார்."
+ },
+ {
+  "n": 97,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – பாவாணர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மொழிஞாயிறு' எனப் போற்றப்படுபவர் –",
+  "q_en": "Who is honoured as 'Moḻiñāyiṟu' (Sun of Language)?",
+  "o_ta": [
+   "பெருஞ்சித்திரனார்",
+   "திரு.வி.க.",
+   "தேவநேயப் பாவாணர்",
+   "மறைமலை அடிகள்"
+  ],
+  "o_en": [
+   "Peruñcittiraṉār",
+   "Thiru.Vi.Ka.",
+   "Dēvanēyap Pāvāṇar",
+   "Maṟaimalai Aṭikaḷ"
+  ],
+  "ans": "C",
+  "exp_en": "Moḻiñāyiṟu = Pāvāṇar. Maṟaimalai Aṭikaḷ = father of the Pure Tamil movement; Peruñcittiraṉār = Pāvalarēṟu; Thiru.Vi.Ka. = Tamil Teṉṟal.",
+  "exp_ta": "மொழிஞாயிறு – தேவநேயப் பாவாணர். மறைமலை அடிகள் – தனித்தமிழ் இயக்கத் தந்தை; பெருஞ்சித்திரனார் – பாவலரேறு; திரு.வி.க. – தமிழ்த் தென்றல்."
+ },
+ {
+  "n": 98,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – சிறப்புப் பெயர்கள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக (அறிஞர் – சிறப்புப் பெயர்):\nஅ) திரு.வி.க. – 1. சிலம்புச் செல்வர்\nஆ) இரா.பி. சேதுப்பிள்ளை – 2. முத்தமிழ்க் காவலர்\nஇ) ம.பொ. சிவஞானம் – 3. தமிழ்த் தென்றல்\nஈ) கி.ஆ.பெ. விசுவநாதம் – 4. சொல்லின் செல்வர்",
+  "q_en": "Match scholar with title: a) Thiru.Vi.Ka. b) Ra.Pi. Sethu Pillai c) Ma.Po. Sivagnanam d) Ki.Aa.Pe. Viswanatham – 1. Cilampuc Celvar 2. Muttamiḻk Kāvalar 3. Tamiḻt Teṉṟal 4. Colliṉ Celvar",
+  "o_ta": [
+   "அ-4, ஆ-3, இ-1, ஈ-2",
+   "அ-3, ஆ-4, இ-2, ஈ-1",
+   "அ-3, ஆ-1, இ-4, ஈ-2",
+   "அ-3, ஆ-4, இ-1, ஈ-2"
+  ],
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-1, c-4, d-2",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Thiru.Vi.Ka. – Tamiḻt Teṉṟal; Sethu Pillai – Colliṉ Celvar; Ma.Po.Si. – Cilampuc Celvar; Ki.Aa.Pe. – Muttamiḻk Kāvalar.",
+  "exp_ta": "திரு.வி.க. – தமிழ்த் தென்றல்; இரா.பி. சேதுப்பிள்ளை – சொல்லின் செல்வர்; ம.பொ.சி. – சிலம்புச் செல்வர்; கி.ஆ.பெ. விசுவநாதம் – முத்தமிழ்க் காவலர்."
+ },
+ {
+  "n": 99,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – மறைமலை அடிகள்",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று 1: மறைமலை அடிகளின் இயற்பெயர் வேதாசலம்.\nகூற்று 2: தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்தவர் பரிதிமாற் கலைஞர்.",
+  "q_en": "Statement 1: Maṟaimalai Aṭikaḷ's original name was Vedachalam. Statement 2: The Pure Tamil (Taṉittamiḻ) movement was founded by Parithimāṟ Kalaignar.",
+  "o_ta": [
+   "இரண்டும் தவறு",
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி"
+  ],
+  "o_en": [
+   "Both statements are false",
+   "Only statement 1 is true",
+   "Only statement 2 is true",
+   "Both statements are true"
+  ],
+  "ans": "B",
+  "exp_en": "Vedachalam renamed himself Maṟaimalai in pure Tamil and himself founded the Taṉittamiḻ movement (1916); statement 2 is false.",
+  "exp_ta": "வேதாசலம் என்ற தம் பெயரை மறைமலை எனத் தூய தமிழில் மாற்றிக்கொண்டவர்; 1916-இல் தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்தவரும் அவரே. எனவே கூற்று 2 தவறு."
+ },
+ {
+  "n": 100,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ்த் தொண்டு – முதல் தமிழ் அச்சு நூல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "முதல் தமிழ் அச்சு நூலான 'தம்பிரான் வணக்கம்' (1578) நூலை வெளியிட்டவர் –",
+  "q_en": "Who brought out 'Thambiran Vanakkam' (1578), the first book printed in Tamil?",
+  "o_ta": [
+   "ஹென்றிக் ஹென்றிக்ஸ்",
+   "சீகன்பால்கு",
+   "வீரமாமுனிவர்",
+   "கால்டுவெல்"
+  ],
+  "o_en": [
+   "Henrique Henriques",
+   "Ziegenbalg",
+   "Vīramāmuṉivar (Beschi)",
+   "Robert Caldwell"
+  ],
+  "ans": "A",
+  "exp_en": "The Portuguese Jesuit Henrique Henriques produced 'Thambiran Vanakkam' (Goa, 1578), the first book printed in Tamil script. Ziegenbalg later set up a press at Tharangambadi.",
+  "exp_ta": "போர்த்துகீசிய இயேசு சபைத் துறவி ஹென்றிக் ஹென்றிக்ஸ் 1578-ல் கோவாவில் 'தம்பிரான் வணக்கம்' நூலை வெளியிட்டார் – தமிழ் எழுத்தில் அச்சான முதல் நூல். பின்னர் சீகன்பால்கு தரங்கம்பாடியில் அச்சகம் அமைத்தார்."
+ }
+]

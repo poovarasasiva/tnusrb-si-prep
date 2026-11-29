@@ -1,0 +1,412 @@
+[
+ {
+  "n": 81,
+  "subject": "English",
+  "topic": "Voice – present perfect",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Choose the correct passive form: \"The police have arrested the thief.\"",
+  "o_en": [
+   "The thief has been arrested by the police.",
+   "The thief was arrested by the police.",
+   "The thief have been arrested by the police.",
+   "The thief is arrested by the police."
+  ],
+  "ans": "A",
+  "exp_en": "Present perfect active (have/has + V3) becomes has/have + been + V3 in the passive. The new subject 'the thief' is singular, so 'has been arrested'.",
+  "exp_ta": "நிகழ்கால நிறைவு வினை (have/has + V3) செயப்பாட்டுவினையில் has/have + been + V3 ஆகும்; 'the thief' ஒருமை என்பதால் 'has been'."
+ },
+ {
+  "n": 82,
+  "subject": "English",
+  "topic": "Voice – interrogative",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Choose the correct passive form: \"Who wrote this letter?\"",
+  "o_en": [
+   "Who was this letter written?",
+   "By whom this letter was written?",
+   "By whom was this letter written?",
+   "Whom was this letter written by him?"
+  ],
+  "ans": "C",
+  "exp_en": "'Who' in the active becomes 'By whom' in the passive, and the question order (auxiliary before subject) is kept: By whom was this letter written?",
+  "exp_ta": "செய்வினையில் 'Who' → செயப்பாட்டுவினையில் 'By whom'; வினா அமைப்பில் துணைவினை (was) எழுவாய்க்கு முன் வரும்."
+ },
+ {
+  "n": 83,
+  "subject": "English",
+  "topic": "Voice – imperative",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Choose the correct passive form: \"Open the door.\"",
+  "o_en": [
+   "The door is opened.",
+   "Let the door be opened.",
+   "The door be opened by you.",
+   "Let open the door."
+  ],
+  "ans": "B",
+  "exp_en": "An imperative command takes the pattern 'Let + object + be + V3' in the passive: Let the door be opened.",
+  "exp_ta": "கட்டளை வாக்கியம் செயப்பாட்டுவினையில் 'Let + செயப்படுபொருள் + be + V3' என அமையும்."
+ },
+ {
+  "n": 84,
+  "subject": "English",
+  "topic": "Voice – continuous tense",
+  "diff": "E",
+  "type": "application",
+  "q_en": "Choose the correct passive form: \"They are repairing the bridge.\"",
+  "o_en": [
+   "The bridge is repaired by them.",
+   "The bridge has been repaired by them.",
+   "The bridge was being repaired by them.",
+   "The bridge is being repaired by them."
+  ],
+  "ans": "D",
+  "exp_en": "Present continuous active (is/are + V-ing) becomes is/are + being + V3: The bridge is being repaired by them.",
+  "exp_ta": "நிகழ்காலத் தொடர்வினை செயப்பாட்டுவினையில் is/are + being + V3 ஆகும்."
+ },
+ {
+  "n": 85,
+  "subject": "English",
+  "topic": "Voice – impersonal construction",
+  "diff": "H",
+  "type": "application",
+  "q_en": "Choose the correct passive form: \"People say that he is honest.\"",
+  "o_en": [
+   "He is say to be honest.",
+   "It said that he is honest.",
+   "He is said to be honest.",
+   "He was said honest by people."
+  ],
+  "ans": "C",
+  "exp_en": "With reporting verbs like say, believe, know, the passive is 'It is said that he is honest' or 'He is said to be honest'. The other options have wrong verb forms ('is say', 'It said').",
+  "exp_ta": "say, believe போன்ற வினைகளுக்கு 'It is said that…' அல்லது 'He is said to be…' என்ற அமைப்பு வரும்."
+ },
+ {
+  "n": 86,
+  "subject": "English",
+  "topic": "Subject–verb agreement",
+  "diff": "M",
+  "type": "application",
+  "q_en": "Fill in the blank: \"The Inspector, along with his constables, ______ arrived at the spot.\"",
+  "o_en": [
+   "have",
+   "has",
+   "are",
+   "were"
+  ],
+  "ans": "B",
+  "exp_en": "A phrase joined by 'along with', 'as well as' or 'together with' does not change the number of the subject. The subject 'The Inspector' is singular, so 'has'.",
+  "exp_ta": "'along with' சேர்க்கும் சொற்றொடர் எழுவாயின் எண்ணை மாற்றாது; 'The Inspector' ஒருமை – 'has'."
+ },
+ {
+  "n": 87,
+  "subject": "English",
+  "topic": "Phrasal verbs",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "The meeting was called off because of the heavy rain. The phrasal verb 'called off' means",
+  "o_en": [
+   "postponed",
+   "announced",
+   "shifted",
+   "cancelled"
+  ],
+  "ans": "D",
+  "exp_en": "'Call off' means to cancel. 'Put off' means to postpone — the usual confusion.",
+  "exp_ta": "'call off' = ரத்து செய்தல்; 'put off' = ஒத்திவைத்தல்."
+ },
+ {
+  "n": 88,
+  "subject": "Tamil",
+  "topic": "தன்வினை – பிறவினை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "'மாணவன் பாடம் படித்தான்' – இத்தொடருக்கு உரிய பிறவினை வாக்கியம் எது?",
+  "o_ta": [
+   "ஆசிரியர் மாணவனைப் பாடம் படிப்பித்தார்",
+   "மாணவனால் பாடம் படிக்கப்படவில்லை",
+   "மாணவன் பாடம் படித்துக்கொண்டிருந்தான்",
+   "மாணவனால் பாடம் படிக்கப்பட்டது"
+  ],
+  "ans": "A",
+  "exp_en": "A causative (பிறவினை) verb shows the subject making another do the act: படி → படிப்பி. The other options are a negative passive, a continuous form and a passive (செயப்பாட்டுவினை), none causative.",
+  "exp_ta": "எழுவாய் தானே செய்யாமல் பிறரைச் செய்யவைப்பது பிறவினை: படி → படிப்பி. 'படிக்கப்பட்டது' செயப்பாட்டுவினை."
+ },
+ {
+  "n": 89,
+  "subject": "Tamil",
+  "topic": "செய்வினை – செயப்பாட்டுவினை",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "'காவலர் திருடனைப் பிடித்தார்' – இதன் செயப்பாட்டுவினை வடிவம்",
+  "o_ta": [
+   "காவலர் திருடனைப் பிடிப்பித்தார்",
+   "திருடன் காவலரைப் பிடித்தான்",
+   "காவலரால் திருடன் பிடிக்கப்பட்டான்",
+   "காவலர் திருடனைப் பிடிப்பார்"
+  ],
+  "ans": "C",
+  "exp_en": "In the passive, the doer takes the instrumental case (ஆல்) and the verb takes 'படு': காவலரால் திருடன் பிடிக்கப்பட்டான். 'பிடிப்பித்தார்' is causative.",
+  "exp_ta": "செயப்பாட்டுவினையில் செய்பவர் 'ஆல்' உருபு பெற்று, வினை 'படு' துணைவினை பெறும்: காவலரால் திருடன் பிடிக்கப்பட்டான்."
+ },
+ {
+  "n": 90,
+  "subject": "Tamil",
+  "topic": "வாக்கிய வகைகள் – தொடர்வாக்கியம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கண்ணன் ஊருக்குச் சென்றான்; அங்கே தன் நண்பனைக் கண்டான்.' – இது எவ்வகை வாக்கியம்?",
+  "o_ta": [
+   "தனிவாக்கியம்",
+   "தொடர்வாக்கியம்",
+   "கலவைவாக்கியம்",
+   "உணர்ச்சி வாக்கியம்"
+  ],
+  "ans": "B",
+  "exp_en": "Two independent simple sentences placed one after another, neither depending on the other, make a compound sentence (தொடர்வாக்கியம்). A complex sentence (கலவைவாக்கியம்) needs a dependent clause, e.g. 'மழை பெய்ததால் பயிர் செழித்தது'.",
+  "exp_ta": "ஒன்றையொன்று சாராத இரண்டு தனிவாக்கியங்கள் தொடர்ந்து வருவதால் தொடர்வாக்கியம். கலவைவாக்கியத்தில் சார்பு வாக்கியம் இருக்கும் (எ.கா. 'மழை பெய்ததால் பயிர் செழித்தது')."
+ },
+ {
+  "n": 91,
+  "subject": "Numerical Analysis",
+  "topic": "Profit percentage",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "ஒரு பொருள் ₹800-க்கு வாங்கப்பட்டு ₹920-க்கு விற்கப்பட்டது. இலாப சதவீதம் என்ன?",
+  "q_en": "An article bought for ₹800 is sold for ₹920. What is the profit percentage?",
+  "o_ta": [
+   "15%",
+   "12%",
+   "18%",
+   "20%"
+  ],
+  "o_en": [
+   "15%",
+   "12%",
+   "18%",
+   "20%"
+  ],
+  "ans": "A",
+  "exp_en": "Profit = 920 − 800 = ₹120. Profit % = 120/800 × 100 = 15%. Profit % is always on cost price.",
+  "exp_ta": "இலாபம் = ₹120; இலாப % = 120/800 × 100 = 15% (அடக்க விலையின் மீது)."
+ },
+ {
+  "n": 92,
+  "subject": "Numerical Analysis",
+  "topic": "Discount and profit",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு பொருளின் குறித்த விலை ₹1500. 20% தள்ளுபடி கொடுத்த பின்னும் வணிகருக்கு 20% இலாபம் கிடைக்கிறது. அதன் அடக்க விலை என்ன?",
+  "q_en": "The marked price of an article is ₹1500. After allowing a 20% discount, the trader still gains 20%. What is the cost price?",
+  "o_ta": [
+   "₹960",
+   "₹1080",
+   "₹1200",
+   "₹1000"
+  ],
+  "o_en": [
+   "₹960",
+   "₹1080",
+   "₹1200",
+   "₹1000"
+  ],
+  "ans": "D",
+  "exp_en": "SP = 1500 × 80/100 = ₹1200. CP = SP × 100/120 = 1200 × 100/120 = ₹1000. ₹1200 is the selling price, not the cost price.",
+  "exp_ta": "விற்பனை விலை = 1500 × 0.8 = ₹1200; அடக்க விலை = 1200 × 100/120 = ₹1000."
+ },
+ {
+  "n": 93,
+  "subject": "Numerical Analysis",
+  "topic": "Equal selling price – gain and loss",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "இரண்டு பொருள்கள் ஒவ்வொன்றும் ₹990-க்கு விற்கப்பட்டன. ஒன்றில் 10% இலாபமும் மற்றொன்றில் 10% நட்டமும் ஏற்பட்டது. மொத்தத்தில் விளைவு என்ன?",
+  "q_en": "Two articles are sold at ₹990 each, one at a 10% gain and the other at a 10% loss. What is the overall result?",
+  "o_ta": [
+   "இலாபமும் இல்லை, நட்டமும் இல்லை",
+   "1% இலாபம்",
+   "1% நட்டம்",
+   "2% நட்டம்"
+  ],
+  "o_en": [
+   "No profit, no loss",
+   "1% profit",
+   "1% loss",
+   "2% loss"
+  ],
+  "ans": "C",
+  "exp_en": "When two items have the same SP with x% gain and x% loss, there is always a loss of x²/100 % = 100/100 = 1%. Check: CPs = 900 and 1100 = ₹2000; SP total = ₹1980; loss = 20/2000 = 1%.",
+  "exp_ta": "ஒரே விற்பனை விலையில் x% இலாபம், x% நட்டம் எனில் எப்போதும் x²/100 % நட்டம் = 1%. சரிபார்ப்பு: அடக்க விலைகள் 900 + 1100 = 2000; விற்பனை 1980; நட்டம் 1%."
+ },
+ {
+  "n": 94,
+  "subject": "Numerical Analysis",
+  "topic": "False weights",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு கடைக்காரர் அடக்க விலைக்கே விற்பதாகக் கூறி, 1 kg-க்குப் பதிலாக 900 g எடைக்கல்லைப் பயன்படுத்துகிறார். அவரது இலாப சதவீதம்",
+  "q_en": "A shopkeeper claims to sell at cost price but uses a 900 g weight instead of 1 kg. His gain percentage is",
+  "o_ta": [
+   "11 1/9%",
+   "10%",
+   "9 1/11%",
+   "12.5%"
+  ],
+  "o_en": [
+   "11 1/9%",
+   "10%",
+   "9 1/11%",
+   "12.5%"
+  ],
+  "ans": "A",
+  "exp_en": "Gain % = error/(true value − error) × 100 = 100/900 × 100 = 11 1/9%. 10% is wrong because the gain is measured on the 900 g he actually gives.",
+  "exp_ta": "இலாப % = குறைவு/(கொடுக்கும் எடை) × 100 = 100/900 × 100 = 11 1/9%."
+ },
+ {
+  "n": 95,
+  "subject": "Numerical Analysis",
+  "topic": "CP of n = SP of m",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "12 பொருள்களின் அடக்க விலை 10 பொருள்களின் விற்பனை விலைக்குச் சமம் எனில், இலாப சதவீதம்",
+  "q_en": "If the cost price of 12 articles equals the selling price of 10 articles, the profit percentage is",
+  "o_ta": [
+   "16 2/3%",
+   "20%",
+   "25%",
+   "18%"
+  ],
+  "o_en": [
+   "16 2/3%",
+   "20%",
+   "25%",
+   "18%"
+  ],
+  "ans": "B",
+  "exp_en": "Let CP of 1 article = ₹1. Then SP of 10 = ₹12, so SP of 1 = ₹1.2. Profit % = 0.2/1 × 100 = 20%. (Shortcut: (12 − 10)/10 × 100.) 16 2/3% wrongly divides by 12.",
+  "exp_ta": "ஒரு பொருளின் அடக்க விலை ₹1 எனில் 10 பொருள்களின் விற்பனை விலை ₹12; இலாபம் = (12 − 10)/10 × 100 = 20%."
+ },
+ {
+  "n": 96,
+  "subject": "Numerical Analysis",
+  "topic": "Successive percentage growth",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு நகரின் மக்கள்தொகை 20,000. அது ஆண்டுக்கு 10% வீதம் அதிகரித்தால், 2 ஆண்டுகளுக்குப் பின் மக்கள்தொகை",
+  "q_en": "The population of a town is 20,000. If it grows by 10% every year, what will it be after 2 years?",
+  "o_ta": [
+   "24,000",
+   "22,000",
+   "24,400",
+   "24,200"
+  ],
+  "o_en": [
+   "24,000",
+   "22,000",
+   "24,400",
+   "24,200"
+  ],
+  "ans": "D",
+  "exp_en": "20,000 × 1.1 × 1.1 = 24,200. 24,000 is the simple (non-compounded) answer and is wrong because the second 10% applies to 22,000.",
+  "exp_ta": "20,000 × 1.1 × 1.1 = 24,200. இரண்டாம் ஆண்டின் 10% 22,000 மீது கணக்கிடப்படும்."
+ },
+ {
+  "n": 97,
+  "subject": "Numerical Analysis",
+  "topic": "Average",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "5 எண்களின் சராசரி 24. அவற்றுள் ஓர் எண்ணை நீக்கியபோது சராசரி 22 ஆனது. நீக்கப்பட்ட எண் எது?",
+  "q_en": "The average of 5 numbers is 24. When one number is removed, the average becomes 22. What is the number removed?",
+  "o_ta": [
+   "30",
+   "28",
+   "32",
+   "34"
+  ],
+  "o_en": [
+   "30",
+   "28",
+   "32",
+   "34"
+  ],
+  "ans": "C",
+  "exp_en": "Total of 5 = 5 × 24 = 120; total of 4 = 4 × 22 = 88; removed number = 120 − 88 = 32.",
+  "exp_ta": "5 எண்களின் கூடுதல் 120; 4 எண்களின் கூடுதல் 88; நீக்கியது = 32."
+ },
+ {
+  "n": 98,
+  "subject": "Numerical Analysis",
+  "topic": "Simple interest – rate",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "₹6,000 என்ற தொகை 4 ஆண்டுகளில் ₹1,440 தனிவட்டி ஈட்டுகிறது. ஆண்டு வட்டி வீதம் என்ன?",
+  "q_en": "A sum of ₹6,000 earns ₹1,440 as simple interest in 4 years. What is the rate of interest per annum?",
+  "o_ta": [
+   "6%",
+   "5%",
+   "7%",
+   "8%"
+  ],
+  "o_en": [
+   "6%",
+   "5%",
+   "7%",
+   "8%"
+  ],
+  "ans": "A",
+  "exp_en": "R = SI × 100 / (P × T) = 1440 × 100 / (6000 × 4) = 144000 / 24000 = 6%.",
+  "exp_ta": "R = SI × 100 / (P × T) = 1440 × 100 / 24000 = 6%."
+ },
+ {
+  "n": 99,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லாப் பேனாக்களும் புத்தகங்கள். சில புத்தகங்கள் மேசைகள்.\nமுடிவுகள்: I. சில மேசைகள் பேனாக்கள். II. சில புத்தகங்கள் பேனாக்கள்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது?",
+  "q_en": "Statements: All pens are books. Some books are tables.\nConclusions: I. Some tables are pens. II. Some books are pens.\nWhich conclusion(s) follow?",
+  "o_ta": [
+   "I மட்டும்",
+   "இரண்டும் இல்லை",
+   "I, II இரண்டும்",
+   "II மட்டும்"
+  ],
+  "o_en": [
+   "Only I",
+   "Neither I nor II",
+   "Both I and II",
+   "Only II"
+  ],
+  "ans": "D",
+  "exp_en": "Venn method: the 'pens' circle lies inside 'books'; 'tables' overlaps 'books' somewhere, possibly away from 'pens', so I is not certain. 'All pens are books' converts to 'Some books are pens', so II follows.",
+  "exp_ta": "பேனா வட்டம் புத்தக வட்டத்துக்குள்; மேசை வட்டம் புத்தகத்தின் வேறு பகுதியில் இருக்கலாம் – I உறுதியில்லை. 'எல்லாப் பேனாக்களும் புத்தகங்கள்' → 'சில புத்தகங்கள் பேனாக்கள்' – II பின்பற்றும்."
+ },
+ {
+  "n": 100,
+  "subject": "Logical Analysis",
+  "topic": "Statement – assumption",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கூற்று (போக்குவரத்துக் காவல் அறிவிப்பு): \"பாதுகாப்பாக இருக்க இருசக்கர வாகனம் ஓட்டும்போது தலைக்கவசம் அணியுங்கள்.\"\nஊகங்கள்: I. தலைக்கவசம் தலைக்காயம் ஏற்படும் அபாயத்தைக் குறைக்கும். II. மக்கள் தங்கள் பாதுகாப்பைப் பற்றிக் கவலைப்படுவதே இல்லை.\nஎந்த ஊகம்(கள்) மறைந்துள்ளது?",
+  "q_en": "Statement (a traffic police notice): \"Wear a helmet while riding a two-wheeler to stay safe.\"\nAssumptions: I. A helmet reduces the risk of head injury. II. People never care about their safety.\nWhich assumption(s) is/are implicit?",
+  "o_ta": [
+   "II மட்டும்",
+   "I மட்டும்",
+   "I, II இரண்டும்",
+   "இரண்டும் இல்லை"
+  ],
+  "o_en": [
+   "Only II",
+   "Only I",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "B",
+  "exp_en": "The advice 'to stay safe' assumes helmets protect the head (I). The notice assumes people can be persuaded, not that they never care; 'never' is an extreme word, so II is not implicit.",
+  "exp_ta": "'பாதுகாப்பாக இருக்க' என்பதே தலைக்கவசம் காக்கும் என்ற ஊகம் (I). 'ஒருபோதும் கவலைப்படுவதில்லை' என்பது மிகைப்படுத்தல்; அறிவிப்பு மக்கள் கேட்பார்கள் என்றே ஊகிக்கிறது (II இல்லை)."
+ }
+]

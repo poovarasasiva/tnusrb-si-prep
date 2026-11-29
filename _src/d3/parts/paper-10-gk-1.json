@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Physics",
+  "topic": "Inventions and inventors",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பட்டியல் I (கண்டுபிடிப்பு) ஐ பட்டியல் II (கண்டுபிடிப்பாளர்) உடன் பொருத்துக:\nபட்டியல் I:\na) வானொலி (கம்பியில்லாத்) தொடர்பு\nb) தொலைக்காட்சி\nc) காற்றழுத்தமானி\nd) பாதரச வெப்பநிலைமானி\nபட்டியல் II:\n1. இவாஞ்சலிஸ்டா டாரிசெல்லி\n2. டேனியல் கேப்ரியல் ஃபாரன்ஹீட்\n3. குக்லியெல்மோ மார்கோனி\n4. ஜான் லோகி பேர்டு",
+  "q_en": "Match List I (invention) with List II (inventor):\nList I:\na) Radio (wireless) transmission\nb) Television\nc) Barometer\nd) Mercury thermometer\nList II:\n1. Evangelista Torricelli\n2. Daniel Gabriel Fahrenheit\n3. Guglielmo Marconi\n4. John Logie Baird",
+  "o_ta": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-1, b-2, c-3, d-4"
+  ],
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-1, b-2, c-3, d-4"
+  ],
+  "ans": "C",
+  "exp_en": "Marconi pioneered radio transmission, Baird demonstrated television (1926), Torricelli made the mercury barometer and Fahrenheit the mercury thermometer. Option B swaps the barometer and thermometer.",
+  "exp_ta": "மார்கோனி – வானொலி, பேர்டு – தொலைக்காட்சி (1926), டாரிசெல்லி – பாதரசக் காற்றழுத்தமானி, ஃபாரன்ஹீட் – பாதரச வெப்பநிலைமானி. விடை B இல் கடைசி இரண்டும் மாறியுள்ளன."
+ },
+ {
+  "n": 2,
+  "subject": "Polity",
+  "topic": "Emergency provisions",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "போர், வெளிநாட்டு ஆக்கிரமிப்பு அல்லது ஆயுதக் கிளர்ச்சி காரணமாக தேசிய அவசரநிலை எந்த சட்டப்பிரிவின் கீழ் அறிவிக்கப்படுகிறது?",
+  "q_en": "A National Emergency on the grounds of war, external aggression or armed rebellion is proclaimed under which Article?",
+  "o_ta": [
+   "சட்டப்பிரிவு 356",
+   "சட்டப்பிரிவு 352",
+   "சட்டப்பிரிவு 360",
+   "சட்டப்பிரிவு 365"
+  ],
+  "o_en": [
+   "Article 356",
+   "Article 352",
+   "Article 360",
+   "Article 365"
+  ],
+  "ans": "B",
+  "exp_en": "Article 352 deals with National Emergency. Article 356 is President's Rule in a State and Article 360 is Financial Emergency.",
+  "exp_ta": "சட்டப்பிரிவு 352 – தேசிய அவசரநிலை. 356 – மாநிலத்தில் குடியரசுத் தலைவர் ஆட்சி; 360 – நிதி அவசரநிலை."
+ },
+ {
+  "n": 3,
+  "subject": "Geography",
+  "topic": "Transport – national highways",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "ஸ்ரீநகர் முதல் கன்னியாகுமரி வரை செல்லும், இந்தியாவின் மிக நீளமான தேசிய நெடுஞ்சாலை எது?",
+  "q_en": "Which is the longest National Highway in India, running from Srinagar to Kanniyakumari?",
+  "o_ta": [
+   "தே.நெ. 48",
+   "தே.நெ. 27",
+   "தே.நெ. 66",
+   "தே.நெ. 44"
+  ],
+  "o_en": [
+   "NH 48",
+   "NH 27",
+   "NH 66",
+   "NH 44"
+  ],
+  "ans": "D",
+  "exp_en": "NH 44 (Srinagar–Kanniyakumari) is India's longest national highway. NH 27 is the East–West corridor (Porbandar–Silchar).",
+  "exp_ta": "தே.நெ. 44 (ஸ்ரீநகர் – கன்னியாகுமரி) இந்தியாவின் மிக நீளமான தேசிய நெடுஞ்சாலை. தே.நெ. 27 கிழக்கு–மேற்கு வழித்தடம் (போர்பந்தர் – சில்சார்)."
+ },
+ {
+  "n": 4,
+  "subject": "Chemistry",
+  "topic": "Everyday chemicals",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சமையல் சோடாவின் (baking soda) வேதிப்பெயர்",
+  "q_en": "The chemical name of baking soda is",
+  "o_ta": [
+   "சோடியம் ஹைட்ரஜன் கார்பனேட்",
+   "சோடியம் கார்பனேட் டெக்காஹைட்ரேட்",
+   "கால்சியம் ஆக்ஸிகுளோரைடு",
+   "சோடியம் ஹைட்ராக்சைடு"
+  ],
+  "o_en": [
+   "Sodium hydrogen carbonate",
+   "Sodium carbonate decahydrate",
+   "Calcium oxychloride",
+   "Sodium hydroxide"
+  ],
+  "ans": "A",
+  "exp_en": "Baking soda is NaHCO3, sodium hydrogen carbonate. Na2CO3·10H2O is washing soda and CaOCl2 is bleaching powder.",
+  "exp_ta": "சமையல் சோடா NaHCO3 – சோடியம் ஹைட்ரஜன் கார்பனேட். Na2CO3·10H2O சலவை சோடா; CaOCl2 சலவைத்தூள்."
+ },
+ {
+  "n": 5,
+  "subject": "Biology",
+  "topic": "Vector-borne diseases",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் ஏடிஸ் கொசுவால் பரவும் நோய் எது?",
+  "q_en": "Which of the following diseases is spread by the Aedes mosquito?",
+  "o_ta": [
+   "மலேரியா",
+   "யானைக்கால் நோய்",
+   "டெங்கு",
+   "ஜப்பானிய மூளைக்காய்ச்சல்"
+  ],
+  "o_en": [
+   "Malaria",
+   "Filariasis",
+   "Dengue",
+   "Japanese encephalitis"
+  ],
+  "ans": "C",
+  "exp_en": "Dengue is transmitted by the day-biting Aedes mosquito. Malaria spreads through female Anopheles; filariasis and Japanese encephalitis mainly through Culex.",
+  "exp_ta": "டெங்கு பகலில் கடிக்கும் ஏடிஸ் கொசுவால் பரவுகிறது. மலேரியா – பெண் அனோபிலிஸ்; யானைக்கால் நோய், ஜப்பானிய மூளைக்காய்ச்சல் – பெரும்பாலும் கியூலெக்ஸ்."
+ },
+ {
+  "n": 6,
+  "subject": "History",
+  "topic": "Self-Respect Movement",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பெரியார் ஈ.வெ. ராமசாமி சுயமரியாதை இயக்கத்தைத் தொடங்கிய ஆண்டு எது?",
+  "q_en": "In which year did Periyar E.V. Ramasamy start the Self-Respect Movement?",
+  "o_ta": [
+   "1916",
+   "1925",
+   "1938",
+   "1944"
+  ],
+  "o_en": [
+   "1916",
+   "1925",
+   "1938",
+   "1944"
+  ],
+  "ans": "B",
+  "exp_en": "Periyar launched the Self-Respect Movement in 1925 after leaving the Congress. 1916 is the founding of the Justice Party and 1944 the formation of Dravidar Kazhagam.",
+  "exp_ta": "காங்கிரஸிலிருந்து விலகிய பின் பெரியார் 1925இல் சுயமரியாதை இயக்கத்தைத் தொடங்கினார். 1916 – நீதிக்கட்சி தோற்றம்; 1944 – திராவிடர் கழகம்."
+ },
+ {
+  "n": 7,
+  "subject": "Geography",
+  "topic": "Transport – railways",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. கொங்கண் இருப்புப்பாதை மேற்குக் கடற்கரையோரம் மகாராஷ்டிராவின் ரோஹா முதல் கர்நாடகத்தின் மங்களூருக்கு அருகிலுள்ள தோக்கூர் வரை செல்கிறது.\nII. கொங்கண் இருப்புப்பாதை கோவா மாநிலம் வழியாகச் செல்கிறது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. The Konkan Railway runs along the west coast from Roha in Maharashtra to Thokur near Mangaluru in Karnataka.\nII. The Konkan Railway passes through the state of Goa.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct: the Konkan Railway runs about 740 km from Roha to Thokur through Maharashtra, Goa and Karnataka.",
+  "exp_ta": "இரண்டும் சரி: கொங்கண் இருப்புப்பாதை ரோஹா முதல் தோக்கூர் வரை சுமார் 740 கி.மீ. – மகாராஷ்டிரா, கோவா, கர்நாடகா வழியாகச் செல்கிறது."
+ },
+ {
+  "n": 8,
+  "subject": "Physics",
+  "topic": "Everyday physics – boiling point",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பிரஷர் குக்கரில் உணவு விரைவாக வேகக் காரணம்",
+  "q_en": "Food cooks faster in a pressure cooker because",
+  "o_ta": [
+   "அதிக அழுத்தம் நீரின் கொதிநிலையைக் குறைக்கிறது",
+   "எஃகு உடல் நீரின் தன் வெப்ப ஏற்புத் திறனைக் குறைக்கிறது",
+   "மூடி கதிர்வீச்சு வெப்ப இழப்பை முழுவதும் தடுக்கிறது",
+   "அதிக அழுத்தம் நீரின் கொதிநிலையை உயர்த்துகிறது"
+  ],
+  "o_en": [
+   "the increased pressure lowers the boiling point of water",
+   "the steel body reduces the specific heat of water",
+   "the lid stops all heat loss by radiation",
+   "the increased pressure raises the boiling point of water"
+  ],
+  "ans": "D",
+  "exp_en": "Boiling point rises with pressure, so water inside boils at about 120 °C instead of 100 °C and food cooks faster. Option A states the opposite effect.",
+  "exp_ta": "அழுத்தம் அதிகரித்தால் கொதிநிலை உயரும்; குக்கரினுள் நீர் சுமார் 120 °C இல் கொதிப்பதால் உணவு விரைவாக வேகும். விடை A எதிர்மாறானது."
+ },
+ {
+  "n": 9,
+  "subject": "Economy",
+  "topic": "Central schemes – PM-KISAN",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பிஎம்-கிசான் திட்டத்தின் கீழ் தகுதியுள்ள விவசாயக் குடும்பங்களுக்கு வழங்கப்படும் வருமான உதவி",
+  "q_en": "Under the PM-KISAN scheme, eligible farmer families receive income support of",
+  "o_ta": [
+   "ஆண்டுக்கு ₹6,000 – ₹2,000 வீதம் மூன்று தவணைகளில்",
+   "ஆண்டுக்கு ₹4,000 – இரண்டு தவணைகளில்",
+   "ஆண்டுக்கு ₹10,000 – நான்கு தவணைகளில்",
+   "ஆண்டுக்கு ₹12,000 – மாதத் தவணைகளில்"
+  ],
+  "o_en": [
+   "₹6,000 a year in three instalments of ₹2,000",
+   "₹4,000 a year in two instalments",
+   "₹10,000 a year in four instalments",
+   "₹12,000 a year in monthly instalments"
+  ],
+  "ans": "A",
+  "exp_en": "PM-KISAN (2019) gives ₹6,000 per year, paid as three instalments of ₹2,000 by direct benefit transfer.",
+  "exp_ta": "பிஎம்-கிசான் (2019) – ஆண்டுக்கு ₹6,000, ₹2,000 வீதம் மூன்று தவணைகளாக நேரடிப் பயன் பரிமாற்றம் மூலம் வழங்கப்படுகிறது."
+ },
+ {
+  "n": 10,
+  "subject": "Current Affairs",
+  "topic": "Tamil Nadu – Legislative Assembly Speaker (2026)",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மே 2026இல் தமிழ்நாடு சட்டமன்றப் பேரவைத் தலைவராகப் போட்டியின்றித் தேர்ந்தெடுக்கப்பட்டவர் யார்?",
+  "q_en": "Who was elected unopposed as Speaker of the Tamil Nadu Legislative Assembly in May 2026?",
+  "o_ta": [
+   "மு. அப்பாவு",
+   "ரவிசங்கர்",
+   "என். மரிய வில்சன்",
+   "ஜே.சி.டி. பிரபாகர்"
+  ],
+  "o_en": [
+   "M. Appavu",
+   "Ravisankar",
+   "N. Marie Wilson",
+   "J.C.D. Prabhakar"
+  ],
+  "ans": "D",
+  "exp_en": "TVK MLA J.C.D. Prabhakar (Thousand Lights) was elected Speaker unopposed on 12 May 2026; Ravisankar became Deputy Speaker. M. Appavu was Speaker in the previous Assembly and N. Marie Wilson is the Finance Minister.",
+  "exp_ta": "12 மே 2026 அன்று தவெக உறுப்பினர் ஜே.சி.டி. பிரபாகர் (ஆயிரம் விளக்கு) போட்டியின்றிப் பேரவைத் தலைவரானார்; ரவிசங்கர் துணைத் தலைவர். மு. அப்பாவு முந்தைய பேரவைத் தலைவர்; என். மரிய வில்சன் நிதி அமைச்சர்."
+ },
+ {
+  "n": 11,
+  "subject": "Misc",
+  "topic": "International organisations – headquarters",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "அமைப்பை அதன் தலைமையகத்துடன் பொருத்துக:\nபட்டியல் I:\na) இன்டர்போல்\nb) உலக வர்த்தக அமைப்பு\nc) யுனிசெஃப்\nd) ஆசியான் செயலகம்\nபட்டியல் II:\n1. ஜகார்த்தா\n2. லியோன்\n3. நியூயார்க்\n4. ஜெனீவா",
+  "q_en": "Match the organisation with its headquarters:\nList I:\na) Interpol\nb) World Trade Organization\nc) UNICEF\nd) ASEAN Secretariat\nList II:\n1. Jakarta\n2. Lyon\n3. New York\n4. Geneva",
+  "o_ta": [
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-3, c-4, d-1",
+   "a-1, b-4, c-3, d-2"
+  ],
+  "o_en": [
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-3, c-4, d-1",
+   "a-1, b-4, c-3, d-2"
+  ],
+  "ans": "B",
+  "exp_en": "Interpol – Lyon (France); WTO – Geneva; UNICEF – New York; ASEAN Secretariat – Jakarta.",
+  "exp_ta": "இன்டர்போல் – லியோன் (பிரான்ஸ்); உலக வர்த்தக அமைப்பு – ஜெனீவா; யுனிசெஃப் – நியூயார்க்; ஆசியான் செயலகம் – ஜகார்த்தா."
+ },
+ {
+  "n": 12,
+  "subject": "Geography",
+  "topic": "Transport – major ports",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பெருந்துறைமுகத்தை அது அமைந்துள்ள மாநிலத்துடன் பொருத்துக:\nபட்டியல் I:\na) பாரதீப்\nb) தீனதயாள் (காண்ட்லா)\nc) ஹால்டியா\nd) மர்மகோவா\nபட்டியல் II:\n1. கோவா\n2. மேற்கு வங்கம்\n3. ஒடிசா\n4. குஜராத்",
+  "q_en": "Match the major port with its state:\nList I:\na) Paradip\nb) Deendayal (Kandla)\nc) Haldia\nd) Mormugao\nList II:\n1. Goa\n2. West Bengal\n3. Odisha\n4. Gujarat",
+  "o_ta": [
+   "a-3, b-2, c-4, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-1, b-4, c-2, d-3",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "o_en": [
+   "a-3, b-2, c-4, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-1, b-4, c-2, d-3",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "ans": "D",
+  "exp_en": "Paradip – Odisha; Deendayal/Kandla – Gujarat; Haldia – West Bengal (part of the Syama Prasad Mookerjee Port, Kolkata); Mormugao – Goa.",
+  "exp_ta": "பாரதீப் – ஒடிசா; தீனதயாள்/காண்ட்லா – குஜராத்; ஹால்டியா – மேற்கு வங்கம்; மர்மகோவா – கோவா."
+ },
+ {
+  "n": 13,
+  "subject": "Physics",
+  "topic": "Light – optical fibre",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஒளி இழைகள் முழு அக எதிரொளிப்பின் மூலம் ஒளிச் சைகைகளைக் கடத்துகின்றன.\nII. ஒளி அடர்குறை ஊடகத்திலிருந்து அடர்மிகு ஊடகத்திற்குச் செல்லும்போது முழு அக எதிரொளிப்பு நிகழ்கிறது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. Optical fibres carry light signals by total internal reflection.\nII. Total internal reflection occurs when light travels from an optically rarer medium to a denser medium.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct. II is wrong: total internal reflection needs light to go from a denser to a rarer medium, with the angle of incidence greater than the critical angle.",
+  "exp_ta": "I சரி. II தவறு: ஒளி அடர்மிகு ஊடகத்திலிருந்து அடர்குறை ஊடகத்திற்குச் சென்று, படுகோணம் மாறுநிலைக் கோணத்தை விட அதிகமாக இருக்கும்போதுதான் முழு அக எதிரொளிப்பு நிகழும்."
+ },
+ {
+  "n": 14,
+  "subject": "Environment",
+  "topic": "International environmental conventions",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "உடன்படிக்கை/நெறிமுறையை அதன் பொருளுடன் பொருத்துக:\nபட்டியல் I:\na) மாண்ட்ரீல் நெறிமுறை\nb) பாசல் உடன்படிக்கை\nc) CITES\nd) ஸ்டாக்ஹோம் உடன்படிக்கை\nபட்டியல் II:\n1. நிலைத்த கரிம மாசுபடுத்திகள்\n2. ஓசோனைச் சிதைக்கும் பொருட்கள்\n3. அழியும் நிலையிலுள்ள காட்டு உயிரினங்களின் பன்னாட்டு வர்த்தகம்\n4. அபாயகரமான கழிவுகளின் எல்லை கடந்த நகர்வு",
+  "q_en": "Match the convention/protocol with its subject:\nList I:\na) Montreal Protocol\nb) Basel Convention\nc) CITES\nd) Stockholm Convention\nList II:\n1. Persistent organic pollutants\n2. Ozone-depleting substances\n3. International trade in endangered wild fauna and flora\n4. Transboundary movement of hazardous wastes",
+  "o_ta": [
+   "a-2, b-3, c-4, d-1",
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "o_en": [
+   "a-2, b-3, c-4, d-1",
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "ans": "C",
+  "exp_en": "Montreal (1987) – ozone-depleting substances; Basel (1989) – hazardous waste movement; CITES (1973) – trade in endangered species; Stockholm (2001) – persistent organic pollutants.",
+  "exp_ta": "மாண்ட்ரீல் (1987) – ஓசோன் சிதைக்கும் பொருட்கள்; பாசல் (1989) – அபாயகரக் கழிவு நகர்வு; CITES (1973) – அழியும் உயிரின வர்த்தகம்; ஸ்டாக்ஹோம் (2001) – நிலைத்த கரிம மாசுபடுத்திகள்."
+ },
+ {
+  "n": 15,
+  "subject": "Polity",
+  "topic": "Emergency provisions",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. மாநிலத்தில் குடியரசுத் தலைவர் ஆட்சி சட்டப்பிரிவு 356இன் கீழ் அமல்படுத்தப்படுகிறது.\nII. சட்டப்பிரிவு 360இன் கீழான நிதி அவசரநிலை இந்தியாவில் இதுவரை ஒருமுறையும் அறிவிக்கப்படவில்லை.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. President's Rule in a State is imposed under Article 356.\nII. A Financial Emergency under Article 360 has never been proclaimed in India so far.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Article 356 covers failure of constitutional machinery in a State; Financial Emergency (Article 360) has never been used.",
+  "exp_ta": "இரண்டும் சரி. சட்டப்பிரிவு 356 – மாநில அரசமைப்பு இயந்திரத்தின் தோல்வி; நிதி அவசரநிலை (360) இதுவரை பயன்படுத்தப்படவில்லை."
+ },
+ {
+  "n": 16,
+  "subject": "Chemistry",
+  "topic": "Rusting and its prevention",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. இரும்பு துருப்பிடிக்க ஆக்ஸிஜன் மட்டுமே தேவை; ஈரப்பதத்திற்குப் பங்கில்லை.\nII. இரும்பின் மீது வெள்ளீயத்தின் மெல்லிய படலம் பூசுவதே நாகமுலாம் பூசுதல் (galvanisation) ஆகும்.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. Rusting of iron needs only oxygen; moisture plays no part.\nII. Galvanisation is the coating of iron with a thin layer of tin.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "D",
+  "exp_en": "Both are wrong. Rusting needs both oxygen and moisture, and galvanisation is coating with zinc, not tin (tin coating is tinning).",
+  "exp_ta": "இரண்டும் தவறு. துருப்பிடிக்க ஆக்ஸிஜனும் ஈரப்பதமும் தேவை; நாகமுலாம் பூசுதல் என்பது துத்தநாகப் பூச்சு, வெள்ளீயம் அல்ல."
+ },
+ {
+  "n": 17,
+  "subject": "History",
+  "topic": "Tamil Nadu in the freedom struggle",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "தமிழ்நாட்டு விடுதலைப் போராட்ட வீரரை அவருடன் தொடர்புடைய நிகழ்வு/பணியுடன் பொருத்துக:\nபட்டியல் I:\na) வ.உ. சிதம்பரனார்\nb) சுப்பிரமணிய பாரதி\nc) வாஞ்சிநாதன்\nd) சி. ராஜகோபாலாச்சாரி\nபட்டியல் II:\n1. வேதாரண்யம் உப்புச் சத்தியாகிரகம் (1930)\n2. சுதேசி நீராவிக் கப்பல் நிறுவனம்\n3. 'இந்தியா' வார இதழின் ஆசிரியர்\n4. மணியாச்சியில் ஆட்சியர் ஆஷைச் சுட்டது (1911)",
+  "q_en": "Match the freedom fighter from Tamil Nadu with the associated event/work:\nList I:\na) V.O. Chidambaranar\nb) Subramania Bharati\nc) Vanchinathan\nd) C. Rajagopalachari\nList II:\n1. Vedaranyam salt satyagraha (1930)\n2. Swadeshi Steam Navigation Company\n3. Edited the weekly 'India'\n4. Shot Collector Ashe at Maniyachi (1911)",
+  "o_ta": [
+   "a-2, b-3, c-4, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-1, b-3, c-4, d-2"
+  ],
+  "o_en": [
+   "a-2, b-3, c-4, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-1, b-3, c-4, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "VOC founded the Swadeshi Steam Navigation Company (1906); Bharati edited 'India'; Vanchinathan shot Ashe at Maniyachi in 1911; Rajaji led the Vedaranyam salt march in 1930.",
+  "exp_ta": "வ.உ.சி – சுதேசி நீராவிக் கப்பல் நிறுவனம் (1906); பாரதி – 'இந்தியா' இதழ்; வாஞ்சிநாதன் – மணியாச்சியில் ஆஷ் (1911); ராஜாஜி – வேதாரண்யம் உப்புச் சத்தியாகிரகம் (1930)."
+ },
+ {
+  "n": 18,
+  "subject": "Geography",
+  "topic": "Population – Census 2011",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "2011 மக்கள்தொகைக் கணக்கெடுப்புச் சாதனையை மாநிலத்துடன் பொருத்துக:\nபட்டியல் I:\na) அதிக மக்கள்தொகை கொண்ட மாநிலம்\nb) குறைந்த மக்கள்தொகை கொண்ட மாநிலம்\nc) அதிக மக்கள் அடர்த்தி\nd) குறைந்த மக்கள் அடர்த்தி\nபட்டியல் II:\n1. பீகார்\n2. அருணாச்சலப் பிரதேசம்\n3. உத்தரப் பிரதேசம்\n4. சிக்கிம்",
+  "q_en": "Match the Census 2011 record with the state:\nList I:\na) Most populous state\nb) Least populous state\nc) Highest population density\nd) Lowest population density\nList II:\n1. Bihar\n2. Arunachal Pradesh\n3. Uttar Pradesh\n4. Sikkim",
+  "o_ta": [
+   "a-3, b-1, c-4, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "o_en": [
+   "a-3, b-1, c-4, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "ans": "B",
+  "exp_en": "Census 2011: Uttar Pradesh most populous, Sikkim least populous, Bihar densest (1,106/km²), Arunachal Pradesh least dense (17/km²).",
+  "exp_ta": "2011 கணக்கெடுப்பு: உத்தரப் பிரதேசம் – அதிக மக்கள்தொகை; சிக்கிம் – குறைவு; பீகார் – அதிக அடர்த்தி (1,106/ச.கி.மீ.); அருணாச்சலம் – குறைந்த அடர்த்தி (17)."
+ },
+ {
+  "n": 19,
+  "subject": "Diet & Nutrition",
+  "topic": "Minerals – iodine",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "உணவில் எந்தத் தாதுப்பொருள் குறைபாட்டால் முன்கழுத்துக் கழலை (goitre) ஏற்படுகிறது?",
+  "q_en": "Goitre is caused by the deficiency of which mineral in the diet?",
+  "o_ta": [
+   "இரும்பு",
+   "கால்சியம்",
+   "அயோடின்",
+   "துத்தநாகம்"
+  ],
+  "o_en": [
+   "Iron",
+   "Calcium",
+   "Iodine",
+   "Zinc"
+  ],
+  "ans": "C",
+  "exp_en": "Iodine is needed to make thyroxine; its lack enlarges the thyroid (goitre). Iron deficiency causes anaemia.",
+  "exp_ta": "தைராக்சின் உருவாக அயோடின் தேவை; அதன் குறைபாட்டால் தைராய்டு வீங்கும் (முன்கழுத்துக் கழலை). இரும்புக் குறைபாடு இரத்தசோகையை உண்டாக்கும்."
+ },
+ {
+  "n": 20,
+  "subject": "Misc",
+  "topic": "Important days",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தேசிய இளைஞர் தினம் (ஜனவரி 12) யாருடைய பிறந்தநாளில் கடைப்பிடிக்கப்படுகிறது?",
+  "q_en": "National Youth Day (12 January) is observed on the birth anniversary of",
+  "o_ta": [
+   "சுபாஷ் சந்திர போஸ்",
+   "சுவாமி விவேகானந்தர்",
+   "பகத் சிங்",
+   "ரவீந்திரநாத் தாகூர்"
+  ],
+  "o_en": [
+   "Subhas Chandra Bose",
+   "Swami Vivekananda",
+   "Bhagat Singh",
+   "Rabindranath Tagore"
+  ],
+  "ans": "B",
+  "exp_en": "12 January is Swami Vivekananda's birth anniversary, observed as National Youth Day. Netaji's birthday (23 January) is Parakram Diwas.",
+  "exp_ta": "ஜனவரி 12 – சுவாமி விவேகானந்தர் பிறந்தநாள், தேசிய இளைஞர் தினம். நேதாஜி பிறந்தநாள் (ஜனவரி 23) – பராக்கிரம தினம்."
+ }
+]

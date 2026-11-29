@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Biology",
+  "topic": "Human body – glands",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "The largest gland in the human body is the",
+  "q_ta": "மனித உடலின் மிகப்பெரிய சுரப்பி",
+  "o_en": [
+   "Pancreas",
+   "Liver",
+   "Thyroid",
+   "Pituitary"
+  ],
+  "o_ta": [
+   "கணையம்",
+   "கல்லீரல்",
+   "தைராய்டு",
+   "பிட்யூட்டரி"
+  ],
+  "ans": "B",
+  "exp_en": "The liver is the largest gland; it secretes bile, which emulsifies fats. The thyroid is the largest endocrine gland, and the pituitary is called the 'master gland'.",
+  "exp_ta": "கல்லீரல் மிகப்பெரிய சுரப்பி; கொழுப்பைப் பால்மமாக்கும் பித்தநீரைச் சுரக்கிறது. தைராய்டு மிகப்பெரிய நாளமில்லாச் சுரப்பி; பிட்யூட்டரி 'தலைமைச் சுரப்பி'."
+ },
+ {
+  "n": 62,
+  "subject": "Misc",
+  "topic": "GI tags – Tamil Nadu",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "The GI-tagged 'Panchamirtham', the first temple prasadam from Tamil Nadu to get a Geographical Indication tag, is associated with",
+  "q_ta": "புவிசார் குறியீடு பெற்ற தமிழ்நாட்டின் முதல் கோயில் பிரசாதமான 'பஞ்சாமிர்தம்' எந்த ஊருடன் தொடர்புடையது?",
+  "o_en": [
+   "Madurai",
+   "Srirangam",
+   "Palani",
+   "Tiruchendur"
+  ],
+  "o_ta": [
+   "மதுரை",
+   "ஸ்ரீரங்கம்",
+   "பழனி",
+   "திருச்செந்தூர்"
+  ],
+  "ans": "C",
+  "exp_en": "Palani Panchamirtham (Dindigul district), the prasadam of the Palani Murugan temple, got the GI tag in 2019.",
+  "exp_ta": "திண்டுக்கல் மாவட்டப் பழனி முருகன் கோயிலின் பஞ்சாமிர்தம் 2019-இல் புவிசார் குறியீடு பெற்றது."
+ },
+ {
+  "n": 63,
+  "subject": "Physics",
+  "topic": "Light – power of a lens (numerical)",
+  "diff": "H",
+  "type": "numerical",
+  "q_en": "A lens has a power of +2 D. The lens is",
+  "q_ta": "ஒரு லென்சின் திறன் +2 D. அந்த லென்சு",
+  "o_en": [
+   "Convex, with focal length 50 cm",
+   "Concave, with focal length 50 cm",
+   "Convex, with focal length 2 m",
+   "Concave, with focal length 2 m"
+  ],
+  "o_ta": [
+   "குவி லென்சு; குவியத் தொலைவு 50 செ.மீ",
+   "குழி லென்சு; குவியத் தொலைவு 50 செ.மீ",
+   "குவி லென்சு; குவியத் தொலைவு 2 மீ",
+   "குழி லென்சு; குவியத் தொலைவு 2 மீ"
+  ],
+  "ans": "A",
+  "exp_en": "P = 1/f (f in metres), so f = 1/2 = 0.5 m = 50 cm. Positive power means a converging (convex) lens; a concave lens has negative power.",
+  "exp_ta": "P = 1/f (f மீட்டரில்); f = 1/2 = 0.5 மீ = 50 செ.மீ. நேர் திறன் குவி லென்சைக் குறிக்கும்; குழி லென்சுக்கு எதிர் திறன்."
+ },
+ {
+  "n": 64,
+  "subject": "Geography",
+  "topic": "India – minerals (bauxite)",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "The Panchpatmali bauxite mines, operated by NALCO, are located in",
+  "q_ta": "NALCO நிறுவனம் இயக்கும் பஞ்ச்பட்மாலி பாக்சைட் சுரங்கங்கள் அமைந்துள்ள மாநிலம்",
+  "o_en": [
+   "Jharkhand",
+   "Chhattisgarh",
+   "Gujarat",
+   "Odisha"
+  ],
+  "o_ta": [
+   "ஜார்க்கண்ட்",
+   "சத்தீஸ்கர்",
+   "குஜராத்",
+   "ஒடிசா"
+  ],
+  "ans": "D",
+  "exp_en": "Panchpatmali is in Koraput district, Odisha, which is India's leading bauxite producer. The aluminium smelter is at Angul.",
+  "exp_ta": "பஞ்ச்பட்மாலி ஒடிசாவின் கோராபுட் மாவட்டத்தில் உள்ளது; பாக்சைட் உற்பத்தியில் ஒடிசா முதலிடம்; அலுமினிய உருக்காலை அங்குலில் உள்ளது."
+ },
+ {
+  "n": 65,
+  "subject": "Chemistry",
+  "topic": "Everyday chemistry – baking soda",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "The chemical formula of baking soda is",
+  "q_ta": "சமையல் சோடாவின் (பேக்கிங் சோடா) வேதி வாய்பாடு",
+  "o_en": [
+   "Na₂CO₃",
+   "NaHCO₃",
+   "CaOCl₂",
+   "CaSO₄·½H₂O"
+  ],
+  "o_ta": [
+   "Na₂CO₃",
+   "NaHCO₃",
+   "CaOCl₂",
+   "CaSO₄·½H₂O"
+  ],
+  "ans": "B",
+  "exp_en": "Baking soda is sodium hydrogen carbonate (NaHCO₃). Na₂CO₃ is washing soda (anhydrous), CaOCl₂ is bleaching powder and CaSO₄·½H₂O is Plaster of Paris.",
+  "exp_ta": "சமையல் சோடா – சோடியம் ஹைட்ரஜன் கார்பனேட் (NaHCO₃). Na₂CO₃ – சலவைச் சோடா; CaOCl₂ – சலவைத்தூள்; CaSO₄·½H₂O – பாரிஸ் சாந்து."
+ },
+ {
+  "n": 66,
+  "subject": "Polity",
+  "topic": "Fundamental Duties",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Fundamental Duties (Article 51A) were added to the Constitution by the",
+  "q_ta": "அடிப்படைக் கடமைகள் (சரத்து 51A) அரசியலமைப்பில் எந்தத் திருத்தத்தால் சேர்க்கப்பட்டன?",
+  "o_en": [
+   "42nd Amendment, 1976",
+   "44th Amendment, 1978",
+   "52nd Amendment, 1985",
+   "86th Amendment, 2002"
+  ],
+  "o_ta": [
+   "42-ஆவது திருத்தம், 1976",
+   "44-ஆவது திருத்தம், 1978",
+   "52-ஆவது திருத்தம், 1985",
+   "86-ஆவது திருத்தம், 2002"
+  ],
+  "ans": "A",
+  "exp_en": "The 42nd Amendment added 10 duties on the Swaran Singh Committee's recommendation (Part IV-A). The 86th Amendment added the 11th duty, to provide education to children aged 6–14.",
+  "exp_ta": "ஸ்வரண் சிங் குழுப் பரிந்துரைப்படி 42-ஆவது திருத்தம் 10 கடமைகளைச் சேர்த்தது (பகுதி IV-A). 86-ஆவது திருத்தம் 11-ஆவது கடமையை (6–14 வயதுக் குழந்தைகளுக்குக் கல்வி) சேர்த்தது."
+ },
+ {
+  "n": 67,
+  "subject": "History",
+  "topic": "Cholas – village administration",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "The Uthiramerur inscriptions, which describe the 'kudavolai' system of electing village-assembly members, belong to the reign of",
+  "q_ta": "ஊர்ச் சபை உறுப்பினர்களைத் தேர்ந்தெடுக்கும் 'குடவோலை' முறையை விவரிக்கும் உத்திரமேரூர் கல்வெட்டுகள் யாருடைய ஆட்சிக் காலத்தைச் சேர்ந்தவை?",
+  "o_en": [
+   "Rajaraja I",
+   "Rajendra I",
+   "Parantaka I",
+   "Kulothunga I"
+  ],
+  "o_ta": [
+   "முதலாம் இராஜராஜன்",
+   "முதலாம் இராஜேந்திரன்",
+   "முதலாம் பராந்தகன்",
+   "முதலாம் குலோத்துங்கன்"
+  ],
+  "ans": "C",
+  "exp_en": "The Uthiramerur (Kanchipuram district) inscriptions of Parantaka I (c. 919 and 921 CE) record the qualifications of candidates and the pot-ticket (kudavolai) method of election.",
+  "exp_ta": "காஞ்சிபுரம் மாவட்ட உத்திரமேரூரில் முதலாம் பராந்தகனின் கல்வெட்டுகள் (கி.பி. 919, 921) வேட்பாளர் தகுதிகளையும் குடவோலைத் தேர்தல் முறையையும் விவரிக்கின்றன."
+ },
+ {
+  "n": 68,
+  "subject": "Environment",
+  "topic": "Biosphere reserves",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Which of the following biosphere reserves is NOT located (wholly or partly) in Tamil Nadu?",
+  "q_ta": "பின்வருவனவற்றுள் தமிழ்நாட்டில் (முழுமையாகவோ பகுதியாகவோ) அமையாத உயிர்க்கோளக் காப்பகம் எது?",
+  "o_en": [
+   "Nilgiri",
+   "Gulf of Mannar",
+   "Agasthyamala",
+   "Simlipal"
+  ],
+  "o_ta": [
+   "நீலகிரி",
+   "மன்னார் வளைகுடா",
+   "அகத்தியமலை",
+   "சிம்லிபால்"
+  ],
+  "ans": "D",
+  "exp_en": "Tamil Nadu has three biosphere reserves: Nilgiri (India's first, 1986, shared with Kerala and Karnataka), Gulf of Mannar and Agasthyamala (shared with Kerala). Simlipal is in Odisha.",
+  "exp_ta": "தமிழ்நாட்டின் மூன்று உயிர்க்கோளக் காப்பகங்கள்: நீலகிரி (இந்தியாவின் முதல், 1986), மன்னார் வளைகுடா, அகத்தியமலை. சிம்லிபால் ஒடிசாவில் உள்ளது."
+ },
+ {
+  "n": 69,
+  "subject": "Geography",
+  "topic": "Atmosphere – layers",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The ozone layer lies mainly in the troposphere.\nII. Most weather phenomena such as clouds, rain and storms occur in the troposphere.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஓசோன் படலம் பெரும்பாலும் அடிவளிமண்டலத்தில் (ட்ரோபோஸ்பியர்) அமைந்துள்ளது.\nII. மேகம், மழை, புயல் போன்ற பெரும்பாலான வானிலை நிகழ்வுகள் அடிவளிமண்டலத்தில் நிகழ்கின்றன.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "B",
+  "exp_en": "The ozone layer lies in the stratosphere (about 15–35 km), so I is wrong. The troposphere, the lowest layer, holds most water vapour and is where weather occurs, so II is correct.",
+  "exp_ta": "ஓசோன் படலம் மீவளிமண்டலத்தில் (ஸ்ட்ராட்டோஸ்பியர், சுமார் 15–35 கி.மீ) உள்ளது; I தவறு. நீராவி அதிகமுள்ள அடிவளிமண்டலத்திலேயே வானிலை நிகழ்கிறது; II சரி."
+ },
+ {
+  "n": 70,
+  "subject": "Current Affairs",
+  "topic": "International – India AI Impact Summit (Feb 2026)",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements about the India AI Impact Summit (16–20 February 2026):\nI. It was held at Bharat Mandapam, New Delhi, and was the first global AI summit hosted in the Global South.\nII. The 'New Delhi Declaration on AI Impact' adopted at the summit was signed by all 193 UN member states.\nWhich of the statements given above is/are correct?",
+  "q_ta": "இந்திய AI தாக்க உச்சி மாநாடு (16–20 பிப்ரவரி 2026) குறித்த பின்வரும் கூற்றுகளைக் கவனி:\nI. இது புது தில்லி பாரத் மண்டபத்தில் நடைபெற்றது; உலகளாவிய தெற்கில் நடைபெற்ற முதல் உலக AI உச்சி மாநாடு இதுவே.\nII. மாநாட்டில் ஏற்கப்பட்ட 'AI தாக்கம் குறித்த புது தில்லி பிரகடனத்தில்' ஐ.நா.வின் 193 உறுப்பு நாடுகளும் கையெழுத்திட்டன.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "A",
+  "exp_en": "Statement I is correct. Statement II is wrong: the New Delhi Declaration on AI Impact was endorsed by a limited group of about 88 countries and international organisations (reports range up to about 91), not by all 193 UN members.",
+  "exp_ta": "கூற்று I சரி. II தவறு: புது தில்லி பிரகடனத்தை ஏறத்தாழ 88 நாடுகளும் பன்னாட்டு அமைப்புகளும் (சில அறிக்கைகளில் சுமார் 91) ஏற்றன; ஐ.நா.வின் 193 நாடுகளும் அல்ல."
+ },
+ {
+  "n": 71,
+  "subject": "Physics",
+  "topic": "Inventions and scientists",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the invention with the inventor:\n(a) Telephone – (1) John Logie Baird\n(b) Radio (wireless telegraphy) – (2) Michael Faraday\n(c) Dynamo – (3) Guglielmo Marconi\n(d) Television – (4) Alexander Graham Bell",
+  "q_ta": "கண்டுபிடிப்பைக் கண்டுபிடித்தவருடன் பொருத்துக:\n(a) தொலைபேசி – (1) ஜான் லோகி பேர்டு\n(b) வானொலி (கம்பியில்லாத் தந்தி) – (2) மைக்கேல் ஃபாரடே\n(c) டைனமோ – (3) குக்லியெல்மோ மார்க்கோனி\n(d) தொலைக்காட்சி – (4) அலெக்சாண்டர் கிரஹாம் பெல்",
+  "o_en": [
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "o_ta": [
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "ans": "C",
+  "exp_en": "Telephone – Graham Bell (1876); radio – Marconi; dynamo (electromagnetic induction, 1831) – Faraday; television – Baird (1920s).",
+  "exp_ta": "தொலைபேசி – கிரஹாம் பெல் (1876); வானொலி – மார்க்கோனி; டைனமோ (மின்காந்தத் தூண்டல், 1831) – ஃபாரடே; தொலைக்காட்சி – பேர்டு."
+ },
+ {
+  "n": 72,
+  "subject": "Biology",
+  "topic": "Microbes – antibiotics",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Penicillin, the first antibiotic, was discovered by",
+  "q_ta": "முதல் நுண்ணுயிர் எதிர்ப்பொருளான பென்சிலினைக் கண்டுபிடித்தவர்",
+  "o_en": [
+   "Louis Pasteur",
+   "Alexander Fleming",
+   "Robert Koch",
+   "Edward Jenner"
+  ],
+  "o_ta": [
+   "லூயி பாஸ்டர்",
+   "அலெக்சாண்டர் ஃபிளெமிங்",
+   "ராபர்ட் கோச்",
+   "எட்வர்டு ஜென்னர்"
+  ],
+  "ans": "B",
+  "exp_en": "Fleming discovered penicillin from the mould Penicillium notatum in 1928. Jenner developed the smallpox vaccine; Koch identified the TB bacterium; Pasteur developed pasteurisation and the rabies vaccine.",
+  "exp_ta": "1928-இல் பெனிசிலியம் நொட்டேட்டம் பூஞ்சையிலிருந்து ஃபிளெமிங் பென்சிலினைக் கண்டறிந்தார். ஜென்னர் – பெரியம்மைத் தடுப்பூசி; கோச் – காசநோய்க் கிருமி; பாஸ்டர் – பாஸ்சரைசேஷன், வெறிநாய்க்கடித் தடுப்பூசி."
+ },
+ {
+  "n": 73,
+  "subject": "Misc",
+  "topic": "National symbols",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Which of the following is the National Aquatic Animal of India?",
+  "q_ta": "இந்தியாவின் தேசிய நீர்வாழ் விலங்கு எது?",
+  "o_en": [
+   "Olive ridley turtle",
+   "Dugong",
+   "Saltwater crocodile",
+   "Ganges river dolphin"
+  ],
+  "o_ta": [
+   "ஆலிவ் ரிட்லி ஆமை",
+   "கடல் பசு (டுகாங்)",
+   "உப்புநீர் முதலை",
+   "கங்கை ஆற்று ஓங்கில்"
+  ],
+  "ans": "D",
+  "exp_en": "The Ganges river dolphin was declared the National Aquatic Animal in 2009. It is nearly blind and finds its way by echolocation.",
+  "exp_ta": "2009-இல் கங்கை ஆற்று ஓங்கில் தேசிய நீர்வாழ் விலங்காக அறிவிக்கப்பட்டது; ஏறத்தாழப் பார்வையற்ற இது எதிரொலி மூலம் வழியறிகிறது."
+ },
+ {
+  "n": 74,
+  "subject": "Geography",
+  "topic": "Earth's interior – discontinuities",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "The Gutenberg discontinuity separates the",
+  "q_ta": "குட்டன்பர்க் தொடர்பின்மை எவற்றைப் பிரிக்கிறது?",
+  "o_en": [
+   "Mantle and outer core",
+   "Crust and mantle",
+   "Outer core and inner core",
+   "Upper and lower mantle"
+  ],
+  "o_ta": [
+   "கவசம் (மேன்டில்) மற்றும் வெளிக்கருவம்",
+   "புவி மேலோடு மற்றும் கவசம்",
+   "வெளிக்கருவம் மற்றும் உட்கருவம்",
+   "மேல் கவசம் மற்றும் கீழ்க் கவசம்"
+  ],
+  "ans": "A",
+  "exp_en": "Gutenberg = mantle–core boundary (about 2900 km). The Mohorovičić (Moho) discontinuity separates crust and mantle; the Lehmann discontinuity separates the outer and inner core.",
+  "exp_ta": "குட்டன்பர்க் – கவசம்–கருவம் எல்லை (சுமார் 2900 கி.மீ). மோஹோ – மேலோடு–கவசம்; லெஹ்மான் – வெளி–உள் கருவம்."
+ },
+ {
+  "n": 75,
+  "subject": "Economy",
+  "topic": "Taxation – GST",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. GST was introduced through the Constitution (101st Amendment) Act, 2016.\nII. The GST Council is chaired by the Prime Minister.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. அரசியலமைப்பு (101-ஆவது திருத்தம்) சட்டம், 2016 மூலம் GST அறிமுகப்படுத்தப்பட்டது.\nII. GST மன்றத்தின் தலைவர் பிரதமர் ஆவார்.\nமேலே உள்ள கூற்றுகளில் சரியானது எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "A",
+  "exp_en": "GST came through the 101st Amendment and took effect on 1 July 2017. The GST Council (Article 279A) is chaired by the Union Finance Minister, not the Prime Minister, so II is wrong.",
+  "exp_ta": "101-ஆவது திருத்தம் மூலம் வந்த GST 1 ஜூலை 2017 முதல் நடைமுறைக்கு வந்தது. GST மன்றத்தின் (சரத்து 279A) தலைவர் ஒன்றிய நிதி அமைச்சர்; பிரதமர் அல்லர். எனவே II தவறு."
+ },
+ {
+  "n": 76,
+  "subject": "Chemistry",
+  "topic": "Metals – ores",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Cinnabar is the chief ore of",
+  "q_ta": "சின்னபார் எந்த உலோகத்தின் முதன்மைத் தாது?",
+  "o_en": [
+   "Lead",
+   "Zinc",
+   "Mercury",
+   "Tin"
+  ],
+  "o_ta": [
+   "காரீயம்",
+   "துத்தநாகம்",
+   "பாதரசம்",
+   "வெள்ளீயம்"
+  ],
+  "ans": "C",
+  "exp_en": "Cinnabar (HgS) is the ore of mercury. Galena (PbS) is the ore of lead, zinc blende (ZnS) of zinc and cassiterite (SnO₂) of tin.",
+  "exp_ta": "சின்னபார் (HgS) – பாதரசம். கலீனா (PbS) – காரீயம்; துத்தநாக பிளெண்டு (ZnS) – துத்தநாகம்; கேசிட்டரைட் (SnO₂) – வெள்ளீயம்."
+ },
+ {
+  "n": 77,
+  "subject": "Polity",
+  "topic": "Writs",
+  "diff": "H",
+  "type": "conceptual",
+  "q_en": "Which writ is issued by a court to inquire into the legality of a person's claim to a public office?",
+  "q_ta": "ஒருவர் ஒரு பொதுப் பதவியை வகிப்பதன் சட்டபூர்வத் தன்மையை விசாரிக்க நீதிமன்றம் பிறப்பிக்கும் நீதிப்பேராணை எது?",
+  "o_en": [
+   "Mandamus",
+   "Certiorari",
+   "Prohibition",
+   "Quo warranto"
+  ],
+  "o_ta": [
+   "மாண்டமஸ் (கட்டளையுறுத்தும் நீதிப்பேராணை)",
+   "செர்ஷியோரரி (நெறிமுறை உணர்த்தும் நீதிப்பேராணை)",
+   "தடையுறுத்தும் நீதிப்பேராணை",
+   "கோ வாரண்டோ (தகுதி வினவும் நீதிப்பேராணை)"
+  ],
+  "ans": "D",
+  "exp_en": "Quo warranto ('by what authority') prevents illegal usurpation of a public office. Mandamus commands a public official to perform a duty; certiorari quashes an order of a lower court; prohibition stops a lower court from exceeding its jurisdiction.",
+  "exp_ta": "கோ வாரண்டோ ('எந்த அதிகாரத்தால்?') பொதுப் பதவியைச் சட்டவிரோதமாக வகிப்பதைத் தடுக்கும். மாண்டமஸ் – கடமையைச் செய்ய ஆணை; செர்ஷியோரரி – கீழ் நீதிமன்ற ஆணையை ரத்து செய்தல்; தடையுறுத்தல் – வரம்பு மீறலைத் தடுத்தல்."
+ },
+ {
+  "n": 78,
+  "subject": "Biology",
+  "topic": "Evolution – evidences",
+  "diff": "H",
+  "type": "conceptual",
+  "q_en": "The wings of an insect and the wings of a bird perform the same function but differ in origin and structure. They are examples of",
+  "q_ta": "பூச்சியின் இறக்கைகளும் பறவையின் இறக்கைகளும் ஒரே பணியைச் செய்தாலும் தோற்றத்திலும் அமைப்பிலும் வேறுபடுகின்றன. இவை எதற்கு எடுத்துக்காட்டு?",
+  "o_en": [
+   "Homologous organs",
+   "Analogous organs",
+   "Vestigial organs",
+   "Atavistic organs"
+  ],
+  "o_ta": [
+   "அமைப்பொத்த உறுப்புகள்",
+   "செயலொத்த உறுப்புகள்",
+   "எச்ச உறுப்புகள்",
+   "முன்னோர்ப் பண்பு மீட்சி உறுப்புகள்"
+  ],
+  "ans": "B",
+  "exp_en": "Same function with different origin means analogous organs, which show convergent evolution. Homologous organs have the same origin but different functions (e.g. a human arm and a whale flipper), showing divergent evolution.",
+  "exp_ta": "ஒரே பணி, வேறுபட்ட தோற்றம் – செயலொத்த உறுப்புகள் (ஒருங்கு பரிணாமம்). ஒரே தோற்றம், வேறுபட்ட பணி – அமைப்பொத்த உறுப்புகள் (மனிதக் கை, திமிங்கலத் துடுப்பு)."
+ },
+ {
+  "n": 79,
+  "subject": "Misc",
+  "topic": "International organisations – headquarters",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "The headquarters of the International Criminal Police Organization (INTERPOL) is at",
+  "q_ta": "பன்னாட்டுக் குற்றவியல் காவல் அமைப்பின் (இன்டர்போல்) தலைமையகம் அமைந்துள்ள இடம்",
+  "o_en": [
+   "Paris",
+   "Geneva",
+   "Lyon",
+   "Brussels"
+  ],
+  "o_ta": [
+   "பாரிஸ்",
+   "ஜெனீவா",
+   "லியோன்",
+   "பிரஸ்ஸல்ஸ்"
+  ],
+  "ans": "C",
+  "exp_en": "INTERPOL's General Secretariat is in Lyon, France. In India, the CBI is the National Central Bureau for INTERPOL.",
+  "exp_ta": "இன்டர்போலின் பொதுச் செயலகம் பிரான்சின் லியோன் நகரில் உள்ளது. இந்தியாவில் CBI இன்டர்போலின் தேசிய மைய அலுவலகமாகச் செயல்படுகிறது."
+ },
+ {
+  "n": 80,
+  "subject": "Misc",
+  "topic": "Tamil Nadu – state symbols",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the State symbol of Tamil Nadu:\n(a) State animal – (1) Palmyra palm\n(b) State bird – (2) Gloriosa lily (Senganthal)\n(c) State flower – (3) Emerald dove\n(d) State tree – (4) Nilgiri tahr",
+  "q_ta": "தமிழ்நாட்டின் மாநிலச் சின்னங்களைப் பொருத்துக:\n(a) மாநில விலங்கு – (1) பனைமரம்\n(b) மாநிலப் பறவை – (2) செங்காந்தள்\n(c) மாநில மலர் – (3) மரகதப் புறா\n(d) மாநில மரம் – (4) நீலகிரி வரையாடு",
+  "o_en": [
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-1, d-2",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "o_ta": [
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-1, d-2",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "ans": "D",
+  "exp_en": "Tamil Nadu's State animal is the Nilgiri tahr, bird the emerald dove, flower the gloriosa lily (Senganthal) and tree the palmyra palm.",
+  "exp_ta": "மாநில விலங்கு – நீலகிரி வரையாடு; பறவை – மரகதப் புறா; மலர் – செங்காந்தள்; மரம் – பனை."
+ }
+]

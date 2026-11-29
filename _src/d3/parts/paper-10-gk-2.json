@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Physics",
+  "topic": "Electric energy – units consumed",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "1500 W அறை வெப்பமூட்டி தினமும் 2 மணி நேரம் பயன்படுத்தப்படுகிறது. 30 நாட்களில் அது எத்தனை அலகு (kWh) மின் ஆற்றலைச் செலவிடும்?",
+  "q_en": "A 1500 W room heater is used for 2 hours every day. How many units (kWh) of electrical energy does it consume in 30 days?",
+  "o_ta": [
+   "90",
+   "45",
+   "180",
+   "900"
+  ],
+  "o_en": [
+   "90",
+   "45",
+   "180",
+   "900"
+  ],
+  "ans": "A",
+  "exp_en": "Energy = 1.5 kW × 2 h × 30 days = 90 kWh = 90 units. 900 comes from forgetting to convert watt to kilowatt properly.",
+  "exp_ta": "ஆற்றல் = 1.5 kW × 2 மணி × 30 நாள் = 90 kWh = 90 அலகுகள்."
+ },
+ {
+  "n": 22,
+  "subject": "Biology",
+  "topic": "Health and hygiene – ORS",
+  "diff": "E",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. வாய்வழி நீரேற்றக் கரைசலில் (ORS) சோடியம் குளோரைடும் குளுக்கோஸும் நீரில் கரைக்கப்பட்டுள்ளன.\nII. வயிற்றுப்போக்கால் ஏற்படும் நீரிழப்பைச் சரிசெய்ய ORS பயன்படுகிறது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. Oral Rehydration Solution (ORS) contains sodium chloride and glucose dissolved in water.\nII. ORS is used to treat dehydration caused by diarrhoea.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. ORS is a salt–sugar solution (with potassium chloride and citrate in the WHO formula) that replaces fluids and salts lost in diarrhoea.",
+  "exp_ta": "இரண்டும் சரி. ORS என்பது உப்பு–சர்க்கரைக் கரைசல்; வயிற்றுப்போக்கில் இழந்த நீர், உப்புகளை ஈடுசெய்கிறது."
+ },
+ {
+  "n": 23,
+  "subject": "Geography",
+  "topic": "Transport – Golden Quadrilateral",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தங்க நாற்கரச் சாலைத் திட்டம் எந்த நான்கு பெருநகரங்களை இணைக்கிறது?",
+  "q_en": "The Golden Quadrilateral highway project connects which four metropolitan cities?",
+  "o_ta": [
+   "டெல்லி – அகமதாபாத் – பெங்களூரு – கொல்கத்தா",
+   "ஸ்ரீநகர் – கன்னியாகுமரி – சில்சார் – போர்பந்தர்",
+   "மும்பை – சென்னை – ஹைதராபாத் – கொல்கத்தா",
+   "டெல்லி – மும்பை – சென்னை – கொல்கத்தா"
+  ],
+  "o_en": [
+   "Delhi – Ahmedabad – Bengaluru – Kolkata",
+   "Srinagar – Kanniyakumari – Silchar – Porbandar",
+   "Mumbai – Chennai – Hyderabad – Kolkata",
+   "Delhi – Mumbai – Chennai – Kolkata"
+  ],
+  "ans": "D",
+  "exp_en": "The Golden Quadrilateral links Delhi, Mumbai, Chennai and Kolkata. Option B gives the end points of the North–South and East–West corridors.",
+  "exp_ta": "தங்க நாற்கரம் டெல்லி, மும்பை, சென்னை, கொல்கத்தா ஆகியவற்றை இணைக்கிறது. விடை B வடக்கு–தெற்கு, கிழக்கு–மேற்கு வழித்தடங்களின் முனைகள்."
+ },
+ {
+  "n": 24,
+  "subject": "History",
+  "topic": "Justice Party",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. தென்னிந்திய நலவுரிமைச் சங்கம் (நீதிக்கட்சி) 1916இல் தோற்றுவிக்கப்பட்டது.\nII. 1920இல் இரட்டையாட்சியின் கீழ் நடந்த முதல் தேர்தலுக்குப் பின் சென்னை மாகாணத்தில் நீதிக்கட்சி அமைச்சரவை அமைத்தது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. The South Indian Liberal Federation (Justice Party) was founded in 1916.\nII. The Justice Party formed the ministry in the Madras Presidency after the first elections held under dyarchy in 1920.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Founded in 1916 by T.M. Nair, P. Theagaraya Chetty and others, the party won the 1920 elections; A. Subbarayalu Reddiar became the first Chief Minister.",
+  "exp_ta": "இரண்டும் சரி. டி.எம். நாயர், பி. தியாகராய செட்டி முதலியோரால் 1916இல் தொடங்கப்பட்ட கட்சி 1920 தேர்தலில் வென்றது; ஏ. சுப்பராயலு ரெட்டியார் முதல் முதலமைச்சர்."
+ },
+ {
+  "n": 25,
+  "subject": "Polity",
+  "topic": "Emergency and federal provisions – Articles",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "சட்டப்பிரிவை அதன் பொருளுடன் பொருத்துக:\nபட்டியல் I:\na) சட்டப்பிரிவு 352\nb) சட்டப்பிரிவு 356\nc) சட்டப்பிரிவு 360\nd) சட்டப்பிரிவு 280\nபட்டியல் II:\n1. நிதி ஆணையம்\n2. நிதி அவசரநிலை\n3. தேசிய அவசரநிலை\n4. மாநிலங்களில் அரசமைப்பு இயந்திரத்தின் தோல்வி",
+  "q_en": "Match the Article with its subject:\nList I:\na) Article 352\nb) Article 356\nc) Article 360\nd) Article 280\nList II:\n1. Finance Commission\n2. Financial Emergency\n3. National Emergency\n4. Failure of constitutional machinery in States",
+  "o_ta": [
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "B",
+  "exp_en": "352 – National Emergency; 356 – President's Rule (failure of constitutional machinery); 360 – Financial Emergency; 280 – Finance Commission.",
+  "exp_ta": "352 – தேசிய அவசரநிலை; 356 – மாநில அரசமைப்பு இயந்திரத் தோல்வி; 360 – நிதி அவசரநிலை; 280 – நிதி ஆணையம்."
+ },
+ {
+  "n": 26,
+  "subject": "Chemistry",
+  "topic": "pH of common substances",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "பின்வருவனவற்றை pH மதிப்பின் ஏறுவரிசையில் அமைக்க:\nP. இரைப்பை நீர்\nQ. தூய நீர்\nR. மனித இரத்தம்\nS. மெக்னீசியா பால்",
+  "q_en": "Arrange the following in increasing order of pH:\nP. Gastric juice\nQ. Pure water\nR. Human blood\nS. Milk of magnesia",
+  "o_ta": [
+   "P < Q < R < S",
+   "Q < P < R < S",
+   "P < R < Q < S",
+   "S < R < Q < P"
+  ],
+  "o_en": [
+   "P < Q < R < S",
+   "Q < P < R < S",
+   "P < R < Q < S",
+   "S < R < Q < P"
+  ],
+  "ans": "A",
+  "exp_en": "Gastric juice is strongly acidic (pH about 1–2), pure water is neutral (7), blood is slightly basic (about 7.4) and milk of magnesia is basic (about 10).",
+  "exp_ta": "இரைப்பை நீர் வலிய அமிலம் (pH ~1–2), தூய நீர் நடுநிலை (7), இரத்தம் சற்றுக் காரம் (~7.4), மெக்னீசியா பால் காரம் (~10)."
+ },
+ {
+  "n": 27,
+  "subject": "Current Affairs",
+  "topic": "National – Operation Sindoor",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பாகிஸ்தான் மற்றும் பாக் ஆக்கிரமிப்புக் காஷ்மீரில் உள்ள பயங்கரவாத முகாம்கள் மீது இந்தியா நடத்திய 'ஆபரேஷன் சிந்தூர்' (மே 2025) எந்த இடத்தில் நடந்த பயங்கரவாதத் தாக்குதலைத் தொடர்ந்தது?",
+  "q_en": "'Operation Sindoor' (May 2025), India's strikes on terror infrastructure in Pakistan and PoK, followed the terror attack at",
+  "o_ta": [
+   "உரி",
+   "புல்வாமா",
+   "பஹல்காம்",
+   "பதான்கோட்"
+  ],
+  "o_en": [
+   "Uri",
+   "Pulwama",
+   "Pahalgam",
+   "Pathankot"
+  ],
+  "ans": "C",
+  "exp_en": "Operation Sindoor began on 7 May 2025 after the Pahalgam terror attack of 22 April 2025. Uri (2016) led to surgical strikes and Pulwama (2019) to the Balakot air strike.",
+  "exp_ta": "22 ஏப்ரல் 2025 பஹல்காம் தாக்குதலைத் தொடர்ந்து 7 மே 2025 அன்று ஆபரேஷன் சிந்தூர் தொடங்கியது. உரி (2016) – துல்லியத் தாக்குதல்; புல்வாமா (2019) – பாலகோட் வான்தாக்குதல்."
+ },
+ {
+  "n": 28,
+  "subject": "Misc",
+  "topic": "Emergency helplines",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "அவசரகால உதவி அமைப்பின் (ERSS) கீழ் நாடு முழுவதற்குமான ஒற்றை அவசர உதவி எண் எது?",
+  "q_en": "Which is the single pan-India emergency number under the Emergency Response Support System (ERSS)?",
+  "o_ta": [
+   "100",
+   "112",
+   "108",
+   "1098"
+  ],
+  "o_en": [
+   "100",
+   "112",
+   "108",
+   "1098"
+  ],
+  "ans": "B",
+  "exp_en": "112 is the integrated emergency number for police, fire and ambulance. 1098 is Childline and 108 is the ambulance service.",
+  "exp_ta": "112 – காவல், தீயணைப்பு, ஆம்புலன்ஸ் அனைத்துக்குமான ஒருங்கிணைந்த அவசர எண். 1098 – குழந்தைகள் உதவி; 108 – ஆம்புலன்ஸ்."
+ },
+ {
+  "n": 29,
+  "subject": "Geography",
+  "topic": "Disasters – tsunami",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. சுனாமிகள் பெரும்பாலும் வெப்பமண்டலப் புயல்களால் ஏற்படுகின்றன.\nII. தமிழ்நாட்டுக் கடற்கரையைத் தாக்கிய இந்தியப் பெருங்கடல் சுனாமி 26 டிசம்பர் 2004 அன்று நிகழ்ந்தது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. Tsunamis are caused mostly by tropical cyclones.\nII. The Indian Ocean tsunami that struck the Tamil Nadu coast occurred on 26 December 2004.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "B",
+  "exp_en": "I is wrong: tsunamis are mainly caused by undersea earthquakes (also volcanic eruptions and landslides); cyclones cause storm surges. II is correct.",
+  "exp_ta": "I தவறு: சுனாமிகள் பெரும்பாலும் கடலடி நிலநடுக்கங்களால் ஏற்படுகின்றன; புயல்கள் புயல் அலை எழுச்சியை உண்டாக்கும். II சரி."
+ },
+ {
+  "n": 30,
+  "subject": "Physics",
+  "topic": "Light – natural phenomena",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "கோடையில் சூடான சாலையில் தோன்றும் கானல் நீருக்கு முக்கியக் காரணம்",
+  "q_en": "A mirage seen on a hot road in summer is mainly due to",
+  "o_ta": [
+   "ஒளி விளிம்பு விளைவு",
+   "ஒளிப் பிரிகை",
+   "ஒளிச் சிதறல்",
+   "சூடான காற்றடுக்குகளில் ஒளியின் விலகலும் முழு அக எதிரொளிப்பும்"
+  ],
+  "o_en": [
+   "diffraction of light",
+   "dispersion of light",
+   "scattering of light",
+   "refraction and total internal reflection of light in layers of hot air"
+  ],
+  "ans": "D",
+  "exp_en": "Air near the hot road is rarer than the air above, so light from the sky bends and is totally internally reflected, giving an inverted image that looks like water.",
+  "exp_ta": "சாலையருகே சூடான காற்று அடர்குறைவாக இருப்பதால் வானிலிருந்து வரும் ஒளி விலகி முழு அக எதிரொளிப்படைந்து நீர் போன்ற தலைகீழ் பிம்பம் தோன்றுகிறது."
+ },
+ {
+  "n": 31,
+  "subject": "Biology",
+  "topic": "Endocrine glands and hormones",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "நாளமில்லாச் சுரப்பியை அது சுரக்கும் ஹார்மோனுடன் பொருத்துக:\nபட்டியல் I:\na) கணையம் (லாங்கர்ஹான் திட்டுகள்)\nb) தைராய்டு\nc) அட்ரீனல் மெடுல்லா\nd) முன்பக்கப் பிட்யூட்டரி\nபட்டியல் II:\n1. வளர்ச்சி ஹார்மோன்\n2. அட்ரினலின்\n3. இன்சுலின்\n4. தைராக்சின்",
+  "q_en": "Match the endocrine gland with the hormone it secretes:\nList I:\na) Pancreas (islets of Langerhans)\nb) Thyroid\nc) Adrenal medulla\nd) Anterior pituitary\nList II:\n1. Growth hormone\n2. Adrenaline\n3. Insulin\n4. Thyroxine",
+  "o_ta": [
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "Pancreas – insulin; thyroid – thyroxine; adrenal medulla – adrenaline ('emergency hormone'); anterior pituitary – growth hormone.",
+  "exp_ta": "கணையம் – இன்சுலின்; தைராய்டு – தைராக்சின்; அட்ரீனல் மெடுல்லா – அட்ரினலின் (அவசரகால ஹார்மோன்); பிட்யூட்டரி – வளர்ச்சி ஹார்மோன்."
+ },
+ {
+  "n": 32,
+  "subject": "Economy",
+  "topic": "Central government schemes",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "திட்டத்தை அதன் முக்கிய அம்சத்துடன் பொருத்துக:\nபட்டியல் I:\na) மகாத்மா காந்தி தேசிய ஊரக வேலை உறுதித் திட்டம்\nb) பிரதமர் ஜன் தன் யோஜனா\nc) ஆயுஷ்மான் பாரத் PM-JAY\nd) பிரதமர் உஜ்வலா யோஜனா\nபட்டியல் II:\n1. குடும்பத்திற்கு ஆண்டுக்கு ₹5 லட்சம் வரை மருத்துவக் காப்பீடு\n2. குறைந்தபட்ச இருப்பு இல்லாத வங்கிக் கணக்குகள்\n3. ஏழைக் குடும்பப் பெண்களுக்கு LPG இணைப்பு\n4. 100 நாள் உறுதியான கூலி வேலை",
+  "q_en": "Match the scheme with its main feature:\nList I:\na) MGNREGA\nb) PM Jan Dhan Yojana\nc) Ayushman Bharat PM-JAY\nd) PM Ujjwala Yojana\nList II:\n1. Health cover up to ₹5 lakh per family per year\n2. Bank accounts with zero minimum balance\n3. LPG connections for women of poor households\n4. 100 days of guaranteed wage employment",
+  "o_ta": [
+   "a-4, b-1, c-2, d-3",
+   "a-3, b-2, c-1, d-4",
+   "a-4, b-2, c-1, d-3",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "o_en": [
+   "a-4, b-1, c-2, d-3",
+   "a-3, b-2, c-1, d-4",
+   "a-4, b-2, c-1, d-3",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "ans": "C",
+  "exp_en": "MGNREGA guarantees 100 days of wage work; Jan Dhan opens zero-balance accounts; PM-JAY gives ₹5 lakh health cover; Ujjwala gives LPG connections to poor women.",
+  "exp_ta": "MGNREGA – 100 நாள் வேலை உறுதி; ஜன் தன் – பூஜ்ய இருப்புக் கணக்கு; PM-JAY – ₹5 லட்சம் மருத்துவக் காப்பீடு; உஜ்வலா – ஏழைப் பெண்களுக்கு LPG இணைப்பு."
+ },
+ {
+  "n": 33,
+  "subject": "Geography",
+  "topic": "Maps – states and boundaries",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "அதிக எண்ணிக்கையிலான பிற மாநிலங்களுடன் எல்லையைப் பகிர்ந்துகொள்ளும் இந்திய மாநிலம் எது?",
+  "q_en": "Which Indian state shares its boundary with the largest number of other states?",
+  "o_ta": [
+   "மத்தியப் பிரதேசம்",
+   "உத்தரப் பிரதேசம்",
+   "அசாம்",
+   "மகாராஷ்டிரா"
+  ],
+  "o_en": [
+   "Madhya Pradesh",
+   "Uttar Pradesh",
+   "Assam",
+   "Maharashtra"
+  ],
+  "ans": "B",
+  "exp_en": "Uttar Pradesh borders eight states – Uttarakhand, Himachal Pradesh, Haryana, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand and Bihar – besides the NCT of Delhi and Nepal. Assam borders seven.",
+  "exp_ta": "உத்தரப் பிரதேசம் உத்தராகண்ட், இமாச்சலப் பிரதேசம், ஹரியானா, ராஜஸ்தான், மத்தியப் பிரதேசம், சத்தீஸ்கர், ஜார்க்கண்ட், பீகார் என எட்டு மாநிலங்களுடன் எல்லை கொண்டுள்ளது (டெல்லி, நேபாளம் தவிர). அசாம் ஏழு மாநிலங்களுடன்."
+ },
+ {
+  "n": 34,
+  "subject": "History",
+  "topic": "Social reformers of Tamil Nadu",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பிரிட்டிஷ் இந்தியாவில் சட்டமன்றத்தின் (சென்னை சட்ட மேலவை) முதல் பெண் உறுப்பினராகி, தேவதாசி முறை ஒழிப்புக்குப் போராடியவர் யார்?",
+  "q_en": "Who became the first woman member of a legislature in British India (Madras Legislative Council) and campaigned for the abolition of the Devadasi system?",
+  "o_ta": [
+   "அம்மு சுவாமிநாதன்",
+   "துர்காபாய் தேஷ்முக்",
+   "ருக்மணி லட்சுமிபதி",
+   "முத்துலட்சுமி ரெட்டி"
+  ],
+  "o_en": [
+   "Ammu Swaminathan",
+   "Durgabai Deshmukh",
+   "Rukmini Lakshmipathi",
+   "Muthulakshmi Reddy"
+  ],
+  "ans": "D",
+  "exp_en": "Dr. Muthulakshmi Reddy was nominated to the Madras Legislative Council in the 1920s and moved for abolition of the Devadasi system; she also founded the Adyar Cancer Institute.",
+  "exp_ta": "டாக்டர் முத்துலட்சுமி ரெட்டி 1920களில் சென்னை சட்ட மேலவைக்கு நியமிக்கப்பட்டு தேவதாசி ஒழிப்புக்குக் குரல் கொடுத்தார்; அடையாறு புற்றுநோய் மையத்தையும் நிறுவினார்."
+ },
+ {
+  "n": 35,
+  "subject": "Physics",
+  "topic": "Principles behind everyday devices",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பின்வருவனவற்றுள் (கருவி – செயல்படும் தத்துவம்) தவறாகப் பொருந்திய இணை எது?",
+  "q_en": "Which of the following pairs (device – working principle) is NOT correctly matched?",
+  "o_ta": [
+   "நீரியல் உயர்த்தி – பாஸ்கல் விதி",
+   "ராக்கெட் உந்துதல் – நியூட்டனின் மூன்றாம் விதி",
+   "மின் மோட்டார் – மின்காந்தத் தூண்டல்",
+   "மிதக்கும் கப்பல் – ஆர்க்கிமிடிஸ் தத்துவம்"
+  ],
+  "o_en": [
+   "Hydraulic lift – Pascal's law",
+   "Rocket propulsion – Newton's third law",
+   "Electric motor – Electromagnetic induction",
+   "Floating ship – Archimedes' principle"
+  ],
+  "ans": "C",
+  "exp_en": "An electric motor works on the force experienced by a current-carrying conductor in a magnetic field. Electromagnetic induction is the principle of the generator (dynamo).",
+  "exp_ta": "மின் மோட்டார் காந்தப்புலத்தில் மின்னோட்டம் செல்லும் கடத்தி உணரும் விசையின் அடிப்படையில் இயங்குகிறது. மின்காந்தத் தூண்டல் மின்னியற்றியின் தத்துவம்."
+ },
+ {
+  "n": 36,
+  "subject": "Environment",
+  "topic": "Wetlands – Ramsar sites",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. சென்னையிலுள்ள பள்ளிக்கரணை சதுப்புநிலம் ஒரு ராம்சார் தளம் ஆகும்.\nII. ஈரநிலங்களுக்கான ராம்சார் உடன்படிக்கை 1971இல் ஈரானின் ராம்சார் நகரில் கையெழுத்தானது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Consider the following statements:\nI. The Pallikaranai marsh in Chennai is a Ramsar site.\nII. The Ramsar Convention on wetlands was signed in Ramsar, Iran, in 1971.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Pallikaranai was designated a Ramsar site in 2022; the Convention was signed at Ramsar, Iran, on 2 February 1971 (World Wetlands Day).",
+  "exp_ta": "இரண்டும் சரி. பள்ளிக்கரணை 2022இல் ராம்சார் தளமாக அறிவிக்கப்பட்டது; உடன்படிக்கை 2 பிப்ரவரி 1971 அன்று ஈரானின் ராம்சாரில் கையெழுத்தானது (உலக ஈரநில தினம்)."
+ },
+ {
+  "n": 37,
+  "subject": "Misc",
+  "topic": "Cyber crime helpline",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இணையவழி நிதி மோசடியைப் புகாரளிப்பதற்கான தேசிய உதவி எண் எது?",
+  "q_en": "Which is the national helpline number for reporting cyber financial fraud?",
+  "o_ta": [
+   "1098",
+   "181",
+   "1033",
+   "1930"
+  ],
+  "o_en": [
+   "1098",
+   "181",
+   "1033",
+   "1930"
+  ],
+  "ans": "D",
+  "exp_en": "1930 is the National Cyber Crime Helpline (complaints can also be filed at cybercrime.gov.in). 181 is the women helpline and 1033 the highway helpline.",
+  "exp_ta": "1930 – தேசிய இணையக் குற்ற உதவி எண் (cybercrime.gov.in இலும் புகாரளிக்கலாம்). 181 – பெண்கள் உதவி எண்; 1033 – நெடுஞ்சாலை உதவி எண்."
+ },
+ {
+  "n": 38,
+  "subject": "Chemistry",
+  "topic": "Common names of compounds",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "சேர்மத்தை அதன் பொதுப்பெயருடன் பொருத்துக:\nபட்டியல் I:\na) CaSO4·½H2O\nb) CaOCl2\nc) Na2CO3·10H2O\nd) CuSO4·5H2O\nபட்டியல் II:\n1. மயில்துத்தம் (நீலத் துத்தம்)\n2. சலவை சோடா\n3. பாரிஸ் சாந்து\n4. சலவைத்தூள்",
+  "q_en": "Match the compound with its common name:\nList I:\na) CaSO4·½H2O\nb) CaOCl2\nc) Na2CO3·10H2O\nd) CuSO4·5H2O\nList II:\n1. Blue vitriol\n2. Washing soda\n3. Plaster of Paris\n4. Bleaching powder",
+  "o_ta": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-2, b-4, c-3, d-1"
+  ],
+  "o_en": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-2, b-4, c-3, d-1"
+  ],
+  "ans": "B",
+  "exp_en": "Plaster of Paris is calcium sulphate hemihydrate; bleaching powder is calcium oxychloride; washing soda is sodium carbonate decahydrate; blue vitriol is copper sulphate pentahydrate.",
+  "exp_ta": "பாரிஸ் சாந்து – CaSO4·½H2O; சலவைத்தூள் – CaOCl2; சலவை சோடா – Na2CO3·10H2O; மயில்துத்தம் – CuSO4·5H2O."
+ },
+ {
+  "n": 39,
+  "subject": "Polity",
+  "topic": "Citizenship",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்திய அரசமைப்பின் எந்தப் பகுதி குடியுரிமை பற்றிக் கூறுகிறது?",
+  "q_en": "Citizenship is dealt with in which Part of the Constitution of India?",
+  "o_ta": [
+   "பகுதி I",
+   "பகுதி III",
+   "பகுதி II",
+   "பகுதி IV-A"
+  ],
+  "o_en": [
+   "Part I",
+   "Part III",
+   "Part II",
+   "Part IV-A"
+  ],
+  "ans": "C",
+  "exp_en": "Part II (Articles 5–11) deals with citizenship. Part I is the Union and its territory, Part III Fundamental Rights, Part IV-A Fundamental Duties.",
+  "exp_ta": "பகுதி II (சட்டப்பிரிவுகள் 5–11) – குடியுரிமை. பகுதி I – ஒன்றியமும் ஆட்சிப்பரப்பும்; III – அடிப்படை உரிமைகள்; IV-A – அடிப்படைக் கடமைகள்."
+ },
+ {
+  "n": 40,
+  "subject": "Geography",
+  "topic": "Disaster management",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பேரிடர் மேலாண்மைச் சட்டம், 2005இன் கீழ் அமைக்கப்பட்ட தேசியப் பேரிடர் மேலாண்மை ஆணையத்தின் (NDMA) தலைவர்",
+  "q_en": "The National Disaster Management Authority (NDMA), set up under the Disaster Management Act, 2005, is chaired by the",
+  "o_ta": [
+   "பிரதமர்",
+   "மத்திய உள்துறை அமைச்சர்",
+   "குடியரசுத் தலைவர்",
+   "அமைச்சரவைச் செயலர்"
+  ],
+  "o_en": [
+   "Prime Minister",
+   "Union Home Minister",
+   "President",
+   "Cabinet Secretary"
+  ],
+  "ans": "A",
+  "exp_en": "The Prime Minister is the ex-officio Chairperson of NDMA; at State level the Chief Minister heads the SDMA. The Cabinet Secretary heads the National Crisis Management Committee.",
+  "exp_ta": "NDMA-வின் பதவிவழித் தலைவர் பிரதமர்; மாநில அளவில் முதலமைச்சர் SDMA-வின் தலைவர். அமைச்சரவைச் செயலர் தேசிய நெருக்கடி மேலாண்மைக் குழுவின் தலைவர்."
+ }
+]

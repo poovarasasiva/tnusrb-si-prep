@@ -1,0 +1,482 @@
+[
+{
+"n": 41,
+"subject": "History",
+"topic": "Vijayanagar empire",
+"diff": "E",
+"type": "factual",
+"q_ta": "கி.பி. 1336-இல் விஜயநகரப் பேரரசை நிறுவியவர்கள்",
+"q_en": "The Vijayanagar empire was founded in 1336 CE by",
+"o_ta": [
+"ஹரிஹரர், புக்கர்",
+"கிருஷ்ணதேவராயர்",
+"முதலாம், இரண்டாம் தேவராயர்",
+"ஹசன் கங்கு"
+],
+"o_en": [
+"Harihara and Bukka",
+"Krishnadevaraya",
+"Devaraya I and Devaraya II",
+"Hasan Gangu"
+],
+"ans": "A",
+"exp_en": "Harihara and Bukka of the Sangama dynasty founded Vijayanagar in 1336. Hasan Gangu founded the rival Bahmani kingdom (1347); Krishnadevaraya was the greatest Tuluva ruler.",
+"exp_ta": "சங்கம வம்சத்தின் ஹரிஹரர், புக்கர் 1336-இல் விஜயநகரை நிறுவினர். ஹசன் கங்கு பாமினி அரசை (1347) நிறுவினார்; கிருஷ்ணதேவராயர் துளுவ வம்சப் பேரரசர்."
+},
+{
+"n": 42,
+"subject": "Geography",
+"topic": "Fluvial landforms",
+"diff": "E",
+"type": "factual",
+"q_ta": "குதிரைக் குளம்பு ஏரி (Ox-bow lake) எதனால் உருவாகிறது?",
+"q_en": "An ox-bow lake is formed by",
+"o_ta": [
+"பனியாறுகள்",
+"ஆறுகள்",
+"காற்று",
+"கடல் அலைகள்"
+],
+"o_en": [
+"glaciers",
+"rivers",
+"wind",
+"sea waves"
+],
+"ans": "B",
+"exp_en": "When a river's meander loop is cut off in its middle/lower course, the abandoned loop becomes an ox-bow lake.",
+"exp_ta": "ஆற்றின் மத்திய/கீழ்ப் பகுதியில் வளைவு (மியாண்டர்) துண்டிக்கப்படும்போது, கைவிடப்பட்ட வளைவு குதிரைக் குளம்பு ஏரியாகிறது."
+},
+{
+"n": 43,
+"subject": "Current Affairs",
+"topic": "Sports – FIFA World Cup 2026",
+"diff": "M",
+"type": "factual",
+"q_ta": "19 ஜூலை 2026 அன்று நடைபெற்ற FIFA உலகக் கோப்பை 2026 இறுதிப் போட்டியில் அர்ஜென்டினாவை வென்று கோப்பையைக் கைப்பற்றிய நாடு",
+"q_en": "Which country won the FIFA World Cup 2026, defeating Argentina in the final on 19 July 2026?",
+"o_ta": [
+"பிரான்ஸ்",
+"ஜெர்மனி",
+"ஸ்பெயின்",
+"பிரேசில்"
+],
+"o_en": [
+"France",
+"Germany",
+"Spain",
+"Brazil"
+],
+"ans": "C",
+"exp_en": "Spain beat Argentina 1–0 after extra time at MetLife Stadium, New Jersey (USA). It was Spain's second World Cup title after 2010. The 2026 edition was co-hosted by the USA, Canada and Mexico.",
+"exp_ta": "நியூ ஜெர்சி மெட்லைஃப் அரங்கில் கூடுதல் நேரத்தில் ஸ்பெயின் அர்ஜென்டினாவை 1–0 என வென்றது; 2010-க்குப் பின் இது ஸ்பெயினின் இரண்டாவது கோப்பை. போட்டியை அமெரிக்கா, கனடா, மெக்சிகோ இணைந்து நடத்தின."
+},
+{
+"n": 44,
+"subject": "Polity",
+"topic": "Fundamental Rights during emergency",
+"diff": "H",
+"type": "conceptual",
+"q_ta": "தேசிய நெருக்கடி நிலையின்போதும் நிறுத்தி வைக்க முடியாத அடிப்படை உரிமைகள் எவை?",
+"q_en": "Which Fundamental Rights cannot be suspended even during a National Emergency?",
+"o_ta": [
+"உறுப்புகள் 19, 21",
+"உறுப்புகள் 14, 21",
+"உறுப்புகள் 20, 22",
+"உறுப்புகள் 20, 21"
+],
+"o_en": [
+"Articles 19 and 21",
+"Articles 14 and 21",
+"Articles 20 and 22",
+"Articles 20 and 21"
+],
+"ans": "D",
+"exp_en": "After the 44th Amendment (1978), the enforcement of Articles 20 and 21 cannot be suspended under Article 359. Article 19 is automatically suspended during an emergency declared on grounds of war or external aggression.",
+"exp_ta": "44-ஆவது திருத்தத்துக்குப் பின் (1978), உறுப்பு 359-இன் கீழ் உறுப்புகள் 20, 21-இன் செயலாக்கத்தை நிறுத்த முடியாது. போர்/வெளிநாட்டு ஆக்கிரமிப்பு காரணமான நெருக்கடியில் உறுப்பு 19 தானாக நிறுத்தப்படும்."
+},
+{
+"n": 45,
+"subject": "Chemistry",
+"topic": "Atomic structure – electron shells",
+"diff": "M",
+"type": "numerical",
+"q_ta": "ஒரு அணுவின் M கூட்டில் (n = 3) இடம்பெறக்கூடிய அதிகபட்ச எலக்ட்ரான்களின் எண்ணிக்கை",
+"q_en": "The maximum number of electrons that the M shell (n = 3) of an atom can hold is",
+"o_ta": [
+"8",
+"18",
+"32",
+"2"
+],
+"o_en": [
+"8",
+"18",
+"32",
+"2"
+],
+"ans": "B",
+"exp_en": "Maximum electrons in a shell = 2n² = 2 × 3² = 18. The common trap is 8, which is the octet in the outermost shell, not the capacity of the M shell.",
+"exp_ta": "ஒரு கூட்டின் அதிகபட்ச எலக்ட்ரான்கள் = 2n² = 2 × 9 = 18. 8 என்பது வெளிக்கூட்டு எண்ம விதி; M கூட்டின் கொள்ளளவு அல்ல."
+},
+{
+"n": 46,
+"subject": "History",
+"topic": "Mughal-era battles",
+"diff": "H",
+"type": "match",
+"q_ta": "பொருத்துக (போர் – ஆண்டு):\na) கான்வா போர் – 1) 1576\nb) சௌசா போர் – 2) 1556\nc) இரண்டாம் பானிப்பட் போர் – 3) 1539\nd) ஹல்திகாட்டி போர் – 4) 1527",
+"q_en": "Match the battle with its year:\na) Battle of Khanwa – 1) 1576\nb) Battle of Chausa – 2) 1556\nc) Second Battle of Panipat – 3) 1539\nd) Battle of Haldighati – 4) 1527",
+"o_ta": [
+"a-4, b-2, c-3, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2"
+],
+"o_en": [
+"a-4, b-2, c-3, d-1",
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2"
+],
+"ans": "C",
+"exp_en": "Khanwa 1527 (Babur vs Rana Sanga); Chausa 1539 (Sher Shah defeated Humayun); Second Panipat 1556 (Akbar's forces vs Hemu); Haldighati 1576 (Mughals vs Maharana Pratap).",
+"exp_ta": "கான்வா 1527 (பாபர் – ராணா சங்கா); சௌசா 1539 (ஷெர்ஷா ஹுமாயூனை வென்றார்); இரண்டாம் பானிப்பட் 1556 (அக்பர் படை – ஹேமு); ஹல்திகாட்டி 1576 (முகலாயர் – மகாராணா பிரதாப்)."
+},
+{
+"n": 47,
+"subject": "Biology",
+"topic": "Plant physiology – plant hormones",
+"diff": "H",
+"type": "match",
+"q_ta": "பொருத்துக (தாவர ஹார்மோன் – பணி):\na) ஆக்சின் – 1) இலைத்துளை மூடல், உறக்கநிலை\nb) ஜிப்ரல்லின் – 2) செல் பகுப்பு\nc) சைட்டோகைனின் – 3) நுனி ஆதிக்கம்\nd) அப்சிசிக் அமிலம் – 4) தண்டு நீட்சி (போல்டிங்)",
+"q_en": "Match the plant hormone with its function:\na) Auxin – 1) Closure of stomata, dormancy\nb) Gibberellin – 2) Cell division\nc) Cytokinin – 3) Apical dominance\nd) Abscisic acid – 4) Stem elongation (bolting)",
+"o_ta": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-3, b-2, c-4, d-1",
+"a-2, b-4, c-3, d-1"
+],
+"o_en": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-2, d-1",
+"a-3, b-2, c-4, d-1",
+"a-2, b-4, c-3, d-1"
+],
+"ans": "A",
+"exp_en": "Auxin – apical dominance; gibberellin – stem elongation/bolting; cytokinin – cell division; abscisic acid (stress hormone) – stomatal closure and dormancy.",
+"exp_ta": "ஆக்சின் – நுனி ஆதிக்கம்; ஜிப்ரல்லின் – தண்டு நீட்சி; சைட்டோகைனின் – செல் பகுப்பு; அப்சிசிக் அமிலம் (அழுத்த ஹார்மோன்) – இலைத்துளை மூடல், உறக்கநிலை."
+},
+{
+"n": 48,
+"subject": "Polity",
+"topic": "Fundamental Rights – minorities",
+"diff": "M",
+"type": "factual",
+"q_ta": "சிறுபான்மையினர் தங்களுக்கான கல்வி நிறுவனங்களை நிறுவி நிர்வகிக்கும் உரிமையை வழங்கும் உறுப்பு",
+"q_en": "Which Article gives minorities the right to establish and administer educational institutions of their choice?",
+"o_ta": [
+"உறுப்பு 28",
+"உறுப்பு 29",
+"உறுப்பு 32",
+"உறுப்பு 30"
+],
+"o_en": [
+"Article 28",
+"Article 29",
+"Article 32",
+"Article 30"
+],
+"ans": "D",
+"exp_en": "Article 30(1) gives religious and linguistic minorities this right. Article 29 protects the language, script and culture of any section of citizens; Article 28 deals with religious instruction in institutions.",
+"exp_ta": "உறுப்பு 30(1) சமய, மொழிச் சிறுபான்மையினருக்கு இந்த உரிமையை வழங்குகிறது. உறுப்பு 29 மொழி, எழுத்து, பண்பாட்டைப் பாதுகாக்கிறது; உறுப்பு 28 கல்வி நிறுவனங்களில் சமய போதனை பற்றியது."
+},
+{
+"n": 49,
+"subject": "Geography",
+"topic": "Volcanoes – Ring of Fire",
+"diff": "E",
+"type": "factual",
+"q_ta": "'நெருப்பு வளையம்' (Ring of Fire) எந்தப் பெருங்கடலைச் சுற்றி அமைந்துள்ளது?",
+"q_en": "The 'Ring of Fire' surrounds which ocean?",
+"o_ta": [
+"அட்லாண்டிக் பெருங்கடல்",
+"இந்தியப் பெருங்கடல்",
+"பசிபிக் பெருங்கடல்",
+"ஆர்க்டிக் பெருங்கடல்"
+],
+"o_en": [
+"Atlantic Ocean",
+"Indian Ocean",
+"Pacific Ocean",
+"Arctic Ocean"
+],
+"ans": "C",
+"exp_en": "The circum-Pacific belt has most of the world's active volcanoes and earthquakes because of subducting plate margins around the Pacific.",
+"exp_ta": "பசிபிக்கைச் சுற்றியுள்ள புவித்தட்டு எல்லைகளில் தட்டுகள் கீழிறங்குவதால், உலகின் பெரும்பாலான செயல்படும் எரிமலைகளும் நிலநடுக்கங்களும் இங்கு உள்ளன."
+},
+{
+"n": 50,
+"subject": "Physics",
+"topic": "Motion – uniform circular motion",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "சீரான வட்ட இயக்கத்தில் மாறாமல் இருப்பது எது?",
+"q_en": "In uniform circular motion, which of the following remains constant?",
+"o_ta": [
+"திசைவேகம்",
+"வேகம் (speed)",
+"முடுக்க வெக்டர்",
+"இயக்கத்தின் திசை"
+],
+"o_en": [
+"Velocity",
+"Speed",
+"Acceleration vector",
+"Direction of motion"
+],
+"ans": "B",
+"exp_en": "The magnitude of velocity (speed) is constant, but the direction keeps changing, so velocity changes and there is a centripetal acceleration whose direction also keeps changing.",
+"exp_ta": "வேகத்தின் அளவு மாறாது; ஆனால் திசை தொடர்ந்து மாறுவதால் திசைவேகம் மாறுகிறது. மையநோக்கு முடுக்கத்தின் திசையும் மாறிக்கொண்டே இருக்கும்."
+},
+{
+"n": 51,
+"subject": "History",
+"topic": "Revolt of 1857 – leaders",
+"diff": "M",
+"type": "match",
+"q_ta": "பொருத்துக (1857 புரட்சி மையம் – தலைவர்):\na) கான்பூர் – 1) பேகம் ஹஸ்ரத் மஹால்\nb) ஜான்சி – 2) குன்வர் சிங்\nc) லக்னோ – 3) நானா சாகிப்\nd) ஜகதீஷ்பூர் (பீகார்) – 4) ராணி லட்சுமிபாய்",
+"q_en": "Match the centre of the 1857 revolt with its leader:\na) Kanpur – 1) Begum Hazrat Mahal\nb) Jhansi – 2) Kunwar Singh\nc) Lucknow – 3) Nana Saheb\nd) Jagdishpur (Bihar) – 4) Rani Lakshmibai",
+"o_ta": [
+"a-3, b-1, c-4, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-1, d-2"
+],
+"o_en": [
+"a-3, b-1, c-4, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-1, d-2"
+],
+"ans": "D",
+"exp_en": "Kanpur – Nana Saheb; Jhansi – Rani Lakshmibai; Lucknow – Begum Hazrat Mahal; Jagdishpur – Kunwar Singh.",
+"exp_ta": "கான்பூர் – நானா சாகிப்; ஜான்சி – ராணி லட்சுமிபாய்; லக்னோ – பேகம் ஹஸ்ரத் மஹால்; ஜகதீஷ்பூர் – குன்வர் சிங்."
+},
+{
+"n": 52,
+"subject": "Diet & Nutrition",
+"topic": "Protein deficiency",
+"diff": "E",
+"type": "factual",
+"q_ta": "குவாஷியோர்கர் நோய் எதன் குறைபாட்டால் ஏற்படுகிறது?",
+"q_en": "Kwashiorkor is caused by the deficiency of",
+"o_ta": [
+"புரதம்",
+"இரும்பு",
+"அயோடின்",
+"வைட்டமின் A"
+],
+"o_en": [
+"protein",
+"iron",
+"iodine",
+"vitamin A"
+],
+"ans": "A",
+"exp_en": "Kwashiorkor is protein deficiency in children (swollen belly, oedema). Marasmus is deficiency of both protein and calories. Iodine – goitre; iron – anaemia.",
+"exp_ta": "குவாஷியோர்கர் – குழந்தைகளில் புரதக் குறைபாடு (வீங்கிய வயிறு, நீர்க்கோவை). மராஸ்மஸ் – புரதம், கலோரி இரண்டின் குறைபாடு. அயோடின் – முன்கழுத்துக் கழலை; இரும்பு – இரத்தசோகை."
+},
+{
+"n": 53,
+"subject": "Polity",
+"topic": "Constitutional bodies – Articles",
+"diff": "M",
+"type": "match",
+"q_ta": "பொருத்துக (அமைப்பு – உறுப்பு):\na) தேர்தல் ஆணையம் – 1) உறுப்பு 280\nb) தலைமைக் கணக்குத் தணிக்கையாளர் (CAG) – 2) உறுப்பு 315\nc) நிதி ஆணையம் – 3) உறுப்பு 324\nd) ஒன்றிய அரசுப் பணியாளர் தேர்வாணையம் (UPSC) – 4) உறுப்பு 148",
+"q_en": "Match the body with its Article:\na) Election Commission – 1) Article 280\nb) Comptroller and Auditor General – 2) Article 315\nc) Finance Commission – 3) Article 324\nd) Union Public Service Commission – 4) Article 148",
+"o_ta": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-1, d-2",
+"a-3, b-1, c-4, d-2",
+"a-2, b-4, c-1, d-3"
+],
+"o_en": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-1, d-2",
+"a-3, b-1, c-4, d-2",
+"a-2, b-4, c-1, d-3"
+],
+"ans": "B",
+"exp_en": "Election Commission – Art. 324; CAG – Art. 148; Finance Commission – Art. 280; UPSC – Art. 315.",
+"exp_ta": "தேர்தல் ஆணையம் – 324; CAG – 148; நிதி ஆணையம் – 280; UPSC – 315."
+},
+{
+"n": 54,
+"subject": "Current Affairs",
+"topic": "Chief Justice of India",
+"diff": "M",
+"type": "statement",
+"q_ta": "24 நவம்பர் 2025 அன்று பதவியேற்ற நீதிபதி சூர்யகாந்த் பற்றிய பின்வரும் கூற்றுகளைக் கவனி:\n1. அவர் இந்தியாவின் 53-ஆவது தலைமை நீதிபதி.\n2. அவர் பி.ஆர். கவாய்க்குப் பின் பதவியேற்றார்.\n3. அவர் உறுப்பு 124(2)-இன் கீழ் குடியரசுத் தலைவரால் நியமிக்கப்பட்டார்.\nசரியானவை எவை?",
+"q_en": "Consider the following about Justice Surya Kant, who took oath on 24 November 2025:\n1. He is the 53rd Chief Justice of India.\n2. He succeeded B.R. Gavai.\n3. He was appointed by the President under Article 124(2).\nWhich of these are correct?",
+"o_ta": [
+"1, 2 மட்டும்",
+"2, 3 மட்டும்",
+"1, 2, 3 அனைத்தும்",
+"1, 3 மட்டும்"
+],
+"o_en": [
+"1 and 2 only",
+"2 and 3 only",
+"1, 2 and 3",
+"1 and 3 only"
+],
+"ans": "C",
+"exp_en": "All three are correct. President Droupadi Murmu administered the oath at Rashtrapati Bhavan; Supreme Court judges are appointed under Article 124(2). His tenure runs till 9 February 2027.",
+"exp_ta": "மூன்றும் சரி. குடியரசுத் தலைவர் திரௌபதி முர்மு ராஷ்டிரபதி பவனில் பதவிப் பிரமாணம் செய்து வைத்தார்; உச்சநீதிமன்ற நீதிபதிகள் உறுப்பு 124(2)-இன் கீழ் நியமிக்கப்படுகின்றனர். பதவிக்காலம் 9 பிப்ரவரி 2027 வரை."
+},
+{
+"n": 55,
+"subject": "Environment",
+"topic": "Biomagnification",
+"diff": "M",
+"type": "statement",
+"q_ta": "கூற்று I: உயிரிப் பெருக்கத்தில் (Biomagnification) மாசுப்பொருளின் செறிவு உயர் உணவூட்ட நிலைகளில் குறைகிறது.\nகூற்று II: DDT என்பது மட்காத பூச்சிக்கொல்லி; அது உயிரினங்களின் கொழுப்புத் திசுக்களில் சேர்கிறது.",
+"q_en": "Statement I: In biomagnification, the concentration of a pollutant decreases at higher trophic levels.\nStatement II: DDT is a non-biodegradable pesticide that accumulates in fatty tissues of organisms.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+],
+"ans": "B",
+"exp_en": "In biomagnification the concentration INCREASES at each higher trophic level (top predators such as fish-eating birds have the most), so I is wrong. II is correct.",
+"exp_ta": "உயிரிப் பெருக்கத்தில் ஒவ்வொரு உயர் உணவூட்ட நிலையிலும் செறிவு அதிகரிக்கிறது (உச்ச ஊனுண்ணிகளில் மிக அதிகம்); எனவே I தவறு. II சரி."
+},
+{
+"n": 56,
+"subject": "History",
+"topic": "Governors-General and policies",
+"diff": "M",
+"type": "wrong-pair",
+"q_ta": "பின்வரும் தலைமை ஆளுநர் – கொள்கை/சீர்திருத்த இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+"q_en": "Which of the following Governor-General – policy/reform pairs is wrongly matched?",
+"o_ta": [
+"அவகாசியிலிக் கொள்கை – லிட்டன் பிரபு",
+"துணைப்படைத் திட்டம் – வெல்லஸ்லி பிரபு",
+"நிலையான நிலவரித் திட்டம் – காரன்வாலிஸ் பிரபு",
+"சதி ஒழிப்பு – வில்லியம் பெண்டிங்க் பிரபு"
+],
+"o_en": [
+"Doctrine of Lapse – Lord Lytton",
+"Subsidiary Alliance – Lord Wellesley",
+"Permanent Settlement – Lord Cornwallis",
+"Abolition of Sati – Lord William Bentinck"
+],
+"ans": "A",
+"exp_en": "Option A is the wrong pair: the Doctrine of Lapse was applied by Lord Dalhousie (1848–56), not Lytton, annexing Satara, Jhansi, Nagpur, etc. Lytton is linked with the Vernacular Press Act (1878). B, C and D are correct pairs.",
+"exp_ta": "A தவறான இணை: அவகாசியிலிக் கொள்கையைச் செயல்படுத்தியவர் டல்ஹௌசி பிரபு (1848–56), லிட்டன் அல்ல – சதாரா, ஜான்சி, நாக்பூர் இணைப்பு. லிட்டன் – வட்டார மொழிப் பத்திரிகைச் சட்டம் (1878). B, C, D சரியான இணைகள்."
+},
+{
+"n": 57,
+"subject": "Geography",
+"topic": "Peninsular India – peaks",
+"diff": "E",
+"type": "factual",
+"q_ta": "தென்னிந்தியாவின் மிக உயர்ந்த சிகரம் எது?",
+"q_en": "Which is the highest peak in South India?",
+"o_ta": [
+"தொட்டபெட்டா",
+"மகேந்திரகிரி",
+"அகத்தியமலை",
+"ஆனைமுடி"
+],
+"o_en": [
+"Doddabetta",
+"Mahendragiri",
+"Agasthyamalai",
+"Anamudi"
+],
+"ans": "D",
+"exp_en": "Anamudi (about 2,695 m) in the Anaimalai hills of Kerala is the highest peak of South India. Doddabetta (about 2,637 m) in the Nilgiris is the highest in Tamil Nadu.",
+"exp_ta": "கேரளத்தின் ஆனைமலைக் குன்றுகளில் உள்ள ஆனைமுடி (சுமார் 2,695 மீ) தென்னிந்தியாவின் மிக உயர்ந்த சிகரம். நீலகிரியில் உள்ள தொட்டபெட்டா (சுமார் 2,637 மீ) தமிழ்நாட்டின் உயர்ந்த சிகரம்."
+},
+{
+"n": 58,
+"subject": "Physics",
+"topic": "Motion – free fall",
+"diff": "M",
+"type": "numerical",
+"q_ta": "45 மீ உயரத்திலிருந்து ஒரு கல் கீழே விடப்படுகிறது. அது தரையை அடைய எடுக்கும் நேரம் (g = 10 மீ/வி²)",
+"q_en": "A stone is dropped from a height of 45 m. The time it takes to reach the ground is (g = 10 m/s²)",
+"o_ta": [
+"3 வி",
+"4.5 வி",
+"9 வி",
+"2 வி"
+],
+"o_en": [
+"3 s",
+"4.5 s",
+"9 s",
+"2 s"
+],
+"ans": "A",
+"exp_en": "h = ½gt² → 45 = 5t² → t² = 9 → t = 3 s. 4.5 s comes from wrongly using h = gt.",
+"exp_ta": "h = ½gt² → 45 = 5t² → t² = 9 → t = 3 வினாடி. 4.5 வி என்பது h = gt எனத் தவறாகக் கொள்வதால் வரும்."
+},
+{
+"n": 59,
+"subject": "Misc",
+"topic": "Emergency helplines",
+"diff": "E",
+"type": "factual",
+"q_ta": "இந்தியா முழுவதும் காவல், தீயணைப்பு, மருத்துவ உதவிகளுக்கான ஒருங்கிணைந்த அவசர உதவி எண் (ERSS)",
+"q_en": "The single pan-India emergency number (ERSS) for police, fire and medical help is",
+"o_ta": [
+"100",
+"108",
+"1098",
+"112"
+],
+"o_en": [
+"100",
+"108",
+"1098",
+"112"
+],
+"ans": "D",
+"exp_en": "112 is the single emergency number under the Emergency Response Support System. 1098 is the child helpline; 108 is the ambulance service.",
+"exp_ta": "112 – அவசரகால உதவி ஆதரவு அமைப்பின் (ERSS) ஒருங்கிணைந்த எண். 1098 – குழந்தைகள் உதவி எண்; 108 – அவசர ஊர்தி."
+},
+{
+"n": 60,
+"subject": "Polity",
+"topic": "Finance Commission",
+"diff": "H",
+"type": "statement",
+"q_ta": "கூற்று I: உறுப்பு 280-இன் கீழ் ஐந்தாண்டுகளுக்கு ஒருமுறை குடியரசுத் தலைவர் நிதி ஆணையத்தை அமைக்கிறார்.\nகூற்று II: பதினாறாவது நிதி ஆணையத்தின் தலைவர் அரவிந்த் பனகாரியா.",
+"q_en": "Statement I: The Finance Commission is constituted by the President every five years under Article 280.\nStatement II: The Sixteenth Finance Commission was chaired by Arvind Panagariya.",
+"o_ta": [
+"I மட்டும் சரி",
+"II மட்டும் சரி",
+"I மற்றும் II இரண்டும் சரி",
+"I, II இரண்டும் தவறு"
+],
+"o_en": [
+"I only is correct",
+"II only is correct",
+"Both I and II are correct",
+"Both I and II are wrong"
+],
+"ans": "C",
+"exp_en": "Both are correct. The Finance Commission (chairman + 4 members) recommends sharing of taxes between the Union and the States. The 16th Finance Commission, constituted in December 2023, was headed by Arvind Panagariya.",
+"exp_ta": "இரண்டும் சரி. நிதி ஆணையம் (தலைவர் + 4 உறுப்பினர்கள்) ஒன்றிய–மாநில வரிப் பகிர்வைப் பரிந்துரைக்கிறது. டிசம்பர் 2023-இல் அமைக்கப்பட்ட 16-ஆவது நிதி ஆணையத்தின் தலைவர் அரவிந்த் பனகாரியா."
+}
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – எட்டுத்தொகை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "எட்டுத்தொகை நூல்களுள் புறப்பொருள் பற்றியவை –",
+  "q_en": "Which Eṭṭuttokai works deal with puṟam (war, valour, kings)?",
+  "o_ta": [
+   "பதிற்றுப்பத்து, கலித்தொகை",
+   "ஐங்குறுநூறு, புறநானூறு",
+   "புறநானூறு, பதிற்றுப்பத்து",
+   "புறநானூறு, பரிபாடல்"
+  ],
+  "o_en": [
+   "Patiṟṟuppattu, Kalittokai",
+   "Aiṅkuṟunūṟu, Puṟanāṉūṟu",
+   "Puṟanāṉūṟu, Patiṟṟuppattu",
+   "Puṟanāṉūṟu, Paripāṭal"
+  ],
+  "ans": "C",
+  "exp_en": "Puṟanāṉūṟu and Patiṟṟuppattu are puṟam; Paripāṭal mixes akam and puṟam; the other five are akam.",
+  "exp_ta": "எட்டுத்தொகையில் புறநானூறு, பதிற்றுப்பத்து – புறம்; பரிபாடல் – அகமும் புறமும்; மற்ற ஐந்தும் அகம்."
+ },
+ {
+  "n": 42,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – புறநானூறு",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "\"உண்டால் அம்ம இவ்வுலகம்\" எனத் தொடங்கும் புறநானூற்றுப் பாடலைப் பாடியவர் –",
+  "q_en": "Who sang the Puṟanāṉūṟu poem beginning 'uṇṭāl amma ivvulakam'?",
+  "o_ta": [
+   "கடலுள் மாய்ந்த இளம்பெருவழுதி",
+   "கணியன் பூங்குன்றனார்",
+   "பிசிராந்தையார்",
+   "ஔவையார்"
+  ],
+  "o_en": [
+   "Kaṭaluḷ Māynta Iḷamperuvaḻuti",
+   "Kaṇiyaṉ Pūṅkuṉṟaṉār",
+   "Piciṟāntaiyār",
+   "Auvaiyār"
+  ],
+  "ans": "A",
+  "exp_en": "This poem (the world survives because of those who live for others) is by Kaṭaluḷ Māynta Iḷamperuvaḻuti; 'yātum ūrē' is Kaṇiyaṉ Pūṅkuṉṟaṉār's.",
+  "exp_ta": "பிறர்க்கென வாழும் பெருந்தகையோரால்தான் உலகம் நிலைபெறுகிறது எனக் கூறும் இப்பாடல் கடலுள் மாய்ந்த இளம்பெருவழுதி பாடியது. 'யாதும் ஊரே' – கணியன் பூங்குன்றனார்."
+ },
+ {
+  "n": 43,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – குறுந்தொகை",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "\"நிலத்தினும் பெரிதே வானினும் உயர்ந்தன்று\" – இவ்வடி இடம்பெறும் நூல் –",
+  "q_en": "The line 'nilattiṉum peritē vāṉiṉum uyarntaṉṟu' is from –",
+  "o_ta": [
+   "ஐங்குறுநூறு",
+   "குறுந்தொகை",
+   "நற்றிணை",
+   "அகநானூறு"
+  ],
+  "o_en": [
+   "Aiṅkuṟunūṟu",
+   "Kuṟuntokai",
+   "Naṟṟiṇai",
+   "Akanāṉūṟu"
+  ],
+  "ans": "B",
+  "exp_en": "This Kuṟuntokai poem by Tēvakulattār says the heroine's love is vaster than the earth, higher than the sky, deeper than the sea.",
+  "exp_ta": "தலைவனோடு கொண்ட நட்பு நிலத்தைவிடப் பெரியது, வானைவிட உயர்ந்தது, கடலைவிட ஆழமானது எனக் கூறும் இப்பாடல் குறுந்தொகையில் (தேவகுலத்தார்) உள்ளது."
+ },
+ {
+  "n": 44,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பத்துப்பாட்டு",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று 1: பத்துப்பாட்டு நூல்களுள் மிகச் சிறியது முல்லைப்பாட்டு.\nகூற்று 2: பத்துப்பாட்டு நூல்களுள் மிகப் பெரியது மதுரைக்காஞ்சி.",
+  "q_en": "Statement 1: Mullaippāṭṭu is the shortest of the Pattuppāṭṭu. Statement 2: Maturaikkāñci is the longest.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் தவறு",
+   "இரண்டும் சரி"
+  ],
+  "o_en": [
+   "Only statement 1 is true",
+   "Only statement 2 is true",
+   "Both statements are false",
+   "Both statements are true"
+  ],
+  "ans": "D",
+  "exp_en": "Mullaippāṭṭu (103 lines) is the shortest and Maturaikkāñci (782 lines) the longest. Both true.",
+  "exp_ta": "முல்லைப்பாட்டு 103 அடிகள் – மிகச் சிறியது; மதுரைக்காஞ்சி 782 அடிகள் – மிகப் பெரியது. இரண்டும் சரி."
+ },
+ {
+  "n": 45,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பத்துப்பாட்டு ஆசிரியர்கள்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "பத்துப்பாட்டில் நக்கீரர் இயற்றிய இரு நூல்கள் –",
+  "q_en": "Which two Pattuppāṭṭu works were composed by Nakkīrar?",
+  "o_ta": [
+   "திருமுருகாற்றுப்படை, நெடுநல்வாடை",
+   "குறிஞ்சிப்பாட்டு, முல்லைப்பாட்டு",
+   "பட்டினப்பாலை, பெரும்பாணாற்றுப்படை",
+   "மதுரைக்காஞ்சி, நெடுநல்வாடை"
+  ],
+  "o_en": [
+   "Tirumurukāṟṟuppaṭai, Neṭunalvāṭai",
+   "Kuṟiñcippāṭṭu, Mullaippāṭṭu",
+   "Paṭṭiṉappālai, Perumpāṇāṟṟuppaṭai",
+   "Maturaikkāñci, Neṭunalvāṭai"
+  ],
+  "ans": "A",
+  "exp_en": "Nakkīrar wrote both. Paṭṭiṉappālai and Perumpāṇāṟṟuppaṭai are both by Kaṭiyalūr Uruttiraṅkaṇṇaṉār (the pair-trap); Maturaikkāñci is by Māṅkuṭi Marutaṉār.",
+  "exp_ta": "நக்கீரர் – திருமுருகாற்றுப்படை, நெடுநல்வாடை. பட்டினப்பாலை, பெரும்பாணாற்றுப்படை – கடியலூர் உருத்திரங்கண்ணனார்; மதுரைக்காஞ்சி – மாங்குடி மருதனார்."
+ },
+ {
+  "n": 46,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – ஐஞ்சிறுங்காப்பியம்",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஐஞ்சிறுங்காப்பியங்களுள் சேராதது எது?",
+  "q_en": "Which is NOT one of the five minor epics?",
+  "o_ta": [
+   "உதயணகுமார காவியம்",
+   "வளையாபதி",
+   "யசோதர காவியம்",
+   "நாககுமார காவியம்"
+  ],
+  "o_en": [
+   "Utayaṇakumāra kāviyam",
+   "Vaḷaiyāpati",
+   "Yacōtara kāviyam",
+   "Nākakumāra kāviyam"
+  ],
+  "ans": "B",
+  "exp_en": "Vaḷaiyāpati is a major epic. The minor five: Yacōtara, Nākakumāra, Utayaṇakumāra kāviyams, Nīlakēci and Cūḷāmaṇi.",
+  "exp_ta": "வளையாபதி ஐம்பெருங்காப்பியங்களுள் ஒன்று. ஐஞ்சிறுங்காப்பியங்கள்: யசோதர காவியம், நாககுமார காவியம், உதயணகுமார காவியம், நீலகேசி, சூளாமணி."
+ },
+ {
+  "n": 47,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – சீவகசிந்தாமணி",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: சீவகசிந்தாமணிக்கு 'மணநூல்' என்ற பெயரும் உண்டு.\nகூற்று 2: சீவகசிந்தாமணியை இயற்றியவர் தோலாமொழித்தேவர்.",
+  "q_en": "Statement 1: Cīvakacintāmaṇi is also called 'Maṇanūl'. Statement 2: It was written by Tōlāmoḻittēvar.",
+  "o_ta": [
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு",
+   "கூற்று 1 மட்டும் சரி"
+  ],
+  "o_en": [
+   "Only statement 2 is true",
+   "Both statements are true",
+   "Both statements are false",
+   "Only statement 1 is true"
+  ],
+  "ans": "D",
+  "exp_en": "Called Maṇanūl as Cīvakaṉ marries eight times (true). Its author is Tiruttakkatēvar; Tōlāmoḻittēvar wrote Cūḷāmaṇi.",
+  "exp_ta": "சீவகன் எட்டு மணம் புரிந்ததால் 'மணநூல்' எனப்படும் – சரி. இதனை இயற்றியவர் திருத்தக்கதேவர்; தோலாமொழித்தேவர் சூளாமணியின் ஆசிரியர்."
+ },
+ {
+  "n": 48,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – நூல், ஆசிரியர்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\nஅ) மணிமேகலை – 1. நாதகுத்தனார்\nஆ) சூளாமணி – 2. திருத்தக்கதேவர்\nஇ) குண்டலகேசி – 3. சீத்தலைச் சாத்தனார்\nஈ) சீவகசிந்தாமணி – 4. தோலாமொழித்தேவர்",
+  "q_en": "Match the epic with its author: a) Maṇimēkalai b) Cūḷāmaṇi c) Kuṇṭalakēci d) Cīvakacintāmaṇi – 1. Nātakuttaṉār 2. Tiruttakkatēvar 3. Cīttalaic Cāttaṉār 4. Tōlāmoḻittēvar",
+  "o_ta": [
+   "அ-3, ஆ-4, இ-1, ஈ-2",
+   "அ-3, ஆ-2, இ-1, ஈ-4",
+   "அ-1, ஆ-4, இ-3, ஈ-2",
+   "அ-3, ஆ-4, இ-2, ஈ-1"
+  ],
+  "o_en": [
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-2, c-1, d-4",
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "ans": "A",
+  "exp_en": "Maṇimēkalai – Cīttalaic Cāttaṉār; Cūḷāmaṇi – Tōlāmoḻittēvar; Kuṇṭalakēci – Nātakuttaṉār; Cīvakacintāmaṇi – Tiruttakkatēvar.",
+  "exp_ta": "மணிமேகலை – சீத்தலைச் சாத்தனார்; சூளாமணி – தோலாமொழித்தேவர்; குண்டலகேசி – நாதகுத்தனார்; சீவகசிந்தாமணி – திருத்தக்கதேவர்."
+ },
+ {
+  "n": 49,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – கம்பராமாயணம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "கம்பர் தம் நூலுக்கு இட்ட பெயர் –",
+  "q_en": "What name did Kamban himself give to his Ramayana?",
+  "o_ta": [
+   "இராமசரிதம்",
+   "இராமாவதாரம்",
+   "இராமகாதை",
+   "கம்பநாடகம்"
+  ],
+  "o_en": [
+   "Irāmacaritam",
+   "Irāmāvatāram",
+   "Irāmakātai",
+   "Kampanāṭakam"
+  ],
+  "ans": "B",
+  "exp_en": "Kamban named it Irāmāvatāram; it later came to be called Kamparāmāyaṇam.",
+  "exp_ta": "கம்பர் தம் நூலுக்கு 'இராமாவதாரம்' எனப் பெயரிட்டார்; பின்னர் அது கம்பராமாயணம் என வழங்கலாயிற்று."
+ },
+ {
+  "n": 50,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – சிலப்பதிகாரம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'உரையிடையிட்ட பாட்டுடைச் செய்யுள்' எனப்படும் நூல் –",
+  "q_en": "Which work is called 'uraiyiṭaiyiṭṭa pāṭṭuṭaic ceyyuḷ' (verse interspersed with prose)?",
+  "o_ta": [
+   "மணிமேகலை",
+   "சீவகசிந்தாமணி",
+   "பெருங்கதை",
+   "சிலப்பதிகாரம்"
+  ],
+  "o_en": [
+   "Maṇimēkalai",
+   "Cīvakacintāmaṇi",
+   "Peruṅkatai",
+   "Cilappatikāram"
+  ],
+  "ans": "D",
+  "exp_en": "Cilappatikāram mixes prose passages with verse, hence the name.",
+  "exp_ta": "சிலப்பதிகாரம் பாடலுக்கு இடையே உரைநடையும் கொண்டுள்ளதால் 'உரையிடையிட்ட பாட்டுடைச் செய்யுள்' எனப்படுகிறது."
+ },
+ {
+  "n": 51,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – கலம்பகம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கலம்பக இலக்கியத்தின் உறுப்புகள் எத்தனை?",
+  "q_en": "How many components (uṟuppukaḷ) does a kalampakam have?",
+  "o_ta": [
+   "18",
+   "10",
+   "96",
+   "7"
+  ],
+  "o_en": [
+   "18",
+   "10",
+   "96",
+   "7"
+  ],
+  "ans": "A",
+  "exp_en": "Kalampakam mixes many metres and 18 components. 10 = piḷḷaittamiḻ stages, 96 = minor genres, 7 = women's ages in ulā.",
+  "exp_ta": "பல்வகைப் பாக்களும் பதினெட்டு உறுப்புகளும் கலந்து வருவது கலம்பகம். 10 – பிள்ளைத்தமிழ்ப் பருவங்கள்; 96 – சிற்றிலக்கிய வகைகள்; 7 – உலாவின் பருவ மகளிர்."
+ },
+ {
+  "n": 52,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – வகைகள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\nஅ) உலா – 1. பத்துப் பருவங்கள்\nஆ) அந்தாதி – 2. ஏழு பருவ மகளிர்\nஇ) பரணி – 3. ஆயிரம் யானைகளைப் போரில் கொன்ற வீரன்\nஈ) பிள்ளைத்தமிழ் – 4. ஒரு பாடலின் இறுதி அடுத்த பாடலின் தொடக்கம்",
+  "q_en": "Match the genre with its feature: a) ulā b) antāti c) paraṇi d) piḷḷaittamiḻ – 1. ten stages 2. women of seven ages 3. a hero who killed 1000 elephants in war 4. end of one verse begins the next",
+  "o_ta": [
+   "அ-1, ஆ-4, இ-3, ஈ-2",
+   "அ-2, ஆ-3, இ-4, ஈ-1",
+   "அ-4, ஆ-2, இ-3, ஈ-1",
+   "அ-2, ஆ-4, இ-3, ஈ-1"
+  ],
+  "o_en": [
+   "a-1, b-4, c-3, d-2",
+   "a-2, b-3, c-4, d-1",
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-3, d-1"
+  ],
+  "ans": "D",
+  "exp_en": "Ulā – women of seven ages; antāti – the end becomes the beginning; paraṇi – hero who killed 1000 elephants; piḷḷaittamiḻ – ten stages.",
+  "exp_ta": "உலா – பேதை முதல் பேரிளம்பெண் வரை ஏழு பருவ மகளிர்; அந்தாதி – அந்தம் ஆதியாதல்; பரணி – ஆயிரம் யானைகளை அமரில் வென்ற வீரனைப் பாடுவது; பிள்ளைத்தமிழ் – பத்துப் பருவங்கள்."
+ },
+ {
+  "n": 53,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – நந்திக்கலம்பகம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நந்திக்கலம்பகத்தின் பாட்டுடைத் தலைவன் –",
+  "q_en": "Who is the hero of Nantikkalampakam?",
+  "o_ta": [
+   "முதலாம் மகேந்திரவர்மன்",
+   "முதலாம் இராசராசன்",
+   "மூன்றாம் நந்திவர்மன்",
+   "இரண்டாம் நரசிம்மவர்மன்"
+  ],
+  "o_en": [
+   "Mahendravarman I",
+   "Rajaraja I",
+   "Nandivarman III",
+   "Narasimhavarman II"
+  ],
+  "ans": "C",
+  "exp_en": "Nantikkalampakam, the earliest kalampakam, praises the Pallava king Nandivarman III; its author is unknown.",
+  "exp_ta": "கலம்பக நூல்களுள் முதன்மையான நந்திக்கலம்பகம் பல்லவ மன்னன் மூன்றாம் நந்திவர்மனைப் பாடுகிறது; ஆசிரியர் பெயர் அறியப்படவில்லை."
+ },
+ {
+  "n": 54,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – பரணி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கலிங்கத்துப்பரணியின் ஆசிரியர் –",
+  "q_en": "Who wrote Kaliṅkattup Paraṇi?",
+  "o_ta": [
+   "கம்பர்",
+   "செயங்கொண்டார்",
+   "ஒட்டக்கூத்தர்",
+   "புகழேந்திப் புலவர்"
+  ],
+  "o_en": [
+   "Kampar",
+   "Ceyaṅkoṇṭār",
+   "Oṭṭakkūttar",
+   "Pukaḻēnti"
+  ],
+  "ans": "B",
+  "exp_en": "Ceyaṅkoṇṭār wrote Kaliṅkattup Paraṇi; Oṭṭakkūttar wrote a different paraṇi (Takkayākap Paraṇi).",
+  "exp_ta": "'பரணிக்கோர் செயங்கொண்டார்' – கலிங்கத்துப்பரணியை இயற்றியவர் செயங்கொண்டார். ஒட்டக்கூத்தர் இயற்றியது தக்கயாகப்பரணி."
+ },
+ {
+  "n": 55,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – தூது",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தூது இலக்கியம் பாடப்படும் பா வகை –",
+  "q_en": "In which metre is a tūtu (messenger) poem composed?",
+  "o_ta": [
+   "கலிவெண்பா",
+   "ஆசிரியப்பா",
+   "வஞ்சிப்பா",
+   "கட்டளைக் கலித்துறை"
+  ],
+  "o_en": [
+   "Kaliveṇpā",
+   "Āciriyappā",
+   "Vañcippā",
+   "Kaṭṭaḷaik kalittuṟai"
+  ],
+  "ans": "A",
+  "exp_en": "Tūtu (like ulā) is composed in kaliveṇpā; many antātis use kaṭṭaḷaik kalittuṟai.",
+  "exp_ta": "தூது இலக்கியம் கலிவெண்பாவால் பாடப்படும் (உலாவும் கலிவெண்பாவே). அந்தாதிகள் பல கட்டளைக் கலித்துறையில் அமையும்."
+ },
+ {
+  "n": 56,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – நிரப்புதல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "\"எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள்\n_______ காண்பது அறிவு\" – விடுபட்ட சொல்.",
+  "q_en": "Fill in the kural: 'epporuḷ yāryārvāyk kēṭpiṉum apporuḷ ____ kāṇpatu aṟivu'.",
+  "o_ta": [
+   "நுண்பொருள்",
+   "மெய்ப்பொருள்",
+   "மெய்ந்நூல்",
+   "மெய்யறிவு"
+  ],
+  "o_en": [
+   "nuṇporuḷ",
+   "meypporuḷ",
+   "meynnūl",
+   "meyyaṟivu"
+  ],
+  "ans": "B",
+  "exp_en": "Wisdom is seeing the true meaning (meypporuḷ) of whatever one hears, whoever says it (chapter: Aṟivuṭaimai).",
+  "exp_ta": "யார் கூறினாலும் அதன் மெய்ப்பொருளைக் காண்பதே அறிவு (அறிவுடைமை அதிகாரம்)."
+ },
+ {
+  "n": 57,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அமைப்பு",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: திருக்குறளின் பொருட்பாலில் 70 அதிகாரங்கள் உள்ளன.\nகூற்று 2: அறத்துப்பாலில் 40 அதிகாரங்கள் உள்ளன.",
+  "q_en": "Statement 1: Poruṭpāl has 70 chapters. Statement 2: Aṟattuppāl has 40 chapters.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only statement 1 is true",
+   "Only statement 2 is true",
+   "Both statements are true",
+   "Both statements are false"
+  ],
+  "ans": "A",
+  "exp_en": "Aṟam 38 + Poruḷ 70 + Iṉpam 25 = 133 chapters. Statement 2 is false.",
+  "exp_ta": "அறத்துப்பால் 38, பொருட்பால் 70, இன்பத்துப்பால் 25 – மொத்தம் 133 அதிகாரங்கள். எனவே கூற்று 2 தவறு."
+ },
+ {
+  "n": 58,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அதிகாரம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "\"தொட்டனைத் தூறும் மணற்கேணி மாந்தர்க்குக்\nகற்றனைத் தூறும் அறிவு\" – இக்குறள் இடம்பெறும் அதிகாரம்.",
+  "q_en": "The kural 'toṭṭaṉait tūṟum maṇaṟkēṇi…' belongs to which chapter?",
+  "o_ta": [
+   "அறிவுடைமை",
+   "கல்லாமை",
+   "கல்வி",
+   "கேள்வி"
+  ],
+  "o_en": [
+   "Aṟivuṭaimai (Wisdom)",
+   "Kallāmai (Ignorance)",
+   "Kalvi (Learning)",
+   "Kēḷvi (Listening)"
+  ],
+  "ans": "C",
+  "exp_en": "As water springs in proportion to digging, knowledge grows with learning – from the chapter Kalvi.",
+  "exp_ta": "தோண்டும் அளவுக்கு மணற்கேணியில் நீர் ஊறுவது போல, கற்கும் அளவுக்கு அறிவு ஊறும் – இது 'கல்வி' அதிகாரக் குறள்."
+ },
+ {
+  "n": 59,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – நிரப்புதல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "\"உடுக்கை இழந்தவன் கைபோல ஆங்கே\nஇடுக்கண் களைவதாம் _______\" – விடுபட்ட சொல்.",
+  "q_en": "Fill in: 'uṭukkai iḻantavaṉ kaipōla āṅkē iṭukkaṇ kaḷaivatām ____'.",
+  "o_ta": [
+   "பண்பு",
+   "உறவு",
+   "நட்பு",
+   "அன்பு"
+  ],
+  "o_en": [
+   "paṇpu (character)",
+   "uṟavu (kinship)",
+   "naṭpu (friendship)",
+   "aṉpu (love)"
+  ],
+  "ans": "C",
+  "exp_en": "Like the hand that instantly catches a slipping garment, friendship removes a friend's distress at once.",
+  "exp_ta": "நழுவும் ஆடையை உடனே கை பற்றுவது போல நண்பனின் துன்பத்தை உடனே களைவதே நட்பு."
+ },
+ {
+  "n": 60,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – மொழிபெயர்ப்பு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "திருக்குறளை இலத்தீன் மொழியில் மொழிபெயர்த்தவர் –",
+  "q_en": "Who translated the Tirukkuṟaḷ into Latin?",
+  "o_ta": [
+   "ஜி.யு. போப்",
+   "கால்டுவெல்",
+   "சீகன்பால்கு",
+   "வீரமாமுனிவர்"
+  ],
+  "o_en": [
+   "G.U. Pope",
+   "Caldwell",
+   "Ziegenbalg",
+   "Vīramāmuṉivar (Beschi)"
+  ],
+  "ans": "D",
+  "exp_en": "Beschi (Vīramāmuṉivar) rendered it into Latin; G.U. Pope translated it into English.",
+  "exp_ta": "வீரமாமுனிவர் அறத்துப்பால், பொருட்பாலை இலத்தீனில் மொழிபெயர்த்தார். ஜி.யு. போப் ஆங்கிலத்தில் மொழிபெயர்த்தார்."
+ }
+]

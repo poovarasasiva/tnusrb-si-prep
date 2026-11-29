@@ -1,0 +1,482 @@
+[
+{
+"n": 101,
+"subject": "Information Handling",
+"topic": "Data table – crime cases",
+"diff": "E",
+"type": "analytical",
+"q_ta": "எந்த ஆண்டில் மொத்த வழக்குகள் (திருட்டு + இணையக் குற்றம்) அதிகம்?\nஒரு மாவட்டத்தில் பதிவான வழக்குகள்:\nஆண்டு: 2021 | 2022 | 2023 | 2024 | 2025\nதிருட்டு: 120 | 150 | 135 | 160 | 180\nஇணையக் குற்றம்: 40 | 60 | 90 | 120 | 150",
+"q_en": "In which year were the total cases (theft + cyber crime) the highest?\nCases registered in a district:\nYear: 2021 | 2022 | 2023 | 2024 | 2025\nTheft: 120 | 150 | 135 | 160 | 180\nCyber crime: 40 | 60 | 90 | 120 | 150",
+"o_ta": [
+"2025",
+"2024",
+"2023",
+"2022"
+],
+"o_en": [
+"2025",
+"2024",
+"2023",
+"2022"
+],
+"ans": "A",
+"exp_en": "Totals: 160, 210, 225, 280, 330 – highest in 2025.",
+"exp_ta": "மொத்தம்: 160, 210, 225, 280, 330 – 2025-இல் அதிகம்."
+},
+{
+"n": 102,
+"subject": "Information Handling",
+"topic": "Data table – percentage change",
+"diff": "M",
+"type": "numerical",
+"q_ta": "2021 முதல் 2025 வரை இணையக் குற்ற வழக்குகளின் சதவீத உயர்வு என்ன?\nஆண்டு: 2021 | 2022 | 2023 | 2024 | 2025\nதிருட்டு: 120 | 150 | 135 | 160 | 180\nஇணையக் குற்றம்: 40 | 60 | 90 | 120 | 150",
+"q_en": "What is the percentage increase in cyber crime cases from 2021 to 2025?\nYear: 2021 | 2022 | 2023 | 2024 | 2025\nTheft: 120 | 150 | 135 | 160 | 180\nCyber crime: 40 | 60 | 90 | 120 | 150",
+"o_ta": [
+"250%",
+"275%",
+"375%",
+"110%"
+],
+"o_en": [
+"250%",
+"275%",
+"375%",
+"110%"
+],
+"ans": "B",
+"exp_en": "Increase = 150 − 40 = 110; 110/40 × 100 = 275%. (375% is 150/40 × 100, the ratio, not the increase.)",
+"exp_ta": "உயர்வு = 150 − 40 = 110; 110/40 × 100 = 275%. (375% என்பது விகிதம்; உயர்வு அல்ல.)"
+},
+{
+"n": 103,
+"subject": "Information Handling",
+"topic": "Data table – average",
+"diff": "M",
+"type": "numerical",
+"q_ta": "ஐந்து ஆண்டுகளில் திருட்டு வழக்குகளின் சராசரி என்ன?\nஆண்டு: 2021 | 2022 | 2023 | 2024 | 2025\nதிருட்டு: 120 | 150 | 135 | 160 | 180\nஇணையக் குற்றம்: 40 | 60 | 90 | 120 | 150",
+"q_en": "What is the average number of theft cases over the five years?\nYear: 2021 | 2022 | 2023 | 2024 | 2025\nTheft: 120 | 150 | 135 | 160 | 180\nCyber crime: 40 | 60 | 90 | 120 | 150",
+"o_ta": [
+"145",
+"147",
+"149",
+"151"
+],
+"o_en": [
+"145",
+"147",
+"149",
+"151"
+],
+"ans": "C",
+"exp_en": "(120 + 150 + 135 + 160 + 180) / 5 = 745 / 5 = 149.",
+"exp_ta": "(120 + 150 + 135 + 160 + 180) / 5 = 745 / 5 = 149."
+},
+{
+"n": 104,
+"subject": "Information Handling",
+"topic": "Data table – ratio",
+"diff": "H",
+"type": "analytical",
+"q_ta": "இணையக் குற்றம் : திருட்டு விகிதம் முதன்முதலில் 3 : 4 அல்லது அதற்கு மேல் ஆன ஆண்டு எது?\nஆண்டு: 2021 | 2022 | 2023 | 2024 | 2025\nதிருட்டு: 120 | 150 | 135 | 160 | 180\nஇணையக் குற்றம்: 40 | 60 | 90 | 120 | 150",
+"q_en": "In which year did the ratio of cyber crime to theft cases first reach 3 : 4 or more?\nYear: 2021 | 2022 | 2023 | 2024 | 2025\nTheft: 120 | 150 | 135 | 160 | 180\nCyber crime: 40 | 60 | 90 | 120 | 150",
+"o_ta": [
+"2025",
+"2022",
+"2023",
+"2024"
+],
+"o_en": [
+"2025",
+"2022",
+"2023",
+"2024"
+],
+"ans": "D",
+"exp_en": "Ratios: 2021 – 0.33, 2022 – 0.40, 2023 – 0.67, 2024 – 120/160 = 0.75 (= 3 : 4), 2025 – 0.83. It first reaches 3 : 4 in 2024.",
+"exp_ta": "விகிதங்கள்: 0.33, 0.40, 0.67, 2024-இல் 120/160 = 0.75 (= 3 : 4), 0.83. முதன்முதலில் 2024."
+},
+{
+"n": 105,
+"subject": "Numerical Analysis",
+"topic": "Percentage – price and consumption",
+"diff": "M",
+"type": "numerical",
+"q_ta": "அரிசியின் விலை 20% உயர்ந்தால், செலவு மாறாமல் இருக்க நுகர்வை எத்தனை சதவீதம் குறைக்க வேண்டும்?",
+"q_en": "If the price of rice rises by 20%, by what percentage must consumption be reduced so that expenditure stays the same?",
+"o_ta": [
+"20%",
+"16⅔%",
+"25%",
+"15%"
+],
+"o_en": [
+"20%",
+"16⅔%",
+"25%",
+"15%"
+],
+"ans": "B",
+"exp_en": "Reduction = r/(100 + r) × 100 = 20/120 × 100 = 16⅔%. 20% is the common trap.",
+"exp_ta": "குறைப்பு = r/(100 + r) × 100 = 20/120 × 100 = 16⅔%."
+},
+{
+"n": 106,
+"subject": "Mental Ability",
+"topic": "Letter series – equal gaps",
+"diff": "M",
+"type": "analytical",
+"q_ta": "தொடரில் அடுத்த எழுத்து: B, E, H, K, N, ?",
+"q_en": "Find the next letter: B, E, H, K, N, ?",
+"o_ta": [
+"P",
+"R",
+"S",
+"Q"
+],
+"o_en": [
+"P",
+"R",
+"S",
+"Q"
+],
+"ans": "D",
+"exp_en": "Positions 2, 5, 8, 11, 14 – each +3, so next is 17 = Q.",
+"exp_ta": "இட எண்கள் 2, 5, 8, 11, 14 – ஒவ்வொன்றும் +3; அடுத்தது 17 = Q."
+},
+{
+"n": 107,
+"subject": "Logical Analysis",
+"topic": "Syllogism",
+"diff": "M",
+"type": "analytical",
+"q_ta": "கூற்றுகள்: எல்லா அலுவலர்களும் பட்டதாரிகள். எந்தப் பட்டதாரியும் கல்லாதவர் அல்ல.\nமுடிவுகள்: I. எந்த அலுவலரும் கல்லாதவர் அல்ல. II. கல்லாதவர் எவரும் அலுவலர் அல்ல.",
+"q_en": "Statements: All officers are graduates. No graduate is illiterate.\nConclusions: I. No officer is illiterate. II. No illiterate person is an officer.",
+"o_ta": [
+"முடிவு I மட்டும் பொருந்தும்",
+"முடிவு II மட்டும் பொருந்தும்",
+"I, II இரண்டும் பொருந்தும்",
+"இரண்டும் பொருந்தாது"
+],
+"o_en": [
+"Only conclusion I follows",
+"Only conclusion II follows",
+"Both I and II follow",
+"Neither I nor II follows"
+],
+"ans": "C",
+"exp_en": "Officers lie inside graduates, and graduates are fully outside illiterates, so no officer is illiterate (I). 'No officer is illiterate' converts directly to 'No illiterate person is an officer' (II). Both follow.",
+"exp_ta": "அலுவலர்கள் பட்டதாரிகளுக்குள்; பட்டதாரிகள் கல்லாதவரிலிருந்து முற்றிலும் வெளியே – I பொருந்தும். 'எந்த அலுவலரும் கல்லாதவர் அல்ல' என்பதை மாற்றினால் 'கல்லாதவர் எவரும் அலுவலர் அல்ல' – II பொருந்தும்."
+},
+{
+"n": 108,
+"subject": "Numerical Analysis",
+"topic": "Percentage – successive change",
+"diff": "M",
+"type": "numerical",
+"q_ta": "ஒரு எண் 10% அதிகரிக்கப்பட்டு, பின்னர் 10% குறைக்கப்படுகிறது. நிகர மாற்றம்",
+"q_en": "A number is first increased by 10% and then decreased by 10%. The net change is",
+"o_ta": [
+"மாற்றமில்லை",
+"1% அதிகரிப்பு",
+"1% குறைவு",
+"2% குறைவு"
+],
+"o_en": [
+"no change",
+"1% increase",
+"1% decrease",
+"2% decrease"
+],
+"ans": "C",
+"exp_en": "Net = 10 − 10 − (10 × 10)/100 = −1%, i.e. 1.1 × 0.9 = 0.99 → a 1% decrease.",
+"exp_ta": "நிகரம் = 10 − 10 − (10×10)/100 = −1%; 1.1 × 0.9 = 0.99 → 1% குறைவு."
+},
+{
+"n": 109,
+"subject": "Mental Ability",
+"topic": "Alphanumeric series",
+"diff": "M",
+"type": "analytical",
+"q_ta": "தொடரில் அடுத்தது: B2, D4, F8, H16, ?",
+"q_en": "Find the next term: B2, D4, F8, H16, ?",
+"o_ta": [
+"J32",
+"I32",
+"J24",
+"K32"
+],
+"o_en": [
+"J32",
+"I32",
+"J24",
+"K32"
+],
+"ans": "A",
+"exp_en": "Letters skip one (B, D, F, H, J) and numbers double (2, 4, 8, 16, 32) → J32.",
+"exp_ta": "எழுத்துகள் ஒன்று விட்டு (B, D, F, H, J); எண்கள் இரட்டிப்பு (2, 4, 8, 16, 32) → J32."
+},
+{
+"n": 110,
+"subject": "Logical Analysis",
+"topic": "Situational judgement – police duty",
+"diff": "E",
+"type": "application",
+"q_ta": "இரவுப் பணியின்போது பேருந்து நிலையத்தில் ஐந்து வயதுக் குழந்தை தனியாக அழுதுகொண்டிருப்பதைக் காண்கிறீர்கள். உங்கள் முதல் சரியான நடவடிக்கை",
+"q_en": "On night duty you find a five-year-old child crying alone at a bus stand. Your best first action is to",
+"o_ta": [
+"பெற்றோர் வந்து பார்க்கட்டும் என்று குழந்தையை அங்கேயே விட்டுவிடுவது",
+"குழந்தையை ஆறுதல்படுத்தி, பாதுகாப்பில் வைத்து, கட்டுப்பாட்டு அறைக்கும் குழந்தைகள் உதவி எண் 1098-க்கும் தெரிவிப்பது",
+"உதவ முன்வரும் முதல் அந்நியரிடம் குழந்தையை ஒப்படைப்பது",
+"குழந்தையின் படத்தைச் சமூக ஊடகத்தில் பதிவிட்டு விட்டுச் செல்வது"
+],
+"o_en": [
+"leave the child there so that the parents can find it",
+"comfort the child, keep it in safe custody and inform the control room and child helpline 1098",
+"hand the child over to the first stranger who offers help",
+"post the child's photo on social media and move on"
+],
+"ans": "B",
+"exp_en": "The child's safety comes first; keeping the child in safe custody and alerting the control room/1098 starts a proper search for the parents. The other options expose the child to risk.",
+"exp_ta": "குழந்தையின் பாதுகாப்பே முதன்மை; பாதுகாப்பில் வைத்து கட்டுப்பாட்டு அறை/1098-க்குத் தெரிவிப்பதால் பெற்றோரைத் தேடும் முறையான பணி தொடங்கும். மற்றவை குழந்தையை ஆபத்துக்கு உள்ளாக்கும்."
+},
+{
+"n": 111,
+"subject": "Numerical Analysis",
+"topic": "Percentage – comparison",
+"diff": "M",
+"type": "numerical",
+"q_ta": "A-இன் சம்பளம் B-இன் சம்பளத்தைவிட 25% அதிகம். அப்படியெனில் B-இன் சம்பளம் A-இன் சம்பளத்தைவிட எத்தனை சதவீதம் குறைவு?",
+"q_en": "A's salary is 25% more than B's. By what percentage is B's salary less than A's?",
+"o_ta": [
+"25%",
+"15%",
+"22.5%",
+"20%"
+],
+"o_en": [
+"25%",
+"15%",
+"22.5%",
+"20%"
+],
+"ans": "D",
+"exp_en": "Let B = 100, A = 125. B is less by 25/125 × 100 = 20%.",
+"exp_ta": "B = 100 எனில் A = 125. குறைவு = 25/125 × 100 = 20%."
+},
+{
+"n": 112,
+"subject": "Mental Ability",
+"topic": "Wrong number in series",
+"diff": "M",
+"type": "analytical",
+"q_ta": "தொடரில் தவறான எண்ணைக் கண்டறிக: 4, 9, 16, 25, 35, 49",
+"q_en": "Find the wrong number in the series: 4, 9, 16, 25, 35, 49",
+"o_ta": [
+"9",
+"16",
+"35",
+"49"
+],
+"o_en": [
+"9",
+"16",
+"35",
+"49"
+],
+"ans": "C",
+"exp_en": "The series is squares 2², 3², 4², 5², 6², 7². 6² = 36, so 35 is wrong.",
+"exp_ta": "தொடர் வர்க்கங்கள்: 2², 3², 4², 5², 6², 7². 6² = 36; எனவே 35 தவறு."
+},
+{
+"n": 113,
+"subject": "Information Handling",
+"topic": "Venn diagram – numbers",
+"diff": "M",
+"type": "numerical",
+"q_ta": "60 காவலர்களில் 35 பேருக்கு நீச்சல் தெரியும், 30 பேருக்கு வாகனம் ஓட்டத் தெரியும், 10 பேருக்கு இரண்டும் தெரியாது. இரண்டும் தெரிந்தவர்கள் எத்தனை பேர்?",
+"q_en": "Of 60 constables, 35 can swim, 30 can drive and 10 can do neither. How many can do both?",
+"o_ta": [
+"10",
+"15",
+"20",
+"25"
+],
+"o_en": [
+"10",
+"15",
+"20",
+"25"
+],
+"ans": "B",
+"exp_en": "At least one skill = 60 − 10 = 50. Both = 35 + 30 − 50 = 15.",
+"exp_ta": "குறைந்தது ஒன்று தெரிந்தவர் = 60 − 10 = 50. இரண்டும் = 35 + 30 − 50 = 15."
+},
+{
+"n": 114,
+"subject": "Numerical Analysis",
+"topic": "Percentage – population growth",
+"diff": "M",
+"type": "numerical",
+"q_ta": "ஒரு நகரின் மக்கள்தொகை 50,000. அது ஆண்டுதோறும் 10% பெருகினால், 2 ஆண்டுகளுக்குப் பின் மக்கள்தொகை",
+"q_en": "The population of a town is 50,000. If it grows by 10% every year, the population after 2 years will be",
+"o_ta": [
+"60,500",
+"60,000",
+"61,000",
+"55,000"
+],
+"o_en": [
+"60,500",
+"60,000",
+"61,000",
+"55,000"
+],
+"ans": "A",
+"exp_en": "50,000 × 1.1 × 1.1 = 60,500. 60,000 is the trap from adding 20% simply.",
+"exp_ta": "50,000 × 1.1 × 1.1 = 60,500. 20% நேரடியாகக் கூட்டினால் வரும் 60,000 தவறு."
+},
+{
+"n": 115,
+"subject": "Mental Ability",
+"topic": "Number series – cubes",
+"diff": "E",
+"type": "analytical",
+"q_ta": "விடுபட்ட எண்: 1, 8, 27, 64, ?, 216",
+"q_en": "Find the missing number: 1, 8, 27, 64, ?, 216",
+"o_ta": [
+"100",
+"150",
+"144",
+"125"
+],
+"o_en": [
+"100",
+"150",
+"144",
+"125"
+],
+"ans": "D",
+"exp_en": "Cubes of 1 to 6: 5³ = 125.",
+"exp_ta": "1 முதல் 6 வரையிலான கனங்கள்: 5³ = 125."
+},
+{
+"n": 116,
+"subject": "Logical Analysis",
+"topic": "Syllogism – three conclusions",
+"diff": "H",
+"type": "analytical",
+"q_ta": "கூற்றுகள்: சில பூனைகள் நாய்கள். எல்லா நாய்களும் எலிகள். எந்த எலியும் பசு அல்ல.\nமுடிவுகள்: I. சில பூனைகள் எலிகள். II. எந்த நாயும் பசு அல்ல. III. சில பூனைகள் பசுக்கள் அல்ல.",
+"q_en": "Statements: Some cats are dogs. All dogs are rats. No rat is a cow.\nConclusions: I. Some cats are rats. II. No dog is a cow. III. Some cats are not cows.",
+"o_ta": [
+"I, II மட்டும் பொருந்தும்",
+"II, III மட்டும் பொருந்தும்",
+"I, II, III அனைத்தும் பொருந்தும்",
+"I மட்டும் பொருந்தும்"
+],
+"o_en": [
+"Only I and II follow",
+"Only II and III follow",
+"All of I, II and III follow",
+"Only I follows"
+],
+"ans": "C",
+"exp_en": "The cats that are dogs are rats (I). Dogs lie inside rats, which share nothing with cows (II). Those same cats are rats and hence not cows (III). All three follow.",
+"exp_ta": "நாய்களான பூனைகள் எலிகள் – I. நாய்கள் எலிகளுக்குள்; எலிகளுக்கும் பசுக்களுக்கும் பொதுவில்லை – II. அதே பூனைகள் எலிகள், எனவே பசுக்கள் அல்ல – III. மூன்றும் பொருந்தும்."
+},
+{
+"n": 117,
+"subject": "Numerical Analysis",
+"topic": "Percentage – pass marks",
+"diff": "H",
+"type": "numerical",
+"q_ta": "தேர்ச்சி பெற 35% மதிப்பெண் தேவை. ஒரு மாணவர் 210 மதிப்பெண் பெற்று 35 மதிப்பெண்களில் தோல்வியடைந்தார். மொத்த மதிப்பெண்",
+"q_en": "A student needs 35% to pass. He scores 210 marks and fails by 35 marks. The maximum marks are",
+"o_ta": [
+"600",
+"650",
+"700",
+"750"
+],
+"o_en": [
+"600",
+"650",
+"700",
+"750"
+],
+"ans": "C",
+"exp_en": "Pass mark = 210 + 35 = 245 = 35% of total → total = 245 / 0.35 = 700.",
+"exp_ta": "தேர்ச்சி மதிப்பெண் = 210 + 35 = 245 = மொத்தத்தில் 35% → மொத்தம் = 245 / 0.35 = 700."
+},
+{
+"n": 118,
+"subject": "Mental Ability",
+"topic": "Number series",
+"diff": "M",
+"type": "analytical",
+"q_ta": "தொடரில் அடுத்த எண்: 5, 11, 23, 47, 95, ?",
+"q_en": "Find the next number: 5, 11, 23, 47, 95, ?",
+"o_ta": [
+"191",
+"189",
+"190",
+"193"
+],
+"o_en": [
+"191",
+"189",
+"190",
+"193"
+],
+"ans": "A",
+"exp_en": "Each term = previous × 2 + 1: 95 × 2 + 1 = 191.",
+"exp_ta": "ஒவ்வொரு உறுப்பும் = முந்தையது × 2 + 1; 95 × 2 + 1 = 191."
+},
+{
+"n": 119,
+"subject": "Information Handling",
+"topic": "Data sufficiency",
+"diff": "M",
+"type": "analytical",
+"q_ta": "P-இன் வயது என்ன?\nI. P, Q-ஐவிட 5 வயது மூத்தவர்.\nII. Q-இன் வயது R-இன் வயதில் பாதி; R-இன் வயது 40.",
+"q_en": "What is P's age?\nI. P is 5 years older than Q.\nII. Q's age is half of R's age, and R is 40.",
+"o_ta": [
+"I மட்டும் போதுமானது",
+"II மட்டும் போதுமானது",
+"I அல்லது II ஏதேனும் ஒன்று போதுமானது",
+"I, II இரண்டும் சேர்ந்து தேவை"
+],
+"o_en": [
+"I alone is sufficient",
+"II alone is sufficient",
+"Either I or II alone is sufficient",
+"Both I and II together are needed"
+],
+"ans": "D",
+"exp_en": "II gives Q = 20; I then gives P = 25. Neither statement alone gives P's age.",
+"exp_ta": "II-இலிருந்து Q = 20; I-இலிருந்து P = 25. தனித்தனியாக எதுவும் போதாது."
+},
+{
+"n": 120,
+"subject": "Numerical Analysis",
+"topic": "Percentage – elections",
+"diff": "H",
+"type": "numerical",
+"q_ta": "இரு வேட்பாளர்கள் போட்டியிட்ட தேர்தலில் வென்றவர் 60% செல்லுபடியான வாக்குகளைப் பெற்று 2,400 வாக்கு வித்தியாசத்தில் வென்றார். மொத்த செல்லுபடியான வாக்குகள்",
+"q_en": "In an election between two candidates, the winner got 60% of the valid votes and won by 2,400 votes. The total number of valid votes was",
+"o_ta": [
+"10,000",
+"12,000",
+"14,400",
+"24,000"
+],
+"o_en": [
+"10,000",
+"12,000",
+"14,400",
+"24,000"
+],
+"ans": "B",
+"exp_en": "Loser got 40%, so the margin is 60% − 40% = 20% of total = 2,400 → total = 12,000.",
+"exp_ta": "தோற்றவர் 40%; வித்தியாசம் 20% = 2,400 → மொத்தம் = 12,000."
+}
+]

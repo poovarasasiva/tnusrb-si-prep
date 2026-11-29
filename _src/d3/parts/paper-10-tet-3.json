@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – இன எழுத்து",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "இன எழுத்து இணையாக அமையாதது எது?",
+  "q_en": "Which is NOT an ina-ezhuthu pair?",
+  "o_ta": [
+   "ட – ண",
+   "த – ந",
+   "ற – ன",
+   "ப – ந"
+  ],
+  "o_en": [
+   "ta – na(ண)",
+   "tha – na(ந)",
+   "ra – na(ன)",
+   "pa – na(ந)"
+  ],
+  "ans": "D",
+  "exp_ta": "வல்லினத்திற்கு இனமான மெல்லினம்: க-ங, ச-ஞ, ட-ண, த-ந, ப-ம, ற-ன. 'ப'வுக்கு இனம் 'ம'.",
+  "exp_en": "Pairs: ka-nga, cha-nya, ta-na(ண), tha-na(ந), pa-ma, ra-na(ன). 'pa' pairs with 'ma'."
+ },
+ {
+  "n": 42,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – நாமக்கல் கவிஞர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "\"தமிழன் என்றோர் இனமுண்டு\nதனியே அவர்க்கொரு குணமுண்டு\" – எனப் பாடியவர்?",
+  "q_en": "Who wrote 'Tamizhan endror inamundu…'?",
+  "o_ta": [
+   "பாரதியார்",
+   "பாரதிதாசன்",
+   "பட்டுக்கோட்டை கல்யாணசுந்தரம்",
+   "நாமக்கல் கவிஞர்"
+  ],
+  "o_en": [
+   "Bharathiyar",
+   "Bharathidasan",
+   "Pattukkottai Kalyanasundaram",
+   "Namakkal Kavignar"
+  ],
+  "ans": "D",
+  "exp_ta": "இவ்வடிகள் நாமக்கல் கவிஞர் வெ. இராமலிங்கம் பிள்ளை பாடியவை.",
+  "exp_en": "These lines are by Namakkal Kavignar V. Ramalingam Pillai."
+ },
+ {
+  "n": 43,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – தொகைநிலைத் தொடர்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "\"மலர்க்கை\" – இத்தொடரில் அமைந்துள்ள தொகை?",
+  "q_en": "Which thogai is 'malarkkai'?",
+  "o_ta": [
+   "வினைத்தொகை",
+   "பண்புத்தொகை",
+   "உவமைத்தொகை",
+   "உம்மைத்தொகை"
+  ],
+  "o_en": [
+   "Vinaiththogai",
+   "Panbuththogai",
+   "Uvamaiththogai",
+   "Ummaiththogai"
+  ],
+  "ans": "C",
+  "exp_ta": "மலர்க்கை = மலர் போன்ற கை; 'போன்ற' என்னும் உவம உருபு மறைந்து வருவதால் உவமைத்தொகை.",
+  "exp_en": "Malarkkai = 'a hand like a flower'; the simile marker is hidden, so uvamaiththogai."
+ },
+ {
+  "n": 44,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – கால்டுவெல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இராபர்ட் கால்டுவெல் நீண்டகாலம் சமயப்பணி ஆற்றிய திருநெல்வேலிப் பகுதி ஊர் எது?",
+  "q_en": "In which Tirunelveli-region village did Robert Caldwell serve as a missionary for many years?",
+  "o_ta": [
+   "சாயர்புரம்",
+   "இடையன்குடி",
+   "தரங்கம்பாடி",
+   "ஏலாக்குறிச்சி"
+  ],
+  "o_en": [
+   "Sawyerpuram",
+   "Idaiyangudi",
+   "Tharangambadi",
+   "Elakurichi"
+  ],
+  "ans": "B",
+  "exp_ta": "கால்டுவெல் இடையன்குடியில் சுமார் 50 ஆண்டுகள் பணியாற்றினார்; அங்கேயே அவரது நினைவிடம் உள்ளது. தரங்கம்பாடி – சீகன்பால்கு; ஏலாக்குறிச்சி – வீரமாமுனிவர்.",
+  "exp_en": "Caldwell worked at Idaiyangudi for about 50 years; Tharangambadi is linked with Ziegenbalg and Elakurichi with Veeramamunivar."
+ },
+ {
+  "n": 45,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – தொடை",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "அடிதோறும் முதற்சீரின் இரண்டாம் எழுத்து ஒன்றி வருவது _______.",
+  "q_en": "Second letter of the first seer matching in every line is ___.",
+  "o_ta": [
+   "அடி மோனை",
+   "அடி இயைபு",
+   "அடி எதுகை",
+   "முரண் தொடை"
+  ],
+  "o_en": [
+   "Adi monai",
+   "Adi iyaibu",
+   "Adi ethugai",
+   "Muran thodai"
+  ],
+  "ans": "C",
+  "exp_ta": "இரண்டாம் எழுத்து ஒன்றுவது எதுகை; முதல் எழுத்து ஒன்றுவது மோனை; இறுதி ஒன்றுவது இயைபு.",
+  "exp_en": "Second-letter match = ethugai; first-letter = monai; ending = iyaibu."
+ },
+ {
+  "n": 46,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – புறநானூறு",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "புறநானூற்றை முதன்முதலில் அச்சில் பதிப்பித்தவர் யார்?",
+  "q_en": "Who first published Purananuru in print?",
+  "o_ta": [
+   "ஆறுமுக நாவலர்",
+   "சி.வை. தாமோதரம்பிள்ளை",
+   "ஜி.யு. போப்",
+   "உ.வே. சாமிநாதையர்"
+  ],
+  "o_en": [
+   "Arumuga Navalar",
+   "C.W. Thamotharampillai",
+   "G.U. Pope",
+   "U.Ve. Swaminatha Iyer"
+  ],
+  "ans": "D",
+  "exp_ta": "உ.வே. சாமிநாதையர் 1894இல் புறநானூற்றை உரையுடன் முதன்முதலில் பதிப்பித்தார்.",
+  "exp_en": "U.Ve. Swaminatha Iyer published the first printed edition of Purananuru in 1894."
+ },
+ {
+  "n": 47,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாட்டுச் சான்றோர் – காமராசர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கல்விக் கண் திறந்தவர்' எனப் போற்றப்படுபவர் யார்?",
+  "q_en": "Who is praised as 'Kalvi kan thiranthavar'?",
+  "o_ta": [
+   "இராஜாஜி",
+   "அண்ணா",
+   "காமராசர்",
+   "ம.பொ.சி."
+  ],
+  "o_en": [
+   "Rajaji",
+   "Anna",
+   "Kamarajar",
+   "Ma.Po.Si."
+  ],
+  "ans": "C",
+  "exp_ta": "ஊர்தோறும் பள்ளிகளைத் திறந்து, மதிய உணவுத் திட்டத்தை விரிவுபடுத்திய காமராசர் 'கல்விக் கண் திறந்தவர்' எனப் போற்றப்படுகிறார்.",
+  "exp_en": "Kamarajar opened schools across TN and expanded the midday meal scheme."
+ },
+ {
+  "n": 48,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – ஒருமை பன்மை",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "பிழையற்ற தொடரைத் தேர்ந்தெடு.",
+  "q_en": "Choose the error-free sentence (number agreement).",
+  "o_ta": [
+   "மரங்கள் வளர்ந்தது",
+   "மரங்கள் வளர்ந்தன",
+   "மரம் வளர்ந்தன",
+   "மரங்கள் வளர்ந்தான்"
+  ],
+  "o_en": [
+   "Marangal valarnthathu",
+   "Marangal valarnthana",
+   "Maram valarnthana",
+   "Marangal valarnthaan"
+  ],
+  "ans": "B",
+  "exp_ta": "'மரங்கள்' அஃறிணைப் பன்மை; எனவே பலவின்பால் வினைமுற்று 'வளர்ந்தன' வர வேண்டும்.",
+  "exp_en": "Plural non-human subject 'marangal' needs the plural verb 'valarnthana'."
+ },
+ {
+  "n": 49,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – மணிமேகலை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மணிமேகலைக் காப்பியத்தின் ஆசிரியர் _______.",
+  "q_en": "Author of Manimegalai?",
+  "o_ta": [
+   "இளங்கோவடிகள்",
+   "சீத்தலைச் சாத்தனார்",
+   "திருத்தக்கதேவர்",
+   "நாதகுத்தனார்"
+  ],
+  "o_en": [
+   "Ilango Adigal",
+   "Seethalai Saathanar",
+   "Thiruthakka Thevar",
+   "Nathakuthanar"
+  ],
+  "ans": "B",
+  "exp_ta": "மணிமேகலை – சீத்தலைச் சாத்தனார்; சிலப்பதிகாரம் – இளங்கோவடிகள்; சீவகசிந்தாமணி – திருத்தக்கதேவர்; குண்டலகேசி – நாதகுத்தனார்.",
+  "exp_en": "Manimegalai – Seethalai Saathanar; the others wrote Silappathikaram, Seevaka Sinthamani and Kundalakesi."
+ },
+ {
+  "n": 50,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – எச்சம், வினைமுற்று",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக.\nஅ) படித்த (மாணவன்) – 1) தொழிற்பெயர்\nஆ) படித்து – 2) வினைமுற்று\nஇ) படித்தல் – 3) பெயரெச்சம்\nஈ) படித்தான் – 4) வினையெச்சம்",
+  "q_en": "Match:\na) paditha (maanavan) 1) Thozhirpeyar\nb) padithu 2) Vinaimutru\nc) padiththal 3) Peyarechcham\nd) padiththaan 4) Vinaiyechcham",
+  "o_ta": [
+   "அ-4, ஆ-3, இ-1, ஈ-2",
+   "அ-3, ஆ-4, இ-2, ஈ-1",
+   "அ-3, ஆ-4, இ-1, ஈ-2",
+   "அ-3, ஆ-1, இ-4, ஈ-2"
+  ],
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "ans": "C",
+  "exp_ta": "படித்த – பெயரைக் கொண்டு முடியும் பெயரெச்சம்; படித்து – வினையைக் கொண்டு முடியும் வினையெச்சம்; படித்தல் – தொழிற்பெயர்; படித்தான் – வினைமுற்று.",
+  "exp_en": "paditha (+noun) = peyarechcham; padithu (+verb) = vinaiyechcham; padiththal = verbal noun; padiththaan = finite verb."
+ },
+ {
+  "n": 51,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – உரையாசிரியர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "திருக்குறளுக்கு உரை எழுதிய பதின்மருள் சிறந்த உரையாகக் கருதப்படுவது யாருடையது?",
+  "q_en": "Whose commentary on the Kural is regarded the best of the ten?",
+  "o_ta": [
+   "பரிமேலழகர்",
+   "மணக்குடவர்",
+   "பரிப்பெருமாள்",
+   "காளிங்கர்"
+  ],
+  "o_en": [
+   "Parimelazhagar",
+   "Manakkudavar",
+   "Parip Perumal",
+   "Kalingar"
+  ],
+  "ans": "A",
+  "exp_ta": "பழைய உரையாசிரியர் பதின்மருள் பரிமேலழகர் உரையே சிறந்ததாகப் போற்றப்படுகிறது.",
+  "exp_en": "Among the ten old commentators, Parimelazhagar's is considered the finest."
+ },
+ {
+  "n": 52,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாடு – கலை, கட்டடம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மாமல்லபுரம்' என்னும் பெயர் எந்த மன்னனின் சிறப்புப் பெயரால் அமைந்தது?",
+  "q_en": "Mamallapuram is named after which king's title?",
+  "o_ta": [
+   "முதலாம் மகேந்திரவர்மன்",
+   "இராசசிம்மன்",
+   "முதலாம் இராசராசன்",
+   "முதலாம் நரசிம்மவர்மன்"
+  ],
+  "o_en": [
+   "Mahendravarman I",
+   "Rajasimha",
+   "Rajaraja I",
+   "Narasimhavarman I"
+  ],
+  "ans": "D",
+  "exp_ta": "'மாமல்லன்' என்பது பல்லவ மன்னன் முதலாம் நரசிம்மவர்மனின் சிறப்புப் பெயர்; அதனால் மாமல்லபுரம் எனப் பெயர் பெற்றது.",
+  "exp_en": "'Mamallan' was the title of Pallava king Narasimhavarman I."
+ },
+ {
+  "n": 53,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக.\nஅ) Seminar – 1) தன்வரலாறு\nஆ) Conference – 2) கையெழுத்துப்படி\nஇ) Autobiography – 3) கருத்தரங்கு\nஈ) Manuscript – 4) மாநாடு",
+  "q_en": "Match:\na) Seminar b) Conference c) Autobiography d) Manuscript\n1) Thanvaralaru 2) Kaiyezhuthuppadi 3) Karutharangu 4) Maanaadu",
+  "o_ta": [
+   "அ-4, ஆ-3, இ-1, ஈ-2",
+   "அ-3, ஆ-4, இ-2, ஈ-1",
+   "அ-3, ஆ-4, இ-1, ஈ-2",
+   "அ-1, ஆ-4, இ-3, ஈ-2"
+  ],
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-1, b-4, c-3, d-2"
+  ],
+  "ans": "C",
+  "exp_ta": "Seminar – கருத்தரங்கு, Conference – மாநாடு, Autobiography – தன்வரலாறு, Manuscript – கையெழுத்துப்படி.",
+  "exp_en": "Seminar–karutharangu, Conference–maanaadu, Autobiography–thanvaralaru, Manuscript–kaiyezhuthuppadi."
+ },
+ {
+  "n": 54,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – கலம்பகம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "கலம்பக நூல்களுள் காலத்தால் முந்தியது எது?",
+  "q_en": "Earliest Kalambagam work?",
+  "o_ta": [
+   "நந்திக் கலம்பகம்",
+   "மதுரைக் கலம்பகம்",
+   "திருவரங்கக் கலம்பகம்",
+   "தில்லைக் கலம்பகம்"
+  ],
+  "o_en": [
+   "Nandhi Kalambagam",
+   "Madurai Kalambagam",
+   "Thiruvarangak Kalambagam",
+   "Thillai Kalambagam"
+  ],
+  "ans": "A",
+  "exp_ta": "பல்லவ மன்னன் மூன்றாம் நந்திவர்மனைப் பாடும் நந்திக் கலம்பகமே முதல் கலம்பக நூல்; அதன் ஆசிரியர் பெயர் தெரியவில்லை.",
+  "exp_en": "Nandhi Kalambagam, on Pallava king Nandivarman III, is the earliest; its author is unknown."
+ },
+ {
+  "n": 55,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "கடலைக் குறிக்காத பொருந்தாச் சொல்லைக் கண்டறிக.",
+  "q_en": "Find the odd word (words for 'sea').",
+  "o_ta": [
+   "ஆழி",
+   "கானகம்",
+   "பரவை",
+   "முந்நீர்"
+  ],
+  "o_en": [
+   "Aazhi",
+   "Kaanagam (forest)",
+   "Paravai",
+   "Munneer"
+  ],
+  "ans": "B",
+  "exp_ta": "ஆழி, பரவை, முந்நீர் ஆகியவை கடலைக் குறிக்கும்; கானகம் காட்டைக் குறிக்கும்.",
+  "exp_en": "Aazhi, paravai and munneer all mean the sea; kaanagam means forest."
+ },
+ {
+  "n": 56,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – மறைமலை அடிகள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்தவர் _______.",
+  "q_en": "Founder of the Thanith Tamil (pure Tamil) movement?",
+  "o_ta": [
+   "மறைமலை அடிகள்",
+   "பரிதிமாற் கலைஞர்",
+   "உ.வே. சாமிநாதையர்",
+   "ஆறுமுக நாவலர்"
+  ],
+  "o_en": [
+   "Maraimalai Adigal",
+   "Parithimar Kalaignar",
+   "U.Ve. Swaminatha Iyer",
+   "Arumuga Navalar"
+  ],
+  "ans": "A",
+  "exp_ta": "பிறமொழிக் கலப்பின்றித் தமிழை எழுதும் தனித்தமிழ் இயக்கத்தை மறைமலை அடிகள் 1916-இல் தொடங்கினார்.",
+  "exp_en": "Maraimalai Adigal launched the pure-Tamil movement in 1916."
+ },
+ {
+  "n": 57,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – வல்லினம் மிகா இடம்",
+  "diff": "H",
+  "type": "application",
+  "q_ta": "வல்லினம் மிகாத தொடர் எது?",
+  "q_en": "In which phrase does the hard consonant NOT double?",
+  "o_ta": [
+   "சுடுகாடு",
+   "அந்தப் பெட்டி",
+   "தண்ணீரைக் குடித்தான்",
+   "எனக் கூறினான்"
+  ],
+  "o_en": [
+   "Sudukaadu",
+   "Andhap petti",
+   "Thanneeraik kudiththaan",
+   "Enak koorinaan"
+  ],
+  "ans": "A",
+  "exp_ta": "சுடுகாடு வினைத்தொகை; வினைத்தொகையில் வல்லினம் மிகாது. 'அந்த' சுட்டு, இரண்டாம் வேற்றுமை விரி, 'என' எச்சம் ஆகியவற்றின் பின் வல்லினம் மிகும்.",
+  "exp_en": "Sudukaadu is a vinaiththogai, where no doubling occurs; doubling occurs after 'andha', the 2nd-case 'ai', and 'ena'."
+ },
+ {
+  "n": 58,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – தூது",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "தூது இலக்கியம் பெரும்பாலும் _______ என்னும் பாவகையால் பாடப்படும்.",
+  "q_en": "Thoothu poems are usually in which metre?",
+  "o_ta": [
+   "ஆசிரியப்பா",
+   "கலிவெண்பா",
+   "வஞ்சிப்பா",
+   "நேரிசை வெண்பா"
+  ],
+  "o_en": [
+   "Aasiriyappa",
+   "Kalivenba",
+   "Vanjippa",
+   "Nerisai venba"
+  ],
+  "ans": "B",
+  "exp_ta": "தூது இலக்கியம் கலிவெண்பாவால் பாடப்படுவது மரபு (எ.கா. தமிழ்விடு தூது).",
+  "exp_en": "Thoothu works are traditionally composed in kalivenba."
+ },
+ {
+  "n": 59,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாடு – கலை, கட்டடம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தஞ்சைப் பெரிய கோவிலைக் கட்டிய மன்னன் _______.",
+  "q_en": "Who built the Thanjavur Big Temple?",
+  "o_ta": [
+   "முதலாம் இராசராசன்",
+   "முதலாம் இராசேந்திரன்",
+   "கரிகாலன்",
+   "முதலாம் நரசிம்மவர்மன்"
+  ],
+  "o_en": [
+   "Rajaraja I",
+   "Rajendra I",
+   "Karikalan",
+   "Narasimhavarman I"
+  ],
+  "ans": "A",
+  "exp_ta": "தஞ்சைப் பெருவுடையார் கோவிலைக் கட்டியவர் சோழ மன்னன் முதலாம் இராசராசன். கங்கைகொண்ட சோழபுரத்தைக் கட்டியவர் முதலாம் இராசேந்திரன்.",
+  "exp_en": "Rajaraja I built the Brihadeeswara temple; Rajendra I built Gangaikonda Cholapuram."
+ },
+ {
+  "n": 60,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "\"ஆக்கம்\" – என்பதன் எதிர்ச்சொல்?",
+  "q_en": "Antonym of 'aakkam' (prosperity)?",
+  "o_ta": [
+   "வளர்ச்சி",
+   "பெருக்கம்",
+   "செல்வம்",
+   "கேடு"
+  ],
+  "o_en": [
+   "Valarchi",
+   "Perukkam",
+   "Selvam",
+   "Kedu (ruin)"
+  ],
+  "ans": "D",
+  "exp_ta": "ஆக்கம் = வளர்ச்சி, செல்வப் பெருக்கம்; அதன் எதிர்ச்சொல் கேடு (அழிவு). மற்றவை ஒத்த பொருள் தருவன.",
+  "exp_en": "Aakkam = growth/prosperity; its opposite is kedu (ruin). The others are near-synonyms."
+ }
+]

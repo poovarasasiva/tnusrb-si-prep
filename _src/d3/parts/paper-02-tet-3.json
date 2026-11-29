@@ -1,0 +1,482 @@
+[
+{
+"n": 41,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – நாமக்கல் கவிஞர்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘கத்தியின்றி ரத்தமின்றி யுத்தமொன்று வருகுது’ – என்று பாடியவர்",
+"q_en": "Who wrote ‘கத்தியின்றி ரத்தமின்றி யுத்தமொன்று வருகுது’ (a war without sword or blood)?",
+"o_ta": [
+"பாரதியார்",
+"பாரதிதாசன்",
+"கவிமணி தேசிக விநாயகனார்",
+"நாமக்கல் கவிஞர் வெ. இராமலிங்கனார்"
+],
+"o_en": [
+"Bharathiyar",
+"Bharathidasan",
+"Kavimani Desika Vinayagam",
+"Namakkal Kavignar V. Ramalingam"
+],
+"ans": "D",
+"exp_en": "Namakkal Kavignar wrote this song on Gandhi's non-violent struggle; it was sung during the salt satyagraha march.",
+"exp_ta": "காந்தியடிகளின் அறவழிப் போராட்டத்தைப் போற்றி நாமக்கல் கவிஞர் பாடியது; உப்புச் சத்தியாகிரகப் பயணத்தில் பாடப்பட்டது."
+},
+{
+"n": 42,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – சுரதா",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘உவமைக் கவிஞர்’ என்று அழைக்கப்படுபவர்",
+"q_en": "Who is called ‘Uvamaik Kavignar’ (poet of similes)?",
+"o_ta": [
+"கண்ணதாசன்",
+"சுரதா",
+"வாணிதாசன்",
+"முடியரசன்"
+],
+"o_en": [
+"Kannadasan",
+"Suratha",
+"Vanidasan",
+"Mudiyarasan"
+],
+"ans": "B",
+"exp_en": "Suratha (real name Rajagopalan) is known as Uvamaik Kavignar for his striking similes.",
+"exp_ta": "சுரதா (இயற்பெயர் இராசகோபாலன்) உவமைகளைச் சிறப்பாகக் கையாண்டதால் ‘உவமைக் கவிஞர்’ எனப்பட்டார்."
+},
+{
+"n": 43,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – பாரதிதாசன்",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "பாரதிதாசன் இயற்றாத நூல் எது?",
+"q_en": "Which work was NOT written by Bharathidasan?",
+"o_ta": [
+"பாண்டியன் பரிசு",
+"குடும்ப விளக்கு",
+"மலரும் மாலையும்",
+"இருண்ட வீடு"
+],
+"o_en": [
+"Pandiyan Parisu",
+"Kudumba Vilakku",
+"Malarum Maalaiyum",
+"Irunda Veedu"
+],
+"ans": "C",
+"exp_en": "Malarum Maalaiyum is by Kavimani Desika Vinayagam. The other three are Bharathidasan's.",
+"exp_ta": "மலரும் மாலையும் – கவிமணி தேசிக விநாயகனார். மற்ற மூன்றும் பாரதிதாசன் படைப்புகள்."
+},
+{
+"n": 44,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – கவிமணி",
+"diff": "M",
+"type": "factual",
+"q_ta": "புத்தரின் வரலாற்றைக் கூறும் ‘ஆசிய ஜோதி’ என்னும் நூலைத் தமிழில் தந்தவர்",
+"q_en": "Who rendered ‘Asiya Jothi’ (The Light of Asia, life of the Buddha) in Tamil?",
+"o_ta": [
+"பாரதியார்",
+"நாமக்கல் கவிஞர்",
+"சுரதா",
+"கவிமணி தேசிக விநாயகனார்"
+],
+"o_en": [
+"Bharathiyar",
+"Namakkal Kavignar",
+"Suratha",
+"Kavimani Desika Vinayagam"
+],
+"ans": "D",
+"exp_en": "Kavimani adapted Edwin Arnold's ‘The Light of Asia’ as ‘ஆசிய ஜோதி’.",
+"exp_ta": "எட்வின் அர்னால்டின் ‘The Light of Asia’ நூலைக் கவிமணி ‘ஆசிய ஜோதி’ என்று தமிழில் தந்தார்."
+},
+{
+"n": 45,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – பாரதியார் இதழ்ப்பணி",
+"diff": "M",
+"type": "factual",
+"q_ta": "பாரதியார் ஆசிரியராகப் பணியாற்றிய வார இதழ் எது?",
+"q_en": "Which weekly did Bharathiyar edit?",
+"o_ta": [
+"குடியரசு",
+"இந்தியா",
+"தேசபக்தன்",
+"விடுதலை"
+],
+"o_en": [
+"Kudiyarasu",
+"India",
+"Desabakthan",
+"Viduthalai"
+],
+"ans": "B",
+"exp_en": "Bharathi edited the weekly ‘India’. Kudiyarasu and Viduthalai were Periyar's papers; Desabakthan was edited by Thiru.Vi.Ka.",
+"exp_ta": "பாரதியார் ‘இந்தியா’ வார இதழின் ஆசிரியர். குடியரசு, விடுதலை – பெரியார்; தேசபக்தன் – திரு.வி.க."
+},
+{
+"n": 46,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – வ.உ.சி.",
+"diff": "H",
+"type": "factual",
+"q_ta": "‘மெய்யறம்’ என்னும் நூலை எழுதியவர்",
+"q_en": "Who wrote ‘Meyyaram’?",
+"o_ta": [
+"வ.உ. சிதம்பரனார்",
+"திரு.வி. கலியாணசுந்தரனார்",
+"மறைமலை அடிகள்",
+"சுப்பிரமணிய சிவா"
+],
+"o_en": [
+"V.O. Chidambaranar",
+"Thiru.Vi. Kalyanasundaranar",
+"Maraimalai Adigal",
+"Subramaniya Siva"
+],
+"ans": "A",
+"exp_en": "V.O.C., the ‘Kappalottiya Thamizhar’, also wrote moral works such as Meyyaram and Meyyarivu.",
+"exp_ta": "கப்பலோட்டிய தமிழர் வ.உ.சி. ‘மெய்யறம்’, ‘மெய்யறிவு’ முதலிய நூல்களையும் எழுதினார்."
+},
+{
+"n": 47,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – புதினம்",
+"diff": "M",
+"type": "factual",
+"q_ta": "விடுதலைப் போராட்டப் பின்னணியில் அமைந்த ‘அலை ஓசை’ புதினத்தின் ஆசிரியர்",
+"q_en": "Who wrote the novel ‘Alai Osai’, set against the freedom struggle?",
+"o_ta": [
+"கல்கி",
+"அகிலன்",
+"நா. பார்த்தசாரதி",
+"ஜெயகாந்தன்"
+],
+"o_en": [
+"Kalki",
+"Akilan",
+"Na. Parthasarathy",
+"Jayakanthan"
+],
+"ans": "A",
+"exp_en": "Kalki R. Krishnamurthy wrote Alai Osai, which won the Sahitya Akademi award.",
+"exp_ta": "‘அலை ஓசை’ – கல்கி இரா. கிருஷ்ணமூர்த்தி; சாகித்திய அகாதெமி விருது பெற்றது."
+},
+{
+"n": 48,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – வரலாற்றுப் புதினம்",
+"diff": "M",
+"type": "factual",
+"q_ta": "இராசேந்திர சோழனைப் பற்றிய வரலாற்றுப் புதினமான ‘வேங்கையின் மைந்தன்’ ஆசிரியர்",
+"q_en": "Who wrote ‘Vengaiyin Mainthan’, a historical novel on Rajendra Chola?",
+"o_ta": [
+"கல்கி",
+"சாண்டில்யன்",
+"ஜெயகாந்தன்",
+"அகிலன்"
+],
+"o_en": [
+"Kalki",
+"Sandilyan",
+"Jayakanthan",
+"Akilan"
+],
+"ans": "D",
+"exp_en": "Akilan wrote Vengaiyin Mainthan (Sahitya Akademi award). Kalki wrote Ponniyin Selvan, a different Chola novel.",
+"exp_ta": "‘வேங்கையின் மைந்தன்’ – அகிலன் (சாகித்திய அகாதெமி விருது). ‘பொன்னியின் செல்வன்’ – கல்கி."
+},
+{
+"n": 49,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – இராஜாஜி",
+"diff": "M",
+"type": "factual",
+"q_ta": "இராமாயணக் கதையைக் கூறும் ‘சக்கரவர்த்தித் திருமகன்’ நூலின் ஆசிரியர்",
+"q_en": "Who wrote ‘Chakravarthi Thirumagan’ (the Ramayana in prose)?",
+"o_ta": [
+"கல்கி",
+"திரு.வி.க.",
+"இராஜாஜி",
+"ம.பொ. சிவஞானம்"
+],
+"o_en": [
+"Kalki",
+"Thiru.Vi.Ka.",
+"Rajaji",
+"Ma.Po. Sivagnanam"
+],
+"ans": "C",
+"exp_en": "C. Rajagopalachari (Rajaji) wrote Chakravarthi Thirumagan; it won the Sahitya Akademi award.",
+"exp_ta": "‘சக்கரவர்த்தித் திருமகன்’ – மூதறிஞர் இராஜாஜி; சாகித்திய அகாதெமி விருது பெற்றது."
+},
+{
+"n": 50,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – கண்ணதாசன்",
+"diff": "H",
+"type": "factual",
+"q_ta": "சாகித்திய அகாதெமி விருது பெற்ற ‘சேரமான் காதலி’ புதினத்தின் ஆசிரியர்",
+"q_en": "Who wrote the Sahitya Akademi award-winning novel ‘Cheraman Kadhali’?",
+"o_ta": [
+"கண்ணதாசன்",
+"அகிலன்",
+"சுரதா",
+"வைரமுத்து"
+],
+"o_en": [
+"Kannadasan",
+"Akilan",
+"Suratha",
+"Vairamuthu"
+],
+"ans": "A",
+"exp_en": "Kannadasan won the Sahitya Akademi award for Cheraman Kadhali. He also wrote Yesu Kaaviyam.",
+"exp_ta": "‘சேரமான் காதலி’ – கண்ணதாசன்; இவர் ‘இயேசு காவியம்’ நூலையும் எழுதினார்."
+},
+{
+"n": 51,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – பாரதிதாசன்",
+"diff": "H",
+"type": "factual",
+"q_ta": "பாரதிதாசனுக்குச் சாகித்திய அகாதெமி விருது பெற்றுத் தந்த நாடக நூல்",
+"q_en": "For which play did Bharathidasan receive the Sahitya Akademi award?",
+"o_ta": [
+"பாண்டியன் பரிசு",
+"பிசிராந்தையார்",
+"குடும்ப விளக்கு",
+"அழகின் சிரிப்பு"
+],
+"o_en": [
+"Pandiyan Parisu",
+"Pisiranthaiyar",
+"Kudumba Vilakku",
+"Azhagin Sirippu"
+],
+"ans": "B",
+"exp_en": "Bharathidasan's play Pisiranthaiyar received the Sahitya Akademi award (posthumously). The other three are his poetic works, not the award work.",
+"exp_ta": "‘பிசிராந்தையார்’ நாடகத்துக்குப் பாரதிதாசனுக்குச் சாகித்திய அகாதெமி விருது (மறைவுக்குப் பின்) வழங்கப்பட்டது."
+},
+{
+"n": 52,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – ஜெயகாந்தன்",
+"diff": "M",
+"type": "factual",
+"q_ta": "கீழ்க்காண்போரில் ஞானபீட விருது பெற்ற தமிழ் எழுத்தாளர் யார்?",
+"q_en": "Which of these Tamil writers received the Jnanpith Award?",
+"o_ta": [
+"புதுமைப்பித்தன்",
+"கல்கி",
+"ஜெயகாந்தன்",
+"கு. அழகிரிசாமி"
+],
+"o_en": [
+"Pudumaipithan",
+"Kalki",
+"Jayakanthan",
+"Ku. Azhagirisamy"
+],
+"ans": "C",
+"exp_en": "Jayakanthan received the Jnanpith Award (2002). Akilan was the first Tamil Jnanpith winner; he is not among the options.",
+"exp_ta": "ஜெயகாந்தன் 2002இல் ஞானபீட விருது பெற்றார். முதல் தமிழ் ஞானபீட விருதாளர் அகிலன்."
+},
+{
+"n": 53,
+"subject": "Tamil Literature",
+"topic": "சங்க இலக்கியம் – எட்டுத்தொகை",
+"diff": "M",
+"type": "factual",
+"q_ta": "எட்டுத்தொகை நூல்களுள் அகமும் புறமும் கலந்து அமைந்த நூல்",
+"q_en": "Which Ettuthogai work contains both agam and puram themes?",
+"o_ta": [
+"பரிபாடல்",
+"புறநானூறு",
+"அகநானூறு",
+"குறுந்தொகை"
+],
+"o_en": [
+"Paripaadal",
+"Purananooru",
+"Agananooru",
+"Kurunthogai"
+],
+"ans": "A",
+"exp_en": "In the standard classification, Paripaadal is the one Ettuthogai work with both agam and puram songs. Purananooru is puram; Agananooru and Kurunthogai are agam.",
+"exp_ta": "வழக்கமான பகுப்பில் எட்டுத்தொகையில் அகமும் புறமும் கலந்த நூல் பரிபாடல். புறநானூறு – புறம்; அகநானூறு, குறுந்தொகை – அகம்."
+},
+{
+"n": 54,
+"subject": "Tamil Literature",
+"topic": "சங்க இலக்கியம் – பத்துப்பாட்டு (ஆற்றுப்படை)",
+"diff": "M",
+"type": "factual",
+"q_ta": "கரிகால் சோழனைப் பாட்டுடைத் தலைவனாகக் கொண்ட பொருநராற்றுப்படையை இயற்றியவர்",
+"q_en": "Who wrote Porunaraatruppadai, which has Karikal Cholan as its hero?",
+"o_ta": [
+"நக்கீரர்",
+"கடியலூர் உருத்திரங்கண்ணனார்",
+"நல்லூர் நத்தத்தனார்",
+"முடத்தாமக்கண்ணியார்"
+],
+"o_en": [
+"Nakkeerar",
+"Kadiyalur Uruthirankannanar",
+"Nallur Nathathanar",
+"Mudathaamakkanniyaar"
+],
+"ans": "D",
+"exp_en": "Porunaraatruppadai was written by Mudathaamakkanniyaar. Nakkeerar – Thirumurugaatruppadai; Kadiyalur Uruthirankannanar – Perumpaanaatruppadai; Nallur Nathathanar – Sirupaanaatruppadai.",
+"exp_ta": "பொருநராற்றுப்படையை இயற்றியவர் முடத்தாமக்கண்ணியார். நக்கீரர் – திருமுருகாற்றுப்படை; கடியலூர் உருத்திரங்கண்ணனார் – பெரும்பாணாற்றுப்படை; நல்லூர் நத்தத்தனார் – சிறுபாணாற்றுப்படை."
+},
+{
+"n": 55,
+"subject": "Tamil Literature",
+"topic": "சங்க இலக்கியம் – பதிற்றுப்பத்து",
+"diff": "M",
+"type": "factual",
+"q_ta": "சேர மன்னர்களின் சிறப்பைப் பாடும் எட்டுத்தொகை நூல்",
+"q_en": "Which Ettuthogai work sings the glory of the Chera kings?",
+"o_ta": [
+"புறநானூறு",
+"கலித்தொகை",
+"ஐங்குறுநூறு",
+"பதிற்றுப்பத்து"
+],
+"o_en": [
+"Purananooru",
+"Kalithogai",
+"Ainkurunooru",
+"Pathitruppathu"
+],
+"ans": "D",
+"exp_en": "Pathitruppathu praises ten Chera kings, ten songs each. Purananooru covers kings of all three dynasties and chieftains.",
+"exp_ta": "பதிற்றுப்பத்து சேர மன்னர்களைப் பாடுகிறது. புறநானூறு மூவேந்தர், குறுநில மன்னர் எனப் பலரையும் பாடும்."
+},
+{
+"n": 56,
+"subject": "Tamil Literature",
+"topic": "சங்க இலக்கியம் – புறநானூறு",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘யாதும் ஊரே யாவரும் கேளிர்’ – என்று பாடியவர்",
+"q_en": "Who sang ‘யாதும் ஊரே யாவரும் கேளிர்’ (every place is my town, everyone my kin)?",
+"o_ta": [
+"பிசிராந்தையார்",
+"ஔவையார்",
+"கணியன் பூங்குன்றனார்",
+"கபிலர்"
+],
+"o_en": [
+"Pisiranthaiyar",
+"Avvaiyar",
+"Kaniyan Poongundranar",
+"Kabilar"
+],
+"ans": "C",
+"exp_en": "This Purananooru line is by Kaniyan Poongundranar.",
+"exp_ta": "புறநானூற்றில் இடம்பெறும் இவ்வடியைப் பாடியவர் கணியன் பூங்குன்றனார்."
+},
+{
+"n": 57,
+"subject": "Tamil Literature",
+"topic": "சங்க இலக்கியம் – பத்துப்பாட்டு",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘நெடுநல்வாடை’ நூலின் ஆசிரியர்",
+"q_en": "Who wrote ‘Nedunalvaadai’?",
+"o_ta": [
+"மாங்குடி மருதனார்",
+"கபிலர்",
+"நக்கீரர்",
+"கடியலூர் உருத்திரங்கண்ணனார்"
+],
+"o_en": [
+"Mangudi Maruthanar",
+"Kabilar",
+"Nakkeerar",
+"Kadiyalur Uruthirankannanar"
+],
+"ans": "C",
+"exp_en": "Nedunalvaadai – Nakkeerar; Maduraikkaanji – Mangudi Maruthanar; Kurinjippaattu – Kabilar; Pattinappaalai – Kadiyalur Uruthirankannanar.",
+"exp_ta": "நெடுநல்வாடை – நக்கீரர்; மதுரைக்காஞ்சி – மாங்குடி மருதனார்; குறிஞ்சிப்பாட்டு – கபிலர்; பட்டினப்பாலை – கடியலூர் உருத்திரங்கண்ணனார்."
+},
+{
+"n": 58,
+"subject": "Tamil Literature",
+"topic": "சங்க இலக்கியம் – அடிவரையறை",
+"diff": "H",
+"type": "factual",
+"q_ta": "நான்கு அடிச் சிற்றெல்லையும் எட்டு அடிப் பேரெல்லையும் கொண்ட பாடல்களை உடைய எட்டுத்தொகை நூல்",
+"q_en": "Which Ettuthogai work has poems of 4 to 8 lines?",
+"o_ta": [
+"நற்றிணை",
+"அகநானூறு",
+"ஐங்குறுநூறு",
+"குறுந்தொகை"
+],
+"o_en": [
+"Natrinai",
+"Agananooru",
+"Ainkurunooru",
+"Kurunthogai"
+],
+"ans": "D",
+"exp_en": "Kurunthogai: 4–8 lines; Natrinai: 9–12; Agananooru: 13–31; Ainkurunooru: 3–6.",
+"exp_ta": "குறுந்தொகை 4–8 அடி; நற்றிணை 9–12; அகநானூறு 13–31; ஐங்குறுநூறு 3–6."
+},
+{
+"n": 59,
+"subject": "Tamil Literature",
+"topic": "காப்பியம் – சிலப்பதிகாரம்",
+"diff": "E",
+"type": "conceptual",
+"q_ta": "சிலப்பதிகாரத்தில் இடம்பெறாத காண்டம் எது?",
+"q_en": "Which kaandam is NOT part of Silappathikaram?",
+"o_ta": [
+"பால காண்டம்",
+"புகார்க் காண்டம்",
+"மதுரைக் காண்டம்",
+"வஞ்சிக் காண்டம்"
+],
+"o_en": [
+"Baala kaandam",
+"Pugaar kaandam",
+"Madurai kaandam",
+"Vanji kaandam"
+],
+"ans": "A",
+"exp_en": "Silappathikaram has three kaandams: Pugaar, Madurai and Vanji. Baala kaandam belongs to Kamba Ramayanam.",
+"exp_ta": "சிலப்பதிகாரம் – புகார், மதுரை, வஞ்சி என மூன்று காண்டங்கள். பால காண்டம் கம்பராமாயணத்தில் உள்ளது."
+},
+{
+"n": 60,
+"subject": "Tamil Literature",
+"topic": "காப்பியம் – மணிமேகலை",
+"diff": "E",
+"type": "factual",
+"q_ta": "மணிமேகலைக் காப்பியத்தின் ஆசிரியர்",
+"q_en": "Who wrote the epic Manimegalai?",
+"o_ta": [
+"இளங்கோவடிகள்",
+"சீத்தலைச் சாத்தனார்",
+"திருத்தக்கதேவர்",
+"நாதகுத்தனார்"
+],
+"o_en": [
+"Ilango Adigal",
+"Seethalai Saathanar",
+"Thiruthakka Thevar",
+"Naathakuthanar"
+],
+"ans": "B",
+"exp_en": "Manimegalai – Seethalai Saathanar; Silappathikaram – Ilango Adigal; Seevaka Sinthamani – Thiruthakka Thevar; Kundalakesi – Naathakuthanar.",
+"exp_ta": "மணிமேகலை – சீத்தலைச் சாத்தனார்; சிலப்பதிகாரம் – இளங்கோவடிகள்; சீவகசிந்தாமணி – திருத்தக்கதேவர்; குண்டலகேசி – நாதகுத்தனார்."
+}
+]

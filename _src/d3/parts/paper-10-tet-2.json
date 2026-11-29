@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – பத்துப்பாட்டு",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "மதுரைக்காஞ்சியின் பாட்டுடைத் தலைவன் யார்?",
+  "q_en": "Who is the hero of Maduraikkanchi?",
+  "o_ta": [
+   "பாண்டியன் அறிவுடைநம்பி",
+   "தலையாலங்கானத்துச் செருவென்ற பாண்டியன் நெடுஞ்செழியன்",
+   "பூதப்பாண்டியன்",
+   "கானப்பேர் தந்த உக்கிரப்பெருவழுதி"
+  ],
+  "o_en": [
+   "Pandiyan Arivudainambi",
+   "Thalaiyalanganathu Seruvenra Pandiyan Nedunchezhiyan",
+   "Boothapandiyan",
+   "Ugrapperuvazhuthi"
+  ],
+  "ans": "B",
+  "exp_ta": "மாங்குடி மருதனார் இயற்றிய மதுரைக்காஞ்சி, தலையாலங்கானத்துச் செருவென்ற பாண்டியன் நெடுஞ்செழியனுக்கு நிலையாமையை உணர்த்துகிறது.",
+  "exp_en": "Mangudi Maruthanar's Maduraikkanchi is addressed to Thalaiyalanganathu Seruvenra Pandiyan Nedunchezhiyan."
+ },
+ {
+  "n": 22,
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – ஆய்தம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "ஆய்த எழுத்தின் வேறு பெயர் அல்லாதது எது?",
+  "q_en": "Which is NOT another name for aaytham?",
+  "o_ta": [
+   "முப்பாற்புள்ளி",
+   "தனிநிலை",
+   "உயிர்மெய்",
+   "அஃகேனம்"
+  ],
+  "o_en": [
+   "Muppaarpulli",
+   "Thaninilai",
+   "Uyirmei",
+   "Akhenam"
+  ],
+  "ans": "C",
+  "exp_ta": "ஆய்தம் – அஃகேனம், தனிநிலை, முப்பாற்புள்ளி, முப்புள்ளி எனவும் அழைக்கப்படும். உயிர்மெய் வேறு வகை எழுத்து.",
+  "exp_en": "Aaytham is also called akhenam, thaninilai and muppaarpulli; uyirmei is a different letter class."
+ },
+ {
+  "n": 23,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கவிமணி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'ஆசிய ஜோதி' என்னும் நூலை எழுதியவர் யார்?",
+  "q_en": "Who wrote 'Asiya Jothi'?",
+  "o_ta": [
+   "கவிமணி தேசிக விநாயகம் பிள்ளை",
+   "பாரதிதாசன்",
+   "நாமக்கல் கவிஞர்",
+   "கண்ணதாசன்"
+  ],
+  "o_en": [
+   "Kavimani Desika Vinayagam Pillai",
+   "Bharathidasan",
+   "Namakkal Kavignar",
+   "Kannadasan"
+  ],
+  "ans": "A",
+  "exp_ta": "எட்வின் அர்னால்டின் 'Light of Asia' நூலைத் தழுவிக் கவிமணி 'ஆசிய ஜோதி' எழுதினார்.",
+  "exp_en": "Kavimani adapted Edwin Arnold's 'The Light of Asia' as 'Asiya Jothi'."
+ },
+ {
+  "n": 24,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் இலக்கணம் – உரிப்பொருள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "திணையை உரிப்பொருளுடன் பொருத்துக.\nஅ) குறிஞ்சி – 1) இரங்கல்\nஆ) முல்லை – 2) ஊடல்\nஇ) மருதம் – 3) புணர்தல்\nஈ) நெய்தல் – 4) இருத்தல்",
+  "q_en": "Match the thinai with its uripporul:\na) Kurinji 1) Irangal\nb) Mullai 2) Oodal\nc) Marutham 3) Punarthal\nd) Neithal 4) Iruththal",
+  "o_ta": [
+   "அ-4, ஆ-3, இ-2, ஈ-1",
+   "அ-3, ஆ-4, இ-2, ஈ-1",
+   "அ-3, ஆ-4, இ-1, ஈ-2",
+   "அ-2, ஆ-4, இ-3, ஈ-1"
+  ],
+  "o_en": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-2, b-4, c-3, d-1"
+  ],
+  "ans": "B",
+  "exp_ta": "குறிஞ்சி – புணர்தல், முல்லை – இருத்தல், மருதம் – ஊடல், நெய்தல் – இரங்கல், பாலை – பிரிதல்.",
+  "exp_en": "Kurinji–punarthal, Mullai–iruththal, Marutham–oodal, Neithal–irangal (Paalai–pirithal)."
+ },
+ {
+  "n": 25,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – உ.வே.சா.",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'என் சரித்திரம்' என்னும் தன்வரலாற்று நூலின் ஆசிரியர்?",
+  "q_en": "Author of the autobiography 'En Charithiram'?",
+  "o_ta": [
+   "திரு.வி. கல்யாணசுந்தரனார்",
+   "மறைமலை அடிகள்",
+   "பரிதிமாற் கலைஞர்",
+   "உ.வே. சாமிநாதையர்"
+  ],
+  "o_en": [
+   "Thiru.Vi.Ka.",
+   "Maraimalai Adigal",
+   "Parithimar Kalaignar",
+   "U.Ve. Swaminatha Iyer"
+  ],
+  "ans": "D",
+  "exp_ta": "தமிழ்த் தாத்தா உ.வே.சா. தம் வாழ்க்கையை 'என் சரித்திரம்' என்னும் நூலாக எழுதினார்.",
+  "exp_en": "'En Charithiram' is U.Ve.Sa.'s autobiography."
+ },
+ {
+  "n": 26,
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – உடம்படுமெய்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "\"திரு + அருள்\" = திருவருள். இதில் தோன்றும் உடம்படுமெய் _______.",
+  "q_en": "Which udambadumei appears in thiru + arul?",
+  "o_ta": [
+   "யகர உடம்படுமெய்",
+   "யகரமும் வகரமும்",
+   "உடம்படுமெய் இல்லை",
+   "வகர உடம்படுமெய்"
+  ],
+  "o_en": [
+   "Y-glide",
+   "Both Y and V",
+   "No glide",
+   "V-glide"
+  ],
+  "ans": "D",
+  "exp_ta": "உகர ஈற்றுச் சொல்லின் முன் உயிர் வரும்போது 'வ்' உடம்படுமெய் தோன்றும்: திரு + வ் + அருள். இ, ஈ, ஐ ஈற்றின் பின் 'ய்' தோன்றும்.",
+  "exp_en": "After a word ending in 'u', the glide 'v' appears; 'y' follows i, ii, ai endings."
+ },
+ {
+  "n": 27,
+  "subject": "Tamil Literature",
+  "topic": "பக்தி இலக்கியம் – தேவாரம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "\"மாசில் வீணையும் மாலை மதியமும்\" – எனத் தொடங்கும் தேவாரப் பாடலைப் பாடியவர்?",
+  "q_en": "Who sang the Thevaram hymn beginning 'Maasil veenaiyum…'?",
+  "o_ta": [
+   "திருநாவுக்கரசர்",
+   "திருஞானசம்பந்தர்",
+   "சுந்தரர்",
+   "மாணிக்கவாசகர்"
+  ],
+  "o_en": [
+   "Thirunavukkarasar",
+   "Thirugnanasambandar",
+   "Sundarar",
+   "Manikkavasagar"
+  ],
+  "ans": "A",
+  "exp_ta": "இப்பாடல் திருநாவுக்கரசர் (அப்பர்) பாடியது. மாணிக்கவாசகர் திருவாசகம் பாடியவர்; அவர் தேவார மூவருள் ஒருவர் அல்லர்.",
+  "exp_en": "This is Appar's (Thirunavukkarasar's) hymn; Manikkavasagar wrote Thiruvasagam, not Thevaram."
+ },
+ {
+  "n": 28,
+  "subject": "Tamil Prose GK",
+  "topic": "சமூகச் சீர்திருத்தம் – பெரியார்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பெரியாரைத் 'தென்கிழக்கு ஆசியாவின் சாக்ரட்டீஸ்' எனப் போற்றிப் பாராட்டுப் பத்திரம் வழங்கிய அமைப்பு எது?",
+  "q_en": "Which body honoured Periyar as 'the Socrates of South East Asia'?",
+  "o_ta": [
+   "ஐ.நா. பொதுச்சபை",
+   "உலக சுகாதார நிறுவனம்",
+   "யுனெஸ்கோ",
+   "யுனிசெஃப்"
+  ],
+  "o_en": [
+   "UN General Assembly",
+   "WHO",
+   "UNESCO",
+   "UNICEF"
+  ],
+  "ans": "C",
+  "exp_ta": "1970இல் யுனெஸ்கோ அமைப்பு பெரியாரை 'புதிய உலகின் தொலைநோக்காளர், தென்கிழக்கு ஆசியாவின் சாக்ரட்டீஸ்' எனப் பாராட்டியது.",
+  "exp_en": "In 1970 UNESCO's citation called Periyar 'the prophet of the new age, the Socrates of South East Asia'."
+ },
+ {
+  "n": 29,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "Irrigation – என்பதற்கு நிகரான தமிழ்ச்சொல்?",
+  "q_en": "Tamil word for 'Irrigation'?",
+  "o_ta": [
+   "உரமிடல்",
+   "அறுவடை",
+   "நடவு",
+   "நீர்ப்பாசனம்"
+  ],
+  "o_en": [
+   "Uramidal (manuring)",
+   "Aruvadai (harvest)",
+   "Nadavu (transplanting)",
+   "Neerppasanam"
+  ],
+  "ans": "D",
+  "exp_ta": "Irrigation = நீர்ப்பாசனம். Harvest = அறுவடை, Manuring = உரமிடல்.",
+  "exp_en": "Irrigation = neerppasanam; the others are other farm operations."
+ },
+ {
+  "n": 30,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கல்கி",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: கல்கி 'அலை ஓசை' நூலுக்காகச் சாகித்திய அகாதெமி விருது பெற்றார்.\nகூற்று 2: 'பொன்னியின் செல்வன்' பல்லவர் காலத்தைப் பின்னணியாகக் கொண்ட புதினம்.",
+  "q_en": "S1: Kalki won the Sahitya Akademi award for 'Alai Osai'. S2: 'Ponniyin Selvan' is set in the Pallava period.",
+  "o_ta": [
+   "2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "1 மட்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only 2 is true",
+   "Both are true",
+   "Only 1 is true",
+   "Both are false"
+  ],
+  "ans": "C",
+  "exp_ta": "கூற்று 1 சரி. 'பொன்னியின் செல்வன்' சோழர் காலப் (இராசராசன்) புதினம்; பல்லவர் காலப் புதினம் 'சிவகாமியின் சபதம்'. எனவே கூற்று 2 தவறு.",
+  "exp_en": "S1 is true. Ponniyin Selvan is set in the Chola period; Kalki's Pallava novel is Sivagamiyin Sabatham."
+ },
+ {
+  "n": 31,
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – ஆகுபெயர்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "\"ஊர் சிரித்தது\" – இதில் அமைந்துள்ள ஆகுபெயர்?",
+  "q_en": "Type of aagupeyar in 'Oor sirithathu'?",
+  "o_ta": [
+   "பொருளாகுபெயர்",
+   "இடவாகுபெயர்",
+   "காலவாகுபெயர்",
+   "சினையாகுபெயர்"
+  ],
+  "o_en": [
+   "Porulaagupeyar",
+   "Idavaagupeyar (place)",
+   "Kaalavaagupeyar (time)",
+   "Sinaiyaagupeyar (part)"
+  ],
+  "ans": "B",
+  "exp_ta": "'ஊர்' என்னும் இடப்பெயர் அங்கு வாழும் மக்களைக் குறிப்பதால் இடவாகுபெயர்.",
+  "exp_en": "The place name 'oor' stands for its people, so it is idavaagupeyar."
+ },
+ {
+  "n": 32,
+  "subject": "Tamil Literature",
+  "topic": "திருக்குறள் – அமைப்பு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "திருக்குறளின் இன்பத்துப்பாலில் உள்ள அதிகாரங்களின் எண்ணிக்கை?",
+  "q_en": "Number of adhikarams in Inbathuppal?",
+  "o_ta": [
+   "38",
+   "70",
+   "133",
+   "25"
+  ],
+  "o_en": [
+   "38",
+   "70",
+   "133",
+   "25"
+  ],
+  "ans": "D",
+  "exp_ta": "அறத்துப்பால் 38, பொருட்பால் 70, இன்பத்துப்பால் 25 – மொத்தம் 133 அதிகாரங்கள்.",
+  "exp_en": "Aram 38, Porul 70, Inbam 25 = 133 chapters."
+ },
+ {
+  "n": 33,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – திராவிட மொழிகள்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "திராவிட மொழிக் குடும்பத்தைச் சேராத மொழி எது?",
+  "q_en": "Which is NOT a Dravidian language?",
+  "o_ta": [
+   "தெலுங்கு",
+   "மராத்தி",
+   "கன்னடம்",
+   "மலையாளம்"
+  ],
+  "o_en": [
+   "Telugu",
+   "Marathi",
+   "Kannada",
+   "Malayalam"
+  ],
+  "ans": "B",
+  "exp_ta": "தெலுங்கு, கன்னடம், மலையாளம் ஆகியவை தமிழோடு திராவிட மொழிக் குடும்பத்தைச் சேர்ந்தவை; மராத்தி இந்தோ-ஆரிய மொழி.",
+  "exp_en": "Telugu, Kannada and Malayalam are Dravidian; Marathi is Indo-Aryan."
+ },
+ {
+  "n": 34,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – தற்குறிப்பேற்றம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "இயல்பாக நிகழும் நிகழ்ச்சியின் மீது கவிஞர் தம் குறிப்பை ஏற்றிக் கூறுவது _______ அணி.",
+  "q_en": "Attributing the poet's own fancy to a natural event is ___ ani.",
+  "o_ta": [
+   "தற்குறிப்பேற்ற",
+   "உவமை",
+   "உருவக",
+   "வஞ்சப்புகழ்ச்சி"
+  ],
+  "o_en": [
+   "Tharkurippetram",
+   "Uvamai",
+   "Uruvagam",
+   "Vanjappugazhchi"
+  ],
+  "ans": "A",
+  "exp_ta": "இயல்பான நிகழ்ச்சிக்குக் கவிஞர் தம் கற்பனைக் காரணத்தை ஏற்றிக் கூறுவது தற்குறிப்பேற்ற அணி.",
+  "exp_en": "Imposing the poet's imagined motive on a natural event is tharkurippetra ani."
+ },
+ {
+  "n": 35,
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – சிலப்பதிகாரம்",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று 1: சிலப்பதிகாரம் புகார், மதுரை, வஞ்சி என மூன்று காண்டங்களைக் கொண்டது.\nகூற்று 2: சிலப்பதிகாரம் முப்பது காதைகளைக் கொண்டது.",
+  "q_en": "S1: Silappathikaram has three kaandams (Pugar, Madurai, Vanji). S2: It has 30 kaathais.",
+  "o_ta": [
+   "1 மட்டும் சரி",
+   "2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only 1 is true",
+   "Only 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "C",
+  "exp_ta": "சிலப்பதிகாரம் 3 காண்டங்களையும் 30 காதைகளையும் கொண்டது; இரண்டு கூற்றுகளும் சரி.",
+  "exp_en": "Silappathikaram has 3 kaandams and 30 kaathais; both statements are true."
+ },
+ {
+  "n": 36,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "\"மஞ்ஞை\" – என்பதன் பொருள் _______.",
+  "q_en": "Meaning of 'manjai'?",
+  "o_ta": [
+   "மயில்",
+   "மான்",
+   "மேகம்",
+   "குயில்"
+  ],
+  "o_en": [
+   "Peacock",
+   "Deer",
+   "Cloud",
+   "Cuckoo"
+  ],
+  "ans": "A",
+  "exp_ta": "மஞ்ஞை என்பது மயிலைக் குறிக்கும் இலக்கியச் சொல்.",
+  "exp_en": "Manjai is a literary word for the peacock."
+ },
+ {
+  "n": 37,
+  "subject": "Tamil Prose GK",
+  "topic": "தமிழ்நாடு – தொல்லியல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சங்ககால வணிக, தொழில் மையமாக விளங்கிய 'கொடுமணல்' அகழாய்வுத் தளம் எந்த மாவட்டத்தில் உள்ளது?",
+  "q_en": "The Kodumanal excavation site is in which district?",
+  "o_ta": [
+   "கோயம்புத்தூர்",
+   "திருப்பூர்",
+   "ஈரோடு",
+   "கரூர்"
+  ],
+  "o_en": [
+   "Coimbatore",
+   "Tiruppur",
+   "Erode",
+   "Karur"
+  ],
+  "ans": "C",
+  "exp_ta": "நொய்யல் ஆற்றங்கரையில் உள்ள கொடுமணல் ஈரோடு மாவட்டத்தில் உள்ளது; பதிற்றுப்பத்தில் 'கொடுமணம்' எனக் குறிப்பிடப்படுகிறது.",
+  "exp_en": "Kodumanal, on the Noyyal river, is in Erode district; Pathitrupathu refers to it as Kodumanam."
+ },
+ {
+  "n": 38,
+  "subject": "Tamil Literature",
+  "topic": "சிற்றிலக்கியம் – அந்தாதி",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "ஒரு பாடலின் இறுதிச் சொல் அல்லது எழுத்து அடுத்த பாடலின் முதலாக அமையும் சிற்றிலக்கியம் _______.",
+  "q_en": "Genre where each verse begins with the last word of the previous verse?",
+  "o_ta": [
+   "அந்தாதி",
+   "கலம்பகம்",
+   "உலா",
+   "பரணி"
+  ],
+  "o_en": [
+   "Anthathi",
+   "Kalambagam",
+   "Ula",
+   "Parani"
+  ],
+  "ans": "A",
+  "exp_ta": "அந்தம் (இறுதி) + ஆதி (தொடக்கம்) = அந்தாதி; இறுதி அடுத்த பாடலின் தொடக்கமாக வரும்.",
+  "exp_en": "Antham (end) + aadhi (beginning): the end of one verse begins the next."
+ },
+ {
+  "n": 39,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பட்டுக்கோட்டை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மக்கள் கவிஞர்' என அழைக்கப்படுபவர் _______.",
+  "q_en": "Who is known as 'Makkal Kavignar'?",
+  "o_ta": [
+   "கண்ணதாசன்",
+   "சுரதா",
+   "முடியரசன்",
+   "பட்டுக்கோட்டை கல்யாணசுந்தரம்"
+  ],
+  "o_en": [
+   "Kannadasan",
+   "Suratha",
+   "Mudiyarasan",
+   "Pattukkottai Kalyanasundaram"
+  ],
+  "ans": "D",
+  "exp_ta": "உழைக்கும் மக்களின் வாழ்வைப் பாடிய பட்டுக்கோட்டை கல்யாணசுந்தரம் 'மக்கள் கவிஞர்' எனப்படுகிறார்.",
+  "exp_en": "Pattukkottai Kalyanasundaram, poet of the working people, is called Makkal Kavignar."
+ },
+ {
+  "n": 40,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "Proverb – என்பதற்கு நிகரான தமிழ்ச்சொல்?",
+  "q_en": "Tamil word for 'Proverb'?",
+  "o_ta": [
+   "மரபுத்தொடர்",
+   "பழமொழி",
+   "விடுகதை",
+   "உவமை"
+  ],
+  "o_en": [
+   "Marabuththodar (idiom)",
+   "Pazhamozhi",
+   "Vidukathai (riddle)",
+   "Uvamai (simile)"
+  ],
+  "ans": "B",
+  "exp_ta": "Proverb – பழமொழி; Idiom – மரபுத்தொடர்; Riddle – விடுகதை; Simile – உவமை.",
+  "exp_en": "Proverb = pazhamozhi; idiom = marabuththodar; riddle = vidukathai; simile = uvamai."
+ }
+]

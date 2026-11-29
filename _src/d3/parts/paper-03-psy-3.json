@@ -1,0 +1,482 @@
+[
+ {
+  "n": 121,
+  "subject": "Mental Ability",
+  "topic": "Analogy (instruments)",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "காற்றுவேகமானி (Anemometer) : காற்றின் வேகம் :: ஈரப்பதமானி (Hygrometer) : ?",
+  "q_en": "Anemometer : Wind speed :: Hygrometer : ?",
+  "o_ta": [
+   "மழையளவு",
+   "அழுத்தம்",
+   "வெப்பநிலை",
+   "ஈரப்பதம்"
+  ],
+  "o_en": [
+   "Rainfall",
+   "Pressure",
+   "Temperature",
+   "Humidity"
+  ],
+  "ans": "D",
+  "exp_en": "An anemometer measures wind speed; a hygrometer measures humidity. Rainfall – rain gauge; pressure – barometer; temperature – thermometer.",
+  "exp_ta": "காற்றுவேகமானி – காற்றின் வேகம்; ஈரப்பதமானி – ஈரப்பதம். மழை – மழைமானி; அழுத்தம் – பாரமானி; வெப்பம் – வெப்பமானி."
+ },
+ {
+  "n": 122,
+  "subject": "Numerical Analysis",
+  "topic": "Fourth proportional",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "3, 5, 12 ஆகியவற்றின் நான்காம் விகிதசமம் (fourth proportional) என்ன?",
+  "q_en": "What is the fourth proportional to 3, 5 and 12?",
+  "o_ta": [
+   "15",
+   "20",
+   "7.2",
+   "36"
+  ],
+  "o_en": [
+   "15",
+   "20",
+   "7.2",
+   "36"
+  ],
+  "ans": "B",
+  "exp_en": "3 : 5 = 12 : x → x = (5 × 12) ÷ 3 = 20.",
+  "exp_ta": "3 : 5 = 12 : x → x = (5 × 12) ÷ 3 = 20."
+ },
+ {
+  "n": 123,
+  "subject": "Logical Analysis",
+  "topic": "Statement and assumptions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: இந்திய வானிலை ஆய்வு மையத்தின் அறிவிப்பு – 'மீனவர்கள் அடுத்த மூன்று நாட்களுக்குக் கடலுக்குச் செல்ல வேண்டாம் என அறிவுறுத்தப்படுகிறார்கள்.'\nஅனுமானங்கள்: I. அடுத்த மூன்று நாட்களில் கடல் கொந்தளிப்பாக / வானிலை மோசமாக இருக்கும் என IMD எதிர்பார்க்கிறது. II. மீனவர்கள் பொதுவாக IMD அறிவுரைகளுக்குச் செவிசாய்க்கின்றனர்.",
+  "q_en": "Statement: IMD notice – 'Fishermen are advised not to venture into the sea for the next three days.'\nAssumptions: I. The IMD expects rough sea / adverse weather in the next three days. II. Fishermen generally pay heed to IMD advisories.",
+  "o_ta": [
+   "I மட்டும் மறைந்துள்ளது",
+   "II மட்டும் மறைந்துள்ளது",
+   "I, II இரண்டும் மறைந்துள்ளன",
+   "எதுவும் மறைந்திருக்கவில்லை"
+  ],
+  "o_en": [
+   "Only I is implicit",
+   "Only II is implicit",
+   "Both I and II are implicit",
+   "Neither is implicit"
+  ],
+  "ans": "C",
+  "exp_en": "The advice is given only because bad weather is expected (I), and an advisory is issued only if the authority assumes people will follow it (II). Both are implicit.",
+  "exp_ta": "மோசமான வானிலை எதிர்பார்ப்பதால்தான் அறிவுரை (I); மக்கள் பின்பற்றுவர் என்ற நம்பிக்கையில்தான் அறிவிப்பு (II). இரண்டும் மறைந்துள்ளன."
+ },
+ {
+  "n": 124,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding: position-based shift",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டில் CAT என்பது DCW என எழுதப்படுகிறது. அதே குறியீட்டில் DOG என்பது:",
+  "q_en": "In a code, CAT is written as DCW. In the same code, DOG is written as:",
+  "o_ta": [
+   "EPI",
+   "EQJ",
+   "FQJ",
+   "EQK"
+  ],
+  "o_en": [
+   "EPI",
+   "EQJ",
+   "FQJ",
+   "EQK"
+  ],
+  "ans": "B",
+  "exp_en": "The 1st letter moves +1, the 2nd +2, the 3rd +3: C→D, A→C, T→W. So D→E, O→Q, G→J = EQJ.",
+  "exp_ta": "1 ஆம் எழுத்து +1, 2 ஆம் +2, 3 ஆம் +3: D→E, O→Q, G→J = EQJ."
+ },
+ {
+  "n": 125,
+  "subject": "Information Handling",
+  "topic": "Inference from a passage",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பத்தி: 'இவ்வாண்டு வடகிழக்குப் பருவமழை அம்மாவட்டத்துக்கு இயல்பை விட 20% கூடுதல் மழையைத் தந்தது. மாவட்டத்தின் பெரும்பாலான ஏரிகள் நிரம்பியுள்ளன; விவசாயிகள் வழக்கத்தை விட முன்னதாகவே சம்பா நடவைத் தொடங்கியுள்ளனர்.'\nபின்வருவனவற்றுள் உறுதியாக உண்மையானது எது?",
+  "q_en": "Passage: 'This year the north-east monsoon gave the district 20% more rain than normal. Most tanks in the district are full, and farmers have begun samba transplanting earlier than usual.'\nWhich of the following is definitely true?",
+  "o_ta": [
+   "மாவட்டத்தின் ஒவ்வொரு ஏரியும் நிரம்பியுள்ளது",
+   "மாவட்டத்தில் இவ்வாண்டு சாதனை அறுவடை கிடைக்கும்",
+   "இவ்வாண்டு தென்மேற்குப் பருவமழை பொய்த்தது",
+   "இவ்வாண்டு மாவட்டம் இயல்புக்கு மேல் வடகிழக்குப் பருவமழை பெற்றது"
+  ],
+  "o_en": [
+   "Every tank in the district is full",
+   "The district will have a record harvest this year",
+   "The south-west monsoon failed this year",
+   "The district received above-normal north-east monsoon rain this year"
+  ],
+  "ans": "D",
+  "exp_en": "'20% more than normal' directly means above-normal rain. The passage says 'most' tanks, not every tank; a record harvest is only a prediction; nothing is said about the south-west monsoon.",
+  "exp_ta": "'இயல்பை விட 20% கூடுதல்' = இயல்புக்கு மேல் மழை – உறுதி. 'பெரும்பாலான' ஏரிகள் மட்டுமே; சாதனை அறுவடை ஊகம்; தென்மேற்குப் பருவமழை பற்றிக் குறிப்பில்லை."
+ },
+ {
+  "n": 126,
+  "subject": "Numerical Analysis",
+  "topic": "Mixtures – changing a ratio",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "60 லிட்டர் கலவையில் பால் : நீர் = 2 : 1. விகிதத்தை 1 : 2 ஆக மாற்ற எத்தனை லிட்டர் நீர் சேர்க்க வேண்டும்?",
+  "q_en": "A 60-litre mixture has milk and water in the ratio 2 : 1. How many litres of water must be added to make the ratio 1 : 2?",
+  "o_ta": [
+   "40",
+   "80",
+   "20",
+   "60"
+  ],
+  "o_en": [
+   "40",
+   "80",
+   "20",
+   "60"
+  ],
+  "ans": "D",
+  "exp_en": "Milk = 40 L, water = 20 L. Milk stays 40, so water must become 80 for 1 : 2. Water to add = 80 − 20 = 60 L. (80 L is the final water, not the amount added.)",
+  "exp_ta": "பால் 40, நீர் 20. பால் மாறாது; 1 : 2 க்கு நீர் 80 ஆக வேண்டும். சேர்க்க வேண்டியது 80 − 20 = 60 லி."
+ },
+ {
+  "n": 127,
+  "subject": "Mental Ability",
+  "topic": "Blood relations",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒருவரைச் சுட்டிக்காட்டி காவ்யா கூறினார்: 'இவர் என் தாத்தாவின் ஒரே மகனுடைய மகன்.' அவர் காவ்யாவுக்கு என்ன உறவு?",
+  "q_en": "Pointing to a man, Kavya said, 'He is the son of my grandfather's only son.' How is the man related to Kavya?",
+  "o_ta": [
+   "சகோதரன்",
+   "தந்தை",
+   "உறவுமுறைச் சகோதரன் (cousin)",
+   "மாமா / சித்தப்பா"
+  ],
+  "o_en": [
+   "Brother",
+   "Father",
+   "Cousin",
+   "Uncle"
+  ],
+  "ans": "A",
+  "exp_en": "Kavya's grandfather's only son is Kavya's father. The son of her father is her brother.",
+  "exp_ta": "காவ்யாவின் தாத்தாவின் ஒரே மகன் = அவரது தந்தை. தந்தையின் மகன் = சகோதரன்."
+ },
+ {
+  "n": 128,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism with three conclusions",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லாப் பேனாக்களும் பென்சில்கள். எல்லாப் பென்சில்களும் அழிப்பான்கள். சில அழிப்பான்கள் அளவுகோல்கள்.\nமுடிவுகள்: I. எல்லாப் பேனாக்களும் அழிப்பான்கள். II. சில அளவுகோல்கள் பென்சில்கள். III. சில அழிப்பான்கள் பேனாக்கள்.",
+  "q_en": "Statements: All pens are pencils. All pencils are erasers. Some erasers are scales.\nConclusions: I. All pens are erasers. II. Some scales are pencils. III. Some erasers are pens.",
+  "o_ta": [
+   "I மட்டும் பின்பற்றுகிறது",
+   "I, II மட்டும் பின்பற்றுகின்றன",
+   "I, III மட்டும் பின்பற்றுகின்றன",
+   "மூன்றும் பின்பற்றுகின்றன"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only I and II follow",
+   "Only I and III follow",
+   "All three follow"
+  ],
+  "ans": "C",
+  "exp_en": "Pens ⊂ pencils ⊂ erasers, so all pens are erasers (I) and hence some erasers are pens (III). The scales may lie in the part of 'erasers' outside 'pencils', so II is not certain.",
+  "exp_ta": "பேனா ⊂ பென்சில் ⊂ அழிப்பான்; எனவே I, அதனால் III உறுதி. அளவுகோல்கள் பென்சில் அல்லாத அழிப்பான்களாக இருக்கலாம்; II உறுதியல்ல."
+ },
+ {
+  "n": 129,
+  "subject": "Numerical Analysis",
+  "topic": "Successive percentage change",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒருவரின் சம்பளம் முதலில் 20% உயர்த்தப்பட்டுப் பின்னர் 20% குறைக்கப்பட்டது. மொத்த மாற்றம் என்ன?",
+  "q_en": "A man's salary is first increased by 20% and then decreased by 20%. What is the net change?",
+  "o_ta": [
+   "மாற்றம் இல்லை",
+   "4% உயர்வு",
+   "4% குறைவு",
+   "2% குறைவு"
+  ],
+  "o_en": [
+   "No change",
+   "4% increase",
+   "4% decrease",
+   "2% decrease"
+  ],
+  "ans": "C",
+  "exp_en": "Net % = a + b + ab/100 = 20 − 20 − 400/100 = −4%. E.g. 100 → 120 → 96: a 4% decrease.",
+  "exp_ta": "நிகர % = 20 − 20 − (20 × 20)/100 = −4%. 100 → 120 → 96: 4% குறைவு."
+ },
+ {
+  "n": 130,
+  "subject": "Mental Ability",
+  "topic": "Direction sense",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒருவர் 10 கி.மீ. வடக்கே நடந்து, வலப்புறம் திரும்பி 6 கி.மீ., மீண்டும் வலப்புறம் திரும்பி 18 கி.மீ. நடக்கிறார். தொடக்க இடத்திலிருந்து அவர் எவ்வளவு தொலைவில், எத்திசையில் உள்ளார்?",
+  "q_en": "A man walks 10 km north, turns right and walks 6 km, then turns right again and walks 18 km. How far and in which direction is he from the starting point?",
+  "o_ta": [
+   "10 கி.மீ., தென்கிழக்கு",
+   "10 கி.மீ., வடகிழக்கு",
+   "14 கி.மீ., தென்கிழக்கு",
+   "8 கி.மீ., தெற்கு"
+  ],
+  "o_en": [
+   "10 km, South-East",
+   "10 km, North-East",
+   "14 km, South-East",
+   "8 km, South"
+  ],
+  "ans": "A",
+  "exp_en": "North 10, then east 6, then south 18: he ends 8 km south and 6 km east of the start. Distance = √(8² + 6²) = 10 km, towards the south-east.",
+  "exp_ta": "வடக்கு 10, கிழக்கு 6, தெற்கு 18 → தொடக்கத்திலிருந்து 8 கி.மீ. தெற்கு, 6 கி.மீ. கிழக்கு. தொலைவு = √(64 + 36) = 10 கி.மீ., தென்கிழக்கு."
+ },
+ {
+  "n": 131,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency – square",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "ஒரு சதுரத்தின் பரப்பு என்ன?\nதகவல் I: அதன் மூலைவிட்டம் 10 செ.மீ.\nதகவல் II: அதன் சுற்றளவு 20√2 செ.மீ.",
+  "q_en": "What is the area of a square?\nStatement I: Its diagonal is 10 cm.\nStatement II: Its perimeter is 20√2 cm.",
+  "o_ta": [
+   "தகவல் I மட்டுமே போதுமானது",
+   "தகவல் II மட்டுமே போதுமானது",
+   "I அல்லது II ஏதேனும் ஒன்று தனியே போதுமானது",
+   "I, II இரண்டும் சேர்ந்தால்தான் போதுமானது"
+  ],
+  "o_en": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Either I or II alone is sufficient",
+   "Both I and II together are needed"
+  ],
+  "ans": "C",
+  "exp_en": "From I: area = d²/2 = 100/2 = 50 cm². From II: side = 20√2 ÷ 4 = 5√2 cm, area = 50 cm². Each statement alone fixes the area, so either is sufficient.",
+  "exp_ta": "I இலிருந்து: பரப்பு = d²/2 = 50 செ.மீ². II இலிருந்து: பக்கம் = 5√2 செ.மீ., பரப்பு 50 செ.மீ². ஒவ்வொன்றும் தனியே போதுமானது."
+ },
+ {
+  "n": 132,
+  "subject": "Numerical Analysis",
+  "topic": "Train crossing a pole",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "360 மீ நீளமுள்ள ஒரு ரயில் மணிக்கு 72 கி.மீ. வேகத்தில் செல்கிறது. அது ஒரு மின்கம்பத்தைக் கடக்க எவ்வளவு நேரம் ஆகும்?",
+  "q_en": "A train 360 m long runs at 72 km/h. How long will it take to cross a pole?",
+  "o_ta": [
+   "20 வினாடி",
+   "18 வினாடி",
+   "5 வினாடி",
+   "36 வினாடி"
+  ],
+  "o_en": [
+   "20 s",
+   "18 s",
+   "5 s",
+   "36 s"
+  ],
+  "ans": "B",
+  "exp_en": "72 km/h = 72 × 5/18 = 20 m/s. Time = 360 ÷ 20 = 18 s. (Dividing 360 by 72 without converting gives the trap 5 s.)",
+  "exp_ta": "72 கி.மீ/மணி = 20 மீ/வி. நேரம் = 360 ÷ 20 = 18 வினாடி."
+ },
+ {
+  "n": 133,
+  "subject": "Mental Ability",
+  "topic": "Ranking",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு வரிசையில் ரவி மேலிருந்து 14 ஆவது இடத்திலும் கீழிருந்து 23 ஆவது இடத்திலும் உள்ளார். வரிசையில் மொத்தம் எத்தனை பேர்?",
+  "q_en": "In a row, Ravi is 14th from the top and 23rd from the bottom. How many people are in the row?",
+  "o_ta": [
+   "37",
+   "35",
+   "38",
+   "36"
+  ],
+  "o_en": [
+   "37",
+   "35",
+   "38",
+   "36"
+  ],
+  "ans": "D",
+  "exp_en": "Total = 14 + 23 − 1 = 36 (Ravi is counted twice).",
+  "exp_ta": "மொத்தம் = 14 + 23 − 1 = 36 (ரவி இருமுறை எண்ணப்படுகிறார்)."
+ },
+ {
+  "n": 134,
+  "subject": "Logical Analysis",
+  "topic": "Course of action",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: 'SI எழுத்துத் தேர்வு ஒத்திவைக்கப்பட்டதாகப் போலிச் செய்திகள் சமூக ஊடகங்களில் பரவுகின்றன.'\nநடவடிக்கைகள்: I. தேர்வு வாரியம் தன் இணையதளத்திலும் ஊடகங்கள் வழியாகவும் அதிகாரபூர்வ விளக்கம் வெளியிட வேண்டும். II. மாநிலத்தில் அனைத்துச் சமூக ஊடகங்களையும் தடை செய்ய வேண்டும்.",
+  "q_en": "Statement: 'Fake messages claiming that the SI written exam has been postponed are spreading on social media.'\nCourses of action: I. The recruitment board should issue an official clarification on its website and through the media. II. All social-media platforms should be banned in the state.",
+  "o_ta": [
+   "I மட்டும் பின்பற்றத்தக்கது",
+   "II மட்டும் பின்பற்றத்தக்கது",
+   "I, II இரண்டும் பின்பற்றத்தக்கவை",
+   "எதுவும் பின்பற்றத்தக்கதல்ல"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Neither follows"
+  ],
+  "ans": "A",
+  "exp_en": "An official clarification directly counters the rumour (I). Banning all social media is extreme and impractical (II).",
+  "exp_ta": "அதிகாரபூர்வ விளக்கம் வதந்தியை நேரடியாக மறுக்கும் (I). அனைத்துச் சமூக ஊடகத் தடை மிகைப்படுத்தப்பட்டது, நடைமுறைக்கு ஒவ்வாதது (II)."
+ },
+ {
+  "n": 135,
+  "subject": "Mental Ability",
+  "topic": "Clock – right angles in a day",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு நாளில் (24 மணி நேரம்) கடிகாரத்தின் மணி முள்ளும் நிமிட முள்ளும் எத்தனை முறை செங்கோணத்தில் (90°) அமையும்?",
+  "q_en": "How many times in a day (24 hours) are the hour hand and the minute hand of a clock at right angles (90°)?",
+  "o_ta": [
+   "48",
+   "44",
+   "22",
+   "24"
+  ],
+  "o_en": [
+   "48",
+   "44",
+   "22",
+   "24"
+  ],
+  "ans": "B",
+  "exp_en": "The minute hand gains 5.5° per minute on the hour hand, so they make 90° twice every hour, except that 2–4 o'clock and 8–10 o'clock share the 3 o'clock and 9 o'clock positions and give only 3 each. So 22 times in 12 hours and 44 times in 24 hours.",
+  "exp_ta": "ஒவ்வொரு மணிக்கும் இருமுறை செங்கோணம்; ஆனால் 2–4, 8–10 இடைவெளிகளில் 3 மற்றும் 9 மணி நிலைகள் பொதுவாக இருப்பதால் தலா 3 முறை மட்டுமே. எனவே 12 மணியில் 22, 24 மணியில் 44."
+ },
+ {
+  "n": 136,
+  "subject": "Numerical Analysis",
+  "topic": "Simple interest – amount",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "₹5,000-க்கு ஆண்டுக்கு 8% தனிவட்டி வீதத்தில் 3 ஆண்டுகளுக்குப் பின் கிடைக்கும் மொத்தத் தொகை என்ன?",
+  "q_en": "What is the amount on ₹5,000 at 8% per annum simple interest after 3 years?",
+  "o_ta": [
+   "₹6,200",
+   "₹1,200",
+   "₹6,298.56",
+   "₹6,000"
+  ],
+  "o_en": [
+   "₹6,200",
+   "₹1,200",
+   "₹6,298.56",
+   "₹6,000"
+  ],
+  "ans": "A",
+  "exp_en": "SI = 5000 × 8 × 3 / 100 = ₹1,200; amount = 5000 + 1200 = ₹6,200. ₹1,200 is only the interest; ₹6,298.56 would be the compound-interest amount.",
+  "exp_ta": "தனிவட்டி = ₹1,200; தொகை = ₹6,200. ₹1,200 வட்டி மட்டும்; ₹6,298.56 கூட்டுவட்டித் தொகை."
+ },
+ {
+  "n": 137,
+  "subject": "Mental Ability",
+  "topic": "Calendar",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "1 ஜனவரி 2026 வியாழக்கிழமை. 26 ஜனவரி 2026 (குடியரசு நாள்) என்ன கிழமை?",
+  "q_en": "1 January 2026 was a Thursday. What day of the week was 26 January 2026 (Republic Day)?",
+  "o_ta": [
+   "ஞாயிறு",
+   "செவ்வாய்",
+   "திங்கள்",
+   "புதன்"
+  ],
+  "o_en": [
+   "Sunday",
+   "Tuesday",
+   "Monday",
+   "Wednesday"
+  ],
+  "ans": "C",
+  "exp_en": "26 January is 25 days after 1 January. 25 = 3 weeks + 4 odd days. Thursday + 4 = Monday.",
+  "exp_ta": "26 ஜனவரி, 1 ஜனவரிக்குப் பின் 25 நாள் = 3 வாரம் + 4 நாள். வியாழன் + 4 = திங்கள்."
+ },
+ {
+  "n": 138,
+  "subject": "Information Handling",
+  "topic": "Venn diagram (three sets)",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "100 பேர் கொண்ட குழுவில் 50 பேர் தமிழ் நாளிதழ், 40 பேர் ஆங்கில நாளிதழ், 30 பேர் இந்தி நாளிதழ் படிக்கின்றனர். தமிழ் & ஆங்கிலம் 15, ஆங்கிலம் & இந்தி 10, தமிழ் & இந்தி 12 பேர்; மூன்றையும் படிப்பவர் 5 பேர். எத்தனை பேர் எந்த நாளிதழையும் படிப்பதில்லை?",
+  "q_en": "In a group of 100 people, 50 read a Tamil daily, 40 an English daily and 30 a Hindi daily. 15 read Tamil & English, 10 English & Hindi and 12 Tamil & Hindi; 5 read all three. How many read none of the dailies?",
+  "o_ta": [
+   "7",
+   "17",
+   "22",
+   "12"
+  ],
+  "o_en": [
+   "7",
+   "17",
+   "22",
+   "12"
+  ],
+  "ans": "D",
+  "exp_en": "At least one = 50 + 40 + 30 − (15 + 10 + 12) + 5 = 120 − 37 + 5 = 88. None = 100 − 88 = 12.",
+  "exp_ta": "குறைந்தது ஒன்று = 120 − 37 + 5 = 88. எதுவுமில்லை = 100 − 88 = 12."
+ },
+ {
+  "n": 139,
+  "subject": "Mental Ability",
+  "topic": "Seating arrangement (linear)",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "P, Q, R, S, T என்ற ஐவர் வடக்கு நோக்கி ஒரு வரிசையில் அமர்ந்துள்ளனர். R நடுவில் உள்ளார். P இடது ஓரத்தில் உள்ளார். T, R-க்கு உடனடி வலப்புறம் உள்ளார். Q, P-க்கு அருகில் இல்லை. இடமிருந்து இரண்டாவதாக அமர்ந்திருப்பவர் யார்?",
+  "q_en": "Five friends P, Q, R, S and T sit in a row facing north. R is in the middle. P is at the extreme left. T is to the immediate right of R. Q is not next to P. Who sits second from the left?",
+  "o_ta": [
+   "Q",
+   "S",
+   "T",
+   "R"
+  ],
+  "o_en": [
+   "Q",
+   "S",
+   "T",
+   "R"
+  ],
+  "ans": "B",
+  "exp_en": "Positions 1–5 from left: P = 1, R = 3, T = 4. Q cannot be at 2 (next to P), so Q = 5 and S = 2. Order: P S R T Q.",
+  "exp_ta": "இடமிருந்து: P = 1, R = 3, T = 4. Q 2 இல் இருக்க முடியாது; Q = 5, S = 2. வரிசை: P S R T Q."
+ },
+ {
+  "n": 140,
+  "subject": "Numerical Analysis",
+  "topic": "Area of a circle",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "14 செ.மீ ஆரமுள்ள வட்டத்தின் பரப்பு என்ன? (π = 22/7)",
+  "q_en": "What is the area of a circle of radius 14 cm? (π = 22/7)",
+  "o_ta": [
+   "88 செ.மீ²",
+   "154 செ.மீ²",
+   "308 செ.மீ²",
+   "616 செ.மீ²"
+  ],
+  "o_en": [
+   "88 cm²",
+   "154 cm²",
+   "308 cm²",
+   "616 cm²"
+  ],
+  "ans": "D",
+  "exp_en": "Area = πr² = 22/7 × 14 × 14 = 616 cm². 88 cm is the circumference, and 154 cm² is the area for radius 7.",
+  "exp_ta": "பரப்பு = πr² = 22/7 × 14 × 14 = 616 செ.மீ². 88 – சுற்றளவு; 154 – ஆரம் 7 இன் பரப்பு."
+ }
+]

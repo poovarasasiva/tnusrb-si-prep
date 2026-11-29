@@ -1,0 +1,482 @@
+[
+{
+"n": 21,
+"subject": "Tamil Grammar",
+"topic": "யாப்பு – தொடை",
+"diff": "E",
+"type": "factual",
+"q_ta": "அடிதோறும் இரண்டாம் எழுத்து ஒன்றி வருவது",
+"q_en": "When the second letter of each line agrees, it is called",
+"o_ta": [
+"மோனை",
+"இயைபு",
+"எதுகை",
+"முரண்"
+],
+"o_en": [
+"Monai",
+"Iyaibu",
+"Ethugai",
+"Muran"
+],
+"ans": "C",
+"exp_en": "Ethugai = agreement of the second letter; monai = agreement of the first letter; iyaibu = agreement at the line end.",
+"exp_ta": "இரண்டாம் எழுத்து ஒன்றுவது எதுகை; முதல் எழுத்து ஒன்றுவது மோனை; இறுதி ஒன்றுவது இயைபு."
+},
+{
+"n": 22,
+"subject": "Tamil Grammar",
+"topic": "அணி – பிறிது மொழிதல்",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "உவமையை மட்டும் கூறி, அதன் மூலம் கூற வந்த பொருளைப் பெறவைப்பது எவ்வணி?",
+"q_en": "Which figure states only the comparison (upamaanam) and lets the reader infer the intended subject?",
+"o_ta": [
+"உவமை அணி",
+"பிறிது மொழிதல் அணி",
+"வஞ்சப்புகழ்ச்சி அணி",
+"சொற்பொருள் பின்வருநிலை அணி"
+],
+"o_en": [
+"Uvamai (simile)",
+"Pirithu mozhithal",
+"Vanjappugazhchi",
+"Sorporul pinvarunilai"
+],
+"ans": "B",
+"exp_en": "In pirithu mozhithal only the upamaanam is said and the meaning is implied. In a plain simile both the subject and the comparison are stated.",
+"exp_ta": "உவமையை மட்டும் கூறிப் பொருளை உய்த்துணர வைப்பது பிறிது மொழிதல் அணி. உவமை அணியில் உவமையும் பொருளும் வெளிப்படையாக வரும்."
+},
+{
+"n": 23,
+"subject": "Tamil Grammar",
+"topic": "அணி – தற்குறிப்பேற்றம்",
+"diff": "H",
+"type": "application",
+"q_ta": "கோட்டை மதிலின் கொடிகள் காற்றில் அசைவதை, ‘இங்கு வர வேண்டாம்’ எனக் கைகாட்டி மறிப்பது போல் உள்ளது என்று கவிஞர் கூறுவது எவ்வணி?",
+"q_en": "A poet says flags fluttering on a fort wall seem to wave ‘do not come here’. Which figure is this?",
+"o_ta": [
+"தற்குறிப்பேற்ற அணி",
+"உவமை அணி",
+"உருவக அணி",
+"இல்பொருள் உவமை அணி"
+],
+"o_en": [
+"Tharkurippetram (poetic fancy)",
+"Uvamai",
+"Uruvagam (metaphor)",
+"Ilporul uvamai"
+],
+"ans": "A",
+"exp_en": "A natural event (flags waving in the wind) is given the poet's own imagined intention – that is tharkurippetra ani.",
+"exp_ta": "இயல்பாக நிகழும் நிகழ்ச்சியின் மீது கவிஞர் தம் குறிப்பை ஏற்றிக் கூறுவது தற்குறிப்பேற்ற அணி."
+},
+{
+"n": 24,
+"subject": "Tamil Grammar",
+"topic": "அணி – எடுத்துக்காட்டு உவமை",
+"diff": "H",
+"type": "application",
+"q_ta": "‘தொட்டனைத் தூறும் மணற்கேணி மாந்தர்க்குக்\nகற்றனைத் தூறும் அறிவு’ – இக்குறளில் அமைந்துள்ள அணி எது?",
+"q_en": "Which figure of speech is in this Kural (on the sand-well and learning)?",
+"o_ta": [
+"தற்குறிப்பேற்ற அணி",
+"எடுத்துக்காட்டு உவமை அணி",
+"உருவக அணி",
+"வஞ்சப்புகழ்ச்சி அணி"
+],
+"o_en": [
+"Tharkurippetram",
+"Eduthukkaattu uvamai",
+"Uruvagam (metaphor)",
+"Vanjappugazhchi"
+],
+"ans": "B",
+"exp_en": "The comparison (sand-well) and the subject (knowledge) are in separate sentences with no simile marker (போல), so it is eduthukkaattu uvamai, not a plain uvamai.",
+"exp_ta": "உவமையும் பொருளும் தனித்தனி வாக்கியங்களாக, உவம உருபு இன்றி வருவதால் எடுத்துக்காட்டு உவமை அணி."
+},
+{
+"n": 25,
+"subject": "Tamil Grammar",
+"topic": "பொருள் இலக்கணம் – திணைத் தெய்வம்",
+"diff": "E",
+"type": "factual",
+"q_ta": "நெய்தல் நிலத்துக்குரிய தெய்வம் யார்?",
+"q_en": "Who is the deity of the neythal (coastal) land?",
+"o_ta": [
+"இந்திரன்",
+"வருணன்",
+"கொற்றவை",
+"மாயோன்"
+],
+"o_en": [
+"Indiran",
+"Varunan",
+"Kotravai",
+"Maayon"
+],
+"ans": "B",
+"exp_en": "Neythal – Varunan; marutham – Indiran; paalai – Kotravai; mullai – Maayon; kurinji – Seyon.",
+"exp_ta": "நெய்தல் – வருணன்; மருதம் – இந்திரன்; பாலை – கொற்றவை; முல்லை – மாயோன்; குறிஞ்சி – சேயோன்."
+},
+{
+"n": 26,
+"subject": "Tamil Grammar",
+"topic": "பொருள் இலக்கணம் – திணை மக்கள்",
+"diff": "M",
+"type": "match",
+"q_ta": "பொருத்துக:\na) குறிஞ்சி – 1) பரதவர்\nb) முல்லை – 2) உழவர்\nc) மருதம் – 3) குறவர்\nd) நெய்தல் – 4) ஆயர்",
+"q_en": "Match the land with its people:\na) Kurinji – 1) Parathavar\nb) Mullai – 2) Uzhavar\nc) Marutham – 3) Kuravar\nd) Neythal – 4) Aayar",
+"o_ta": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-2, b-4, c-3, d-1"
+],
+"o_en": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-2, b-4, c-3, d-1"
+],
+"ans": "C",
+"exp_en": "Kurinji – Kuravar (hill people); Mullai – Aayar (herders); Marutham – Uzhavar (farmers); Neythal – Parathavar (fisherfolk).",
+"exp_ta": "குறிஞ்சி – குறவர்; முல்லை – ஆயர்; மருதம் – உழவர்; நெய்தல் – பரதவர்."
+},
+{
+"n": 27,
+"subject": "Tamil Grammar",
+"topic": "பொருள் இலக்கணம் – புறத்திணை",
+"diff": "M",
+"type": "factual",
+"q_ta": "பகைவரின் ஆநிரைகளைக் கவர்தல் பற்றிக் கூறும் புறத்திணை எது?",
+"q_en": "Which puram thinai deals with seizing the enemy's cattle?",
+"o_ta": [
+"வெட்சி",
+"கரந்தை",
+"வஞ்சி",
+"உழிஞை"
+],
+"o_en": [
+"Vetchi",
+"Karanthai",
+"Vanji",
+"Uzhinjai"
+],
+"ans": "A",
+"exp_en": "Vetchi – seizing cattle; karanthai – recovering them; vanji – invading for land; uzhinjai – besieging a fort.",
+"exp_ta": "வெட்சி – ஆநிரை கவர்தல்; கரந்தை – ஆநிரை மீட்டல்; வஞ்சி – மண்ணாசையால் படையெடுத்தல்; உழிஞை – மதிலை வளைத்தல்."
+},
+{
+"n": 28,
+"subject": "Tamil Grammar",
+"topic": "எதிர்ச்சொல்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘ஐயம்’ – என்பதன் எதிர்ச்சொல் எது?",
+"q_en": "Antonym of ‘ஐயம்’ (doubt)?",
+"o_ta": [
+"தெளிவு",
+"அச்சம்",
+"வினா",
+"குழப்பம்"
+],
+"o_en": [
+"Clarity",
+"Fear",
+"Question",
+"Confusion"
+],
+"ans": "A",
+"exp_en": "ஐயம் means doubt; its opposite is தெளிவு (clarity). குழப்பம் is close in meaning to ஐயம், not opposite.",
+"exp_ta": "ஐயம் × தெளிவு. குழப்பம் ஐயத்துக்கு இணையான பொருளுடையது; எதிர்ச்சொல் அன்று."
+},
+{
+"n": 29,
+"subject": "Tamil Grammar",
+"topic": "எதிர்ச்சொல்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘செல்வம்’ – என்பதன் எதிர்ச்சொல் எது?",
+"q_en": "Antonym of ‘செல்வம்’ (wealth)?",
+"o_ta": [
+"வளமை",
+"பெருமை",
+"வறுமை",
+"செழுமை"
+],
+"o_en": [
+"Prosperity",
+"Greatness",
+"Poverty",
+"Richness"
+],
+"ans": "C",
+"exp_en": "செல்வம் × வறுமை. வளமை and செழுமை are near-synonyms of wealth.",
+"exp_ta": "செல்வம் × வறுமை. வளமை, செழுமை – செல்வத்துக்கு இணைச்சொற்கள்."
+},
+{
+"n": 30,
+"subject": "Tamil Grammar",
+"topic": "பொருந்தாச் சொல்",
+"diff": "E",
+"type": "conceptual",
+"q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக: யாழ், முழவு, பறை, தூரிகை",
+"q_en": "Find the odd word: yaazh, muzhavu, parai, thoorigai",
+"o_ta": [
+"யாழ்",
+"முழவு",
+"தூரிகை",
+"பறை"
+],
+"o_en": [
+"Yaazh (lute)",
+"Muzhavu (drum)",
+"Thoorigai (paint brush)",
+"Parai (drum)"
+],
+"ans": "C",
+"exp_en": "Yaazh, muzhavu and parai are musical instruments; thoorigai is a painter's brush.",
+"exp_ta": "யாழ், முழவு, பறை – இசைக்கருவிகள்; தூரிகை – ஓவியம் வரையும் கருவி."
+},
+{
+"n": 31,
+"subject": "Tamil Grammar",
+"topic": "சொற்பொருள்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘மாரி’ – என்னும் சொல்லின் பொருள்",
+"q_en": "Meaning of ‘மாரி’?",
+"o_ta": [
+"காற்று",
+"மழை",
+"கடல்",
+"மலை"
+],
+"o_en": [
+"Wind",
+"Rain",
+"Sea",
+"Hill"
+],
+"ans": "B",
+"exp_en": "மாரி means rain (மழை).",
+"exp_ta": "மாரி – மழை."
+},
+{
+"n": 32,
+"subject": "Tamil Grammar",
+"topic": "சொற்பொருள்",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘கேண்மை’ – என்னும் சொல்லின் பொருள்",
+"q_en": "Meaning of ‘கேண்மை’?",
+"o_ta": [
+"பகைமை",
+"கேள்வி",
+"பொறுமை",
+"நட்பு"
+],
+"o_en": [
+"Enmity",
+"Hearing/listening",
+"Patience",
+"Friendship"
+],
+"ans": "D",
+"exp_en": "கேண்மை means friendship. Do not confuse it with கேள்வி (listening).",
+"exp_ta": "கேண்மை – நட்பு. ‘கேள்வி’ என்பதுடன் குழப்பிக்கொள்ளக் கூடாது."
+},
+{
+"n": 33,
+"subject": "Tamil Grammar",
+"topic": "பொருந்தாச் சொல்",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக: பகலவன், ஞாயிறு, கதிரவன், திங்கள்",
+"q_en": "Find the odd word: pagalavan, gnaayiru, kathiravan, thingal",
+"o_ta": [
+"திங்கள்",
+"பகலவன்",
+"ஞாயிறு",
+"கதிரவன்"
+],
+"o_en": [
+"Thingal (moon)",
+"Pagalavan (sun)",
+"Gnaayiru (sun)",
+"Kathiravan (sun)"
+],
+"ans": "A",
+"exp_en": "Pagalavan, gnaayiru and kathiravan all mean the sun; thingal means the moon.",
+"exp_ta": "பகலவன், ஞாயிறு, கதிரவன் – சூரியனைக் குறிக்கும்; திங்கள் – நிலா."
+},
+{
+"n": 34,
+"subject": "Tamil Grammar",
+"topic": "பிழை திருத்தம் – வல்லினம் மிகும்/மிகா",
+"diff": "H",
+"type": "conceptual",
+"q_ta": "வல்லினம் மிகுதலில் பிழையான தொடர் எது?",
+"q_en": "Which phrase has a wrong doubling of the hard consonant (vallinam)?",
+"o_ta": [
+"அந்தச் சாலை",
+"தமிழைக் கற்றான்",
+"தெற்குத் தெரு",
+"வாழ்கத் தமிழ்"
+],
+"o_en": [
+"அந்தச் சாலை",
+"தமிழைக் கற்றான்",
+"தெற்குத் தெரு",
+"வாழ்கத் தமிழ்"
+],
+"ans": "D",
+"exp_en": "After a viyangol (optative) verb like வாழ்க, vallinam does not double: ‘வாழ்க தமிழ்’. It doubles after the demonstrative அந்த, after the 2nd-case ஐ, and after direction names.",
+"exp_ta": "வியங்கோள் வினைமுற்றின் பின் வல்லினம் மிகாது – ‘வாழ்க தமிழ்’. சுட்டு (அந்த), இரண்டாம் வேற்றுமை ‘ஐ’, திசைப்பெயர் ஆகியவற்றின் பின் மிகும்."
+},
+{
+"n": 35,
+"subject": "Tamil Grammar",
+"topic": "பிழை திருத்தம் – எழுத்துப் பிழை",
+"diff": "E",
+"type": "conceptual",
+"q_ta": "பிழையில்லாத தொடர் எது?",
+"q_en": "Which sentence is free of spelling errors?",
+"o_ta": [
+"மானவர்கள் பள்ளிக்குச் சென்றனர்.",
+"மாணவர்கள் பள்ளிக்குச் சென்றனர்.",
+"மாணவர்கள் பல்ளிக்குச் சென்றனர்.",
+"மாணவர்கள் பள்ளிக்குச் சென்றணர்."
+],
+"o_en": [
+"மானவர்கள் (ன for ண)",
+"Option with மாணவர்கள் / பள்ளி / சென்றனர்",
+"பல்ளி (ல for ள)",
+"சென்றணர் (ண for ன)"
+],
+"ans": "B",
+"exp_en": "Correct forms: மாணவர் (ண), பள்ளி (ள), சென்றனர் (ன).",
+"exp_ta": "சரியான வடிவங்கள்: மாணவர், பள்ளி, சென்றனர்."
+},
+{
+"n": 36,
+"subject": "Tamil Grammar",
+"topic": "பிழை திருத்தம் – திணை, எண் இயைபு",
+"diff": "M",
+"type": "conceptual",
+"q_ta": "பிழையில்லாத தொடர் எது?",
+"q_en": "Which sentence is grammatically correct (number agreement)?",
+"o_ta": [
+"மரங்கள் வளர்ந்தது.",
+"மரம் வளர்ந்தன.",
+"மரங்கள் வளர்ந்தன.",
+"மரங்கள் வளர்ந்தான்."
+],
+"o_en": [
+"Plural subject, singular verb",
+"Singular subject, plural verb",
+"Trees grew (plural–plural)",
+"Neuter subject, masculine verb"
+],
+"ans": "C",
+"exp_en": "A plural neuter (அஃறிணைப் பன்மை) subject takes a plural neuter verb: மரங்கள் வளர்ந்தன.",
+"exp_ta": "அஃறிணைப் பன்மை எழுவாய் அஃறிணைப் பன்மை வினையைக் கொள்ளும்: மரங்கள் வளர்ந்தன."
+},
+{
+"n": 37,
+"subject": "Tamil Grammar",
+"topic": "ஆங்கில நிகர்ச்சொல்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘Constitution’ – என்பதற்கு நிகரான தமிழ்ச்சொல்",
+"q_en": "Tamil equivalent of ‘Constitution’",
+"o_ta": [
+"சட்டமன்றம்",
+"அரசமைப்பு",
+"நீதிமன்றம்",
+"தேர்தல்"
+],
+"o_en": [
+"Legislature",
+"Arasamaippu",
+"Court",
+"Election"
+],
+"ans": "B",
+"exp_en": "Constitution = அரசமைப்பு (அரசியலமைப்பு). Legislature is சட்டமன்றம்.",
+"exp_ta": "Constitution – அரசமைப்பு. சட்டமன்றம் – Legislature."
+},
+{
+"n": 38,
+"subject": "Tamil Grammar",
+"topic": "ஆங்கில நிகர்ச்சொல்",
+"diff": "E",
+"type": "factual",
+"q_ta": "‘Freedom fighter’ – என்பதற்கு நிகரான தமிழ்ச்சொல்",
+"q_en": "Tamil equivalent of ‘Freedom fighter’",
+"o_ta": [
+"படைத்தளபதி",
+"அரசியல் தலைவர்",
+"சமூகச் சீர்திருத்தவாதி",
+"விடுதலைப் போராட்ட வீரர்"
+],
+"o_en": [
+"Army commander",
+"Political leader",
+"Social reformer",
+"Viduthalaip porattam veerar"
+],
+"ans": "D",
+"exp_en": "Freedom fighter = விடுதலைப் போராட்ட வீரர்.",
+"exp_ta": "Freedom fighter – விடுதலைப் போராட்ட வீரர்."
+},
+{
+"n": 39,
+"subject": "Tamil Grammar",
+"topic": "ஆங்கில நிகர்ச்சொல்",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘Inscription’ – என்பதற்கு நிகரான தமிழ்ச்சொல்",
+"q_en": "Tamil equivalent of ‘Inscription’",
+"o_ta": [
+"செப்பேடு",
+"ஓலைச்சுவடி",
+"நாணயம்",
+"கல்வெட்டு"
+],
+"o_en": [
+"Copper plate",
+"Palm-leaf manuscript",
+"Coin",
+"Kalvettu"
+],
+"ans": "D",
+"exp_en": "Inscription = கல்வெட்டு. செப்பேடு is a copper-plate grant; ஓலைச்சுவடி is a palm-leaf manuscript.",
+"exp_ta": "Inscription – கல்வெட்டு. செப்பேடு – Copper plate; ஓலைச்சுவடி – Palm-leaf manuscript."
+},
+{
+"n": 40,
+"subject": "Tamil Literature",
+"topic": "இக்கால இலக்கியம் – பாரதியார்",
+"diff": "M",
+"type": "factual",
+"q_ta": "‘எந்தையும் தாயும் மகிழ்ந்து குலாவி இருந்ததும் இந்நாடே’ – என்று பாடியவர்",
+"q_en": "Who sang ‘எந்தையும் தாயும் மகிழ்ந்து குலாவி இருந்ததும் இந்நாடே’?",
+"o_ta": [
+"பாரதியார்",
+"பாரதிதாசன்",
+"நாமக்கல் கவிஞர்",
+"கவிமணி"
+],
+"o_en": [
+"Bharathiyar",
+"Bharathidasan",
+"Namakkal Kavignar",
+"Kavimani"
+],
+"ans": "A",
+"exp_en": "This patriotic line is from Bharathiyar's song in praise of the motherland (நாட்டு வணக்கம்).",
+"exp_ta": "இவ்வடி பாரதியாரின் ‘நாட்டு வணக்கம்’ பாடலில் இடம்பெறுகிறது."
+}
+]

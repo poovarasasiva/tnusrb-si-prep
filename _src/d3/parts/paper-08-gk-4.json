@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Physics",
+  "topic": "Magnetic field of a solenoid",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "நீண்ட வரிச்சுருளின் (solenoid) உள்ளே காந்தப்புலம் B = μ₀nI. ஓரலகு நீளத்திற்கான சுற்றுகள் (n) பாதியாகவும் மின்னோட்டம் (I) இருமடங்காகவும் மாற்றப்பட்டால் உள்ளே உள்ள காந்தப்புலம்:",
+  "q_en": "Inside a long solenoid, B = μ₀nI. If the number of turns per unit length (n) is halved and the current (I) is doubled, the magnetic field inside becomes:",
+  "o_ta": [
+   "B/4",
+   "B/2",
+   "4B",
+   "மாறாமல் B"
+  ],
+  "o_en": [
+   "B/4",
+   "B/2",
+   "4B",
+   "Unchanged, B"
+  ],
+  "ans": "D",
+  "exp_en": "B′ = μ₀(n/2)(2I) = μ₀nI = B. The field inside a long solenoid is uniform and depends only on n and I, not on the radius.",
+  "exp_ta": "B′ = μ₀(n/2)(2I) = μ₀nI = B. நீண்ட வரிச்சுருளின் உள்ளே புலம் சீரானது; n, I ஆகியவற்றை மட்டுமே சார்ந்தது."
+ },
+ {
+  "n": 62,
+  "subject": "Chemistry",
+  "topic": "Types of detergents",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் நேர்மின் அயனி (cationic) டிடர்ஜென்ட் எது?",
+  "q_en": "Which of the following is a cationic detergent?",
+  "o_ta": [
+   "சோடியம் லாரில் சல்பேட்",
+   "சோடியம் டோடெசைல்பென்சீன் சல்போனேட்",
+   "செட்டைல்டிரைமெத்தில் அம்மோனியம் புரோமைடு",
+   "பாலிஎத்திலீன் கிளைக்கால் ஸ்டியரேட்"
+  ],
+  "o_en": [
+   "Sodium lauryl sulphate",
+   "Sodium dodecylbenzenesulphonate",
+   "Cetyltrimethylammonium bromide",
+   "Polyethylene glycol stearate"
+  ],
+  "ans": "C",
+  "exp_en": "Cetyltrimethylammonium bromide is a quaternary ammonium salt; its active part is a cation. It is used in hair conditioners and has germicidal action. The two sodium salts are anionic; the PEG stearate is non-ionic.",
+  "exp_ta": "செட்டைல்டிரைமெத்தில் அம்மோனியம் புரோமைடு நான்கிணைய அம்மோனியம் உப்பு; இதன் செயல்படும் பகுதி நேர்மின் அயனி; முடி கண்டிஷனர்களில் பயன்படும். இரு சோடிய உப்புகளும் எதிர்மின் அயனி வகை; PEG ஸ்டியரேட் அயனியற்றது."
+ },
+ {
+  "n": 63,
+  "subject": "Geography",
+  "topic": "World straits",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பசிபிக் பெருங்கடலையும் ஆர்க்டிக் பெருங்கடலையும் இணைக்கும் நீர்ச்சந்தி எது?",
+  "q_en": "Which strait connects the Pacific Ocean with the Arctic Ocean?",
+  "o_ta": [
+   "பெரிங் நீர்ச்சந்தி",
+   "மெக்கல்லன் நீர்ச்சந்தி",
+   "டேவிஸ் நீர்ச்சந்தி",
+   "மலாக்கா நீர்ச்சந்தி"
+  ],
+  "o_en": [
+   "Bering Strait",
+   "Strait of Magellan",
+   "Davis Strait",
+   "Strait of Malacca"
+  ],
+  "ans": "A",
+  "exp_en": "The Bering Strait separates Asia (Russia) from North America (Alaska) and links the Bering Sea (Pacific) with the Chukchi Sea (Arctic). Magellan links the Atlantic and Pacific; Davis Strait lies between Greenland and Baffin Island; Malacca links the Indian Ocean and the South China Sea.",
+  "exp_ta": "பெரிங் நீர்ச்சந்தி ரஷ்யாவையும் அலாஸ்காவையும் பிரித்து, பசிபிக்கின் பெரிங் கடலை ஆர்க்டிக்கின் சுக்சி கடலுடன் இணைக்கிறது. மெக்கல்லன் – அட்லாண்டிக்–பசிபிக்; மலாக்கா – இந்தியப் பெருங்கடல்–தென் சீனக் கடல்."
+ },
+ {
+  "n": 64,
+  "subject": "Geography",
+  "topic": "Tiger reserves of Tamil Nadu",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. முதுமலை புலிகள் காப்பகம் நீலகிரி மாவட்டத்தில் உள்ளது.\nII. களக்காடு–முண்டந்துறை புலிகள் காப்பகம் தமிழ்நாட்டின் முதல் புலிகள் காப்பகம்; திருநெல்வேலி, கன்னியாகுமரி மாவட்டங்களில் பரவியுள்ளது.",
+  "q_en": "Consider the following statements:\nI. Mudumalai Tiger Reserve is in the Nilgiris district.\nII. Kalakkad–Mundanthurai Tiger Reserve, Tamil Nadu's first tiger reserve, extends over Tirunelveli and Kanyakumari districts.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. KMTR (1988) was TN's first tiger reserve. Mudumalai (Nilgiris) is part of the Nilgiri Biosphere Reserve and adjoins Bandipur (Karnataka) and Wayanad (Kerala).",
+  "exp_ta": "இரண்டும் சரி. களக்காடு–முண்டந்துறை (1988) தமிழ்நாட்டின் முதல் புலிகள் காப்பகம். முதுமலை (நீலகிரி) பந்திப்பூர், வயநாடு காப்பகங்களை ஒட்டியுள்ளது."
+ },
+ {
+  "n": 65,
+  "subject": "Geography",
+  "topic": "Kaveri delta and anicuts",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. திருச்சிராப்பள்ளி அருகே முக்கொம்பில் காவிரியிலிருந்து கொள்ளிடம் பிரிகிறது.\nII. கல்லணை (Grand Anicut) கரிகால சோழனால் கட்டப்பட்டது.\nIII. முக்கொம்பில் உள்ள மேலணை (Upper Anicut) சர் ஆர்தர் காட்டனால் கட்டப்பட்டது.\nசரியானவை எவை?",
+  "q_en": "Consider the following statements:\nI. The Kollidam branches off from the Kaveri at Mukkombu near Tiruchirappalli.\nII. The Grand Anicut (Kallanai) was built by Karikala Chola.\nIII. The Upper Anicut at Mukkombu was built by Sir Arthur Cotton.\nWhich are correct?",
+  "o_ta": [
+   "I, II மட்டும்",
+   "II, III மட்டும்",
+   "I, III மட்டும்",
+   "I, II, III அனைத்தும்"
+  ],
+  "o_en": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "ans": "D",
+  "exp_en": "All three are correct. At Mukkombu (Upper Anicut, built by Arthur Cotton in 1836) the river splits into the Kaveri and the Kollidam, enclosing Srirangam island. Kallanai, downstream, is credited to Karikala Chola.",
+  "exp_ta": "மூன்றும் சரி. முக்கொம்பில் (ஆர்தர் காட்டன் கட்டிய மேலணை, 1836) ஆறு காவிரி, கொள்ளிடம் எனப் பிரிந்து ஸ்ரீரங்கம் தீவை உருவாக்குகிறது. கீழ்ப்பகுதியிலுள்ள கல்லணை கரிகால சோழன் கட்டியது."
+ },
+ {
+  "n": 66,
+  "subject": "Geography",
+  "topic": "Rivers of Tamil Nadu",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘தட்சிண பினாகினி’ என அழைக்கப்படும் ஆறு எது?",
+  "q_en": "Which river is known as the 'Dakshina Pinakini'?",
+  "o_ta": [
+   "பாலாறு",
+   "தென்பெண்ணை",
+   "வைகை",
+   "வெள்ளாறு"
+  ],
+  "o_en": [
+   "Palar",
+   "Thenpennai",
+   "Vaigai",
+   "Vellar"
+  ],
+  "ans": "B",
+  "exp_en": "The Thenpennai (South Pennar/Ponnaiyar) rises in the Nandi Hills of Karnataka, flows through Krishnagiri (KRP Dam) and Tiruvannamalai (Sathanur) and reaches the Bay of Bengal near Cuddalore.",
+  "exp_ta": "தென்பெண்ணை கர்நாடகாவின் நந்தி மலையில் தோன்றி, கிருஷ்ணகிரி, சாத்தனூர் அணைகள் வழியாகக் கடலூர் அருகே வங்கக் கடலில் கலக்கிறது."
+ },
+ {
+  "n": 67,
+  "subject": "Geography",
+  "topic": "Layers of the atmosphere",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "நீண்ட தொலைவு வானொலித் தொடர்புக்காக ரேடியோ அலைகளைப் புவிக்கு எதிரொளிக்கும் வளிமண்டலப் பகுதி எது?",
+  "q_en": "Which part of the atmosphere reflects radio waves back to the Earth, enabling long-distance radio communication?",
+  "o_ta": [
+   "அயனி மண்டலம்",
+   "அடுக்கு மண்டலம்",
+   "அடிவளி மண்டலம்",
+   "ஓசோன் படலம்"
+  ],
+  "o_en": [
+   "Ionosphere",
+   "Stratosphere",
+   "Troposphere",
+   "Ozone layer"
+  ],
+  "ans": "A",
+  "exp_en": "The ionosphere (largely within the thermosphere) contains charged particles that reflect radio waves. The ozone layer lies in the stratosphere; weather occurs in the troposphere.",
+  "exp_ta": "அயனி மண்டலத்தில் உள்ள மின்னூட்டத் துகள்கள் ரேடியோ அலைகளை எதிரொளிக்கின்றன. ஓசோன் படலம் அடுக்கு மண்டலத்தில்; வானிலை நிகழ்வுகள் அடிவளி மண்டலத்தில்."
+ },
+ {
+  "n": 68,
+  "subject": "Geography",
+  "topic": "Hill stations of Tamil Nadu",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "ஏலகிரி மலைவாழிடம் தற்போது எந்த மாவட்டத்தில் அமைந்துள்ளது?",
+  "q_en": "In which district is the Yelagiri hill station now located?",
+  "o_ta": [
+   "நாமக்கல்",
+   "சேலம்",
+   "கிருஷ்ணகிரி",
+   "திருப்பத்தூர்"
+  ],
+  "o_en": [
+   "Namakkal",
+   "Salem",
+   "Krishnagiri",
+   "Tirupattur"
+  ],
+  "ans": "D",
+  "exp_en": "Yelagiri lies in Tirupattur district, which was carved out of Vellore district in 2019. The Kolli hills are in Namakkal and Yercaud (Shevaroy hills) is in Salem.",
+  "exp_ta": "ஏலகிரி, 2019-ல் வேலூர் மாவட்டத்திலிருந்து பிரிக்கப்பட்ட திருப்பத்தூர் மாவட்டத்தில் உள்ளது. கொல்லி மலை – நாமக்கல்; ஏற்காடு – சேலம்."
+ },
+ {
+  "n": 69,
+  "subject": "Physics",
+  "topic": "Commercial unit of energy",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "1 கிலோவாட்-மணி (kWh) என்பது எத்தனை ஜூல்?",
+  "q_en": "One kilowatt-hour (kWh) equals how many joules?",
+  "o_ta": [
+   "3.6 × 10³ J",
+   "3.6 × 10⁶ J",
+   "3.6 × 10⁵ J",
+   "1 × 10⁶ J"
+  ],
+  "o_en": [
+   "3.6 × 10³ J",
+   "3.6 × 10⁶ J",
+   "3.6 × 10⁵ J",
+   "1 × 10⁶ J"
+  ],
+  "ans": "B",
+  "exp_en": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ J.",
+  "exp_ta": "1 kWh = 1000 W × 3600 வி = 3.6 × 10⁶ J."
+ },
+ {
+  "n": 70,
+  "subject": "Biology",
+  "topic": "Pulmonary circulation",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "நுரையீரலிலிருந்து ஆக்சிஜன் செறிந்த இரத்தத்தை இதயத்திற்குக் கொண்டு செல்லும் இரத்தக்குழாய் எது?",
+  "q_en": "Which blood vessel carries oxygenated blood from the lungs to the heart?",
+  "o_ta": [
+   "நுரையீரல் சிரை",
+   "நுரையீரல் தமனி",
+   "மேற்பெருஞ்சிரை",
+   "பெருந்தமனி"
+  ],
+  "o_en": [
+   "Pulmonary vein",
+   "Pulmonary artery",
+   "Superior vena cava",
+   "Aorta"
+  ],
+  "ans": "A",
+  "exp_en": "The pulmonary vein brings oxygenated blood to the left atrium – the exception to 'veins carry deoxygenated blood'. The pulmonary artery carries deoxygenated blood to the lungs.",
+  "exp_ta": "நுரையீரல் சிரை ஆக்சிஜன் செறிந்த இரத்தத்தை இடது ஆரிக்கிளுக்குக் கொண்டு செல்லும் – விதிவிலக்கான சிரை. நுரையீரல் தமனி ஆக்சிஜன் குறைந்த இரத்தத்தை நுரையீரலுக்குக் கொண்டு செல்லும்."
+ },
+ {
+  "n": 71,
+  "subject": "Biology",
+  "topic": "Biofertilisers – cyanobacteria",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நெல் வயல்களில் உயிர் உரமாகப் பயன்படும் அசோலா என்ற நீர்ப் பெரணியுடன் கூட்டுயிர் வாழ்க்கை நடத்தி நைட்ரஜனை நிலைநிறுத்தும் சயனோபாக்டீரியம் எது?",
+  "q_en": "Which cyanobacterium lives in symbiosis with the water fern Azolla and fixes nitrogen in paddy fields?",
+  "o_ta": [
+   "ரைசோபியம்",
+   "அசட்டோபாக்டர்",
+   "ஃப்ராங்கியா",
+   "அனபீனா"
+  ],
+  "o_en": [
+   "Rhizobium",
+   "Azotobacter",
+   "Frankia",
+   "Anabaena"
+  ],
+  "ans": "D",
+  "exp_en": "Anabaena azollae lives in the leaf cavities of Azolla. Rhizobium (legume root nodules) and Frankia (actinomycete, non-legume nodules) are not cyanobacteria; Azotobacter is free-living.",
+  "exp_ta": "அனபீனா அசோலே அசோலா இலைக் குழிகளில் வாழ்கிறது. ரைசோபியம் (பருப்புத் தாவர வேர்முடிச்சு), ஃப்ராங்கியா – சயனோபாக்டீரியங்கள் அல்ல; அசட்டோபாக்டர் தனித்து வாழ்வது."
+ },
+ {
+  "n": 72,
+  "subject": "Environment",
+  "topic": "Industrial disasters",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "1984 போபால் விஷவாயு பேரழிவுக்குக் காரணமான வாயு எது?",
+  "q_en": "Which gas caused the Bhopal gas tragedy of 1984?",
+  "o_ta": [
+   "ஹைட்ரஜன் சல்பைடு",
+   "மெத்தில் ஐசோசயனேட்",
+   "ஃபாஸ்ஜீன்",
+   "குளோரின்"
+  ],
+  "o_en": [
+   "Hydrogen sulphide",
+   "Methyl isocyanate",
+   "Phosgene",
+   "Chlorine"
+  ],
+  "ans": "B",
+  "exp_en": "Methyl isocyanate (MIC), an intermediate for pesticides, leaked from the Union Carbide plant on the night of 2–3 December 1984. Phosgene is used to make MIC but was not the gas released.",
+  "exp_ta": "யூனியன் கார்பைடு ஆலையிலிருந்து 2–3 டிசம்பர் 1984 இரவில் மெத்தில் ஐசோசயனேட் (MIC) கசிந்தது. ஃபாஸ்ஜீன் MIC தயாரிப்பில் பயன்படும்; ஆனால் கசிந்தது அதுவல்ல."
+ },
+ {
+  "n": 73,
+  "subject": "History",
+  "topic": "Vellore Mutiny 1806",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "1806 வேலூர்க் கலகத்தின் உடனடிக் காரணம் எது?",
+  "q_en": "What was the immediate cause of the Vellore Mutiny of 1806?",
+  "o_ta": [
+   "கொழுப்பு தடவிய தோட்டாக்கள் அறிமுகம்",
+   "பொது இராணுவப் பணிச் சட்டம்",
+   "சாதிக் குறிகள், காதணிகளைத் தடை செய்து புதிய தலைப்பாகையைக் கட்டாயமாக்கிய புதிய உடை விதிகள்",
+   "வாரிசு இழப்புக் கொள்கை"
+  ],
+  "o_en": [
+   "Introduction of greased cartridges",
+   "The General Service Enlistment Act",
+   "New dress regulations banning caste marks and earrings and imposing a new turban",
+   "The Doctrine of Lapse"
+  ],
+  "ans": "C",
+  "exp_en": "Sir John Cradock's dress code (a new turban, no caste marks or earrings, trimmed beards) angered the sepoys, who rose on 10 July 1806 at Vellore Fort, where Tipu's family was held. Greased cartridges and the General Service Enlistment Act (1856) belong to 1857.",
+  "exp_ta": "ஜான் கிரடாக்கின் புதிய உடை விதிகள் (புதிய தலைப்பாகை, சாதிக் குறி, காதணி தடை) சிப்பாய்களைச் சினமூட்டின; 10 ஜூலை 1806 அன்று திப்புவின் குடும்பம் தங்கியிருந்த வேலூர்க் கோட்டையில் கலகம் வெடித்தது. கொழுப்புத் தோட்டா, பொதுப் பணிச் சட்டம் 1857 காரணங்கள்."
+ },
+ {
+  "n": 74,
+  "subject": "Polity",
+  "topic": "Anti-defection law",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "கட்சித் தாவல் தடைச் சட்டத்தைச் சேர்த்த அரசியலமைப்புத் திருத்தமும் அது இடம்பெறும் அட்டவணையும் முறையே:",
+  "q_en": "The anti-defection law was added by which Amendment, and in which Schedule is it found?",
+  "o_ta": [
+   "52-வது திருத்தம், 10-வது அட்டவணை",
+   "42-வது திருத்தம், 10-வது அட்டவணை",
+   "52-வது திருத்தம், 9-வது அட்டவணை",
+   "91-வது திருத்தம், 8-வது அட்டவணை"
+  ],
+  "o_en": [
+   "52nd Amendment, Tenth Schedule",
+   "42nd Amendment, Tenth Schedule",
+   "52nd Amendment, Ninth Schedule",
+   "91st Amendment, Eighth Schedule"
+  ],
+  "ans": "A",
+  "exp_en": "The 52nd Amendment (1985) added the Tenth Schedule. The 91st Amendment (2003) later removed the 'split' exception and capped the size of ministries. The Ninth Schedule protects land-reform laws.",
+  "exp_ta": "52-வது திருத்தம் (1985) 10-வது அட்டவணையைச் சேர்த்தது. 91-வது திருத்தம் (2003) ‘பிளவு’ விலக்கை நீக்கி அமைச்சரவை அளவைக் கட்டுப்படுத்தியது. 9-வது அட்டவணை நிலச்சீர்திருத்தச் சட்டங்களைப் பாதுகாக்கிறது."
+ },
+ {
+  "n": 75,
+  "subject": "Current Affairs",
+  "topic": "Kerala renamed Keralam (2026)",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "2026-ல் கேரள மாநிலத்தின் பெயர் ‘கேரளம்’ (Keralam) என மாற்றப்பட்டது. நாடாளுமன்றம் எந்த அரசியலமைப்பு உறுப்பின் கீழ் இதற்கான சட்டத்தை இயற்றியது?",
+  "q_en": "In 2026 the State of Kerala was renamed 'Keralam'. Under which Article of the Constitution did Parliament pass the law for this change?",
+  "o_ta": [
+   "உறுப்பு 368",
+   "உறுப்பு 1",
+   "உறுப்பு 2",
+   "உறுப்பு 3"
+  ],
+  "o_en": [
+   "Article 368",
+   "Article 1",
+   "Article 2",
+   "Article 3"
+  ],
+  "ans": "D",
+  "exp_en": "Article 3 lets Parliament alter the name of an existing State by a simple-majority law, so no Article 368 amendment was needed. The Kerala (Alteration of Name) Bill, 2026 cleared Parliament on 11–12 August 2026 and the Act came into force on 25 August 2026. Article 2 deals with admitting new States.",
+  "exp_ta": "உறுப்பு 3-ன்படி நாடாளுமன்றம் சாதாரணப் பெரும்பான்மைச் சட்டத்தால் மாநிலத்தின் பெயரை மாற்றலாம்; உறுப்பு 368 திருத்தம் தேவையில்லை. இச்சட்டம் ஆகஸ்ட் 11–12, 2026-ல் நிறைவேறி 25 ஆகஸ்ட் 2026 முதல் நடைமுறைக்கு வந்தது. உறுப்பு 2 – புதிய மாநிலங்களைச் சேர்த்தல்."
+ },
+ {
+  "n": 76,
+  "subject": "Current Affairs",
+  "topic": "BRICS Summit 2026",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. 18-வது பிரிக்ஸ் (BRICS) உச்சி மாநாடு செப்டம்பர் 2026-ல் புது தில்லி பாரத் மண்டபத்தில் நடைபெற்றது.\nII. 2026 என்பது இந்தியா BRICS தலைமைப் பொறுப்பை ஏற்ற முதல் முறையாகும்.",
+  "q_en": "Consider the following statements:\nI. The 18th BRICS Summit was held at Bharat Mandapam, New Delhi, in September 2026.\nII. 2026 was the first time India held the BRICS chairship.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ],
+  "ans": "A",
+  "exp_en": "I is correct (12–13 September 2026). II is wrong: 2026 was India's fourth BRICS chairship, after 2012, 2016 and 2021.",
+  "exp_ta": "I சரி (12–13 செப்டம்பர் 2026). II தவறு: 2012, 2016, 2021-க்குப் பின் இது இந்தியாவின் நான்காவது BRICS தலைமை."
+ },
+ {
+  "n": 77,
+  "subject": "Misc",
+  "topic": "Important days",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "போதைப்பொருள் தவறான பயன்பாடு மற்றும் சட்டவிரோதக் கடத்தலுக்கு எதிரான சர்வதேச தினம் எப்போது கடைப்பிடிக்கப்படுகிறது?",
+  "q_en": "The International Day against Drug Abuse and Illicit Trafficking is observed on:",
+  "o_ta": [
+   "5 ஜூன்",
+   "26 ஜூன்",
+   "21 ஜூன்",
+   "1 டிசம்பர்"
+  ],
+  "o_en": [
+   "5 June",
+   "26 June",
+   "21 June",
+   "1 December"
+  ],
+  "ans": "B",
+  "exp_en": "The UN General Assembly fixed 26 June (from 1989). 5 June is World Environment Day, 21 June International Day of Yoga and 1 December World AIDS Day.",
+  "exp_ta": "ஐ.நா. பொதுச்சபை 26 ஜூனை இந்நாளாக அறிவித்தது (1989 முதல்). 5 ஜூன் – உலகச் சுற்றுச்சூழல் தினம்; 21 ஜூன் – யோகா தினம்; 1 டிசம்பர் – உலக எய்ட்ஸ் தினம்."
+ },
+ {
+  "n": 78,
+  "subject": "Misc",
+  "topic": "Emergency helpline numbers",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "உதவி எண்களைப் பொருத்துக:\na. 112 – 1. மகளிர் உதவி எண்\nb. 1930 – 2. ஆம்புலன்ஸ்\nc. 181 – 3. ஒருங்கிணைந்த அவசர உதவி எண் (ERSS)\nd. 108 – 4. இணையவழி நிதி மோசடி (சைபர் குற்றம்) புகார்",
+  "q_en": "Match the helpline numbers:\na. 112 – 1. Women helpline\nb. 1930 – 2. Ambulance\nc. 181 – 3. Single emergency number (ERSS)\nd. 108 – 4. Cyber (online financial) fraud reporting",
+  "o_ta": [
+   "a-3, b-1, c-4, d-2",
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "o_en": [
+   "a-3, b-1, c-4, d-2",
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "ans": "C",
+  "exp_en": "112 – Emergency Response Support System (police, fire, health); 1930 – National Cyber Crime helpline for financial fraud; 181 – women helpline; 108 – ambulance.",
+  "exp_ta": "112 – ஒருங்கிணைந்த அவசர உதவி; 1930 – சைபர் நிதி மோசடி புகார்; 181 – மகளிர் உதவி; 108 – ஆம்புலன்ஸ்."
+ },
+ {
+  "n": 79,
+  "subject": "Misc",
+  "topic": "Police safety apps",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "ஆபத்தில் உள்ள பெண்கள் ஒரே தொடுதலில் காவல்துறையை எச்சரிக்க உதவும் ‘காவலன் SOS’ செயலியை அறிமுகப்படுத்தியது:",
+  "q_en": "The 'Kaavalan SOS' app, which lets women in distress alert the police with one touch, was introduced by:",
+  "o_ta": [
+   "கேரளக் காவல்துறை",
+   "தேசிய மகளிர் ஆணையம்",
+   "டெல்லிக் காவல்துறை",
+   "தமிழ்நாடு காவல்துறை"
+  ],
+  "o_en": [
+   "Kerala Police",
+   "National Commission for Women",
+   "Delhi Police",
+   "Tamil Nadu Police"
+  ],
+  "ans": "D",
+  "exp_en": "Kaavalan SOS is the Tamil Nadu Police's emergency app; it sends the user's location to the police control room and to chosen contacts.",
+  "exp_ta": "காவலன் SOS தமிழ்நாடு காவல்துறையின் அவசரச் செயலி; பயனரின் இருப்பிடத்தைக் காவல் கட்டுப்பாட்டு அறைக்கும் உறவினர்களுக்கும் அனுப்பும்."
+ },
+ {
+  "n": 80,
+  "subject": "Misc",
+  "topic": "Police training institutions",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "IPS அதிகாரிகளுக்குப் பயிற்சி அளிக்கும் ‘சர்தார் வல்லபாய் படேல் தேசியக் காவல் அகாதமி’ எங்கு உள்ளது?",
+  "q_en": "Where is the Sardar Vallabhbhai Patel National Police Academy, which trains IPS officers, located?",
+  "o_ta": [
+   "டேராடூன்",
+   "ஹைதராபாத்",
+   "மவுண்ட் அபு",
+   "முசோரி"
+  ],
+  "o_en": [
+   "Dehradun",
+   "Hyderabad",
+   "Mount Abu",
+   "Mussoorie"
+  ],
+  "ans": "B",
+  "exp_en": "SVPNPA is in Hyderabad (Telangana). Mussoorie has the LBSNAA (civil services foundation course); Dehradun has the Indian Military Academy.",
+  "exp_ta": "SVPNPA ஹைதராபாத்தில் உள்ளது. முசோரி – LBSNAA; டேராடூன் – இந்திய இராணுவ அகாதமி."
+ }
+]

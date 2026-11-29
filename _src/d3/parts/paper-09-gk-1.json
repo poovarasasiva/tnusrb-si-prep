@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Physics",
+  "topic": "Photoelectric effect",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The kinetic energy of the emitted photoelectrons increases when the intensity of the incident light is increased.\nII. If the frequency of light is below the threshold frequency, no electrons are emitted however intense the light is.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. படுகின்ற ஒளியின் செறிவை அதிகரித்தால் உமிழப்படும் ஒளிமின்னணுக்களின் இயக்க ஆற்றல் அதிகரிக்கும்.\nII. ஒளியின் அதிர்வெண் பயன் தொடக்க அதிர்வெண்ணை விடக் குறைவாக இருந்தால், ஒளி எவ்வளவு செறிவாக இருந்தாலும் எலக்ட்ரான்கள் உமிழப்படாது.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "B",
+  "exp_en": "Intensity changes only the NUMBER of photoelectrons (photocurrent); their maximum kinetic energy depends on frequency (KE = hν − φ). Below the threshold frequency there is no emission at all, so only II is correct.",
+  "exp_ta": "செறிவு ஒளிமின்னணுக்களின் எண்ணிக்கையை (ஒளிமின்னோட்டம்) மட்டுமே மாற்றும்; அவற்றின் பெரும இயக்க ஆற்றல் அதிர்வெண்ணைப் பொறுத்தது (KE = hν − φ). பயன் தொடக்க அதிர்வெண்ணுக்குக் கீழே உமிழ்வே இல்லை; எனவே II மட்டும் சரி."
+ },
+ {
+  "n": 2,
+  "subject": "Physics",
+  "topic": "Radioactive decay – half-life",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "64 g கதிரியக்க மாதிரியின் அரை ஆயுட்காலம் 5 நாட்கள். 20 நாட்களுக்குப் பிறகு சிதையாமல் எஞ்சியிருப்பது எவ்வளவு?",
+  "q_en": "A radioactive sample of 64 g has a half-life of 5 days. How much of it remains undecayed after 20 days?",
+  "o_en": [
+   "8 g",
+   "16 g",
+   "4 g",
+   "2 g"
+  ],
+  "o_ta": [
+   "8 g",
+   "16 g",
+   "4 g",
+   "2 g"
+  ],
+  "ans": "C",
+  "exp_en": "20 days = 4 half-lives, so the mass becomes 64 × (1/2)⁴ = 64/16 = 4 g. 8 g is the result after only 3 half-lives (a common slip).",
+  "exp_ta": "20 நாட்கள் = 4 அரை ஆயுட்காலங்கள்; எஞ்சுவது 64 × (1/2)⁴ = 4 g. 8 g என்பது 3 அரை ஆயுட்காலங்களுக்குப் பின் கிடைப்பது."
+ },
+ {
+  "n": 3,
+  "subject": "Physics",
+  "topic": "Nuclear radiations",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the radiation/particle with its nature:\na. Alpha particle – 1. Fast-moving electron emitted from the nucleus\nb. Beta particle – 2. Antiparticle of the electron\nc. Gamma ray – 3. Helium nucleus\nd. Positron – 4. Uncharged electromagnetic radiation",
+  "q_ta": "கதிர்வீச்சு/துகளை அதன் தன்மையுடன் பொருத்துக:\na. ஆல்ஃபா துகள் – 1. உட்கருவிலிருந்து வெளிப்படும் வேகமான எலக்ட்ரான்\nb. பீட்டா துகள் – 2. எலக்ட்ரானின் எதிர்த்துகள்\nc. காமா கதிர் – 3. ஹீலியம் உட்கரு\nd. பாசிட்ரான் – 4. மின்னூட்டமற்ற மின்காந்தக் கதிர்வீச்சு",
+  "o_en": [
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-3, c-2, d-4",
+   "a-4, b-1, c-2, d-3",
+   "a-4, b-2, c-1, d-3"
+  ],
+  "o_ta": [
+   "a-3, b-1, c-4, d-2",
+   "a-1, b-3, c-2, d-4",
+   "a-4, b-1, c-2, d-3",
+   "a-4, b-2, c-1, d-3"
+  ],
+  "ans": "A",
+  "exp_en": "α = ₂He⁴ nucleus (charge +2); β⁻ = an electron created when a neutron changes into a proton; γ = high-energy EM wave with no charge; positron (β⁺) = antiparticle of the electron, same mass, charge +1.",
+  "exp_ta": "α = ஹீலியம் உட்கரு (+2 மின்னூட்டம்); β⁻ = நியூட்ரான் புரோட்டானாக மாறும்போது உருவாகும் எலக்ட்ரான்; γ = மின்னூட்டமற்ற உயர் ஆற்றல் மின்காந்த அலை; பாசிட்ரான் = எலக்ட்ரானின் எதிர்த்துகள் (+1 மின்னூட்டம்)."
+ },
+ {
+  "n": 4,
+  "subject": "Physics",
+  "topic": "Semiconductors – doping",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. Doping pure silicon with arsenic (a pentavalent element) produces an n-type semiconductor.\nII. In a p-type semiconductor, electrons are the majority charge carriers.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. தூய சிலிக்கானுடன் ஆர்சனிக் (ஐந்திணைதிறன் தனிமம்) மாசூட்டினால் n-வகை குறைகடத்தி கிடைக்கும்.\nII. p-வகை குறைகடத்தியில் எலக்ட்ரான்களே பெரும்பான்மை மின்னூட்டக் கடத்திகள்.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "A",
+  "exp_en": "A pentavalent donor (P, As, Sb) gives a free electron, so the crystal becomes n-type. In p-type (doped with trivalent B, Al, Ga), HOLES are the majority carriers; electrons are the minority.",
+  "exp_ta": "ஐந்திணைதிறன் கொடையாளி (P, As, Sb) கட்டற்ற எலக்ட்ரானைத் தருவதால் n-வகை உருவாகும். p-வகையில் (B, Al, Ga மூவிணைதிறன்) துளைகளே பெரும்பான்மைக் கடத்திகள்; எலக்ட்ரான்கள் சிறுபான்மை."
+ },
+ {
+  "n": 5,
+  "subject": "Physics",
+  "topic": "p–n junction diode",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "p–n சந்தி இருமுனையம் முன்னோக்குச் சார்பில் இணைக்கப்படும்போது அதன் இயக்கமற்ற (depletion) அடுக்கின் அகலம்",
+  "q_en": "When a p–n junction diode is forward biased, the width of its depletion layer",
+  "o_en": [
+   "remains unchanged",
+   "increases",
+   "first increases and then becomes infinite",
+   "decreases"
+  ],
+  "o_ta": [
+   "மாறாமல் இருக்கிறது",
+   "அதிகரிக்கிறது",
+   "முதலில் அதிகரித்துப் பின் முடிவிலியாகிறது",
+   "குறைகிறது"
+  ],
+  "ans": "D",
+  "exp_en": "In forward bias the applied voltage opposes the barrier potential, majority carriers are pushed towards the junction, and the depletion layer narrows. Reverse bias widens it.",
+  "exp_ta": "முன்னோக்குச் சார்பில் செலுத்தப்படும் மின்னழுத்தம் அரண் மின்னழுத்தத்தை எதிர்ப்பதால் இயக்கமற்ற அடுக்கு குறுகுகிறது. பின்னோக்குச் சார்பில் அது அகலமாகும்."
+ },
+ {
+  "n": 6,
+  "subject": "Physics",
+  "topic": "Mass–energy equivalence",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "1 g பொருள் முழுவதும் ஆற்றலாக மாற்றப்பட்டால் வெளிப்படும் ஆற்றல் (c = 3 × 10⁸ m/s)",
+  "q_en": "If 1 g of matter is completely converted into energy, the energy released is (c = 3 × 10⁸ m/s)",
+  "o_en": [
+   "9 × 10¹⁰ J",
+   "9 × 10¹⁶ J",
+   "3 × 10⁵ J",
+   "9 × 10¹³ J"
+  ],
+  "o_ta": [
+   "9 × 10¹⁰ J",
+   "9 × 10¹⁶ J",
+   "3 × 10⁵ J",
+   "9 × 10¹³ J"
+  ],
+  "ans": "D",
+  "exp_en": "E = mc² = (10⁻³ kg)(3 × 10⁸)² = 9 × 10¹³ J. 9 × 10¹⁶ J is what you get if you forget to convert 1 g to 10⁻³ kg.",
+  "exp_ta": "E = mc² = (10⁻³ kg)(3 × 10⁸)² = 9 × 10¹³ J. கிராமை கிலோகிராமாக மாற்ற மறந்தால் 9 × 10¹⁶ J என்ற தவறான விடை வரும்."
+ },
+ {
+  "n": 7,
+  "subject": "Physics",
+  "topic": "Nuclear fission and reactors",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "Which of the following pairs on nuclear physics and reactors is NOT correctly matched?",
+  "q_ta": "அணுக்கரு இயற்பியல், அணு உலைகள் தொடர்பான பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+  "o_en": [
+   "Nuclear fusion – principle of the hydrogen bomb",
+   "Control rods – cadmium or boron",
+   "Moderator – liquid sodium",
+   "Nuclear fission – splitting of U-235 by slow neutrons"
+  ],
+  "o_ta": [
+   "அணுக்கரு இணைவு – ஹைட்ரஜன் குண்டின் தத்துவம்",
+   "கட்டுப்பாட்டுக் கழிகள் – காட்மியம் அல்லது போரான்",
+   "தணிப்பான் – திரவ சோடியம்",
+   "அணுக்கரு பிளவு – மெதுவான நியூட்ரான்களால் U-235 பிளத்தல்"
+  ],
+  "ans": "C",
+  "exp_en": "Liquid sodium is a COOLANT (used in fast breeder reactors such as those at Kalpakkam). Moderators that slow neutrons are graphite, heavy water or ordinary water. The other three pairs are correct.",
+  "exp_ta": "திரவ சோடியம் ஒரு குளிர்விப்பான் (கல்பாக்கம் போன்ற வேக ஈனுலைகளில்). நியூட்ரான்களின் வேகத்தைக் குறைக்கும் தணிப்பான்கள் – கிராஃபைட், கனநீர், சாதாரண நீர். மற்ற மூன்று இணைகளும் சரி."
+ },
+ {
+  "n": 8,
+  "subject": "Physics",
+  "topic": "Atomic models and quantum ideas",
+  "diff": "E",
+  "type": "match",
+  "q_en": "Match the scientist with the contribution:\na. Rutherford – 1. Matter waves\nb. Niels Bohr – 2. Stationary orbits of electrons\nc. de Broglie – 3. Discovery of the atomic nucleus (α-scattering)\nd. Albert Einstein – 4. Explanation of the photoelectric effect",
+  "q_ta": "அறிவியலாளரை அவரது பங்களிப்புடன் பொருத்துக:\na. ரூதர்ஃபோர்டு – 1. பருப்பொருள் அலைகள்\nb. நீல்ஸ் போர் – 2. எலக்ட்ரான்களின் நிலையான சுற்றுப்பாதைகள்\nc. டி பிராக்ளி – 3. அணுக்கரு கண்டுபிடிப்பு (α-சிதறல்)\nd. ஆல்பர்ட் ஐன்ஸ்டீன் – 4. ஒளிமின் விளைவுக்கான விளக்கம்",
+  "o_en": [
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-2, c-1, d-4",
+   "a-1, b-3, c-4, d-2",
+   "a-4, b-1, c-3, d-2"
+  ],
+  "o_ta": [
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-2, c-1, d-4",
+   "a-1, b-3, c-4, d-2",
+   "a-4, b-1, c-3, d-2"
+  ],
+  "ans": "B",
+  "exp_en": "Rutherford's gold-foil (α-scattering) experiment revealed the nucleus (1911); Bohr proposed stationary orbits (1913); de Broglie proposed matter waves λ = h/p (1924); Einstein explained the photoelectric effect (1905; Nobel 1921).",
+  "exp_ta": "ரூதர்ஃபோர்டின் தங்கத்தகடு சோதனை அணுக்கருவைக் காட்டியது; போர் – நிலையான சுற்றுப்பாதைகள்; டி பிராக்ளி – பருப்பொருள் அலைகள் λ = h/p; ஐன்ஸ்டீன் – ஒளிமின் விளைவு விளக்கம் (1921 நோபல்)."
+ },
+ {
+  "n": 9,
+  "subject": "Physics",
+  "topic": "X-rays",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "X-கதிர்களைப் பற்றிய பின்வரும் கூற்றுகளில் சரியானது எது?",
+  "q_en": "Which of the following statements about X-rays is correct?",
+  "o_en": [
+   "They are not deflected by electric or magnetic fields",
+   "Their wavelength is longer than that of visible light",
+   "They are streams of fast-moving electrons",
+   "They are produced when slow neutrons strike a light target"
+  ],
+  "o_ta": [
+   "அவை மின்புலத்தாலோ காந்தப்புலத்தாலோ விலக்கமடைவதில்லை",
+   "அவற்றின் அலைநீளம் கண்ணுறு ஒளியை விட அதிகம்",
+   "அவை வேகமாகச் செல்லும் எலக்ட்ரான்களின் ஓட்டம்",
+   "மெதுவான நியூட்ரான்கள் லேசான இலக்கைத் தாக்கும்போது அவை உருவாகின்றன"
+  ],
+  "ans": "A",
+  "exp_en": "X-rays are uncharged electromagnetic waves of very short wavelength (shorter than UV), so fields do not deflect them. They are produced when fast ELECTRONS strike a high-atomic-number metal target; cathode rays, not X-rays, are electron streams.",
+  "exp_ta": "X-கதிர்கள் மிகக் குறைந்த அலைநீளம் கொண்ட மின்னூட்டமற்ற மின்காந்த அலைகள்; எனவே புலங்கள் அவற்றை விலக்காது. வேகமான எலக்ட்ரான்கள் அதிக அணு எண் கொண்ட உலோக இலக்கைத் தாக்கும்போது உருவாகின்றன. எலக்ட்ரான் ஓட்டம் என்பது கேதோடு கதிர்கள்."
+ },
+ {
+  "n": 10,
+  "subject": "Physics",
+  "topic": "Special-purpose diodes",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the device with its use/working:\na. Zener diode – 1. Detects light when reverse biased\nb. LED – 2. Voltage regulator in reverse breakdown\nc. Photodiode – 3. Generates emf from light without external bias\nd. Solar cell – 4. Emits light when forward biased",
+  "q_ta": "சாதனத்தை அதன் பயன்/செயல்பாட்டுடன் பொருத்துக:\na. சீனர் இருமுனையம் – 1. பின்னோக்குச் சார்பில் ஒளியை உணரும்\nb. LED – 2. பின்னோக்கு முறிவுப் பகுதியில் மின்னழுத்த சீரமைப்பி\nc. ஒளி இருமுனையம் – 3. வெளிச் சார்பின்றி ஒளியிலிருந்து மின்னியக்கு விசை தரும்\nd. சூரிய மின்கலம் – 4. முன்னோக்குச் சார்பில் ஒளி உமிழும்",
+  "o_en": [
+   "a-2, b-1, c-3, d-4",
+   "a-4, b-3, c-1, d-2",
+   "a-4, b-3, c-2, d-1",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "o_ta": [
+   "a-2, b-1, c-3, d-4",
+   "a-4, b-3, c-1, d-2",
+   "a-4, b-3, c-2, d-1",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "ans": "D",
+  "exp_en": "Zener diodes work in reverse breakdown to hold voltage constant; an LED emits light when forward biased (electron–hole recombination); a photodiode is operated in reverse bias to sense light; a solar cell needs no bias and produces emf (photovoltaic effect).",
+  "exp_ta": "சீனர் – பின்னோக்கு முறிவில் மின்னழுத்தத்தை நிலைப்படுத்தும்; LED – முன்னோக்குச் சார்பில் ஒளி உமிழும்; ஒளி இருமுனையம் – பின்னோக்குச் சார்பில் ஒளியை உணரும்; சூரிய மின்கலம் – சார்பின்றி மின்னியக்கு விசை தரும்."
+ },
+ {
+  "n": 11,
+  "subject": "Physics",
+  "topic": "Logic gates",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "இரு உள்ளீடுகளும் 0 ஆக இருக்கும்போது மட்டுமே வெளியீடு 1 தரும் இரு-உள்ளீட்டு தர்க்க வாயில் எது?",
+  "q_en": "Which two-input logic gate gives an output of 1 ONLY when both inputs are 0?",
+  "o_en": [
+   "XOR",
+   "NOR",
+   "NAND",
+   "OR"
+  ],
+  "o_ta": [
+   "XOR",
+   "NOR",
+   "NAND",
+   "OR"
+  ],
+  "ans": "B",
+  "exp_en": "NOR = NOT(A + B): output is 1 only for inputs 0,0. NAND gives 1 for every input pair except 1,1, so it is the tempting wrong choice.",
+  "exp_ta": "NOR = NOT(A + B): 0,0 உள்ளீட்டுக்கு மட்டுமே வெளியீடு 1. NAND 1,1 தவிர மற்ற அனைத்திற்கும் 1 தரும்; எனவே அது தவறான விடை."
+ },
+ {
+  "n": 12,
+  "subject": "Physics",
+  "topic": "Total internal reflection",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒளிவிலகல் எண் √2 கொண்ட ஊடகத்திலிருந்து காற்றுக்குச் செல்லும் ஒளியின் மாறுநிலைக் கோணம்",
+  "q_en": "The critical angle for light going from a medium of refractive index √2 into air is",
+  "o_en": [
+   "90°",
+   "30°",
+   "45°",
+   "60°"
+  ],
+  "o_ta": [
+   "90°",
+   "30°",
+   "45°",
+   "60°"
+  ],
+  "ans": "C",
+  "exp_en": "sin C = 1/n = 1/√2, so C = 45°. Light hitting the surface at more than 45° inside the medium is totally internally reflected.",
+  "exp_ta": "sin C = 1/n = 1/√2; எனவே C = 45°. ஊடகத்தின் உள்ளே 45°க்கு மேல் படும் ஒளி முழு அக எதிரொளிப்பு அடையும்."
+ },
+ {
+  "n": 13,
+  "subject": "Physics",
+  "topic": "Escape velocity",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The escape velocity from the Earth depends on the mass of the body being projected.\nII. If the Earth's radius were halved with its mass unchanged, the escape velocity would become √2 times its present value.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. புவியிலிருந்து விடுபடு திசைவேகம், எறியப்படும் பொருளின் நிறையைப் பொறுத்தது.\nII. புவியின் நிறை மாறாமல் அதன் ஆரம் பாதியானால், விடுபடு திசைவேகம் தற்போதைய மதிப்பின் √2 மடங்காகும்.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "B",
+  "exp_en": "vₑ = √(2GM/R): it is independent of the projectile's mass, so I is wrong. Halving R multiplies vₑ by √2 (not 2), so II is correct.",
+  "exp_ta": "vₑ = √(2GM/R): இது எறியப்படும் பொருளின் நிறையைச் சாராதது; I தவறு. R பாதியானால் vₑ √2 மடங்காகும் (2 மடங்கு அல்ல); II சரி."
+ },
+ {
+  "n": 14,
+  "subject": "Physics",
+  "topic": "Combination of resistors",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "இரண்டு 6 Ω மின்தடையங்கள் பக்க இணைப்பில் இணைக்கப்பட்டு, அந்தத் தொகுப்பு மூன்றாவது 6 Ω மின்தடையத்துடன் தொடர் இணைப்பில் இணைக்கப்பட்டுள்ளது. தொகுபயன் மின்தடை",
+  "q_en": "Two 6 Ω resistors are connected in parallel, and this combination is connected in series with a third 6 Ω resistor. The equivalent resistance is",
+  "o_en": [
+   "12 Ω",
+   "18 Ω",
+   "2 Ω",
+   "9 Ω"
+  ],
+  "o_ta": [
+   "12 Ω",
+   "18 Ω",
+   "2 Ω",
+   "9 Ω"
+  ],
+  "ans": "D",
+  "exp_en": "Parallel: 6 × 6 / (6 + 6) = 3 Ω; in series with 6 Ω: 3 + 6 = 9 Ω.",
+  "exp_ta": "பக்க இணைப்பு: 6 × 6 / 12 = 3 Ω; தொடராக 6 Ω சேர்த்தால் 3 + 6 = 9 Ω."
+ },
+ {
+  "n": 15,
+  "subject": "Chemistry",
+  "topic": "Hybridisation of the central atom",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the molecule with the hybridisation of its central atom:\na. BeCl₂ – 1. sp³d²\nb. BF₃ – 2. sp²\nc. CH₄ – 3. sp³\nd. SF₆ – 4. sp",
+  "q_ta": "மூலக்கூறை அதன் மைய அணுவின் இனக்கலப்புடன் பொருத்துக:\na. BeCl₂ – 1. sp³d²\nb. BF₃ – 2. sp²\nc. CH₄ – 3. sp³\nd. SF₆ – 4. sp",
+  "o_en": [
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-1, d-2",
+   "a-2, b-1, c-4, d-3"
+  ],
+  "o_ta": [
+   "a-4, b-2, c-3, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-1, d-2",
+   "a-2, b-1, c-4, d-3"
+  ],
+  "ans": "A",
+  "exp_en": "Be has 2 bond pairs → sp (linear); B in BF₃ has 3 → sp² (trigonal planar); C in CH₄ has 4 → sp³ (tetrahedral); S in SF₆ has 6 → sp³d² (octahedral).",
+  "exp_ta": "BeCl₂ – 2 பிணைப்பு இணைகள் → sp (நேர்கோடு); BF₃ – 3 → sp² (முக்கோணத் தளம்); CH₄ – 4 → sp³ (நான்முகி); SF₆ – 6 → sp³d² (எண்முகி)."
+ },
+ {
+  "n": 16,
+  "subject": "Chemistry",
+  "topic": "Fajans' rules",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. For a given anion, covalent character increases as the size of the cation decreases and its charge increases.\nII. Among the halides of a given cation, the iodide is the most covalent because the large iodide ion is the most polarisable.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ஒரு குறிப்பிட்ட எதிர் அயனிக்கு, நேர் அயனியின் உருவளவு குறைந்து மின்னூட்டம் அதிகரிக்கும்போது சகப்பிணைப்புத் தன்மை அதிகரிக்கும்.\nII. ஒரு குறிப்பிட்ட நேர் அயனியின் ஹாலைடுகளில், பெரிய அயோடைடு அயனி அதிக முனைவாக்கத்திற்கு உட்படுவதால் அயோடைடே அதிக சகப்பிணைப்புத் தன்மை கொண்டது.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "C",
+  "exp_en": "Fajans' rules: small, highly charged cations polarise anions strongly, and large anions are easily polarised. Hence AlCl₃ is more covalent than NaCl, and LiI is more covalent than LiF. Both statements are correct.",
+  "exp_ta": "ஃபாஜன் விதிகள்: சிறிய, அதிக மின்னூட்டம் கொண்ட நேர் அயனிகள் எதிர் அயனியை வலுவாக முனைவாக்கும்; பெரிய எதிர் அயனிகள் எளிதில் முனைவாகும். எனவே AlCl₃, NaCl-ஐ விடவும் LiI, LiF-ஐ விடவும் அதிக சகப்பிணைப்புத் தன்மை கொண்டவை. இரண்டும் சரி."
+ },
+ {
+  "n": 17,
+  "subject": "Chemistry",
+  "topic": "SN1 reaction and carbocation stability",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "பின்வரும் அல்கைல் புரோமைடுகளில் SN1 பதிலீட்டு வினையில் மிக வேகமாக ஈடுபடுவது எது?",
+  "q_en": "Which alkyl bromide undergoes SN1 substitution the FASTEST?",
+  "o_en": [
+   "CH₃–Br (methyl bromide)",
+   "CH₃CH₂–Br (ethyl bromide)",
+   "CH₃CH₂CH₂–Br (n-propyl bromide)",
+   "(CH₃)₃C–Br (tert-butyl bromide)"
+  ],
+  "o_ta": [
+   "CH₃–Br (மெத்தில் புரோமைடு)",
+   "CH₃CH₂–Br (எத்தில் புரோமைடு)",
+   "CH₃CH₂CH₂–Br (n-புரொப்பைல் புரோமைடு)",
+   "(CH₃)₃C–Br (டெர்ட்-பியூட்டைல் புரோமைடு)"
+  ],
+  "ans": "D",
+  "exp_en": "The SN1 rate depends on carbocation stability: 3° > 2° > 1° > methyl, because alkyl groups stabilise the positive charge by +I effect and hyperconjugation. tert-Butyl bromide forms the stable 3° carbocation; methyl bromide reacts slowest by SN1.",
+  "exp_ta": "SN1 வேகம் கார்போகேட்டயானின் நிலைப்புத்தன்மையைப் பொறுத்தது: 3° > 2° > 1° > மெத்தில். அல்கைல் தொகுதிகள் +I விளைவு, அதிஇணைவு (hyperconjugation) மூலம் நேர்மின்னூட்டத்தை நிலைப்படுத்துகின்றன. டெர்ட்-பியூட்டைல் புரோமைடு நிலையான 3° கார்போகேட்டயானைத் தருகிறது."
+ },
+ {
+  "n": 18,
+  "subject": "Chemistry",
+  "topic": "Basicity of amines",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. Aniline is a stronger base than methylamine.\nII. In aqueous solution, dimethylamine is a stronger base than ammonia.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. மெத்தில்அமீனை விட அனிலீன் வலிமையான காரம்.\nII. நீர்க்கரைசலில், அம்மோனியாவை விட டைமெத்தில்அமீன் வலிமையான காரம்.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "B",
+  "exp_en": "In aniline the nitrogen lone pair is delocalised into the benzene ring, so it is a much weaker base than methylamine (I is wrong). Two electron-releasing methyl groups (+I effect) make dimethylamine far more basic than ammonia in water (pKb about 3.3 vs 4.75) – II is correct.",
+  "exp_ta": "அனிலீனில் நைட்ரஜனின் தனி இணை பென்சீன் வளையத்தில் பரவுவதால் அது மெத்தில்அமீனை விட வலிமை குறைந்த காரம் (I தவறு). இரு மெத்தில் தொகுதிகளின் +I விளைவால் நீரில் டைமெத்தில்அமீன் அம்மோனியாவை விட வலிமையான காரம் (pKb ≈ 3.3, அம்மோனியா 4.75) – II சரி."
+ },
+ {
+  "n": 19,
+  "subject": "Chemistry",
+  "topic": "Types of chemical reactions",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the reaction with its type:\na. CaCO₃ → CaO + CO₂ – 1. Double displacement (precipitation)\nb. Zn + CuSO₄ → ZnSO₄ + Cu – 2. Combination\nc. AgNO₃ + NaCl → AgCl + NaNO₃ – 3. Single displacement\nd. 2Mg + O₂ → 2MgO – 4. Thermal decomposition",
+  "q_ta": "வினையை அதன் வகையுடன் பொருத்துக:\na. CaCO₃ → CaO + CO₂ – 1. இரட்டை இடப்பெயர்ச்சி (வீழ்படிவாதல்)\nb. Zn + CuSO₄ → ZnSO₄ + Cu – 2. சேர்க்கை\nc. AgNO₃ + NaCl → AgCl + NaNO₃ – 3. ஒற்றை இடப்பெயர்ச்சி\nd. 2Mg + O₂ → 2MgO – 4. வெப்பச் சிதைவு",
+  "o_en": [
+   "a-4, b-3, c-1, d-2",
+   "a-1, b-3, c-2, d-4",
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "o_ta": [
+   "a-4, b-3, c-1, d-2",
+   "a-1, b-3, c-2, d-4",
+   "a-4, b-2, c-3, d-1",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "ans": "A",
+  "exp_en": "Heating limestone breaks it into lime and CO₂ (decomposition); the more reactive Zn displaces Cu (single displacement); ions are exchanged and white AgCl precipitates (double displacement); two reactants form one product (combination).",
+  "exp_ta": "சுண்ணக்கல் சூடாக்கப்பட்டு சுண்ணாம்பு, CO₂ ஆகச் சிதைகிறது; வினைத்திறன் மிக்க Zn, Cu-வை இடப்பெயர்க்கிறது; அயனிகள் இடம் மாறி வெண்ணிற AgCl வீழ்படிவாகிறது; இரு வினைபடுபொருள்கள் ஒரே விளைபொருளாகின்றன (சேர்க்கை)."
+ },
+ {
+  "n": 20,
+  "subject": "Chemistry",
+  "topic": "Balancing chemical equations",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "a Fe + b H₂O → c Fe₃O₄ + d H₂ என்ற சமன்செய்யப்பட்ட சமன்பாட்டில் a, b, c, d இன் மதிப்புகள் முறையே",
+  "q_en": "In the balanced equation  a Fe + b H₂O → c Fe₃O₄ + d H₂ , the values of a, b, c and d are respectively",
+  "o_en": [
+   "3, 2, 1, 2",
+   "2, 3, 1, 3",
+   "3, 4, 1, 4",
+   "1, 4, 3, 4"
+  ],
+  "o_ta": [
+   "3, 2, 1, 2",
+   "2, 3, 1, 3",
+   "3, 4, 1, 4",
+   "1, 4, 3, 4"
+  ],
+  "ans": "C",
+  "exp_en": "3Fe + 4H₂O → Fe₃O₄ + 4H₂: Fe 3 = 3, O 4 = 4, H 8 = 8. Iron reacting with steam is a classic 10th Std example.",
+  "exp_ta": "3Fe + 4H₂O → Fe₃O₄ + 4H₂: Fe 3 = 3, O 4 = 4, H 8 = 8. இரும்பு நீராவியுடன் வினைபுரிவது 10ஆம் வகுப்பு எடுத்துக்காட்டு."
+ }
+]

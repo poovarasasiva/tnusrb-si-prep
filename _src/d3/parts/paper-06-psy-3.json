@@ -1,0 +1,482 @@
+[
+ {
+  "n": 121,
+  "subject": "Information Handling",
+  "topic": "Table – percentage change",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "2023 முதல் 2025 வரை வழக்குகள் அதிக சதவீதம் உயர்ந்த நிலையம் எது?\nநிலையம் | 2023 | 2024 | 2025\nவடக்கு | 120 | 150 | 180\nதெற்கு | 180 | 180 | 210\nகிழக்கு | 90 | 120 | 150\nமேற்கு | 160 | 160 | 140",
+  "q_en": "Which station shows the highest percentage increase in cases from 2023 to 2025?\nStation | 2023 | 2024 | 2025\nNorth | 120 | 150 | 180\nSouth | 180 | 180 | 210\nEast | 90 | 120 | 150\nWest | 160 | 160 | 140",
+  "o_ta": [
+   "வடக்கு",
+   "கிழக்கு",
+   "தெற்கு",
+   "மேற்கு"
+  ],
+  "o_en": [
+   "North",
+   "East",
+   "South",
+   "West"
+  ],
+  "ans": "B",
+  "exp_en": "North 60/120 = 50%; South 30/180 ≈ 16.7%; East 60/90 ≈ 66.7%; West fell by 12.5%. East is highest – North has the same absolute rise but a bigger base.",
+  "exp_ta": "வடக்கு 60/120 = 50%; தெற்கு 30/180 ≈ 16.7%; கிழக்கு 60/90 ≈ 66.7%; மேற்கு 12.5% குறைவு. கிழக்கு அதிகம் – வடக்கின் உயர்வும் 60 தான், ஆனால் அடிப்படை பெரியது."
+ },
+ {
+  "n": 122,
+  "subject": "Information Handling",
+  "topic": "Table – average",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "மூன்று ஆண்டுகளில் தெற்கு நிலையத்தின் சராசரி ஆண்டு வழக்குகள் எவ்வளவு?\nநிலையம் | 2023 | 2024 | 2025\nவடக்கு | 120 | 150 | 180\nதெற்கு | 180 | 180 | 210\nகிழக்கு | 90 | 120 | 150\nமேற்கு | 160 | 160 | 140",
+  "q_en": "What is the average number of cases per year at the South station over the three years?\nStation | 2023 | 2024 | 2025\nNorth | 120 | 150 | 180\nSouth | 180 | 180 | 210\nEast | 90 | 120 | 150\nWest | 160 | 160 | 140",
+  "o_ta": [
+   "190",
+   "180",
+   "200",
+   "195"
+  ],
+  "o_en": [
+   "190",
+   "180",
+   "200",
+   "195"
+  ],
+  "ans": "A",
+  "exp_en": "(180 + 180 + 210) / 3 = 570 / 3 = 190.",
+  "exp_ta": "(180 + 180 + 210) / 3 = 570 / 3 = 190."
+ },
+ {
+  "n": 123,
+  "subject": "Information Handling",
+  "topic": "Table – ratio",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "மூன்று ஆண்டுகளின் மொத்த வழக்குகளில் வடக்கு : மேற்கு விகிதம் என்ன?\nநிலையம் | 2023 | 2024 | 2025\nவடக்கு | 120 | 150 | 180\nதெற்கு | 180 | 180 | 210\nகிழக்கு | 90 | 120 | 150\nமேற்கு | 160 | 160 | 140",
+  "q_en": "What is the ratio of total cases (all three years) of North to West?\nStation | 2023 | 2024 | 2025\nNorth | 120 | 150 | 180\nSouth | 180 | 180 | 210\nEast | 90 | 120 | 150\nWest | 160 | 160 | 140",
+  "o_ta": [
+   "46 : 45",
+   "9 : 10",
+   "45 : 46",
+   "15 : 16"
+  ],
+  "o_en": [
+   "46 : 45",
+   "9 : 10",
+   "45 : 46",
+   "15 : 16"
+  ],
+  "ans": "C",
+  "exp_en": "North = 120 + 150 + 180 = 450; West = 160 + 160 + 140 = 460; 450 : 460 = 45 : 46. (46 : 45 reverses the order.)",
+  "exp_ta": "வடக்கு = 450; மேற்கு = 460; 450 : 460 = 45 : 46. (46 : 45 வரிசை மாறியது.)"
+ },
+ {
+  "n": 124,
+  "subject": "Mental Ability",
+  "topic": "Ranking in a queue",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "ஒரு வரிசையில் ராஜ் முன்னிருந்து 14-ஆவது இடத்திலும், சாம் பின்னிருந்து 20-ஆவது இடத்திலும் உள்ளனர். இருவருக்கும் இடையில் 5 பேர் உள்ளனர். வரிசையில் குறைந்தபட்சம் எத்தனை பேர் இருக்கலாம்?",
+  "q_en": "In a queue, Raj is 14th from the front and Sam is 20th from the back. There are 5 persons between them. What is the minimum number of persons in the queue?",
+  "o_ta": [
+   "39",
+   "33",
+   "25",
+   "27"
+  ],
+  "o_en": [
+   "39",
+   "33",
+   "25",
+   "27"
+  ],
+  "ans": "D",
+  "exp_en": "If Sam is ahead of Raj, Sam is 14 − 6 = 8th from the front; total = 8 + 20 − 1 = 27. If Sam is behind Raj, total = 20 + 20 − 1 = 39. Minimum = 27.",
+  "exp_ta": "சாம் ராஜுக்கு முன் இருந்தால் முன்னிருந்து 14 − 6 = 8; மொத்தம் = 8 + 20 − 1 = 27. பின் இருந்தால் 20 + 20 − 1 = 39. குறைந்தபட்சம் 27."
+ },
+ {
+  "n": 125,
+  "subject": "Numerical Analysis",
+  "topic": "CI – finding principal",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஆண்டுக்கு 5% கூட்டுவட்டியில் (ஆண்டுதோறும்) ஒரு தொகை 2 ஆண்டுகளில் ₹8,820 ஆகிறது. அசல் எவ்வளவு?",
+  "q_en": "A sum amounts to ₹8,820 in 2 years at 5% per annum compound interest (compounded annually). Find the principal.",
+  "o_ta": [
+   "₹8,000",
+   "₹8,400",
+   "₹7,800",
+   "₹8,200"
+  ],
+  "o_en": [
+   "₹8,000",
+   "₹8,400",
+   "₹7,800",
+   "₹8,200"
+  ],
+  "ans": "A",
+  "exp_en": "P = 8820 / (1.05)² = 8820 / 1.1025 = ₹8,000.",
+  "exp_ta": "P = 8820 / (1.05)² = 8820 / 1.1025 = ₹8,000."
+ },
+ {
+  "n": 126,
+  "subject": "Logical Analysis",
+  "topic": "Ordering – statements and conclusions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: A, B-ஐ விட அதிக மதிப்பெண் பெற்றான். C, B-ஐ விட அதிக மதிப்பெண் பெற்றான். D, C-ஐ விடக் குறைவான மதிப்பெண் பெற்றான்.\nமுடிவுகள்:\nI. A, D-ஐ விட அதிக மதிப்பெண் பெற்றான்.\nII. B, C-ஐ விடக் குறைவான மதிப்பெண் பெற்றான்.",
+  "q_en": "Statements: A scored more than B. C scored more than B. D scored less than C.\nConclusions:\nI. A scored more than D.\nII. B scored less than C.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டுமே பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "B",
+  "exp_en": "II restates 'C > B'. A and D are both compared only with others (A > B, D < C), so A vs D cannot be decided; I does not follow.",
+  "exp_ta": "II என்பது 'C > B' என்பதன் மறுவடிவம். A > B, D < C மட்டுமே தெரியும்; A, D ஒப்பீடு தீர்மானிக்க முடியாது; I பின்பற்றாது."
+ },
+ {
+  "n": 127,
+  "subject": "Mental Ability",
+  "topic": "Height ordering",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஐந்து பேரில் P, Q-வை விட உயரமானவன்; ஆனால் R-ஐ விடக் குட்டையானவன். S மிக உயரமானவன். T, Q-வை விடக் குட்டையானவன். உயர வரிசையில் நடுவில் இருப்பவர் யார்?",
+  "q_en": "Among five persons, P is taller than Q but shorter than R. S is the tallest. T is shorter than Q. Who is in the middle by height?",
+  "o_ta": [
+   "Q",
+   "R",
+   "T",
+   "P"
+  ],
+  "o_en": [
+   "Q",
+   "R",
+   "T",
+   "P"
+  ],
+  "ans": "D",
+  "exp_en": "S > R > P > Q > T, so the 3rd (middle) is P.",
+  "exp_ta": "S > R > P > Q > T; நடுவில் (3-ஆவது) P."
+ },
+ {
+  "n": 128,
+  "subject": "Numerical Analysis",
+  "topic": "SI – finding rate",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "எந்தத் தனிவட்டி வீதத்தில் ₹2,400 ஆனது 5 ஆண்டுகளில் ₹3,000 ஆகும்?",
+  "q_en": "At what rate of simple interest will ₹2,400 amount to ₹3,000 in 5 years?",
+  "o_ta": [
+   "4%",
+   "6%",
+   "5%",
+   "7.5%"
+  ],
+  "o_en": [
+   "4%",
+   "6%",
+   "5%",
+   "7.5%"
+  ],
+  "ans": "C",
+  "exp_en": "SI = 3000 − 2400 = 600; R = 100 × 600 / (2400 × 5) = 5%.",
+  "exp_ta": "வட்டி = 600; R = 100 × 600 / (2400 × 5) = 5%."
+ },
+ {
+  "n": 129,
+  "subject": "Logical Analysis",
+  "topic": "Situational judgement – police duty",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "இரவு நேரத்தில் ஒருவர் தனது குழந்தை காணாமல் போனதாகக் காவல் நிலையத்தில் புகார் அளிக்கிறார். பணியிலுள்ள அலுவலர் முதலில் செய்ய வேண்டியது:",
+  "q_en": "Late at night, a person reports to the police station that his child is missing. The duty officer should first:",
+  "o_ta": [
+   "புகாரைப் பதிவு செய்து உடனே தேடுதலைத் தொடங்குதல்",
+   "24 மணி நேரம் காத்திருக்கச் சொல்லுதல்",
+   "மறுநாள் காலை வரச் சொல்லுதல்",
+   "வேறு காவல் நிலையத்திற்கு அனுப்புதல்"
+  ],
+  "o_en": [
+   "Register the complaint and start the search immediately",
+   "Ask him to wait for 24 hours",
+   "Ask him to come the next morning",
+   "Send him to another police station"
+  ],
+  "ans": "A",
+  "exp_en": "A missing child is an urgent case; the first hours matter most, so the complaint must be registered and the search begun at once. Delaying or sending him elsewhere is improper.",
+  "exp_ta": "காணாமல் போன குழந்தை அவசர வழக்கு; முதல் சில மணி நேரங்கள் மிக முக்கியம். உடனே புகாரைப் பதிவுசெய்து தேட வேண்டும்; தாமதிப்பதோ வேறு நிலையம் அனுப்புவதோ தவறு."
+ },
+ {
+  "n": 130,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டு முறையில் POLICE என்பது QPMJDF என எழுதப்படுகிறது. அதே முறையில் CRIME எவ்வாறு எழுதப்படும்?",
+  "q_en": "In a code, POLICE is written as QPMJDF. How is CRIME written in that code?",
+  "o_ta": [
+   "DSKNF",
+   "DSJNF",
+   "BQHLD",
+   "DTJNF"
+  ],
+  "o_en": [
+   "DSKNF",
+   "DSJNF",
+   "BQHLD",
+   "DTJNF"
+  ],
+  "ans": "B",
+  "exp_en": "Each letter moves one step forward (+1): C→D, R→S, I→J, M→N, E→F = DSJNF. BQHLD is the −1 shift.",
+  "exp_ta": "ஒவ்வோர் எழுத்தும் +1: C→D, R→S, I→J, M→N, E→F = DSJNF. BQHLD என்பது −1 நகர்வு."
+ },
+ {
+  "n": 131,
+  "subject": "Numerical Analysis",
+  "topic": "CI – multiplication of a sum",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "கூட்டுவட்டியில் ஒரு தொகை 5 ஆண்டுகளில் இருமடங்காகிறது. அதே வீதத்தில் அது எத்தனை ஆண்டுகளில் 8 மடங்காகும்?",
+  "q_en": "At compound interest, a sum doubles in 5 years. In how many years will it become 8 times at the same rate?",
+  "o_ta": [
+   "10",
+   "20",
+   "25",
+   "15"
+  ],
+  "o_en": [
+   "10",
+   "20",
+   "25",
+   "15"
+  ],
+  "ans": "D",
+  "exp_en": "8 = 2³, so it takes 3 doubling periods: 3 × 5 = 15 years. (20 years is the SI-style trap.)",
+  "exp_ta": "8 = 2³; மூன்று இருமடங்குக் காலங்கள்: 3 × 5 = 15 ஆண்டுகள்."
+ },
+ {
+  "n": 132,
+  "subject": "Logical Analysis",
+  "topic": "Statement and assumptions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: 'இன்று முதல் பொதுமக்களின் புகார்களைப் புதிய கைபேசிச் செயலி மூலம் பதிவு செய்யுங்கள்; இது தாமதத்தைக் குறைக்கும்' என்று ஆணையர் அனைத்து நிலைய அலுவலர்களுக்கும் தெரிவித்தார்.\nஊகங்கள்:\nI. நிலைய அலுவலர்களால் அந்தக் கைபேசிச் செயலியைப் பயன்படுத்த முடியும்.\nII. தற்போதைய முறையை விடச் செயலி மூலம் புகார் பதிவு செய்வது விரைவானது.\nஎந்த ஊகம்/ஊகங்கள் மறைமுகமாக உள்ளன?",
+  "q_en": "Statement: The Commissioner told all station officers, 'From today, register public complaints through the new mobile app; it will reduce delays.'\nAssumptions:\nI. The station officers are able to use the mobile app.\nII. Registering complaints through the app is quicker than the present method.\nWhich assumption(s) is/are implicit?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "எதுவும் இல்லை"
+  ],
+  "o_en": [
+   "Only I",
+   "Only II",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "An instruction to use the app from today assumes the officers can use it (I), and the claim 'it will reduce delays' assumes the app is quicker than the present method (II). Both are implicit.",
+  "exp_ta": "இன்றுமுதல் செயலியைப் பயன்படுத்தச் சொல்வது அலுவலர்களால் அதைப் பயன்படுத்த முடியும் என்ற ஊகம் (I); 'தாமதம் குறையும்' என்பது செயலி தற்போதைய முறையை விட விரைவானது என்ற ஊகம் (II). இரண்டும் மறைமுகம்."
+ },
+ {
+  "n": 133,
+  "subject": "Mental Ability",
+  "topic": "Number analogy",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "3 : 27 :: 5 : ?",
+  "q_en": "3 : 27 :: 5 : ?",
+  "o_ta": [
+   "25",
+   "125",
+   "15",
+   "81"
+  ],
+  "o_en": [
+   "25",
+   "125",
+   "15",
+   "81"
+  ],
+  "ans": "B",
+  "exp_en": "27 = 3³, so the answer is 5³ = 125.",
+  "exp_ta": "27 = 3³; எனவே 5³ = 125."
+ },
+ {
+  "n": 134,
+  "subject": "Numerical Analysis",
+  "topic": "Percentage",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "500-இன் 40%-இல் 15% எவ்வளவு?",
+  "q_en": "What is 15% of 40% of 500?",
+  "o_ta": [
+   "60",
+   "20",
+   "45",
+   "30"
+  ],
+  "o_en": [
+   "60",
+   "20",
+   "45",
+   "30"
+  ],
+  "ans": "D",
+  "exp_en": "40% of 500 = 200; 15% of 200 = 30. (Equivalently 0.15 × 0.40 × 500 = 30.)",
+  "exp_ta": "500-இன் 40% = 200; 200-இன் 15% = 30."
+ },
+ {
+  "n": 135,
+  "subject": "Mental Ability",
+  "topic": "Odd one out – numbers",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "பொருந்தாத எண்ணைக் கண்டறிக: 121, 144, 190, 169",
+  "q_en": "Find the odd one out: 121, 144, 190, 169",
+  "o_ta": [
+   "121",
+   "144",
+   "190",
+   "169"
+  ],
+  "o_en": [
+   "121",
+   "144",
+   "190",
+   "169"
+  ],
+  "ans": "C",
+  "exp_en": "121 = 11², 144 = 12², 169 = 13² are perfect squares; 190 is not.",
+  "exp_ta": "121 = 11², 144 = 12², 169 = 13² – முழு வர்க்கங்கள்; 190 அல்ல."
+ },
+ {
+  "n": 136,
+  "subject": "Numerical Analysis",
+  "topic": "Average",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "12, 18, 20, 30 ஆகிய எண்களின் சராசரி என்ன?",
+  "q_en": "What is the average of 12, 18, 20 and 30?",
+  "o_ta": [
+   "20",
+   "18",
+   "22",
+   "25"
+  ],
+  "o_en": [
+   "20",
+   "18",
+   "22",
+   "25"
+  ],
+  "ans": "A",
+  "exp_en": "(12 + 18 + 20 + 30) / 4 = 80 / 4 = 20.",
+  "exp_ta": "(12 + 18 + 20 + 30) / 4 = 80 / 4 = 20."
+ },
+ {
+  "n": 137,
+  "subject": "Logical Analysis",
+  "topic": "Ranking – statements and conclusions",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்று: ஒரு வரிசையில் மணிக்கு முன் நிற்கும் ஒவ்வொருவரும் மணியை விட வயதில் மூத்தவர். மணி முன்னிருந்து 5-ஆவது இடத்தில் உள்ளான்.\nமுடிவுகள்:\nI. குறைந்தது நால்வர் மணியை விட மூத்தவர்.\nII. வரிசையில் மணியே மிக இளையவன்.",
+  "q_en": "Statement: In a queue, every person standing ahead of Mani is older than Mani. Mani is 5th from the front.\nConclusions:\nI. At least four persons are older than Mani.\nII. Mani is the youngest in the queue.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டுமே பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "A",
+  "exp_en": "Four people stand ahead of Mani and all are older, so I follows. Nothing is said about those behind him, so II does not follow.",
+  "exp_ta": "மணிக்கு முன் நால்வர், அனைவரும் மூத்தவர்; I பின்பற்றும். பின்னால் உள்ளோர் பற்றி தகவல் இல்லை; II பின்பற்றாது."
+ },
+ {
+  "n": 138,
+  "subject": "Mental Ability",
+  "topic": "Linear seating",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "A, B, C, D நால்வர் வடக்கு நோக்கி ஒரு வரிசையில் அமர்ந்துள்ளனர். C இடது கோடியில் உள்ளார். B, D-க்கு வலப்புறம் உள்ளார். A, B-க்கு வலப்புறம் உள்ளார். வலது கோடியில் இருப்பவர் யார்?",
+  "q_en": "A, B, C and D sit in a row facing north. C is at the left end. B is to the right of D. A is to the right of B. Who is at the right end?",
+  "o_ta": [
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "o_en": [
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "ans": "D",
+  "exp_en": "C takes seat 1; D, B, A must follow in that order in seats 2–4 (D < B < A). So A is at the right end.",
+  "exp_ta": "C-1; மீதி இடங்களில் D < B < A வரிசை: C D B A. வலது கோடியில் A."
+ },
+ {
+  "n": 139,
+  "subject": "Numerical Analysis",
+  "topic": "Profit percentage",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு பொருள் ₹400-க்கு வாங்கப்பட்டு ₹460-க்கு விற்கப்படுகிறது. இலாப சதவீதம் என்ன?",
+  "q_en": "An article is bought for ₹400 and sold for ₹460. What is the profit percentage?",
+  "o_ta": [
+   "12%",
+   "15%",
+   "60%",
+   "13%"
+  ],
+  "o_en": [
+   "12%",
+   "15%",
+   "60%",
+   "13%"
+  ],
+  "ans": "B",
+  "exp_en": "Profit = 60; profit % = 60/400 × 100 = 15% (always on cost price).",
+  "exp_ta": "இலாபம் = 60; இலாப % = 60/400 × 100 = 15% (அடக்க விலையில் கணக்கிட வேண்டும்)."
+ },
+ {
+  "n": 140,
+  "subject": "Numerical Analysis",
+  "topic": "Time and work",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "A ஒரு வேலையை 12 நாட்களிலும், B அதே வேலையை 18 நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து எத்தனை நாட்களில் முடிப்பர்?",
+  "q_en": "A can finish a work in 12 days and B in 18 days. In how many days can they finish it together?",
+  "o_ta": [
+   "6",
+   "7.5",
+   "7.2",
+   "15"
+  ],
+  "o_en": [
+   "6",
+   "7.5",
+   "7.2",
+   "15"
+  ],
+  "ans": "C",
+  "exp_en": "Together = (12 × 18)/(12 + 18) = 216/30 = 7.2 days. (15 is the average of 12 and 18 – a trap.)",
+  "exp_ta": "சேர்ந்து = (12 × 18)/(12 + 18) = 216/30 = 7.2 நாட்கள். (15 சராசரி – தவறு.)"
+ }
+]

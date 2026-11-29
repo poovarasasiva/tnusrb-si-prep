@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Geography",
+  "topic": "Deltas of India",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சுந்தரவனக் கழிமுகம் (டெல்டா) எந்த ஆறுகளால் உருவாக்கப்படுகிறது?",
+  "q_en": "The Sundarbans delta is formed by which rivers?",
+  "o_ta": [
+   "சிந்து",
+   "கோதாவரி–கிருஷ்ணா",
+   "கங்கை–பிரம்மபுத்திரா",
+   "மகாநதி"
+  ],
+  "o_en": [
+   "Indus",
+   "Godavari–Krishna",
+   "Ganga–Brahmaputra",
+   "Mahanadi"
+  ],
+  "ans": "C",
+  "exp_en": "The Ganga and the Brahmaputra together build the Sundarbans delta, the largest delta in the world, shared by India and Bangladesh.",
+  "exp_ta": "கங்கையும் பிரம்மபுத்திராவும் சேர்ந்து உலகின் மிகப்பெரிய டெல்டாவான சுந்தரவனத்தை உருவாக்குகின்றன."
+ },
+ {
+  "n": 42,
+  "subject": "Geography",
+  "topic": "Himalayan vs Peninsular rivers",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: இமயமலை ஆறுகள் மழை, பனி உருகல் இரண்டாலும் நீர் பெறுவதால் வற்றாத ஆறுகளாக உள்ளன.\nகூற்று II: தீபகற்ப ஆறுகள் பெரும்பாலும் வற்றாத ஆறுகளாகவும் ஆழமான மலையிடுக்குகளை உருவாக்குபவையாகவும் உள்ளன.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Statement I: Himalayan rivers are perennial because they are fed by both rain and melting snow.\nStatement II: Peninsular rivers are mostly perennial and cut deep gorges.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Both I and II are wrong"
+  ],
+  "ans": "A",
+  "exp_en": "Himalayan rivers get snow-melt in summer and rain in the monsoon, so they flow all year (I is correct). Peninsular rivers depend on rainfall, are largely seasonal and flow in shallow, graded valleys; deep gorges are a Himalayan feature (II is wrong).",
+  "exp_ta": "இமயமலை ஆறுகள் பனி உருகலும் மழையும் பெறுவதால் ஆண்டு முழுவதும் ஓடுகின்றன (I சரி). தீபகற்ப ஆறுகள் மழையை மட்டுமே சார்ந்த பருவகால ஆறுகள்; ஆழமான மலையிடுக்குகள் இமயமலை ஆறுகளின் பண்பு (II தவறு)."
+ },
+ {
+  "n": 43,
+  "subject": "Geography",
+  "topic": "Lakes of India",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "ஏரி – மாநிலம்/ஒன்றியப் பகுதி பொருத்துக:\na. உலர் ஏரி – 1. ஒடிசா\nb. சிலிகா ஏரி – 2. ஜம்மு-காஷ்மீர்\nc. லோக்டாக் ஏரி – 3. மணிப்பூர்\nd. சாம்பார் ஏரி – 4. ராஜஸ்தான்",
+  "q_en": "Match the lake with its State/UT:\na. Wular lake – 1. Odisha\nb. Chilika lake – 2. Jammu & Kashmir\nc. Loktak lake – 3. Manipur\nd. Sambhar lake – 4. Rajasthan",
+  "o_ta": [
+   "a-1, b-2, c-3, d-4",
+   "a-2, b-1, c-3, d-4",
+   "a-2, b-1, c-4, d-3",
+   "a-3, b-1, c-2, d-4"
+  ],
+  "o_en": [
+   "a-1, b-2, c-3, d-4",
+   "a-2, b-1, c-3, d-4",
+   "a-2, b-1, c-4, d-3",
+   "a-3, b-1, c-2, d-4"
+  ],
+  "ans": "B",
+  "exp_en": "Wular (a large freshwater lake) – J&K; Chilika (brackish lagoon) – Odisha; Loktak (with floating phumdis) – Manipur; Sambhar (salt lake) – Rajasthan.",
+  "exp_ta": "உலர் – ஜம்மு-காஷ்மீர்; சிலிகா (உவர்நீர்க் காயல்) – ஒடிசா; லோக்டாக் (மிதக்கும் 'பும்டி') – மணிப்பூர்; சாம்பார் (உப்பு ஏரி) – ராஜஸ்தான்."
+ },
+ {
+  "n": 44,
+  "subject": "Geography",
+  "topic": "Himalayan passes",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "கணவாய் – மாநிலம்/ஒன்றியப் பகுதி இணைகளில் தவறானது எது?",
+  "q_en": "Which mountain pass – State/UT pair is wrong?",
+  "o_ta": [
+   "ஷிப்கி லா – இமாச்சலப் பிரதேசம்",
+   "நாது லா – சிக்கிம்",
+   "பொம்டி லா – அருணாச்சலப் பிரதேசம்",
+   "சோஜி லா – உத்தராகண்ட்"
+  ],
+  "o_en": [
+   "Shipki La – Himachal Pradesh",
+   "Nathu La – Sikkim",
+   "Bomdi La – Arunachal Pradesh",
+   "Zoji La – Uttarakhand"
+  ],
+  "ans": "D",
+  "exp_en": "Zoji La links Srinagar with Leh on the J&K–Ladakh route, not Uttarakhand. The other three pairs are correct.",
+  "exp_ta": "சோஜி லா ஸ்ரீநகரையும் லேவையும் இணைக்கிறது (ஜம்மு-காஷ்மீர்–லடாக்); உத்தராகண்டில் இல்லை."
+ },
+ {
+  "n": 45,
+  "subject": "Geography",
+  "topic": "Northern plains",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "வட இந்தியச் சமவெளியில் வெள்ள மட்டத்திற்கு மேலே உள்ள பழைய வண்டல் மண் பகுதி எவ்வாறு அழைக்கப்படுகிறது?",
+  "q_en": "The older alluvium of the Northern Plains, lying above the flood level, is called",
+  "o_ta": [
+   "காதர்",
+   "பாபர்",
+   "பாங்கர்",
+   "தராய்"
+  ],
+  "o_en": [
+   "Khadar",
+   "Bhabar",
+   "Bhangar",
+   "Terai"
+  ],
+  "ans": "C",
+  "exp_en": "Bhangar is old alluvium on higher ground, often with calcareous kankar. Khadar is new alluvium renewed by floods; Bhabar is the pebbly belt at the Shiwalik foot where streams vanish; Terai is the marshy belt south of it.",
+  "exp_ta": "பாங்கர் – உயரத்தில் உள்ள பழைய வண்டல் (கங்கர் முடிச்சுகளுடன்). காதர் – வெள்ளத்தால் புதுப்பிக்கப்படும் புதிய வண்டல்; பாபர் – சிவாலிக் அடிவாரக் கூழாங்கல் பகுதி; தராய் – அதற்குத் தெற்கே உள்ள சதுப்புப் பகுதி."
+ },
+ {
+  "n": 46,
+  "subject": "Geography",
+  "topic": "Islands of India",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "அந்தமான் தீவுகளையும் நிகோபார் தீவுகளையும் பிரிப்பது",
+  "q_en": "The Andaman Islands are separated from the Nicobar Islands by the",
+  "o_ta": [
+   "எட்டு டிகிரி கால்வாய்",
+   "ஒன்பது டிகிரி கால்வாய்",
+   "பாக் நீர்ச்சந்தி",
+   "பத்து டிகிரி கால்வாய்"
+  ],
+  "o_en": [
+   "Eight Degree Channel",
+   "Nine Degree Channel",
+   "Palk Strait",
+   "Ten Degree Channel"
+  ],
+  "ans": "D",
+  "exp_en": "The Ten Degree Channel separates the Andamans from the Nicobars. The Nine Degree and Eight Degree Channels are in the Lakshadweep–Maldives region.",
+  "exp_ta": "பத்து டிகிரி கால்வாய் அந்தமானையும் நிகோபாரையும் பிரிக்கிறது. ஒன்பது, எட்டு டிகிரி கால்வாய்கள் லட்சத்தீவு–மாலத்தீவுப் பகுதியில் உள்ளன."
+ },
+ {
+  "n": 47,
+  "subject": "History",
+  "topic": "Imperial Cholas – founder",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சுமார் கி.பி. 850-இல் முத்தரையர்களிடமிருந்து தஞ்சாவூரைக் கைப்பற்றிப் பிற்காலச் சோழ மரபைத் தொடங்கியவர்",
+  "q_en": "Who captured Thanjavur from the Muttaraiyars around 850 CE and began the later Chola line?",
+  "o_ta": [
+   "விஜயாலய சோழன்",
+   "முதலாம் இராஜராஜன்",
+   "கரிகாலன்",
+   "முதலாம் இராஜேந்திரன்"
+  ],
+  "o_en": [
+   "Vijayalaya Chola",
+   "Rajaraja I",
+   "Karikala",
+   "Rajendra I"
+  ],
+  "ans": "A",
+  "exp_en": "Vijayalaya captured Thanjavur from the Muttaraiyars around 850 CE and began the later Chola line; his son Aditya I expanded it. Karikala is a Sangam-age Chola; Rajaraja I and Rajendra I came much later.",
+  "exp_ta": "விஜயாலயன் சுமார் கி.பி. 850-இல் முத்தரையர்களிடமிருந்து தஞ்சையைக் கைப்பற்றிப் பிற்காலச் சோழ மரபைத் தொடங்கினார்; அவர் மகன் முதலாம் ஆதித்தன் அதை விரிவாக்கினார். கரிகாலன் சங்ககாலச் சோழன்."
+ },
+ {
+  "n": 48,
+  "subject": "History",
+  "topic": "Chola architecture",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தஞ்சாவூர் பெருவுடையார் (பிரகதீஸ்வரர்) கோயிலைக் கட்டியவர்",
+  "q_en": "The Brihadeeswarar (Peruvudaiyar) temple at Thanjavur was built by",
+  "o_ta": [
+   "முதலாம் இராஜேந்திரன்",
+   "முதலாம் இராஜராஜன்",
+   "முதலாம் குலோத்துங்கன்",
+   "முதலாம் பராந்தகன்"
+  ],
+  "o_en": [
+   "Rajendra I",
+   "Rajaraja I",
+   "Kulothunga I",
+   "Parantaka I"
+  ],
+  "ans": "B",
+  "exp_en": "Rajaraja I completed the Thanjavur Big Temple around 1010 CE. His son Rajendra I built the temple at Gangaikonda Cholapuram — the classic confusion.",
+  "exp_ta": "முதலாம் இராஜராஜன் சுமார் கி.பி. 1010-இல் தஞ்சைப் பெரிய கோயிலைக் கட்டி முடித்தார். கங்கைகொண்ட சோழபுரம் கோயில் அவர் மகன் இராஜேந்திரனுடையது."
+ },
+ {
+  "n": 49,
+  "subject": "History",
+  "topic": "Rajendra I's expeditions",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: கங்கைச் சமவெளிப் படையெடுப்புக்குப் பின் முதலாம் இராஜேந்திரன் 'கங்கைகொண்ட சோழன்' எனப் பட்டம் பெற்றார்.\nகூற்று II: முதலாம் இராஜேந்திரனின் கடற்படை தென்கிழக்கு ஆசியாவின் ஸ்ரீவிஜயப் பேரரசின் கடாரம் வரை சென்றது.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Statement I: After his expedition to the Gangetic plain, Rajendra I took the title 'Gangaikonda Cholan'.\nStatement II: Rajendra I's navy reached Kadaram of the Srivijaya kingdom in South-East Asia.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Both I and II are wrong"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Rajendra I's northern campaign earned him the title Gangaikonda Cholan (he built Gangaikonda Cholapuram), and his naval expedition attacked Kadaram (Kedah) of Srivijaya; hence the title Kadaram Kondan.",
+  "exp_ta": "இரண்டும் சரி. வடக்குப் படையெடுப்பால் 'கங்கைகொண்ட சோழன்' பட்டம்; ஸ்ரீவிஜயத்தின் கடாரத்தைத் தாக்கியதால் 'கடாரம் கொண்டான்' பட்டமும் பெற்றார்."
+ },
+ {
+  "n": 50,
+  "subject": "History",
+  "topic": "Chola village administration",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "முதலாம் பராந்தகச் சோழனின் உத்திரமேரூர் கல்வெட்டுகள் முக்கியமாக எதைப் பற்றிக் கூறுகின்றன?",
+  "q_en": "The Uttaramerur inscriptions of Parantaka I mainly describe",
+  "o_ta": [
+   "குடவோலை முறையில் கிராமச் சபை உறுப்பினர் தேர்தல்",
+   "கோயில் கட்டடக்கலை விதிகள்",
+   "கடல் வணிக வரிகள்",
+   "சோழப் படையின் அமைப்பு"
+  ],
+  "o_en": [
+   "election of village sabha members by the kudavolai system",
+   "rules of temple architecture",
+   "taxes on sea trade",
+   "organisation of the Chola army"
+  ],
+  "ans": "A",
+  "exp_en": "The Uttaramerur inscriptions (Kanchipuram district) lay down qualifications of candidates and the kudavolai method — names on palm leaves drawn from a pot — for electing members of the village sabha and its committees (variyams).",
+  "exp_ta": "உத்திரமேரூர் கல்வெட்டுகள் (காஞ்சிபுரம் மாவட்டம்) சபை உறுப்பினர்களின் தகுதிகளையும், பனையோலையில் பெயர் எழுதிக் குடத்திலிட்டுத் தேர்ந்தெடுக்கும் குடவோலை முறையையும் விவரிக்கின்றன."
+ },
+ {
+  "n": 51,
+  "subject": "History",
+  "topic": "Chola administrative terms",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na. ஊர் – 1. மாகாணம்\nb. சபை – 2. வணிகர்களின் அவை\nc. நகரம் – 3. பொதுமக்கள் கிராம அவை\nd. மண்டலம் – 4. பிரம்மதேயக் கிராமங்களின் அவை",
+  "q_en": "Match the following Chola terms:\na. Ur – 1. Province\nb. Sabha – 2. Assembly of merchants\nc. Nagaram – 3. General village assembly\nd. Mandalam – 4. Assembly of brahmadeya villages",
+  "o_ta": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "o_en": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "ans": "D",
+  "exp_en": "Ur – assembly of ordinary villages; Sabha (mahasabha) – assembly of brahmadeya villages; Nagaram – merchants' body in trade centres; Mandalam – province (mandalam > valanadu > nadu > ur).",
+  "exp_ta": "ஊர் – பொதுக் கிராம அவை; சபை – பிரம்மதேய அவை; நகரம் – வணிகர் அவை; மண்டலம் – மாகாணம் (மண்டலம் > வளநாடு > நாடு > ஊர்)."
+ },
+ {
+  "n": 52,
+  "subject": "History",
+  "topic": "Later Pandyas",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "13ஆம் நூற்றாண்டில் பாண்டிய நாட்டின் காயல் துறைமுகத்திற்கு வருகை தந்த வெனிஸ் நகரப் பயணி",
+  "q_en": "Which Venetian traveller visited the Pandya kingdom and its port of Kayal in the 13th century?",
+  "o_ta": [
+   "இபின் பதூதா",
+   "மார்க்கோ போலோ",
+   "அப்துர் ரசாக்",
+   "நிக்கோலோ கோண்டி"
+  ],
+  "o_en": [
+   "Ibn Battuta",
+   "Marco Polo",
+   "Abdur Razzaq",
+   "Nicolo Conti"
+  ],
+  "ans": "B",
+  "exp_en": "Marco Polo visited the Pandya country in the late 13th century and described Kayal's pearl trade. Ibn Battuta came in the 14th century to the Madurai Sultanate; Abdur Razzaq and Nicolo Conti visited Vijayanagar.",
+  "exp_ta": "மார்க்கோ போலோ 13ஆம் நூற்றாண்டு இறுதியில் பாண்டிய நாட்டுக்கு வந்து காயல் முத்து வணிகத்தை விவரித்தார். இபின் பதூதா 14ஆம் நூற்றாண்டில் மதுரை சுல்தானியத்திற்கு வந்தார்; மற்ற இருவர் விஜயநகருக்கு வந்தவர்கள்."
+ },
+ {
+  "n": 53,
+  "subject": "History",
+  "topic": "Royal emblems",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பாண்டியர்களின் அரச இலச்சினை",
+  "q_en": "The royal emblem of the Pandyas was the",
+  "o_ta": [
+   "மீன்",
+   "புலி",
+   "வில்",
+   "பன்றி"
+  ],
+  "o_en": [
+   "Fish",
+   "Tiger",
+   "Bow",
+   "Boar"
+  ],
+  "ans": "A",
+  "exp_en": "Pandyas – fish (carp); Cholas – tiger; Cheras – bow. The boar (varaha) was the emblem of the Chalukyas.",
+  "exp_ta": "பாண்டியர் – மீன்; சோழர் – புலி; சேரர் – வில். பன்றி (வராகம்) சாளுக்கியர் இலச்சினை."
+ },
+ {
+  "n": 54,
+  "subject": "History",
+  "topic": "Invasion of Madurai",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கி.பி. 1311-இல் மதுரை வரை படையெடுத்து வந்த டெல்லி சுல்தானியத் தளபதி",
+  "q_en": "Which Delhi Sultanate general raided as far as Madurai in 1311 CE?",
+  "o_ta": [
+   "உலூக் கான்",
+   "குஸ்ரு கான்",
+   "மாலிக் காபூர்",
+   "ஜாபர் கான்"
+  ],
+  "o_en": [
+   "Ulugh Khan",
+   "Khusrau Khan",
+   "Malik Kafur",
+   "Zafar Khan"
+  ],
+  "ans": "C",
+  "exp_en": "Malik Kafur, general of Alauddin Khalji, exploited the Pandya succession quarrel and raided Madurai in 1311. Ulugh Khan (later Muhammad bin Tughlaq) led a later campaign.",
+  "exp_ta": "அலாவுதீன் கில்ஜியின் தளபதி மாலிக் காபூர் பாண்டியர் வாரிசுச் சண்டையைப் பயன்படுத்தி 1311-இல் மதுரையைத் தாக்கினார்."
+ },
+ {
+  "n": 55,
+  "subject": "History",
+  "topic": "Gupta inscriptions",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சமுத்திரகுப்தனின் வெற்றிகளைக் கூறும் அலகாபாத் தூண் கல்வெட்டை (பிரயாகைப் பிரசஸ்தி) இயற்றியவர்",
+  "q_en": "Who composed the Allahabad Pillar inscription (Prayaga Prashasti) describing Samudragupta's conquests?",
+  "o_ta": [
+   "காளிதாசர்",
+   "ஹரிசேனர்",
+   "பாணபட்டர்",
+   "ரவிகீர்த்தி"
+  ],
+  "o_en": [
+   "Kalidasa",
+   "Harisena",
+   "Banabhatta",
+   "Ravikirti"
+  ],
+  "ans": "B",
+  "exp_en": "Harisena, Samudragupta's court poet, composed the Prayaga Prashasti. Ravikirti wrote the Aihole inscription of Pulakeshin II; Banabhatta wrote Harshacharita.",
+  "exp_ta": "சமுத்திரகுப்தனின் அவைப்புலவர் ஹரிசேனர் இயற்றினார். ரவிகீர்த்தி – இரண்டாம் புலிகேசியின் ஐஹோல் கல்வெட்டு; பாணபட்டர் – ஹர்ஷசரிதம்."
+ },
+ {
+  "n": 56,
+  "subject": "Polity",
+  "topic": "Joint sitting of Parliament",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "நாடாளுமன்றத்தின் இரு அவைகளின் கூட்டுக் கூட்டத்திற்குத் தலைமை தாங்குபவர்",
+  "q_en": "Who presides over a joint sitting of the two Houses of Parliament?",
+  "o_ta": [
+   "குடியரசுத் தலைவர்",
+   "துணைக் குடியரசுத் தலைவர்",
+   "மாநிலங்களவையின் துணைத் தலைவர்",
+   "மக்களவைத் தலைவர் (சபாநாயகர்)"
+  ],
+  "o_en": [
+   "The President",
+   "The Vice-President",
+   "The Deputy Chairman of the Rajya Sabha",
+   "The Speaker of the Lok Sabha"
+  ],
+  "ans": "D",
+  "exp_en": "Under Article 108 the President summons a joint sitting, but the Speaker of the Lok Sabha presides over it. The Vice-President (Rajya Sabha Chairman) does not preside.",
+  "exp_ta": "சரத்து 108-இன்படி குடியரசுத் தலைவர் கூட்டுக் கூட்டத்தைக் கூட்டுகிறார்; ஆனால் மக்களவைச் சபாநாயகரே தலைமை தாங்குகிறார்."
+ },
+ {
+  "n": 57,
+  "subject": "Polity",
+  "topic": "Money bill",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "ஒரு பண மசோதாவை மாநிலங்களவை அதிகபட்சம் எத்தனை நாள்கள் நிறுத்தி வைக்க முடியும்?",
+  "q_en": "For how many days at most can the Rajya Sabha withhold a Money Bill?",
+  "o_ta": [
+   "14 நாள்கள்",
+   "30 நாள்கள்",
+   "3 மாதங்கள்",
+   "6 மாதங்கள்"
+  ],
+  "o_en": [
+   "14 days",
+   "30 days",
+   "3 months",
+   "6 months"
+  ],
+  "ans": "A",
+  "exp_en": "Under Article 109 the Rajya Sabha must return a Money Bill within 14 days, with or without recommendations; otherwise it is deemed passed. Six months is the gap for a joint sitting on an ordinary bill.",
+  "exp_ta": "சரத்து 109-இன்படி மாநிலங்களவை 14 நாள்களுக்குள் பண மசோதாவைத் திருப்பி அனுப்ப வேண்டும்; இல்லையெனில் நிறைவேறியதாகக் கருதப்படும்."
+ },
+ {
+  "n": 58,
+  "subject": "Polity",
+  "topic": "Rajya Sabha",
+  "diff": "E",
+  "type": "statement",
+  "q_ta": "கூற்று I: மாநிலங்களவை ஒரு நிரந்தர அவை; இரண்டு ஆண்டுகளுக்கு ஒருமுறை மூன்றில் ஒரு பங்கு உறுப்பினர்கள் ஓய்வு பெறுவர்.\nகூற்று II: மாநிலங்களவையின் அதிகபட்ச உறுப்பினர் எண்ணிக்கை 250; இவர்களில் 12 பேர் குடியரசுத் தலைவரால் நியமிக்கப்படுவர்.\nசரியான விடையைத் தேர்ந்தெடு.",
+  "q_en": "Statement I: The Rajya Sabha is a permanent House; one-third of its members retire every second year.\nStatement II: The maximum strength of the Rajya Sabha is 250, of whom 12 are nominated by the President.\nChoose the correct answer.",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only is correct",
+   "II only is correct",
+   "Both I and II are correct",
+   "Both I and II are wrong"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct: the Rajya Sabha is not dissolved and one-third retire every two years (Art. 83); Article 80 fixes a maximum of 250 — 238 elected and 12 nominated.",
+  "exp_ta": "இரண்டும் சரி: மாநிலங்களவை கலைக்கப்படாது, இரு ஆண்டுக்கு ஒருமுறை மூன்றில் ஒருவர் ஓய்வு (சரத்து 83); சரத்து 80 – அதிகபட்சம் 250 (238 தேர்வு + 12 நியமனம்)."
+ },
+ {
+  "n": 59,
+  "subject": "Polity",
+  "topic": "Quorum",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "நாடாளுமன்ற அவை ஒன்றின் கூட்டம் நடைபெறத் தேவையான குறைவெண் (quorum)",
+  "q_en": "The quorum required for a sitting of either House of Parliament is",
+  "o_ta": [
+   "மொத்த உறுப்பினர்களில் மூன்றில் ஒரு பங்கு",
+   "நான்கில் ஒரு பங்கு",
+   "ஆறில் ஒரு பங்கு",
+   "பத்தில் ஒரு பங்கு"
+  ],
+  "o_en": [
+   "One-third of the total members",
+   "One-fourth of the total members",
+   "One-sixth of the total members",
+   "One-tenth of the total members"
+  ],
+  "ans": "D",
+  "exp_en": "Article 100(3) fixes the quorum at one-tenth of the total number of members of the House, including the presiding officer.",
+  "exp_ta": "சரத்து 100(3)-இன்படி குறைவெண் அவையின் மொத்த உறுப்பினர்களில் பத்தில் ஒரு பங்கு (தலைமை அலுவலர் உட்பட)."
+ },
+ {
+  "n": 60,
+  "subject": "Polity",
+  "topic": "Parliamentary devices",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na. கேள்வி நேரம் – 1. நடைமுறை விதிகளில் குறிப்பிடப்படாத இந்திய நடைமுறை\nb. பூஜ்ஜிய நேரம் – 2. அமைச்சரவை மீது நம்பிக்கை இல்லை எனத் தெரிவிப்பது\nc. ஒத்திவைப்புத் தீர்மானம் – 3. அவைக் கூட்டத்தின் முதல் மணி நேரம்\nd. நம்பிக்கையில்லாத் தீர்மானம் – 4. அவசரப் பொது முக்கியத்துவம் உள்ள குறிப்பிட்ட விஷயத்திற்காக வழக்கமான அலுவலை நிறுத்துதல்",
+  "q_en": "Match the following:\na. Question Hour – 1. An Indian practice not mentioned in the Rules of Procedure\nb. Zero Hour – 2. Declares lack of confidence in the Council of Ministers\nc. Adjournment motion – 3. First hour of a sitting\nd. No-confidence motion – 4. Sets aside normal business to discuss a definite matter of urgent public importance",
+  "o_ta": [
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-4, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "o_en": [
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-1, c-4, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-4, c-1, d-2"
+  ],
+  "ans": "B",
+  "exp_en": "Question Hour is normally the first hour; Zero Hour is an informal Indian practice not in the rules; an adjournment motion interrupts normal business for an urgent definite matter; a no-confidence motion (Lok Sabha only) expresses lack of confidence in the Council of Ministers. So a-3, b-1, c-4, d-2.",
+  "exp_ta": "கேள்வி நேரம் – முதல் மணி நேரம்; பூஜ்ஜிய நேரம் – விதிகளில் இல்லாத இந்திய நடைமுறை; ஒத்திவைப்புத் தீர்மானம் – அவசர விஷயத்திற்காக வழக்கமான அலுவலை நிறுத்துதல்; நம்பிக்கையில்லாத் தீர்மானம் – அமைச்சரவை மீது நம்பிக்கையின்மை (மக்களவையில் மட்டும்). எனவே a-3, b-1, c-4, d-2."
+ }
+]

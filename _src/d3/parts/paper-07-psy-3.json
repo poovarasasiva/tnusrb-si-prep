@@ -1,0 +1,482 @@
+[
+ {
+  "n": 121,
+  "subject": "Information Handling",
+  "topic": "Table – total",
+  "diff": "E",
+  "type": "numerical",
+  "q_en": "What was the total number of cases registered at all four police stations in 2025?\n(Questions 121–124 use this table. Cases registered:)\nStation | 2023 | 2024 | 2025\nP | 120 | 150 | 180\nQ | 200 | 180 | 160\nR | 90 | 110 | 150\nS | 140 | 140 | 170",
+  "q_ta": "2025-இல் நான்கு காவல் நிலையங்களிலும் பதிவான மொத்த வழக்குகள் எத்தனை?\n(வினாக்கள் 121–124 இந்த அட்டவணையைப் பயன்படுத்துகின்றன. பதிவான வழக்குகள்:)\nநிலையம் | 2023 | 2024 | 2025\nP | 120 | 150 | 180\nQ | 200 | 180 | 160\nR | 90 | 110 | 150\nS | 140 | 140 | 170",
+  "o_en": [
+   "620",
+   "640",
+   "650",
+   "660"
+  ],
+  "o_ta": [
+   "620",
+   "640",
+   "650",
+   "660"
+  ],
+  "ans": "D",
+  "exp_en": "180 + 160 + 150 + 170 = 660.",
+  "exp_ta": "180 + 160 + 150 + 170 = 660."
+ },
+ {
+  "n": 122,
+  "subject": "Information Handling",
+  "topic": "Table – percentage change",
+  "diff": "H",
+  "type": "numerical",
+  "q_en": "Which station shows the highest percentage increase in cases from 2023 to 2025?\n(Table: Station | 2023 | 2024 | 2025 — P 120, 150, 180; Q 200, 180, 160; R 90, 110, 150; S 140, 140, 170)",
+  "q_ta": "2023 முதல் 2025 வரை வழக்குகளில் அதிகச் சதவீத உயர்வைக் காட்டும் நிலையம் எது?\n(அட்டவணை: நிலையம் | 2023 | 2024 | 2025 — P 120, 150, 180; Q 200, 180, 160; R 90, 110, 150; S 140, 140, 170)",
+  "o_en": [
+   "P",
+   "Q",
+   "S",
+   "R"
+  ],
+  "o_ta": [
+   "P",
+   "Q",
+   "S",
+   "R"
+  ],
+  "ans": "D",
+  "exp_en": "P: 60/120 = 50%; Q: a fall of 20%; R: 60/90 ≈ 66.7%; S: 30/140 ≈ 21.4%. R is highest. P and R have the same absolute rise (60), but R starts from a smaller base.",
+  "exp_ta": "P: 60/120 = 50%; Q: 20% குறைவு; R: 60/90 ≈ 66.7%; S: 30/140 ≈ 21.4%. R அதிகம். P, R இரண்டுக்கும் உயர்வு 60 என்றாலும் R-இன் அடிப்படை சிறியது."
+ },
+ {
+  "n": 123,
+  "subject": "Information Handling",
+  "topic": "Table – average",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "What is the average number of cases per year registered at station Q over the three years?\n(Table: Station | 2023 | 2024 | 2025 — P 120, 150, 180; Q 200, 180, 160; R 90, 110, 150; S 140, 140, 170)",
+  "q_ta": "மூன்று ஆண்டுகளில் Q நிலையத்தில் ஆண்டுக்குச் சராசரியாகப் பதிவான வழக்குகள் எத்தனை?\n(அட்டவணை: நிலையம் | 2023 | 2024 | 2025 — P 120, 150, 180; Q 200, 180, 160; R 90, 110, 150; S 140, 140, 170)",
+  "o_en": [
+   "180",
+   "170",
+   "190",
+   "160"
+  ],
+  "o_ta": [
+   "180",
+   "170",
+   "190",
+   "160"
+  ],
+  "ans": "A",
+  "exp_en": "(200 + 180 + 160)/3 = 540/3 = 180.",
+  "exp_ta": "(200 + 180 + 160)/3 = 540/3 = 180."
+ },
+ {
+  "n": 124,
+  "subject": "Information Handling",
+  "topic": "Table – ratio",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "What is the ratio of cases at station P to cases at station R in 2024?\n(Table: Station | 2023 | 2024 | 2025 — P 120, 150, 180; Q 200, 180, 160; R 90, 110, 150; S 140, 140, 170)",
+  "q_ta": "2024-இல் P நிலைய வழக்குகளுக்கும் R நிலைய வழக்குகளுக்கும் உள்ள விகிதம் என்ன?\n(அட்டவணை: நிலையம் | 2023 | 2024 | 2025 — P 120, 150, 180; Q 200, 180, 160; R 90, 110, 150; S 140, 140, 170)",
+  "o_en": [
+   "11 : 15",
+   "5 : 3",
+   "10 : 11",
+   "15 : 11"
+  ],
+  "o_ta": [
+   "11 : 15",
+   "5 : 3",
+   "10 : 11",
+   "15 : 11"
+  ],
+  "ans": "D",
+  "exp_en": "P (2024) = 150 and R (2024) = 110, so 150 : 110 = 15 : 11. 11 : 15 reverses the order.",
+  "exp_ta": "P = 150, R = 110 → 150 : 110 = 15 : 11. 11 : 15 என்பது வரிசை மாறியது."
+ },
+ {
+  "n": 125,
+  "subject": "Mental Ability",
+  "topic": "Coding – letter values",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "If CAT = 24 in a certain code, what is DOG in the same code?",
+  "q_ta": "ஒரு குறியீட்டில் CAT = 24 எனில், அதே குறியீட்டில் DOG = ?",
+  "o_en": [
+   "24",
+   "26",
+   "28",
+   "25"
+  ],
+  "o_ta": [
+   "24",
+   "26",
+   "28",
+   "25"
+  ],
+  "ans": "B",
+  "exp_en": "The code is the sum of alphabet positions: C(3) + A(1) + T(20) = 24. So DOG = D(4) + O(15) + G(7) = 26.",
+  "exp_ta": "எழுத்து இட எண்களின் கூட்டல்: C(3) + A(1) + T(20) = 24. DOG = 4 + 15 + 7 = 26."
+ },
+ {
+  "n": 126,
+  "subject": "Logical",
+  "topic": "Syllogism – particular + universal (converse)",
+  "diff": "H",
+  "type": "analytical",
+  "q_en": "Statements: Some officers are graduates. All graduates are literate.\nConclusions:\nI. Some officers are literate.\nII. Some literate persons are officers.\nWhich conclusion(s) follow(s)?",
+  "q_ta": "கூற்றுகள்: சில அதிகாரிகள் பட்டதாரிகள். எல்லாப் பட்டதாரிகளும் எழுத்தறிவு பெற்றவர்கள்.\nமுடிவுகள்:\nI. சில அதிகாரிகள் எழுத்தறிவு பெற்றவர்கள்.\nII. எழுத்தறிவு பெற்றவர்களில் சிலர் அதிகாரிகள்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது/கின்றன?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "C",
+  "exp_en": "The officers who are graduates are all literate, so some officers are literate (I). II is the converse of I ('some' statements can be converted), so both follow.",
+  "exp_ta": "பட்டதாரியான அதிகாரிகள் அனைவரும் எழுத்தறிவு பெற்றவர்கள்; எனவே I பின்பற்றும். II, I-இன் மறுதலை ('சில' கூற்றை மாற்றி எழுதலாம்); எனவே இரண்டும் பின்பற்றும்."
+ },
+ {
+  "n": 127,
+  "subject": "Numerical",
+  "topic": "Simple interest – finding the principal",
+  "diff": "E",
+  "type": "numerical",
+  "q_en": "What principal will earn a simple interest of ₹1,350 in 3 years at 9% per annum?",
+  "q_ta": "ஆண்டுக்கு 9% வீதம் 3 ஆண்டுகளில் ₹1,350 தனிவட்டி தரும் அசல் எவ்வளவு?",
+  "o_en": [
+   "₹5,000",
+   "₹4,500",
+   "₹6,000",
+   "₹5,400"
+  ],
+  "o_ta": [
+   "₹5,000",
+   "₹4,500",
+   "₹6,000",
+   "₹5,400"
+  ],
+  "ans": "A",
+  "exp_en": "P = SI × 100/(R × T) = 1350 × 100/(9 × 3) = 135000/27 = ₹5,000.",
+  "exp_ta": "P = SI × 100/(R × T) = 1350 × 100/27 = ₹5,000."
+ },
+ {
+  "n": 128,
+  "subject": "Mental Ability",
+  "topic": "Ordering – heights",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "A is taller than B but shorter than D. C is shorter than B. E is taller than B but shorter than A. Who is in the middle when the five are arranged by height?",
+  "q_ta": "A, B-யைவிட உயரம்; ஆனால் D-யைவிடக் குள்ளம். C, B-யைவிடக் குள்ளம். E, B-யைவிட உயரம்; ஆனால் A-யைவிடக் குள்ளம். ஐவரையும் உயரப்படி வரிசைப்படுத்தினால் நடுவில் இருப்பவர் யார்?",
+  "o_en": [
+   "A",
+   "B",
+   "E",
+   "D"
+  ],
+  "o_ta": [
+   "A",
+   "B",
+   "E",
+   "D"
+  ],
+  "ans": "C",
+  "exp_en": "The order from tallest is D > A > E > B > C, so E is third, the middle position.",
+  "exp_ta": "உயரமானவரிலிருந்து: D > A > E > B > C; நடுவில் (3-ஆவது) E."
+ },
+ {
+  "n": 129,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency – even number",
+  "diff": "H",
+  "type": "analytical",
+  "q_en": "Question: Is the integer x even?\nStatement I: x is divisible by 4.\nStatement II: x + 1 is odd.\nWhich statement(s) is/are sufficient to answer the question?",
+  "q_ta": "வினா: முழு எண் x இரட்டைப்படை எண்ணா?\nகூற்று I: x, 4-ஆல் வகுபடும்.\nகூற்று II: x + 1 ஒற்றைப்படை எண்.\nவினாவுக்கு விடையளிக்க எந்தக் கூற்று(கள்) போதுமானது/வை?",
+  "o_en": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both statements together are needed"
+  ],
+  "o_ta": [
+   "கூற்று I மட்டுமே போதும்",
+   "கூற்று II மட்டுமே போதும்",
+   "ஏதேனும் ஒரு கூற்று தனியாகவே போதும்",
+   "இரண்டு கூற்றுகளும் சேர்ந்து தேவை"
+  ],
+  "ans": "C",
+  "exp_en": "Every multiple of 4 is even, so I alone answers 'yes'. If x + 1 is odd, x must be even, so II alone also answers it. Either statement is enough.",
+  "exp_ta": "4-ஆல் வகுபடும் எண் இரட்டை; I தனியாகவே போதும். x + 1 ஒற்றை எனில் x இரட்டை; II தனியாகவும் போதும்."
+ },
+ {
+  "n": 130,
+  "subject": "Mental Ability",
+  "topic": "Clocks – angle between hands",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "What is the angle between the hour hand and the minute hand of a clock at 7:20?",
+  "q_ta": "7:20 மணிக்குக் கடிகாரத்தின் மணி முள்ளுக்கும் நிமிட முள்ளுக்கும் இடையிலான கோணம் என்ன?",
+  "o_en": [
+   "90°",
+   "110°",
+   "120°",
+   "100°"
+  ],
+  "o_ta": [
+   "90°",
+   "110°",
+   "120°",
+   "100°"
+  ],
+  "ans": "D",
+  "exp_en": "Angle = |30H − 5.5M| = |210 − 110| = 100°. 120° comes from ignoring the movement of the hour hand.",
+  "exp_ta": "கோணம் = |30H − 5.5M| = |210 − 110| = 100°. மணி முள்ளின் நகர்வை மறந்தால் 120° என்ற தவறு வரும்."
+ },
+ {
+  "n": 131,
+  "subject": "Logical",
+  "topic": "Statement and conclusions",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "Statement: The city traffic police have replaced on-the-spot cash fines with an e-challan system to reduce corruption at traffic points.\nConclusions:\nI. All traffic violations in the city will now stop.\nII. Collecting fines in cash may have given scope for corruption.\nWhich conclusion(s) follow(s)?",
+  "q_ta": "கூற்று: போக்குவரத்துச் சந்திப்புகளில் ஊழலைக் குறைக்க, நகரப் போக்குவரத்துக் காவல்துறை இடத்திலேயே ரொக்க அபராதம் வசூலிப்பதற்குப் பதிலாக இ-செலான் முறையை அறிமுகப்படுத்தியுள்ளது.\nமுடிவுகள்:\nI. இனி நகரில் எல்லாப் போக்குவரத்து விதிமீறல்களும் நின்றுவிடும்.\nII. ரொக்கமாக அபராதம் வசூலிப்பது ஊழலுக்கு வாய்ப்பளித்திருக்கலாம்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது/கின்றன?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "B",
+  "exp_en": "The stated purpose (to reduce corruption) implies that cash collection gave room for corruption, so II follows. I is an extreme claim: e-challans change how fines are paid, not whether people break rules.",
+  "exp_ta": "ஊழலைக் குறைப்பதே நோக்கம் என்பதால் ரொக்க வசூல் ஊழலுக்கு இடமளித்தது என்பது பெறப்படும் (II). I மிகைப்படுத்தல்; அபராதம் செலுத்தும் முறைதான் மாறுகிறது."
+ },
+ {
+  "n": 132,
+  "subject": "Numerical",
+  "topic": "Time, speed and distance – train crossing a pole",
+  "diff": "M",
+  "type": "numerical",
+  "q_en": "A train 180 m long is running at 54 km/h. How long will it take to cross a signal pole?",
+  "q_ta": "180 மீ நீளமுள்ள ஒரு தொடர்வண்டி மணிக்கு 54 கி.மீ வேகத்தில் செல்கிறது. ஒரு சமிக்ஞைக் கம்பத்தைக் கடக்க எவ்வளவு நேரமாகும்?",
+  "o_en": [
+   "12 s",
+   "10 s",
+   "15 s",
+   "18 s"
+  ],
+  "o_ta": [
+   "12 வி",
+   "10 வி",
+   "15 வி",
+   "18 வி"
+  ],
+  "ans": "A",
+  "exp_en": "54 km/h = 54 × 5/18 = 15 m/s, and the time = 180/15 = 12 s. To cross a pole, the train covers only its own length.",
+  "exp_ta": "54 கி.மீ/மணி = 54 × 5/18 = 15 மீ/வி; நேரம் = 180/15 = 12 வி. கம்பத்தைக் கடக்கத் தன் நீளத்தை மட்டும் கடந்தால் போதும்."
+ },
+ {
+  "n": 133,
+  "subject": "Mental Ability",
+  "topic": "Calendar – odd days",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "2 October 2026 is a Friday. What day of the week will 2 October 2027 be?",
+  "q_ta": "2 அக்டோபர் 2026 வெள்ளிக்கிழமை. 2 அக்டோபர் 2027 எந்தக் கிழமை?",
+  "o_en": [
+   "Friday",
+   "Saturday",
+   "Sunday",
+   "Thursday"
+  ],
+  "o_ta": [
+   "வெள்ளி",
+   "சனி",
+   "ஞாயிறு",
+   "வியாழன்"
+  ],
+  "ans": "B",
+  "exp_en": "The period from 2 Oct 2026 to 2 Oct 2027 includes February 2027, which has 28 days (2027 is not a leap year). So it has 365 days = 1 odd day, and Friday + 1 = Saturday.",
+  "exp_ta": "இடையில் வரும் பிப்ரவரி 2027-க்கு 28 நாள் (நெட்டாண்டு அல்ல); 365 நாள் = 1 மிகை நாள். வெள்ளி + 1 = சனி."
+ },
+ {
+  "n": 134,
+  "subject": "Information Handling",
+  "topic": "Pie chart – budget",
+  "diff": "E",
+  "type": "numerical",
+  "q_en": "A family's monthly budget of ₹40,000 is spent as follows: Food 30%, Rent 25%, Education 15%, Transport 10%, Savings 20%. How much more is spent on food than on education?",
+  "q_ta": "ஒரு குடும்பத்தின் மாத வரவு ₹40,000 பின்வருமாறு செலவிடப்படுகிறது: உணவு 30%, வாடகை 25%, கல்வி 15%, போக்குவரத்து 10%, சேமிப்பு 20%. கல்வியைவிட உணவுக்கு எவ்வளவு அதிகம் செலவிடப்படுகிறது?",
+  "o_en": [
+   "₹4,000",
+   "₹5,000",
+   "₹8,000",
+   "₹6,000"
+  ],
+  "o_ta": [
+   "₹4,000",
+   "₹5,000",
+   "₹8,000",
+   "₹6,000"
+  ],
+  "ans": "D",
+  "exp_en": "The difference is 30% − 15% = 15% of ₹40,000 = ₹6,000.",
+  "exp_ta": "வேறுபாடு 30% − 15% = 15%; ₹40,000-இன் 15% = ₹6,000."
+ },
+ {
+  "n": 135,
+  "subject": "Mental Ability",
+  "topic": "Seating arrangement – linear",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "Five persons P, Q, R, S and T sit in a row facing north. R is in the middle. P is at the extreme left. Q sits between P and R. T sits immediately to the right of R. Who is at the extreme right?",
+  "q_ta": "P, Q, R, S, T ஆகிய ஐவர் வடக்கு நோக்கி ஒரு வரிசையில் அமர்ந்துள்ளனர். R நடுவில் உள்ளார். P இடக்கோடியில் உள்ளார். Q, P-க்கும் R-க்கும் இடையில் உள்ளார். T, R-க்கு உடனடியாக வலப்புறம் உள்ளார். வலக்கோடியில் இருப்பவர் யார்?",
+  "o_en": [
+   "T",
+   "Q",
+   "S",
+   "R"
+  ],
+  "o_ta": [
+   "T",
+   "Q",
+   "S",
+   "R"
+  ],
+  "ans": "C",
+  "exp_en": "From the left: P (1), Q (2), R (3), T (4), and the remaining person S takes seat 5, the extreme right.",
+  "exp_ta": "இடமிருந்து: P(1), Q(2), R(3), T(4); மீதமுள்ள S 5-ஆவது இடமான வலக்கோடியில்."
+ },
+ {
+  "n": 136,
+  "subject": "Logical",
+  "topic": "Statement and assumptions",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "Statement: A notice by the traffic police reads, \"Wear a helmet while riding a two-wheeler.\"\nAssumptions:\nI. Helmets reduce the risk of head injury in accidents.\nII. Some two-wheeler riders do not wear helmets at present.\nWhich assumption(s) is/are implicit?",
+  "q_ta": "கூற்று: போக்குவரத்துக் காவல்துறையின் அறிவிப்பு: \"இருசக்கர வாகனம் ஓட்டும்போது தலைக்கவசம் அணியுங்கள்.\"\nஊகங்கள்:\nI. விபத்துகளில் தலைக்காய அபாயத்தைத் தலைக்கவசம் குறைக்கும்.\nII. தற்போது சில இருசக்கர வாகன ஓட்டிகள் தலைக்கவசம் அணிவதில்லை.\nஎந்த ஊகம்(ங்கள்) உள்ளடங்கியுள்ளது/ன?",
+  "o_en": [
+   "Only assumption I is implicit",
+   "Only assumption II is implicit",
+   "Both I and II are implicit",
+   "Neither I nor II is implicit"
+  ],
+  "o_ta": [
+   "ஊகம் I மட்டும் உள்ளடங்கியுள்ளது",
+   "ஊகம் II மட்டும் உள்ளடங்கியுள்ளது",
+   "I, II இரண்டும் உள்ளடங்கியுள்ளன",
+   "I, II இரண்டும் உள்ளடங்கவில்லை"
+  ],
+  "ans": "C",
+  "exp_en": "The advice is given only because helmets protect riders (I), and a reminder is needed only because some riders do not wear them (II). Both are implicit.",
+  "exp_ta": "தலைக்கவசம் பாதுகாக்கும் என்பதால்தான் அறிவுரை (I); சிலர் அணியாததால்தான் நினைவூட்டல் தேவைப்படுகிறது (II). இரண்டும் உள்ளடங்கியுள்ளன."
+ },
+ {
+  "n": 137,
+  "subject": "Mental Ability",
+  "topic": "Missing number – pattern",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "Find the missing number:\n4, 5 → 41\n6, 2 → 40\n3, 7 → ?",
+  "q_ta": "விடுபட்ட எண்ணைக் கண்டறிக:\n4, 5 → 41\n6, 2 → 40\n3, 7 → ?",
+  "o_en": [
+   "52",
+   "58",
+   "56",
+   "21"
+  ],
+  "o_ta": [
+   "52",
+   "58",
+   "56",
+   "21"
+  ],
+  "ans": "B",
+  "exp_en": "The rule is a² + b²: 16 + 25 = 41 and 36 + 4 = 40, so 9 + 49 = 58.",
+  "exp_ta": "விதி a² + b²: 16 + 25 = 41; 36 + 4 = 40; எனவே 9 + 49 = 58."
+ },
+ {
+  "n": 138,
+  "subject": "Numerical",
+  "topic": "Average",
+  "diff": "E",
+  "type": "numerical",
+  "q_en": "What is the average of the first five multiples of 7?",
+  "q_ta": "7-இன் முதல் ஐந்து மடங்குகளின் சராசரி என்ன?",
+  "o_en": [
+   "21",
+   "28",
+   "14",
+   "35"
+  ],
+  "o_ta": [
+   "21",
+   "28",
+   "14",
+   "35"
+  ],
+  "ans": "A",
+  "exp_en": "(7 + 14 + 21 + 28 + 35)/5 = 105/5 = 21. Shortcut: in an arithmetic progression, the average is the middle term, 21.",
+  "exp_ta": "(7 + 14 + 21 + 28 + 35)/5 = 21. சமமான இடைவெளித் தொடரில் சராசரி = நடு உறுப்பு."
+ },
+ {
+  "n": 139,
+  "subject": "Mental Ability",
+  "topic": "Cubes – painted faces",
+  "diff": "H",
+  "type": "analytical",
+  "q_en": "A cube painted on all its faces is cut into 64 identical smaller cubes. How many of the smaller cubes have exactly two faces painted?",
+  "q_ta": "எல்லா முகங்களிலும் வண்ணம் பூசப்பட்ட ஒரு கனசதுரம் 64 சம சிறு கனசதுரங்களாக வெட்டப்படுகிறது. சரியாக இரண்டு முகங்களில் மட்டும் வண்ணம் உள்ள சிறு கனசதுரங்கள் எத்தனை?",
+  "o_en": [
+   "8",
+   "16",
+   "32",
+   "24"
+  ],
+  "o_ta": [
+   "8",
+   "16",
+   "32",
+   "24"
+  ],
+  "ans": "D",
+  "exp_en": "64 = 4³, so n = 4. Cubes with exactly two painted faces lie along the edges but not at the corners: 12(n − 2) = 12 × 2 = 24. The 8 corner cubes have three painted faces.",
+  "exp_ta": "64 = 4³ → n = 4. இரு முக வண்ணக் கனசதுரங்கள் விளிம்புகளில் (மூலைகள் தவிர): 12(n − 2) = 24. மூலையில் உள்ள 8-க்கு மூன்று முகங்களில் வண்ணம்."
+ },
+ {
+  "n": 140,
+  "subject": "Mental Ability",
+  "topic": "Mirror image – clock",
+  "diff": "H",
+  "type": "analytical",
+  "q_en": "A clock shows 4:20. What time will its mirror image (mirror placed vertically) appear to show?",
+  "q_ta": "ஒரு கடிகாரம் 4:20 காட்டுகிறது. அதன் கண்ணாடிப் பிம்பம் (செங்குத்தாக வைக்கப்பட்ட கண்ணாடி) என்ன நேரத்தைக் காட்டுவதாகத் தோன்றும்?",
+  "o_en": [
+   "8:40",
+   "7:20",
+   "7:40",
+   "8:20"
+  ],
+  "o_ta": [
+   "8:40",
+   "7:20",
+   "7:40",
+   "8:20"
+  ],
+  "ans": "C",
+  "exp_en": "Mirror time = 11:60 − actual time = 11:60 − 4:20 = 7:40.",
+  "exp_ta": "கண்ணாடி நேரம் = 11:60 − உண்மை நேரம் = 11:60 − 4:20 = 7:40."
+ }
+]

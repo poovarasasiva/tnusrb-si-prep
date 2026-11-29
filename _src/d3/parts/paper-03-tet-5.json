@@ -1,0 +1,482 @@
+[
+ {
+  "n": 81,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – தமிழ்நாட்டின் மாநிலச் சின்னங்கள்",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "தமிழ்நாட்டின் மாநிலச் சின்னங்களைப் பொருத்துக.\na) மாநில விலங்கு – 1) பலா\nb) மாநிலப் பறவை – 2) செங்காந்தள்\nc) மாநில மலர் – 3) மரகதப் புறா\nd) மாநிலப் பழம் – 4) நீலகிரி வரையாடு",
+  "q_en": "Match Tamil Nadu's state symbols.\na) Animal – 1) Jackfruit\nb) Bird – 2) Gloriosa lily\nc) Flower – 3) Emerald dove\nd) Fruit – 4) Nilgiri tahr",
+  "o_ta": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "o_en": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-4, b-3, c-1, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "ans": "A",
+  "exp_en": "Tamil Nadu: animal – Nilgiri tahr (varaiyaadu), bird – emerald dove (maragathap puraa), flower – gloriosa lily (senkaanthal), fruit – jackfruit (palaa).",
+  "exp_ta": "மாநில விலங்கு – நீலகிரி வரையாடு; பறவை – மரகதப் புறா; மலர் – செங்காந்தள்; பழம் – பலா."
+ },
+ {
+  "n": 82,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – அறிவியல் அறிஞர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "அப்துல் கலாமின் 'Wings of Fire' நூலின் தமிழ் வடிவம் எது?",
+  "q_en": "What is the Tamil version of Abdul Kalam's 'Wings of Fire'?",
+  "o_ta": [
+   "திருப்புமுனைகள்",
+   "அக்னிச் சிறகுகள்",
+   "இந்தியா 2020",
+   "எழுச்சி தீபங்கள்"
+  ],
+  "o_en": [
+   "Thiruppumunaigal",
+   "Akni Siragugal",
+   "India 2020",
+   "Ezhuchi Theebangal"
+  ],
+  "ans": "B",
+  "exp_en": "Wings of Fire = Akni Siragugal (autobiography). Ignited Minds = Ezhuchi Theebangal; Turning Points = Thiruppumunaigal.",
+  "exp_ta": "Wings of Fire – அக்னிச் சிறகுகள் (தன்வரலாறு). Ignited Minds – எழுச்சி தீபங்கள்; Turning Points – திருப்புமுனைகள்."
+ },
+ {
+  "n": 83,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – விண்வெளி அறிவியல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சந்திரயான்-1 திட்டத்தின் இயக்குநராகப் பணியாற்றிய தமிழ்நாட்டு அறிவியலாளர் யார்?",
+  "q_en": "Which Tamil Nadu scientist was project director of Chandrayaan-1?",
+  "o_ta": [
+   "ஏ.பி.ஜே. அப்துல் கலாம்",
+   "கே. சிவன்",
+   "மயில்சாமி அண்ணாதுரை",
+   "சி.வி. இராமன்"
+  ],
+  "o_en": [
+   "A.P.J. Abdul Kalam",
+   "K. Sivan",
+   "Mylswamy Annadurai",
+   "C.V. Raman"
+  ],
+  "ans": "C",
+  "exp_en": "Mylswamy Annadurai (from Coimbatore district) directed Chandrayaan-1 (2008). K. Sivan was ISRO chairman during Chandrayaan-2.",
+  "exp_ta": "சந்திரயான்-1 (2008) திட்ட இயக்குநர் மயில்சாமி அண்ணாதுரை. சந்திரயான்-2 காலத்தில் இஸ்ரோ தலைவர் கே. சிவன்."
+ },
+ {
+  "n": 84,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – கலை, பண்பாடு",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "தஞ்சைப் பெரிய கோயிலைக் கட்டியவர் யார்?",
+  "q_en": "Who built the Big Temple at Thanjavur?",
+  "o_ta": [
+   "முதலாம் இராசராச சோழன்",
+   "முதலாம் நரசிம்மவர்மன்",
+   "முதலாம் இராசேந்திர சோழன்",
+   "கரிகாலன்"
+  ],
+  "o_en": [
+   "Rajaraja Chola I",
+   "Narasimhavarman I",
+   "Rajendra Chola I",
+   "Karikaalan"
+  ],
+  "ans": "A",
+  "exp_en": "Rajaraja Chola I built the Brihadeeswarar (Big) Temple. Rajendra I built Gangaikonda Cholapuram.",
+  "exp_ta": "தஞ்சைப் பெருவுடையார் கோயில் – முதலாம் இராசராசன். கங்கைகொண்ட சோழபுரம் – முதலாம் இராசேந்திரன்."
+ },
+ {
+  "n": 85,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – கலை, பண்பாடு",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "மாமல்லபுரக் கடற்கரைக் கோயிலைக் கட்டிய பல்லவ மன்னன் யார்?",
+  "q_en": "Which Pallava king built the Shore Temple at Mamallapuram?",
+  "o_ta": [
+   "முதலாம் நரசிம்மவர்மன்",
+   "மூன்றாம் நந்திவர்மன்",
+   "முதலாம் மகேந்திரவர்மன்",
+   "இராசசிம்மன் (இரண்டாம் நரசிம்மவர்மன்)"
+  ],
+  "o_en": [
+   "Narasimhavarman I",
+   "Nandivarman III",
+   "Mahendravarman I",
+   "Rajasimha (Narasimhavarman II)"
+  ],
+  "ans": "D",
+  "exp_en": "The structural Shore Temple was built by Rajasimha. Narasimhavarman I (Mamallan) is linked to the rock-cut rathas; Mahendravarman I to cave temples.",
+  "exp_ta": "கடற்கரைக் கோயில் – இராசசிம்மன் (இரண்டாம் நரசிம்மவர்மன்). ஒற்றைக்கல் இரதங்கள் – முதலாம் நரசிம்மவர்மன் (மாமல்லன்); குடைவரைக் கோயில்கள் – முதலாம் மகேந்திரவர்மன்."
+ },
+ {
+  "n": 86,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – தமிழ்நாட்டு இயற்கை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "வேடந்தாங்கல் எதற்குப் புகழ் பெற்றது?",
+  "q_en": "Vedanthaangal is famous as a …",
+  "o_ta": [
+   "புலிகள் காப்பகம்",
+   "பறவைகள் சரணாலயம்",
+   "யானைகள் காப்பகம்",
+   "கடல்சார் தேசியப் பூங்கா"
+  ],
+  "o_en": [
+   "Tiger reserve",
+   "Bird sanctuary",
+   "Elephant reserve",
+   "Marine national park"
+  ],
+  "ans": "B",
+  "exp_en": "Vedanthaangal (Chengalpattu district) is a famous water-bird sanctuary visited by migratory birds.",
+  "exp_ta": "வேடந்தாங்கல் (செங்கல்பட்டு மாவட்டம்) வலசைப் பறவைகள் வரும் புகழ்பெற்ற பறவைகள் சரணாலயம்."
+ },
+ {
+  "n": 87,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – தற்காப்புக் கலை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மூங்கில் கம்பைக் கொண்டு விளையாடும் தமிழரின் தற்காப்புக் கலை எது?",
+  "q_en": "Which Tamil martial art uses a bamboo staff?",
+  "o_ta": [
+   "சிலம்பம்",
+   "களரிப்பயட்டு",
+   "மல்யுத்தம்",
+   "வர்மக்கலை"
+  ],
+  "o_en": [
+   "Silambam",
+   "Kalarippayattu",
+   "Wrestling",
+   "Varmakkalai"
+  ],
+  "ans": "A",
+  "exp_en": "Silambam is the Tamil staff-fighting art. Kalarippayattu is associated with Kerala; varmam deals with vital points.",
+  "exp_ta": "சிலம்பம் – கம்பு கொண்டு ஆடும் தமிழர் தற்காப்புக் கலை. களரிப்பயட்டு – கேரளத்துடன் தொடர்புடையது; வர்மக்கலை – உடலின் நரம்பு முனைகள் சார்ந்தது."
+ },
+ {
+  "n": 88,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – விடுதலைப் போராட்டம்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'கப்பலோட்டிய தமிழர்' என அழைக்கப்படுபவர் யார்?",
+  "q_en": "Who is called 'Kappalottiya Thamizhar' (the Tamil who sailed ships)?",
+  "o_ta": [
+   "திருப்பூர் குமரன்",
+   "வ.உ. சிதம்பரனார்",
+   "சுப்பிரமணிய சிவா",
+   "வாஞ்சிநாதன்"
+  ],
+  "o_en": [
+   "Tiruppur Kumaran",
+   "V.O. Chidambaranar",
+   "Subramania Siva",
+   "Vanchinathan"
+  ],
+  "ans": "B",
+  "exp_en": "V.O.C. started the Swadeshi Steam Navigation Company (1906) at Thoothukudi against British shipping.",
+  "exp_ta": "ஆங்கிலேயர் கப்பல்களுக்குப் போட்டியாகச் சுதேசிக் கப்பல் நிறுவனத்தைத் (1906, தூத்துக்குடி) தொடங்கியவர் வ.உ.சி."
+ },
+ {
+  "n": 89,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – அறிவியல் அறிஞர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'இராமன் விளைவு' கண்டுபிடிப்புக்காக 1930இல் நோபல் பரிசு பெற்ற தமிழர் யார்?",
+  "q_en": "Which Tamil scientist won the 1930 Nobel Prize for the Raman Effect?",
+  "o_ta": [
+   "சி.வி. இராமன்",
+   "சுப்பிரமணியன் சந்திரசேகர்",
+   "வெங்கட்ராமன் இராமகிருஷ்ணன்",
+   "சீனிவாச இராமானுஜன்"
+  ],
+  "o_en": [
+   "C.V. Raman",
+   "S. Chandrasekhar",
+   "Venkatraman Ramakrishnan",
+   "Srinivasa Ramanujan"
+  ],
+  "ans": "A",
+  "exp_en": "C.V. Raman won the 1930 Physics Nobel for the scattering of light. Chandrasekhar won in 1983; Ramanujan was a mathematician (no Nobel).",
+  "exp_ta": "ஒளிச்சிதறல் பற்றிய இராமன் விளைவுக்காக 1930இல் சி.வி. இராமன் இயற்பியல் நோபல் பெற்றார். சந்திரசேகர் – 1983; இராமானுஜன் – கணித மேதை."
+ },
+ {
+  "n": 90,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – அகழாய்வு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "வைகை ஆற்றங்கரையில் சங்ககால நகர நாகரிகத்தை வெளிப்படுத்திய கீழடி அகழாய்வுத் தளம் அமைந்துள்ள மாவட்டம் எது?",
+  "q_en": "In which district is the Keezhadi excavation site on the Vaigai?",
+  "o_ta": [
+   "இராமநாதபுரம்",
+   "தூத்துக்குடி",
+   "மதுரை",
+   "சிவகங்கை"
+  ],
+  "o_en": [
+   "Ramanathapuram",
+   "Thoothukudi",
+   "Madurai",
+   "Sivaganga"
+  ],
+  "ans": "D",
+  "exp_en": "Keezhadi lies in Sivaganga district, close to the Madurai border. Aadhichanallur is in Thoothukudi district.",
+  "exp_ta": "கீழடி சிவகங்கை மாவட்டத்தில் (மதுரை எல்லைக்கு அருகில்) உள்ளது. ஆதிச்சநல்லூர் – தூத்துக்குடி மாவட்டம்."
+ },
+ {
+  "n": 91,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – தொல்காப்பியம்",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "தொல்காப்பியத்தின் அதிகாரங்களுள் இடம்பெறாதது எது?",
+  "q_en": "Which is NOT one of the adhikaarams of Tholkaappiyam?",
+  "o_ta": [
+   "சொல்லதிகாரம்",
+   "எழுத்ததிகாரம்",
+   "பொருளதிகாரம்",
+   "யாப்பதிகாரம்"
+  ],
+  "o_en": [
+   "Sollathikaaram",
+   "Ezhuththathikaaram",
+   "Porulathikaaram",
+   "Yaappathikaaram"
+  ],
+  "ans": "D",
+  "exp_en": "Tholkaappiyam has three adhikaarams: Ezhuththu, Sol and Porul. Yaappu is dealt with inside Porulathikaaram (Seyyuliyal).",
+  "exp_ta": "தொல்காப்பியம் – எழுத்து, சொல், பொருள் என மூன்று அதிகாரங்கள். யாப்பு பொருளதிகாரத்தின் செய்யுளியலில் இடம்பெறுகிறது."
+ },
+ {
+  "n": 92,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – இலக்கண நூல்கள்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "எழுத்து, சொல் அதிகாரங்களை வெண்பாவில் கூறும் 'நேமிநாதம்' என்னும் இலக்கண நூலை இயற்றியவர் யார்?",
+  "q_en": "Who wrote the grammar 'Neminaatham', which treats Ezhuthu and Sol in venpaa form?",
+  "o_ta": [
+   "அமிதசாகரர்",
+   "குணவீரபண்டிதர்",
+   "பவணந்தி முனிவர்",
+   "தண்டி"
+  ],
+  "o_en": [
+   "Amithasaagarar",
+   "Gunaveerapandithar",
+   "Pavananthi Munivar",
+   "Thandi"
+  ],
+  "ans": "B",
+  "exp_en": "Neminaatham – Gunaveerapandithar (a Jain scholar). Yaapparungalakkaarigai – Amithasaagarar; Nannool – Pavananthi Munivar; Thandiyalangaaram – Thandi.",
+  "exp_ta": "நேமிநாதம் – குணவீரபண்டிதர் (சமணப் புலவர்). யாப்பருங்கலக்காரிகை – அமிதசாகரர்; நன்னூல் – பவணந்தி முனிவர்; தண்டியலங்காரம் – தண்டி."
+ },
+ {
+  "n": 93,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – திராவிட மொழிகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'திராவிட மொழிகளின் ஒப்பிலக்கணம்' (1856) என்னும் நூலை எழுதியவர் யார்?",
+  "q_en": "Who wrote 'A Comparative Grammar of the Dravidian Languages' (1856)?",
+  "o_ta": [
+   "ஜி.யு. போப்",
+   "எல்லீஸ்",
+   "வீரமாமுனிவர்",
+   "கால்டுவெல்"
+  ],
+  "o_en": [
+   "G.U. Pope",
+   "F.W. Ellis",
+   "Veeramaamunivar",
+   "Robert Caldwell"
+  ],
+  "ans": "D",
+  "exp_en": "Robert Caldwell's Comparative Grammar (1856) established Dravidian as a separate language family.",
+  "exp_ta": "திராவிட மொழிகள் தனிக் குடும்பம் என நிறுவிய 'ஒப்பிலக்கணம்' (1856) நூலை எழுதியவர் கால்டுவெல்."
+ },
+ {
+  "n": 94,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – செம்மொழி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மத்திய அரசின் 'செம்மொழித் தமிழாய்வு மத்திய நிறுவனம்' (CICT) எந்நகரில் அமைந்துள்ளது?",
+  "q_en": "In which city is the Central Institute of Classical Tamil (CICT) of the Union Government located?",
+  "o_ta": [
+   "மதுரை",
+   "தஞ்சாவூர்",
+   "சென்னை",
+   "கோயம்புத்தூர்"
+  ],
+  "o_en": [
+   "Madurai",
+   "Thanjavur",
+   "Chennai",
+   "Coimbatore"
+  ],
+  "ans": "C",
+  "exp_en": "The Central Institute of Classical Tamil, set up after Tamil was declared a classical language, functions in Chennai. Thanjavur has Tamil University; Madurai has the World Tamil Sangam.",
+  "exp_ta": "தமிழ் செம்மொழியாக அறிவிக்கப்பட்ட பின் அமைக்கப்பட்ட செம்மொழித் தமிழாய்வு மத்திய நிறுவனம் சென்னையில் இயங்குகிறது. தஞ்சாவூர் – தமிழ்ப் பல்கலைக்கழகம்; மதுரை – உலகத் தமிழ்ச் சங்கம்."
+ },
+ {
+  "n": 95,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – உ.வே.சா.",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'என் சரித்திரம்' என்னும் தன்வரலாற்று நூலின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote the autobiography 'En Sariththiram'?",
+  "o_ta": [
+   "உ.வே. சாமிநாதையர்",
+   "மறைமலை அடிகள்",
+   "திரு.வி. கலியாணசுந்தரனார்",
+   "மு. வரதராசனார்"
+  ],
+  "o_en": [
+   "U.Ve. Swaminatha Iyer",
+   "Maraimalai Adigal",
+   "Thiru.Vi. Kalyanasundaranar",
+   "Mu. Varadharaasanaar"
+  ],
+  "ans": "A",
+  "exp_en": "En Sariththiram is the autobiography of U.Ve.Saa., 'Thamizh Thaathaa', who searched out and printed old palm-leaf texts.",
+  "exp_ta": "ஓலைச்சுவடிகளைத் தேடிப் பதிப்பித்த 'தமிழ்த் தாத்தா' உ.வே.சா.வின் தன்வரலாறு 'என் சரித்திரம்'."
+ },
+ {
+  "n": 96,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – மறைமலை அடிகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்தவர் யார்?",
+  "q_en": "Who founded the Pure Tamil (Thanith Thamizh) Movement?",
+  "o_ta": [
+   "தேவநேயப் பாவாணர்",
+   "பாவலரேறு பெருஞ்சித்திரனார்",
+   "பரிதிமாற் கலைஞர்",
+   "மறைமலை அடிகள்"
+  ],
+  "o_en": [
+   "Devaneya Paavaanar",
+   "Paavalareru Perunchiththiranaar",
+   "Parithimaar Kalaignar",
+   "Maraimalai Adigal"
+  ],
+  "ans": "D",
+  "exp_en": "Maraimalai Adigal (Vedhaasalam) started the Thanith Thamizh movement in 1916. Paavaanar and Perunchiththiranaar carried it forward.",
+  "exp_ta": "1916இல் தனித்தமிழ் இயக்கத்தைத் தோற்றுவித்தவர் மறைமலை அடிகள் (வேதாசலம்). பாவாணர், பெருஞ்சித்திரனார் அதனைத் தொடர்ந்தனர்."
+ },
+ {
+  "n": 97,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – பரிதிமாற் கலைஞர்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தமிழை 'உயர்தனிச் செம்மொழி' என முதன்முதலில் நிறுவியவரும், இயற்பெயர் சூரியநாராயண சாஸ்திரி கொண்டவருமான அறிஞர் யார்?",
+  "q_en": "Which scholar, born Suryanarayana Sastri, first argued that Tamil is a classical language?",
+  "o_ta": [
+   "உ.வே. சாமிநாதையர்",
+   "தேவநேயப் பாவாணர்",
+   "பரிதிமாற் கலைஞர்",
+   "மறைமலை அடிகள்"
+  ],
+  "o_en": [
+   "U.Ve. Swaminatha Iyer",
+   "Devaneya Paavaanar",
+   "Parithimaar Kalaignar",
+   "Maraimalai Adigal"
+  ],
+  "ans": "C",
+  "exp_en": "Suryanarayana Sastri renamed himself Parithimaar Kalaignar in pure Tamil and first argued that Tamil is 'uyarthanich chemmozhi'.",
+  "exp_ta": "சூரியநாராயண சாஸ்திரி தம் பெயரைப் பரிதிமாற் கலைஞர் எனத் தூய தமிழில் மாற்றிக்கொண்டவர்; தமிழ் 'உயர்தனிச் செம்மொழி' என முதலில் நிறுவியவர்."
+ },
+ {
+  "n": 98,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – பாவாணர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'மொழிஞாயிறு' எனப் போற்றப்படுபவர் யார்?",
+  "q_en": "Who is hailed as 'Mozhignaayiru' (sun of linguistics)?",
+  "o_ta": [
+   "மறைமலை அடிகள்",
+   "தேவநேயப் பாவாணர்",
+   "கால்டுவெல்",
+   "மு. வரதராசனார்"
+  ],
+  "o_en": [
+   "Maraimalai Adigal",
+   "Devaneya Paavaanar",
+   "Robert Caldwell",
+   "Mu. Varadharaasanaar"
+  ],
+  "ans": "B",
+  "exp_en": "Devaneya Paavaanar, the etymologist of Tamil, is called Mozhignaayiru.",
+  "exp_ta": "தமிழ்ச் சொல்லாராய்ச்சியில் சிறந்த தேவநேயப் பாவாணர் 'மொழிஞாயிறு' எனப் போற்றப்படுகிறார்."
+ },
+ {
+  "n": 99,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – வீரமாமுனிவர்",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று 1: வீரமாமுனிவர் 'தேம்பாவணி' என்னும் காப்பியத்தை இயற்றினார்.\nகூற்று 2: வீரமாமுனிவரின் இயற்பெயர் கான்ஸ்டன்டைன் ஜோசப் பெஸ்கி.",
+  "q_en": "Statement 1: Veeramaamunivar wrote the epic Thembaavani. Statement 2: His original name was Constantine Joseph Beschi.",
+  "o_ta": [
+   "கூற்று 1 மட்டும் சரி",
+   "கூற்று 2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only 1 is true",
+   "Only 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "C",
+  "exp_en": "Both are true: the Italian Jesuit Constantine Joseph Beschi took the name Veeramaamunivar and wrote Thembaavani and the dictionary Sathuragaraathi.",
+  "exp_ta": "இரண்டும் சரி: இத்தாலிய இயேசு சபைத் துறவி கான்ஸ்டன்டைன் ஜோசப் பெஸ்கி வீரமாமுனிவர் எனப் பெயர் பூண்டு தேம்பாவணி, சதுரகராதி முதலியவற்றை இயற்றினார்."
+ },
+ {
+  "n": 100,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – ஜி.யு. போப்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தம் கல்லறையில் 'ஒரு தமிழ் மாணவன்' என எழுதுமாறு விரும்பியவர் யார்?",
+  "q_en": "Who wished 'A Tamil student' to be written on his tomb?",
+  "o_ta": [
+   "வீரமாமுனிவர்",
+   "கால்டுவெல்",
+   "ஜி.யு. போப்",
+   "எல்லீஸ்"
+  ],
+  "o_en": [
+   "Veeramaamunivar",
+   "Robert Caldwell",
+   "G.U. Pope",
+   "F.W. Ellis"
+  ],
+  "ans": "C",
+  "exp_en": "G.U. Pope, who translated the Kural, Naaladiyaar and Thiruvaasagam into English, wished to be remembered as 'a Tamil student'.",
+  "exp_ta": "திருக்குறள், நாலடியார், திருவாசகம் ஆகியவற்றை ஆங்கிலத்தில் மொழிபெயர்த்த ஜி.யு. போப் தம்மை 'ஒரு தமிழ் மாணவன்' என நினைவுகூர விரும்பினார்."
+ }
+]

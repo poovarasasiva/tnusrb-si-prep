@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "subject": "Physics",
+  "topic": "SI base quantities",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "SI முறையில் உள்ள அடிப்படை அளவுகளின் (அடிப்படை அலகுகளின்) எண்ணிக்கை எத்தனை?",
+  "q_en": "How many base (fundamental) quantities are there in the SI system?",
+  "o_ta": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "o_en": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "ans": "C",
+  "exp_en": "SI has 7 base quantities: length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd). All other units are derived from these.",
+  "exp_ta": "SI முறையில் 7 அடிப்படை அளவுகள் உள்ளன: நீளம் (மீ), நிறை (கி.கி), காலம் (வி), மின்னோட்டம் (A), வெப்பநிலை (K), பொருளின் அளவு (mol), ஒளிச்செறிவு (cd). மற்ற அலகுகள் அனைத்தும் இவற்றிலிருந்து பெறப்பட்டவை."
+ },
+ {
+  "n": 2,
+  "subject": "Geography",
+  "topic": "Solar system – planets",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சூரியக் குடும்பத்தின் மிகப்பெரிய கோள் எது?",
+  "q_en": "Which is the largest planet of the solar system?",
+  "o_ta": [
+   "சனி",
+   "வியாழன்",
+   "நெப்டியூன்",
+   "யுரேனஸ்"
+  ],
+  "o_en": [
+   "Saturn",
+   "Jupiter",
+   "Neptune",
+   "Uranus"
+  ],
+  "ans": "B",
+  "exp_en": "Jupiter is the largest planet; its mass is more than twice that of all other planets combined. Saturn is second largest.",
+  "exp_ta": "வியாழனே மிகப்பெரிய கோள்; அதன் நிறை மற்ற எல்லாக் கோள்களின் மொத்த நிறையைவிட இரு மடங்குக்கும் மேல். சனி இரண்டாவது பெரிய கோள்."
+ },
+ {
+  "n": 3,
+  "subject": "History",
+  "topic": "Indus Valley Civilisation – sites",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சிந்து சமவெளி நாகரிகத்தின் 'பெருங்குளம்' (Great Bath) எங்கு கண்டுபிடிக்கப்பட்டது?",
+  "q_en": "The 'Great Bath' of the Indus Valley Civilisation was found at",
+  "o_ta": [
+   "ஹரப்பா",
+   "லோத்தல்",
+   "காலிபங்கன்",
+   "மொகஞ்சதாரோ"
+  ],
+  "o_en": [
+   "Harappa",
+   "Lothal",
+   "Kalibangan",
+   "Mohenjo-daro"
+  ],
+  "ans": "D",
+  "exp_en": "The Great Bath is in the citadel of Mohenjo-daro (Sindh, Pakistan). Lothal is famous for its dockyard and Kalibangan for ploughed fields and fire altars.",
+  "exp_ta": "பெருங்குளம் மொகஞ்சதாரோவின் கோட்டைப் பகுதியில் உள்ளது (சிந்து, பாகிஸ்தான்). லோத்தல் கப்பல் துறைக்கும், காலிபங்கன் உழுத வயல், நெருப்புப் பீடங்களுக்கும் புகழ்பெற்றவை."
+ },
+ {
+  "n": 4,
+  "subject": "Indian Polity",
+  "topic": "Making of the Constitution",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இந்திய அரசியலமைப்பு நிர்ணய சபையின் வரைவுக் குழுவின் தலைவர் யார்?",
+  "q_en": "Who was the Chairman of the Drafting Committee of the Constituent Assembly of India?",
+  "o_ta": [
+   "டாக்டர் பி.ஆர். அம்பேத்கர்",
+   "டாக்டர் ராஜேந்திர பிரசாத்",
+   "ஜவஹர்லால் நேரு",
+   "சச்சிதானந்த சின்ஹா"
+  ],
+  "o_en": [
+   "Dr. B.R. Ambedkar",
+   "Dr. Rajendra Prasad",
+   "Jawaharlal Nehru",
+   "Sachchidananda Sinha"
+  ],
+  "ans": "A",
+  "exp_en": "Dr. B.R. Ambedkar chaired the Drafting Committee (set up on 29 August 1947). Dr. Rajendra Prasad was the permanent President of the Constituent Assembly; Sachchidananda Sinha was its temporary President.",
+  "exp_ta": "வரைவுக் குழுவின் (29 ஆகஸ்ட் 1947) தலைவர் டாக்டர் பி.ஆர். அம்பேத்கர். டாக்டர் ராஜேந்திர பிரசாத் நிர்ணய சபையின் நிரந்தரத் தலைவர்; சச்சிதானந்த சின்ஹா தற்காலிகத் தலைவர்."
+ },
+ {
+  "n": 5,
+  "subject": "Chemistry",
+  "topic": "States of matter – sublimation",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் பதங்கமாதல் (Sublimation) அடையும் பொருள் எது?",
+  "q_en": "Which of the following substances undergoes sublimation?",
+  "o_ta": [
+   "சாதாரண உப்பு",
+   "கற்பூரம்",
+   "சர்க்கரை",
+   "மெழுகு"
+  ],
+  "o_en": [
+   "Common salt",
+   "Camphor",
+   "Sugar",
+   "Wax"
+  ],
+  "ans": "B",
+  "exp_en": "Camphor changes directly from solid to vapour on heating (sublimation); naphthalene, iodine and ammonium chloride behave the same way. Wax melts first, and salt and sugar do not sublime.",
+  "exp_ta": "கற்பூரம் சூடாக்கும்போது திண்மத்திலிருந்து நேரடியாக ஆவியாக மாறும் (பதங்கமாதல்). நாப்தலீன், அயோடின், அம்மோனியம் குளோரைடு ஆகியவையும் இவ்வாறே. மெழுகு முதலில் உருகும்."
+ },
+ {
+  "n": 6,
+  "subject": "Biology",
+  "topic": "Discovery of the cell",
+  "diff": "E",
+  "type": "statement",
+  "q_ta": "கூற்று I: ராபர்ட் ஹூக் 1665-இல் தக்கைத் துண்டில் செல்லைக் கண்டறிந்தார்.\nகூற்று II: ராபர்ட் பிரௌன் செல்லின் உட்கருவைக் கண்டறிந்தார்.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: Robert Hooke discovered the cell in a thin slice of cork in 1665.\nStatement II: Robert Brown discovered the nucleus of the cell.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct: Hooke observed box-like cells in cork (1665) and Robert Brown discovered the nucleus (1831).",
+  "exp_ta": "இரண்டும் சரி: ஹூக் தக்கையில் அறை போன்ற செல்களைக் கண்டார் (1665); ராபர்ட் பிரௌன் உட்கருவைக் கண்டறிந்தார் (1831)."
+ },
+ {
+  "n": 7,
+  "subject": "Current Affairs",
+  "topic": "Sports – ICC Men's T20 World Cup 2026",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: 2026 ஐசிசி ஆண்கள் T20 உலகக் கோப்பை இறுதிப் போட்டியில் இந்தியா நியூசிலாந்தைத் தோற்கடித்துக் கோப்பையை வென்றது.\nகூற்று II: அந்த இறுதிப் போட்டி கொல்கத்தா ஈடன் கார்டன்ஸ் மைதானத்தில் நடைபெற்றது.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: India won the ICC Men's T20 World Cup 2026, defeating New Zealand in the final.\nStatement II: The final was played at Eden Gardens, Kolkata.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "India beat New Zealand in the final on 8 March 2026 at the Narendra Modi Stadium, Ahmedabad (not Eden Gardens). India became the first team to win three men's T20 World Cup titles and the first to defend the title.",
+  "exp_ta": "8 மார்ச் 2026 அன்று அகமதாபாத் நரேந்திர மோடி மைதானத்தில் (ஈடன் கார்டன்ஸ் அல்ல) இந்தியா நியூசிலாந்தை வென்றது. மூன்று முறை ஆண்கள் T20 உலகக் கோப்பையை வென்ற முதல் அணி இந்தியா."
+ },
+ {
+  "n": 8,
+  "subject": "Geography",
+  "topic": "Solar system – Venus",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: வெள்ளி (Venus) கோள் கிழக்கிலிருந்து மேற்காகத் தன்னைத் தானே சுற்றுகிறது.\nகூற்று II: சூரியனுக்கு அருகில் இல்லாவிட்டாலும், வெள்ளியே சூரியக் குடும்பத்தின் மிக வெப்பமான கோள்.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: Venus rotates on its axis from east to west.\nStatement II: Although it is not the closest planet to the Sun, Venus is the hottest planet of the solar system.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. Venus has retrograde (east-to-west) rotation, and its thick carbon-dioxide atmosphere traps heat (greenhouse effect), making it hotter than Mercury.",
+  "exp_ta": "இரண்டும் சரி. வெள்ளி கிழக்கிலிருந்து மேற்காகச் சுழல்கிறது; அதன் அடர்த்தியான கார்பன் டை ஆக்சைடு வளிமண்டலம் வெப்பத்தைத் தக்கவைப்பதால் (பசுமை இல்ல விளைவு) புதனைவிட அதிக வெப்பமாக உள்ளது."
+ },
+ {
+  "n": 9,
+  "subject": "Physics",
+  "topic": "Derived SI units",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na. விசை – 1. பாஸ்கல்\nb. அழுத்தம் – 2. வாட்\nc. திறன் – 3. நியூட்டன்\nd. ஆற்றல் – 4. ஜூல்",
+  "q_en": "Match the following:\na. Force – 1. Pascal\nb. Pressure – 2. Watt\nc. Power – 3. Newton\nd. Energy – 4. Joule",
+  "o_ta": [
+   "a-3, b-1, c-2, d-4",
+   "a-1, b-3, c-2, d-4",
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-1, c-3, d-4"
+  ],
+  "o_en": [
+   "a-3, b-1, c-2, d-4",
+   "a-1, b-3, c-2, d-4",
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-1, c-3, d-4"
+  ],
+  "ans": "A",
+  "exp_en": "Force – newton (N), pressure – pascal (N/m²), power – watt (J/s), energy – joule (N·m). Fast check: force = newton fixes a-3, which leaves only the first and third codes; power = watt picks the first.",
+  "exp_ta": "விசை – நியூட்டன், அழுத்தம் – பாஸ்கல், திறன் – வாட், ஆற்றல் – ஜூல். விசை = நியூட்டன் (a-3) என்பதால் இரண்டு குறியீடுகள் மட்டுமே மீதம்; திறன் = வாட் சரியானதைக் காட்டும்."
+ },
+ {
+  "n": 10,
+  "subject": "Economics",
+  "topic": "National income – GDP",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "ஒரு நாட்டின் உள்நாட்டு எல்லைக்குள் ஓர் ஆண்டில் உற்பத்தி செய்யப்படும் அனைத்து இறுதிப் பொருள்கள் மற்றும் பணிகளின் சந்தை மதிப்பு ______ எனப்படும்.",
+  "q_en": "The market value of all final goods and services produced within the domestic territory of a country in a year is called",
+  "o_ta": [
+   "மொத்த நாட்டு உற்பத்தி (GNP)",
+   "நிகர நாட்டு உற்பத்தி (NNP)",
+   "மொத்த உள்நாட்டு உற்பத்தி (GDP)",
+   "தனிநபர் வருமானம்"
+  ],
+  "o_en": [
+   "Gross National Product (GNP)",
+   "Net National Product (NNP)",
+   "Gross Domestic Product (GDP)",
+   "Per capita income"
+  ],
+  "ans": "C",
+  "exp_en": "GDP counts production inside the country's territory. GNP = GDP + net factor income from abroad, so GNP is based on nationals, not territory.",
+  "exp_ta": "நாட்டின் எல்லைக்குள் நடைபெறும் உற்பத்தியே GDP. GNP = GDP + வெளிநாட்டிலிருந்து பெறும் நிகர காரணி வருமானம்; அது குடிமக்களை அடிப்படையாகக் கொண்டது."
+ },
+ {
+  "n": 11,
+  "subject": "Diet & Nutrition",
+  "topic": "Vitamin D deficiency",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "குழந்தைகளுக்கு ஏற்படும் 'ரிக்கட்ஸ்' (எலும்புருக்கி நோய்) எந்த வைட்டமின் குறைபாட்டால் ஏற்படுகிறது?",
+  "q_en": "Rickets in children is caused by the deficiency of",
+  "o_ta": [
+   "வைட்டமின் A",
+   "வைட்டமின் B12",
+   "வைட்டமின் C",
+   "வைட்டமின் D"
+  ],
+  "o_en": [
+   "Vitamin A",
+   "Vitamin B12",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "ans": "D",
+  "exp_en": "Vitamin D (calciferol) helps absorb calcium; its deficiency causes soft, bent bones – rickets in children and osteomalacia in adults. Our skin makes it in sunlight.",
+  "exp_ta": "வைட்டமின் D (கால்சிஃபெரால்) கால்சியம் உறிஞ்சப்பட உதவுகிறது; அதன் குறைபாட்டால் குழந்தைகளுக்கு ரிக்கட்ஸ், பெரியவர்களுக்கு ஆஸ்டியோமலேசியா ஏற்படும். சூரிய ஒளியில் தோல் இதை உருவாக்குகிறது."
+ },
+ {
+  "n": 12,
+  "subject": "Geography",
+  "topic": "Solar system – features of planets",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na. புதன் – 1. சிவப்புக் கோள்\nb. செவ்வாய் – 2. சூரியனிலிருந்து மிகத் தொலைவில் உள்ள கோள்\nc. யுரேனஸ் – 3. சூரியனுக்கு மிக அருகில் உள்ள கோள்\nd. நெப்டியூன் – 4. பக்கவாட்டில் சாய்ந்து உருளும் கோள்",
+  "q_en": "Match the following:\na. Mercury – 1. Red planet\nb. Mars – 2. Planet farthest from the Sun\nc. Uranus – 3. Planet nearest to the Sun\nd. Neptune – 4. Planet that rolls on its side",
+  "o_ta": [
+   "a-3, b-1, c-2, d-4",
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "o_en": [
+   "a-3, b-1, c-2, d-4",
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Mercury is nearest to the Sun, Mars is the Red Planet (iron oxide), Uranus has an axial tilt of about 98° so it rolls on its side, and Neptune is the farthest planet.",
+  "exp_ta": "புதன் சூரியனுக்கு மிக அருகில்; செவ்வாய் சிவப்புக் கோள் (இரும்பு ஆக்சைடு); யுரேனஸ் சுமார் 98° சாய்வால் பக்கவாட்டில் உருள்கிறது; நெப்டியூன் மிகத் தொலைவில் உள்ள கோள்."
+ },
+ {
+  "n": 13,
+  "subject": "History",
+  "topic": "Indus Valley Civilisation – Lothal",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சிந்து சமவெளி நாகரிகத்தின் கப்பல் கட்டும் துறை (Dockyard) கண்டுபிடிக்கப்பட்ட லோத்தல் தற்போது எந்த மாநிலத்தில் உள்ளது?",
+  "q_en": "Lothal, where a dockyard of the Indus Valley Civilisation was found, is in which present-day state?",
+  "o_ta": [
+   "ராஜஸ்தான்",
+   "குஜராத்",
+   "ஹரியானா",
+   "பஞ்சாப்"
+  ],
+  "o_en": [
+   "Rajasthan",
+   "Gujarat",
+   "Haryana",
+   "Punjab"
+  ],
+  "ans": "B",
+  "exp_en": "Lothal is in Ahmedabad district, Gujarat, near the Gulf of Khambhat. Its dockyard shows that the Harappans carried on sea trade.",
+  "exp_ta": "லோத்தல் குஜராத்தின் அகமதாபாத் மாவட்டத்தில், கம்பாத் வளைகுடா அருகே உள்ளது. அதன் கப்பல் துறை ஹரப்பா மக்களின் கடல் வணிகத்தைக் காட்டுகிறது."
+ },
+ {
+  "n": 14,
+  "subject": "Indian Polity",
+  "topic": "Borrowed features of the Constitution",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக (அரசியலமைப்பின் கூறு – பெறப்பட்ட நாடு):\na. அடிப்படை உரிமைகள் – 1. அயர்லாந்து\nb. அரசு நெறிமுறைக் கோட்பாடுகள் – 2. பிரிட்டன்\nc. நாடாளுமன்ற ஆட்சிமுறை – 3. ஜெர்மனி (வைமர்)\nd. நெருக்கடிநிலையின்போது அடிப்படை உரிமைகளை நிறுத்திவைத்தல் – 4. அமெரிக்கா",
+  "q_en": "Match the feature of the Constitution with its source:\na. Fundamental Rights – 1. Ireland\nb. Directive Principles of State Policy – 2. Britain\nc. Parliamentary system – 3. Germany (Weimar)\nd. Suspension of Fundamental Rights during Emergency – 4. USA",
+  "o_ta": [
+   "a-4, b-1, c-2, d-3",
+   "a-1, b-4, c-2, d-3",
+   "a-4, b-2, c-1, d-3",
+   "a-4, b-1, c-3, d-2"
+  ],
+  "o_en": [
+   "a-4, b-1, c-2, d-3",
+   "a-1, b-4, c-2, d-3",
+   "a-4, b-2, c-1, d-3",
+   "a-4, b-1, c-3, d-2"
+  ],
+  "ans": "A",
+  "exp_en": "Fundamental Rights – USA (Bill of Rights); DPSP – Ireland; parliamentary government – Britain; suspension of FRs during Emergency – Weimar Constitution of Germany.",
+  "exp_ta": "அடிப்படை உரிமைகள் – அமெரிக்கா; நெறிமுறைக் கோட்பாடுகள் – அயர்லாந்து; நாடாளுமன்ற ஆட்சி – பிரிட்டன்; நெருக்கடிநிலையில் உரிமைகளை நிறுத்துதல் – ஜெர்மனியின் வைமர் அரசியலமைப்பு."
+ },
+ {
+  "n": 15,
+  "subject": "Environmental Science",
+  "topic": "Ozone layer depletion",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: ஓசோன் படலம் பெரும்பாலும் அடுக்குக் கோளத்தில் (Stratosphere) உள்ளது.\nகூற்று II: ஓசோன் படலத்தைச் சிதைக்கும் பொருள்களைக் கட்டுப்படுத்த 1997-இல் கியோட்டோ நெறிமுறை ஏற்படுத்தப்பட்டது.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: The ozone layer lies mainly in the stratosphere.\nStatement II: The Kyoto Protocol of 1997 was adopted to control ozone-depleting substances.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "Statement I is correct. Ozone-depleting substances such as CFCs are controlled by the Montreal Protocol (1987); the Kyoto Protocol (1997) deals with greenhouse-gas emissions.",
+  "exp_ta": "கூற்று I சரி. CFC போன்ற ஓசோன் சிதைக்கும் பொருள்களைக் கட்டுப்படுத்துவது மாண்ட்ரீல் நெறிமுறை (1987); கியோட்டோ நெறிமுறை (1997) பசுமை இல்ல வாயுக்களைப் பற்றியது."
+ },
+ {
+  "n": 16,
+  "subject": "Misc",
+  "topic": "Important days",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இந்தியாவில் தேசிய விளையாட்டு தினம் (ஆகஸ்ட் 29) யாருடைய பிறந்தநாளை நினைவுகூர்ந்து கொண்டாடப்படுகிறது?",
+  "q_en": "National Sports Day in India (29 August) is celebrated on the birth anniversary of",
+  "o_ta": [
+   "மில்கா சிங்",
+   "மேஜர் தியான் சந்த்",
+   "பி.டி. உஷா",
+   "சச்சின் டெண்டுல்கர்"
+  ],
+  "o_en": [
+   "Milkha Singh",
+   "Major Dhyan Chand",
+   "P.T. Usha",
+   "Sachin Tendulkar"
+  ],
+  "ans": "B",
+  "exp_en": "29 August is the birth anniversary of hockey legend Major Dhyan Chand. India's highest sports award, the Major Dhyan Chand Khel Ratna, is named after him.",
+  "exp_ta": "ஆகஸ்ட் 29 – ஹாக்கி மேதை மேஜர் தியான் சந்தின் பிறந்தநாள். இந்தியாவின் உயரிய விளையாட்டு விருதான 'மேஜர் தியான் சந்த் கேல் ரத்னா' அவர் பெயரில் வழங்கப்படுகிறது."
+ },
+ {
+  "n": 17,
+  "subject": "Physics",
+  "topic": "Units of astronomical distance",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "கூற்று I: ஒளி ஆண்டு (Light year) என்பது காலத்தின் அலகு.\nகூற்று II: ஓர் ஒளி ஆண்டு என்பது ஒளி வெற்றிடத்தில் ஓர் ஆண்டில் கடக்கும் தொலைவு; இது சுமார் 9.46 × 10¹⁵ மீ.\nசரியானது எது / எவை?",
+  "q_en": "Statement I: The light year is a unit of time.\nStatement II: One light year is the distance travelled by light in vacuum in one year, about 9.46 × 10¹⁵ m.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "B",
+  "exp_en": "A light year is a unit of distance, not time. Fast method: 3 × 10⁸ m/s × 3.15 × 10⁷ s ≈ 9.46 × 10¹⁵ m. So only II is correct.",
+  "exp_ta": "ஒளி ஆண்டு தொலைவின் அலகு; காலத்தின் அலகு அல்ல. 3 × 10⁸ மீ/வி × 3.15 × 10⁷ வி ≈ 9.46 × 10¹⁵ மீ. எனவே II மட்டும் சரி."
+ },
+ {
+  "n": 18,
+  "subject": "Chemistry",
+  "topic": "Separation of mixtures",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக (கலவை – பிரிக்கும் முறை):\na. உப்பு + அம்மோனியம் குளோரைடு – 1. மைய விலக்கல் (Centrifugation)\nb. எண்ணெய் + நீர் – 2. குரோமட்டோகிராஃபி\nc. மையில் உள்ள சாயங்கள் – 3. பதங்கமாதல்\nd. பாலிலிருந்து வெண்ணெய் (க்ரீம்) – 4. பிரிபுனல்",
+  "q_en": "Match the mixture with its method of separation:\na. Salt + ammonium chloride – 1. Centrifugation\nb. Oil + water – 2. Chromatography\nc. Dyes in ink – 3. Sublimation\nd. Cream from milk – 4. Separating funnel",
+  "o_ta": [
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-2, b-4, c-3, d-1"
+  ],
+  "o_en": [
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1",
+   "a-4, b-3, c-2, d-1",
+   "a-2, b-4, c-3, d-1"
+  ],
+  "ans": "B",
+  "exp_en": "Ammonium chloride sublimes and leaves the salt; immiscible oil and water separate in a separating funnel; dyes in ink separate by chromatography; cream separates from milk by centrifugation.",
+  "exp_ta": "அம்மோனியம் குளோரைடு பதங்கமாகி உப்பு தனியாகும்; கலக்காத எண்ணெய்–நீர் பிரிபுனலில் பிரியும்; மைச் சாயங்கள் குரோமட்டோகிராஃபி மூலம்; பாலிலிருந்து க்ரீம் மைய விலக்கல் மூலம் பிரிக்கப்படும்."
+ },
+ {
+  "n": 19,
+  "subject": "Geography",
+  "topic": "Sun – Earth distance",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சூரிய ஒளி பூமியை வந்தடைய ஏறத்தாழ எவ்வளவு நேரம் ஆகிறது?",
+  "q_en": "Sunlight takes approximately how much time to reach the Earth?",
+  "o_ta": [
+   "8 வினாடிகள்",
+   "1.3 வினாடிகள்",
+   "8 நிமிடம் 20 வினாடிகள்",
+   "1 மணி நேரம்"
+  ],
+  "o_en": [
+   "8 seconds",
+   "1.3 seconds",
+   "8 minutes 20 seconds",
+   "1 hour"
+  ],
+  "ans": "C",
+  "exp_en": "Distance ≈ 1.5 × 10¹¹ m; speed of light 3 × 10⁸ m/s; time = 500 s = 8 min 20 s. 1.3 s is the time for moonlight to reach the Earth.",
+  "exp_ta": "தொலைவு ≈ 1.5 × 10¹¹ மீ; ஒளியின் வேகம் 3 × 10⁸ மீ/வி; காலம் = 500 வி = 8 நிமிடம் 20 வினாடி. 1.3 வினாடி என்பது நிலவொளி பூமியை அடையும் நேரம்."
+ },
+ {
+  "n": 20,
+  "subject": "Biology",
+  "topic": "Cell organelles – functions",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக (செல் நுண்ணுறுப்பு – பணி):\na. ரைபோசோம் – 1. 'தற்கொலைப் பைகள்'\nb. லைசோசோம் – 2. ஒளிச்சேர்க்கை\nc. கோல்கை உறுப்புகள் – 3. புரதச் சேர்க்கை\nd. பசுங்கணிகம் – 4. பொருள்களைப் பொதிந்து சுரத்தல்",
+  "q_en": "Match the cell organelle with its function:\na. Ribosome – 1. 'Suicide bags'\nb. Lysosome – 2. Photosynthesis\nc. Golgi apparatus – 3. Protein synthesis\nd. Chloroplast – 4. Packaging and secretion",
+  "o_ta": [
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "o_en": [
+   "a-1, b-3, c-4, d-2",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-1, c-2, d-4",
+   "a-3, b-1, c-4, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Ribosomes make proteins; lysosomes contain digestive enzymes and can digest their own cell (suicide bags); the Golgi apparatus packages and secretes materials; chloroplasts carry out photosynthesis.",
+  "exp_ta": "ரைபோசோம் – புரதச் சேர்க்கை; லைசோசோம் – செரிமான நொதிகள் கொண்ட 'தற்கொலைப் பைகள்'; கோல்கை – பொதிந்து சுரத்தல்; பசுங்கணிகம் – ஒளிச்சேர்க்கை."
+ }
+]

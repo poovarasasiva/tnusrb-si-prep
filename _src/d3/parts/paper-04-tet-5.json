@@ -1,0 +1,482 @@
+[
+ {
+  "n": 81,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – சமூகச் சீர்திருத்தம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "தேவதாசி முறை ஒழிப்புக்காகப் போராடியவரும், தமிழக அரசின் திருமண நிதி உதவித் திட்டம் ஒன்றுக்குப் பெயராக அமைந்தவருமான சீர்திருத்தவாதி யார்?",
+  "q_en": "Which reformer fought to abolish the devadasi system and has a TN marriage-assistance scheme named after her?",
+  "o_ta": [
+   "தில்லையாடி வள்ளியம்மை",
+   "வேலுநாச்சியார்",
+   "ராணி மங்கம்மாள்",
+   "மூவலூர் இராமாமிர்தம் அம்மையார்"
+  ],
+  "o_en": [
+   "Thillaiyadi Valliammai",
+   "Velu Nachiyar",
+   "Rani Mangammal",
+   "Moovalur Ramamirtham Ammaiyar"
+  ],
+  "ans": "D",
+  "exp_en": "Moovalur Ramamirtham Ammaiyar campaigned against the devadasi system; the TN marriage-assistance scheme is named after her.",
+  "exp_ta": "மூவலூர் இராமாமிர்தம் அம்மையார் தேவதாசி முறை ஒழிப்புக்காகவும் சுயமரியாதை இயக்கத்திலும் பணியாற்றினார். 'மூவலூர் இராமாமிர்தம் அம்மையார் நினைவுத் திருமண நிதி உதவித் திட்டம்' அவர் பெயரில் அமைந்தது."
+ },
+ {
+  "n": 82,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – தற்காப்புக் கலை",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "நீண்ட கம்பைச் சுழற்றி ஆடும் தமிழரின் தற்காப்புக் கலை எது?",
+  "q_en": "Which Tamil martial art is performed by whirling a long staff?",
+  "o_ta": [
+   "பொம்மலாட்டம்",
+   "ஒயிலாட்டம்",
+   "கரகாட்டம்",
+   "சிலம்பாட்டம்"
+  ],
+  "o_en": [
+   "Puppet show",
+   "Oyilaattam",
+   "Karagaattam",
+   "Silambaattam"
+  ],
+  "ans": "D",
+  "exp_en": "Silambam is a staff-based martial art. Karagam and Oyilattam are folk dances; Bommalattam is puppetry.",
+  "exp_ta": "சிலம்பாட்டம் கம்பைக் கொண்டு ஆடப்படும் தற்காப்புக் கலை. கரகாட்டம், ஒயிலாட்டம் நாட்டுப்புற நடனங்கள்; பொம்மலாட்டம் பாவைக் கூத்து."
+ },
+ {
+  "n": 83,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – கோயிற்கலை",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'இராசராசேச்சரம்' என்று அழைக்கப்பட்ட தஞ்சைப் பெரிய கோயிலைக் கட்டிய மன்னன் யார்?",
+  "q_en": "Which king built the Thanjavur Big Temple, called Rajarajeswaram?",
+  "o_ta": [
+   "முதலாம் இராசேந்திர சோழன்",
+   "இரண்டாம் நரசிம்மவர்மன்",
+   "முதலாம் இராசராச சோழன்",
+   "கரிகால் சோழன்"
+  ],
+  "o_en": [
+   "Rajendra Chola I",
+   "Narasimhavarman II",
+   "Rajaraja Chola I",
+   "Karikala Chola"
+  ],
+  "ans": "C",
+  "exp_en": "Rajaraja Chola I built the Thanjavur temple; his son Rajendra I built Gangaikonda Cholapuram.",
+  "exp_ta": "தஞ்சைப் பெரிய கோயிலைக் கட்டியவர் முதலாம் இராசராச சோழன். அவர் மகன் முதலாம் இராசேந்திரன் கங்கைகொண்ட சோழபுரத்தைக் கட்டினார்."
+ },
+ {
+  "n": 84,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – அகழாய்வு",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சங்ககால நகர நாகரிகத்தின் சான்றுகள் கிடைத்துள்ள 'கீழடி' எந்த ஆற்றங்கரையில் அமைந்துள்ளது?",
+  "q_en": "On which river's bank is Keezhadi, with evidence of Sangam-age urban life, located?",
+  "o_ta": [
+   "காவிரி",
+   "தாமிரபரணி",
+   "பாலாறு",
+   "வைகை"
+  ],
+  "o_en": [
+   "Kaveri",
+   "Thamirabarani",
+   "Palar",
+   "Vaigai"
+  ],
+  "ans": "D",
+  "exp_en": "Keezhadi is in Sivagangai district near Madurai, on the Vaigai. Adichanallur is on the Thamirabarani.",
+  "exp_ta": "கீழடி சிவகங்கை மாவட்டத்தில், மதுரைக்கு அருகே வைகை ஆற்றங்கரையில் அமைந்துள்ளது. ஆதிச்சநல்லூர் தாமிரபரணிக் கரையில் உள்ளது."
+ },
+ {
+  "n": 85,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – இசைக் கலைஞர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'பாரத ரத்னா' விருது பெற்ற முதல் இசைக் கலைஞர் யார்?",
+  "q_en": "Who was the first musician to receive the Bharat Ratna?",
+  "o_ta": [
+   "எம்.எஸ். சுப்புலட்சுமி",
+   "எம்.எல். வசந்தகுமாரி",
+   "கே.பி. சுந்தராம்பாள்",
+   "டி.கே. பட்டம்மாள்"
+  ],
+  "o_en": [
+   "M.S. Subbulakshmi",
+   "M.L. Vasanthakumari",
+   "K.B. Sundarambal",
+   "D.K. Pattammal"
+  ],
+  "ans": "A",
+  "exp_en": "M.S. Subbulakshmi received the Bharat Ratna in 1998, the first musician to do so.",
+  "exp_ta": "எம்.எஸ். சுப்புலட்சுமி 1998இல் பாரத ரத்னா விருது பெற்றார்; அவ்விருதைப் பெற்ற முதல் இசைக் கலைஞர் அவரே."
+ },
+ {
+  "n": 86,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – அறிவியலாளர்கள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'அக்னிச் சிறகுகள்' (Wings of Fire) என்னும் தன்வரலாற்று நூலின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote the autobiography 'Wings of Fire' (அக்னிச் சிறகுகள்)?",
+  "o_ta": [
+   "ஏ.பி.ஜே. அப்துல் கலாம்",
+   "ஜி.டி. நாயுடு",
+   "எம்.எஸ். சுவாமிநாதன்",
+   "சி.வி. இராமன்"
+  ],
+  "o_en": [
+   "A.P.J. Abdul Kalam",
+   "G.D. Naidu",
+   "M.S. Swaminathan",
+   "C.V. Raman"
+  ],
+  "ans": "A",
+  "exp_en": "Wings of Fire is A.P.J. Abdul Kalam's autobiography; its Tamil translation is Agni Siragugal.",
+  "exp_ta": "'Wings of Fire' ஏ.பி.ஜே. அப்துல் கலாமின் தன்வரலாறு; தமிழில் 'அக்னிச் சிறகுகள்' என மொழிபெயர்க்கப்பட்டது."
+ },
+ {
+  "n": 87,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – அறிவியலாளர்கள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "சி.வி. இராமன் 'இராமன் விளைவு'க் கண்டுபிடிப்பை அறிவித்த நாளை நினைவுகூர்ந்து, தேசிய அறிவியல் நாள் எப்போது கொண்டாடப்படுகிறது?",
+  "q_en": "National Science Day, marking C.V. Raman's announcement of the Raman effect, is observed on",
+  "o_ta": [
+   "அக்டோபர் 15",
+   "பிப்ரவரி 28",
+   "டிசம்பர் 22",
+   "நவம்பர் 7"
+  ],
+  "o_en": [
+   "15 October",
+   "28 February",
+   "22 December",
+   "7 November"
+  ],
+  "ans": "B",
+  "exp_en": "The Raman effect was announced on 28 Feb 1928, now National Science Day. 7 Nov is Raman's birthday; 22 Dec is Ramanujan's (National Mathematics Day).",
+  "exp_ta": "இராமன் விளைவு 1928 பிப்ரவரி 28இல் அறிவிக்கப்பட்டது; அந்நாள் தேசிய அறிவியல் நாளாகக் கொண்டாடப்படுகிறது. நவம்பர் 7 இராமனின் பிறந்தநாள்; டிசம்பர் 22 இராமானுஜன் பிறந்தநாள் (தேசியக் கணித நாள்)."
+ },
+ {
+  "n": 88,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – வள்ளலார்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பசிப்பிணி போக்க வடலூரில் 'சத்திய தருமச்சாலை'யை நிறுவியவர் யார்?",
+  "q_en": "Who founded the Sathya Dharma Salai at Vadalur to feed the hungry?",
+  "o_ta": [
+   "தாயுமானவர்",
+   "அயோத்திதாசர்",
+   "இராமலிங்க அடிகள்",
+   "வைகுண்ட சுவாமிகள்"
+  ],
+  "o_en": [
+   "Thayumanavar",
+   "Iyothee Thass",
+   "Ramalinga Adigal",
+   "Vaikunda Swamigal"
+  ],
+  "ans": "C",
+  "exp_en": "Ramalinga Adigal (Vallalar) founded the Sathya Dharma Salai at Vadalur in 1867; his hymns are collected as Thiruvarutpa.",
+  "exp_ta": "வள்ளலார் எனப்படும் இராமலிங்க அடிகள் 1867இல் வடலூரில் சத்திய தருமச்சாலையை நிறுவினார். அவரது பாடல்கள் 'திருவருட்பா' எனத் தொகுக்கப்பட்டன."
+ },
+ {
+  "n": 89,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – முத்துலட்சுமி ரெட்டி",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: டாக்டர் முத்துலட்சுமி ரெட்டி இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினர் ஆவார்.\nகூற்று 2: சென்னை அடையாறு புற்றுநோய் மருத்துவமனை உருவாகக் காரணமானவர் அவர்.\nசரியானதைத் தேர்க.",
+  "q_en": "Statement 1: Dr Muthulakshmi Reddy was India's first woman legislator.\nStatement 2: She was behind the founding of the Adyar Cancer Institute, Chennai.\nChoose the correct answer.",
+  "o_ta": [
+   "1 மட்டும் சரி",
+   "2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only 1 is true",
+   "Only 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "C",
+  "exp_en": "She joined the Madras Legislative Council in 1927 as India's first woman legislator, and founded the Adyar Cancer Institute. Both are true.",
+  "exp_ta": "முத்துலட்சுமி ரெட்டி 1927இல் சென்னை சட்டமன்ற மேலவைக்கு நியமிக்கப்பட்டு இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினர் ஆனார். அடையாறு புற்றுநோய் மருத்துவமனை உருவாகவும் அவரே காரணம். எனவே இரண்டும் சரி."
+ },
+ {
+  "n": 90,
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – தமிழ்நாடு பெயர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'சென்னை மாநிலம்' 'தமிழ்நாடு' எனப் பெயர் மாற்றம் பெற்றபோது (1969) முதலமைச்சராக இருந்தவர் யார்?",
+  "q_en": "Who was Chief Minister when Madras State was renamed Tamil Nadu (1969)?",
+  "o_ta": [
+   "சி.என். அண்ணாதுரை",
+   "எம். பக்தவத்சலம்",
+   "மு. கருணாநிதி",
+   "காமராசர்"
+  ],
+  "o_en": [
+   "C.N. Annadurai",
+   "M. Bhaktavatsalam",
+   "M. Karunanidhi",
+   "Kamaraj"
+  ],
+  "ans": "A",
+  "exp_en": "Under Chief Minister Annadurai, Madras State became Tamil Nadu from 14 January 1969.",
+  "exp_ta": "அண்ணா முதலமைச்சராக இருந்தபோது சென்னை மாநிலம் 1969 ஜனவரி 14 முதல் 'தமிழ்நாடு' எனப் பெயர் பெற்றது."
+ },
+ {
+  "n": 91,
+  "subject": "Tamil Prose GK",
+  "topic": "இலக்கண நூல்கள் – நன்னூல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'நன்னூல்' என்னும் இலக்கண நூலை இயற்றியவர் யார்?",
+  "q_en": "Who wrote the grammar 'Nannool'?",
+  "o_ta": [
+   "புத்தமித்திரர்",
+   "ஐயனாரிதனார்",
+   "தொல்காப்பியர்",
+   "பவணந்தி முனிவர்"
+  ],
+  "o_en": [
+   "Buddhamithrar",
+   "Aiyanarithanar",
+   "Tholkappiyar",
+   "Pavanandhi Munivar"
+  ],
+  "ans": "D",
+  "exp_en": "Nannool, by Pavanandhi Munivar, covers letters and words. Aiyanarithanar wrote Purapporul Venbaamaalai.",
+  "exp_ta": "நன்னூல் பவணந்தி முனிவரால் இயற்றப்பட்டது; எழுத்து, சொல் ஆகிய இரண்டு அதிகாரங்களைக் கொண்டது. ஐயனாரிதனார் இயற்றியது புறப்பொருள் வெண்பாமாலை."
+ },
+ {
+  "n": 92,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – எழுத்துச் சீர்திருத்தம்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "1978-இல் தமிழக அரசால் ஏற்கப்பட்ட தமிழ் எழுத்துச் சீர்திருத்தத்தை முன்மொழிந்தவர் யார்?",
+  "q_en": "Who proposed the Tamil script reform (new forms of றா, னா, ணா, லை, etc.) that the Tamil Nadu Government adopted in 1978?",
+  "o_ta": [
+   "பெரியார்",
+   "பாரதிதாசன்",
+   "மறைமலை அடிகள்",
+   "உ.வே. சாமிநாதையர்"
+  ],
+  "o_en": [
+   "Periyar E.V. Ramasamy",
+   "Bharathidasan",
+   "Maraimalai Adigal",
+   "U.Ve. Saminathaiyar"
+  ],
+  "ans": "A",
+  "exp_en": "Periyar proposed simplifying certain Tamil letters (றா, னா, ணா, லை, ளை etc.); the Tamil Nadu Government adopted these reformed letters in 1978, his centenary year.",
+  "exp_ta": "றா, னா, ணா, லை, ளை போன்ற எழுத்துகளை எளிமைப்படுத்தப் பெரியார் முன்மொழிந்தார்; அவரது நூற்றாண்டான 1978-இல் தமிழக அரசு அச்சீர்திருத்த எழுத்துகளை ஏற்றது."
+ },
+ {
+  "n": 93,
+  "subject": "Tamil Prose GK",
+  "topic": "மொழி வரலாறு – திராவிட மொழிகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "திராவிட மொழிக் குடும்பத்தில் தமிழ் எந்தப் பிரிவைச் சேர்ந்தது?",
+  "q_en": "To which branch of the Dravidian language family does Tamil belong?",
+  "o_ta": [
+   "நடுத் திராவிடம்",
+   "தென் திராவிடம்",
+   "வட திராவிடம்",
+   "இந்தோ-ஆரியம்"
+  ],
+  "o_en": [
+   "Central Dravidian",
+   "South Dravidian",
+   "North Dravidian",
+   "Indo-Aryan"
+  ],
+  "ans": "B",
+  "exp_en": "Tamil, Malayalam, Kannada, Kodagu and Tulu are South Dravidian languages. Telugu and Gondi are usually placed in South-Central/Central Dravidian, and Brahui and Kurukh in North Dravidian.",
+  "exp_ta": "தமிழ், மலையாளம், கன்னடம், குடகு, துளு ஆகியவை தென் திராவிட மொழிகள். தெலுங்கு, கோண்டி நடுத் திராவிடப் பிரிவிலும், பிராகுயி, குரூக் வட திராவிடப் பிரிவிலும் வைக்கப்படுகின்றன."
+ },
+ {
+  "n": 94,
+  "subject": "Tamil Prose GK",
+  "topic": "இலக்கண நூல்கள் – வீரசோழியம்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'வீரசோழியம்' என்னும் இலக்கண நூலின் ஆசிரியர் யார்?",
+  "q_en": "Who wrote the grammar 'Veerasozhiyam'?",
+  "o_ta": [
+   "குணவீரபண்டிதர்",
+   "பவணந்தி முனிவர்",
+   "புத்தமித்திரர்",
+   "தண்டி"
+  ],
+  "o_en": [
+   "Gunaveerapandithar",
+   "Pavanandhi Munivar",
+   "Buddhamithrar",
+   "Dandi"
+  ],
+  "ans": "C",
+  "exp_en": "Veerasozhiyam was written by the Buddhist Buddhamithrar in Veerarajendra Chola's time. Dandi wrote Thandiyalangaaram; Gunaveerapandithar wrote Neminatham.",
+  "exp_ta": "வீரராசேந்திர சோழன் காலத்தில் புத்தமித்திரர் இயற்றியது வீரசோழியம். தண்டியலங்காரம் – தண்டி; நேமிநாதம் – குணவீரபண்டிதர்."
+ },
+ {
+  "n": 95,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – மறைமலை அடிகள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'தனித்தமிழ் இயக்கத்'தைத் தோற்றுவித்த மறைமலை அடிகளின் இயற்பெயர் யாது?",
+  "q_en": "What was the original name of Maraimalai Adigal, founder of the pure-Tamil movement?",
+  "o_ta": [
+   "கலியாணசுந்தரம்",
+   "சூரியநாராயண சாஸ்திரி",
+   "வேதாசலம்",
+   "தேவநேசன்"
+  ],
+  "o_en": [
+   "Kalyanasundaram",
+   "Suryanarayana Sastri",
+   "Vedachalam",
+   "Devanesan"
+  ],
+  "ans": "C",
+  "exp_en": "Maraimalai Adigal was born Vedachalam and Tamilised his name. Suryanarayana Sastri is Parithimar Kalaignar; Kalyanasundaram is Thiru.Vi.Ka.",
+  "exp_ta": "மறைமலை அடிகளின் இயற்பெயர் வேதாசலம்; தம் பெயரைத் தனித்தமிழில் மாற்றிக்கொண்டார். சூரியநாராயண சாஸ்திரி – பரிதிமாற் கலைஞர்; கலியாணசுந்தரம் – திரு.வி.க."
+ },
+ {
+  "n": 96,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – பரிதிமாற் கலைஞர்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தம் பெயரைத் தனித்தமிழில் மாற்றிக்கொண்டு, தமிழ் ஒரு செம்மொழி என முதன்முதலில் நிறுவ முயன்ற அறிஞர் யார்?",
+  "q_en": "Which scholar Tamilised his own name and first argued that Tamil is a classical language?",
+  "o_ta": [
+   "பரிதிமாற் கலைஞர்",
+   "மறைமலை அடிகள்",
+   "திரு.வி.க.",
+   "தேவநேயப் பாவாணர்"
+  ],
+  "o_en": [
+   "Parithimar Kalaignar",
+   "Maraimalai Adigal",
+   "Thiru.Vi.Ka",
+   "Devaneya Pavanar"
+  ],
+  "ans": "A",
+  "exp_en": "V.G. Suryanarayana Sastri renamed himself Parithimar Kalaignar and first argued Tamil's classical status. Maraimalai Adigal also changed his name, but the classical-language claim began with Parithimar Kalaignar.",
+  "exp_ta": "வி.கோ. சூரியநாராயண சாஸ்திரி தம் பெயரைப் 'பரிதிமாற் கலைஞர்' என மாற்றிக்கொண்டு, தமிழ் உயர்தனிச் செம்மொழி என முதன்முதலில் வலியுறுத்தினார். மறைமலை அடிகளும் பெயரை மாற்றினார்; ஆனால் செம்மொழிக் கோரிக்கையை முதலில் எழுப்பியவர் பரிதிமாற் கலைஞரே."
+ },
+ {
+  "n": 97,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – பாவாணர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மொழிஞாயிறு' எனப் போற்றப்படுபவர் யார்?",
+  "q_en": "Who is hailed as 'Mozhignayiru'?",
+  "o_ta": [
+   "பாவலரேறு பெருஞ்சித்திரனார்",
+   "உ.வே. சாமிநாதையர்",
+   "திரு.வி.க.",
+   "தேவநேயப் பாவாணர்"
+  ],
+  "o_en": [
+   "Perunchithiranar",
+   "U.V. Swaminatha Iyer",
+   "Thiru.Vi.Ka",
+   "Devaneya Pavanar"
+  ],
+  "ans": "D",
+  "exp_en": "Devaneya Pavanar is Mozhignayiru. Thiru.Vi.Ka is 'Tamil Thendral'; U.Ve.Sa is 'Tamil Thaathaa'.",
+  "exp_ta": "தேவநேயப் பாவாணர் 'மொழிஞாயிறு' எனப் போற்றப்படுகிறார். திரு.வி.க. – தமிழ்த் தென்றல்; உ.வே.சா. – தமிழ்த் தாத்தா."
+ },
+ {
+  "n": 98,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ்த் தொண்டு – பதிப்பு",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "தொல்காப்பியப் பொருளதிகாரம், கலித்தொகை முதலிய நூல்களை ஓலைச்சுவடியிலிருந்து முதன்முதலில் அச்சில் பதிப்பித்த ஈழத்துத் தமிழறிஞர் யார்?",
+  "q_en": "Which Sri Lankan Tamil scholar first printed Tholkappiyam Porulathikaram and Kalithokai from palm-leaf manuscripts?",
+  "o_ta": [
+   "மறைமலை அடிகள்",
+   "ஆறுமுக நாவலர்",
+   "சி.வை. தாமோதரனார்",
+   "உ.வே. சாமிநாதையர்"
+  ],
+  "o_en": [
+   "Maraimalai Adigal",
+   "Arumuga Navalar",
+   "C.W. Thamotharampillai",
+   "U.V. Swaminatha Iyer"
+  ],
+  "ans": "C",
+  "exp_en": "Jaffna-born C.W. Thamotharampillai first published Tholkappiyam Porulathikaram and Kalithokai. U.Ve.Sa edited works such as Seevaka Sinthamani and Silappathikaram.",
+  "exp_ta": "யாழ்ப்பாணத்தில் பிறந்த சி.வை. தாமோதரனார் தொல்காப்பியப் பொருளதிகாரம், கலித்தொகை உள்ளிட்ட நூல்களை முதன்முதலில் பதிப்பித்தார். உ.வே.சா. சீவகசிந்தாமணி, சிலப்பதிகாரம் போன்றவற்றைப் பதிப்பித்தார்."
+ },
+ {
+  "n": 99,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – மு. வரதராசனார்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "'அகல் விளக்கு' புதினத்துக்காகச் சாகித்திய அகாதெமி விருது பெற்ற தமிழறிஞர் யார்?",
+  "q_en": "Which Tamil scholar won the Sahitya Akademi award for the novel 'Agal Vilakku'?",
+  "o_ta": [
+   "அகிலன்",
+   "மு. வரதராசனார்",
+   "தி. ஜானகிராமன்",
+   "திரு.வி.க."
+  ],
+  "o_en": [
+   "Akilan",
+   "Mu. Varadarasanar",
+   "T. Janakiraman",
+   "Thiru.Vi.Ka"
+  ],
+  "ans": "B",
+  "exp_en": "Mu. Varadarasanar won the 1961 Sahitya Akademi award for Agal Vilakku; he also wrote a popular plain commentary on the Kural.",
+  "exp_ta": "மு. வரதராசனார் (மு.வ.) 'அகல் விளக்கு' புதினத்துக்காக 1961இல் சாகித்திய அகாதெமி விருது பெற்றார். திருக்குறளுக்கு எளிய தெளிவுரையும் எழுதியுள்ளார்."
+ },
+ {
+  "n": 100,
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – சிறப்புப் பெயர்கள்",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "கூற்று 1: திரு.வி. கலியாணசுந்தரனார் 'தமிழ்த் தென்றல்' எனப் போற்றப்படுகிறார்.\nகூற்று 2: தம் கல்லறையில் 'ஒரு தமிழ் மாணவன்' என எழுதுமாறு கூறியவர் கால்டுவெல்.\nசரியானதைத் தேர்க.",
+  "q_en": "Statement 1: Thiru.Vi. Kalyanasundaranar is hailed as 'Tamil Thendral'.\nStatement 2: Caldwell asked that 'a student of Tamil' be written on his grave.\nChoose the correct answer.",
+  "o_ta": [
+   "1 மட்டும் சரி",
+   "2 மட்டும் சரி",
+   "இரண்டும் சரி",
+   "இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "Only 1 is true",
+   "Only 2 is true",
+   "Both are true",
+   "Both are false"
+  ],
+  "ans": "A",
+  "exp_en": "Statement 1 is true. It was G.U. Pope, not Caldwell, who wanted 'a student of Tamil' on his grave, so statement 2 is false.",
+  "exp_ta": "திரு.வி.க. 'தமிழ்த் தென்றல்' – சரி. தம் கல்லறையில் 'ஒரு தமிழ் மாணவன்' என எழுதுமாறு கூறியவர் ஜி.யு. போப்; கால்டுவெல் அல்லர். எனவே கூற்று 2 தவறு."
+ }
+]

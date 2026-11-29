@@ -1,0 +1,602 @@
+[
+ {
+  "id": "P05-TET-1",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-2",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-3",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-4",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-5",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-6",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-7",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-8",
+  "pick": "D",
+  "conf": "high",
+  "note": "Option 'ஒடு' usually spelled 'ஓடு'; answer unaffected."
+ },
+ {
+  "id": "P05-TET-9",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-10",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-11",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-12",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-13",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-14",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-15",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-16",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-17",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-18",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-19",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-20",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-21",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-22",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-23",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-24",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-25",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-26",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-27",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-28",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-29",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-30",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-31",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-32",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-33",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-34",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-35",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-36",
+  "pick": "D",
+  "conf": "high",
+  "note": "Tamil-form fine; peacock 'akavum', cuckoo 'kūvum' distractors reversed."
+ },
+ {
+  "id": "P05-TET-37",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-38",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-39",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-40",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-41",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-42",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-43",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-44",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-45",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-46",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-47",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-48",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-49",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-50",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-51",
+  "pick": "C",
+  "conf": "medium",
+  "note": "Epithet recall; Pattukkottai fits best."
+ },
+ {
+  "id": "P05-TET-52",
+  "pick": "A",
+  "conf": "low",
+  "note": "Unsure of epithet; Vanidasan/Suratha/Mudiyarasan epithets confusable."
+ },
+ {
+  "id": "P05-TET-53",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-54",
+  "pick": "B",
+  "conf": "medium",
+  "note": "Mullaippattu (103 lines) shortest; length recall."
+ },
+ {
+  "id": "P05-TET-55",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-56",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-57",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-58",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-59",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-60",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-61",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-62",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-63",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-64",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-65",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-66",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-67",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-68",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-69",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-70",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-71",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-72",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-73",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-74",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-75",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-76",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-77",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-78",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-79",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-80",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-81",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-82",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-83",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-84",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-85",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-86",
+  "pick": "D",
+  "conf": "medium",
+  "note": "Ayothidasar's Oru Paisa Tamilan; moderate recall."
+ },
+ {
+  "id": "P05-TET-87",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-88",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-89",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-90",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-91",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-92",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-93",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-94",
+  "pick": "D",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-95",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-96",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-97",
+  "pick": "D",
+  "conf": "medium",
+  "note": "'First to establish' claim ambiguous; Parithimar Kalaignar (1902) vs Caldwell/Pavanar."
+ },
+ {
+  "id": "P05-TET-98",
+  "pick": "A",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-99",
+  "pick": "C",
+  "conf": "high",
+  "note": ""
+ },
+ {
+  "id": "P05-TET-100",
+  "pick": "B",
+  "conf": "high",
+  "note": ""
+ }
+]

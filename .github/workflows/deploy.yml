@@ -1,0 +1,52 @@
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Block plain past-paper PDFs
+        run: |
+          if find D4-Question-Papers -iname '*.pdf' | grep -q .; then echo "Plain PDF found in D4-Question-Papers (only encrypted .enc files may be published)"; exit 1; fi
+      - name: Validate sources
+        run: python _build/build.py --check
+      - name: Build site
+        run: python _build/build.py
+      - name: Assemble site folder
+        run: |
+          mkdir _site
+          cp -r index.html dashboard.html flashcards.html D1-Study-Content D2-Exam-Intelligence-Handbook.html D3-Mock-Papers D4-Question-Papers question-papers.html assets manifest.webmanifest sw.js _site/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

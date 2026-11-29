@@ -1,0 +1,602 @@
+[
+{
+"id": "P07-TET-1",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-2",
+"pick": "B",
+"conf": "medium",
+"note": "ஐகாரக் குறுக்கம் 1 மாத்திரை; fine."
+},
+{
+"id": "P07-TET-3",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-4",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-5",
+"pick": "B",
+"conf": "medium",
+"note": "நாகியாது looks misspelt (நாடியாது); only option with யாது (குற்றியலிகரம்)."
+},
+{
+"id": "P07-TET-6",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-7",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-8",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-9",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-10",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-11",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-12",
+"pick": "D",
+"conf": "low",
+"note": "Marker is ந்த்; options split ந் / த்; ambiguous. Chose த்."
+},
+{
+"id": "P07-TET-13",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-14",
+"pick": "D",
+"conf": "medium",
+"note": "பூம்+கொடி (ம்>ங்) is grammatical; பூ+கொடி also arguable."
+},
+{
+"id": "P07-TET-15",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-16",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-17",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-18",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-19",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-20",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-21",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-22",
+"pick": "B",
+"conf": "medium",
+"note": "Same word & same meaning: சொற்பொருள் பின்வருநிலை; terms easily confused."
+},
+{
+"id": "P07-TET-23",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-24",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-25",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-26",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-27",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-28",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-29",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-30",
+"pick": "C",
+"conf": "medium",
+"note": "Odd one is குழல் (wind); others string; தம்பூரா also non-Tamil word."
+},
+{
+"id": "P07-TET-31",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-32",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-33",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-34",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-35",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-36",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-37",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-38",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-39",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-40",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-41",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-42",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-43",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-44",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-45",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-46",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-47",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-48",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-49",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-50",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-51",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-52",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-53",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-54",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-55",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-56",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-57",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-58",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-59",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-60",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-61",
+"pick": "B",
+"conf": "medium",
+"note": "Stem has blank before க்கு; answer திருவாசகம் but question text incomplete/garbled."
+},
+{
+"id": "P07-TET-62",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-63",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-64",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-65",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-66",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-67",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-68",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-69",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-70",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-71",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-72",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-73",
+"pick": "C",
+"conf": "medium",
+"note": "தமிழ் இன்பம் by ரா.பி.சேதுப்பிள்ளை won 1955 award; fairly sure."
+},
+{
+"id": "P07-TET-74",
+"pick": "D",
+"conf": "medium",
+"note": "Kulathangarai Arasamaram attributed to V.V.S. Aiyar; some dispute."
+},
+{
+"id": "P07-TET-75",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-76",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-77",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-78",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-79",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-80",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-81",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-82",
+"pick": "B",
+"conf": "medium",
+"note": "G.U. Pope; Caldwell sometimes confused."
+},
+{
+"id": "P07-TET-83",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-84",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-85",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-86",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-87",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-88",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-89",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-90",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-91",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-92",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-93",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-94",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-95",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-96",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-97",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-98",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-99",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P07-TET-100",
+"pick": "C",
+"conf": "high",
+"note": ""
+}
+]

@@ -1,0 +1,1802 @@
+[
+{
+"id": "P08-TET-1",
+"subject": "Tamil Grammar",
+"q_ta": "கூற்று 1: ஐகாரக் குறுக்கம் சொல்லின் முதலில் ஒன்றரை மாத்திரையும், இடையிலும் கடையிலும் ஒரு மாத்திரையும் பெறும்.\nகூற்று 2: ஔகாரக் குறுக்கம் சொல்லின் முதல், இடை, கடை ஆகிய மூன்று இடங்களிலும் வரும்.",
+"q_en": "Statement 1: Aikara-kurukkam has 1½ maatthirai at the beginning of a word and 1 in the middle/end. Statement 2: Aukara-kurukkam occurs at the beginning, middle and end of a word.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-2",
+"subject": "Tamil Grammar",
+"q_ta": "பொருத்துக:\na) நாகு\nb) எஃகு\nc) வரகு\nd) பாக்கு\n1) வன்தொடர்க் குற்றியலுகரம்\n2) நெடில்தொடர்க் குற்றியலுகரம்\n3) உயிர்த்தொடர்க் குற்றியலுகரம்\n4) ஆய்தத்தொடர்க் குற்றியலுகரம்",
+"q_en": "Match the words with the type of kutriyalukaram:\na) naaku b) ekku c) varaku d) paakku\n1) vanthodar 2) nedilthodar 3) uyirthodar 4) aaythathodar",
+"o_ta": [
+"a-4, b-2, c-3, d-1",
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-3, d-1",
+"a-2, b-3, c-4, d-1"
+],
+"o_en": [
+"a-4, b-2, c-3, d-1",
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-3, d-1",
+"a-2, b-3, c-4, d-1"
+]
+},
+{
+"id": "P08-TET-3",
+"subject": "Tamil Grammar",
+"q_ta": "நாகு + யாது → நாகியாது. இதில் 'கி' குற்றியலிகரமாக ஒலிப்பதற்குக் காரணம் யாது?",
+"q_en": "naaku + yaathu → naakiyaathu. Why is 'ki' here a kutriyalikaram?",
+"o_ta": [
+"ஆய்த எழுத்தின் முன் உயிர் எழுத்து வருதல்",
+"ஐகாரம் சொல்லின் இடையில் வருதல்",
+"குற்றியலுகர ஈற்றுச் சொல்லின் முன் யகர முதல் சொல் வருதல்",
+"மகர ஈற்றின் முன் வகரம் வருதல்"
+],
+"o_en": [
+"A vowel follows aaytham",
+"ஐ occurs in mid-word",
+"A kutriyalukaram-ending word is followed by a word beginning with ய",
+"வ follows a ம-ending word"
+]
+},
+{
+"id": "P08-TET-4",
+"subject": "Tamil Grammar",
+"q_ta": "பொருத்துக:\na) ஓஒதல்\nb) கெடுப்பதூஉம்\nc) உரனசைஇ\nd) எஃஃகு\n1) சொல்லிசை அளபெடை\n2) ஒற்றளபெடை\n3) செய்யுளிசை அளபெடை\n4) இன்னிசை அளபெடை",
+"q_en": "Match the words with the type of alapedai:\na) oodhal b) keduppathoom c) uranasaii d) ekhkhu\n1) sollisai 2) otru-alapedai 3) seyyulisai 4) innisai",
+"o_ta": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-1, c-4, d-2"
+],
+"o_en": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-1, c-4, d-2"
+]
+},
+{
+"id": "P08-TET-5",
+"subject": "Tamil Grammar",
+"q_ta": "இன எழுத்துகள் தொடர்பான பொருந்தாத இணையைக் கண்டறிக.",
+"q_en": "Find the WRONG pair of 'ina ezhuthu' (nasal – hard consonant).",
+"o_ta": [
+"ந் – ப்",
+"ங் – க்",
+"ஞ் – ச்",
+"ண் – ட்"
+],
+"o_en": [
+"ந் – ப்",
+"ங் – க்",
+"ஞ் – ச்",
+"ண் – ட்"
+]
+},
+{
+"id": "P08-TET-6",
+"subject": "Tamil Grammar",
+"q_ta": "இதழ்கள் குவிவதால் பிறக்கும் உயிர் எழுத்துகள் எவை?",
+"q_en": "Which vowels are produced by rounding the lips?",
+"o_ta": [
+"இ, ஈ, எ, ஏ, ஐ",
+"அ, ஆ",
+"அ, இ, உ, எ, ஒ",
+"உ, ஊ, ஒ, ஓ, ஔ"
+],
+"o_en": [
+"இ, ஈ, எ, ஏ, ஐ",
+"அ, ஆ",
+"அ, இ, உ, எ, ஒ",
+"உ, ஊ, ஒ, ஓ, ஔ"
+]
+},
+{
+"id": "P08-TET-7",
+"subject": "Tamil Grammar",
+"q_ta": "'பார்த்தனர்' என்னும் பகுபதத்தில் 'அன்' என்பது",
+"q_en": "In the word 'paartthanar', the element 'an' is the",
+"o_ta": [
+"இடைநிலை",
+"விகுதி",
+"சாரியை",
+"சந்தி"
+],
+"o_en": [
+"idainilai (tense marker)",
+"viguthi (suffix)",
+"saariyai (connective)",
+"santhi"
+]
+},
+{
+"id": "P08-TET-8",
+"subject": "Tamil Grammar",
+"q_ta": "குறிப்பு வினையெச்சம் இடம்பெற்றுள்ள தொடர் எது?",
+"q_en": "Which phrase contains a 'kurippu vinaiyecham' (implicit adverbial participle)?",
+"o_ta": [
+"ஓடி வந்தான்",
+"மெல்ல நடந்தான்",
+"படித்துச் சென்றான்",
+"பாடிச் சிரித்தான்"
+],
+"o_en": [
+"odi vanthaan",
+"mella nadanthaan",
+"padiththu sendraan",
+"paadi siriththaan"
+]
+},
+{
+"id": "P08-TET-9",
+"subject": "Tamil Grammar",
+"q_ta": "பொருத்துக:\na) ஊர் சிரித்தது\nb) கார் அறுத்தான்\nc) வெள்ளை அடித்தான்\nd) பொரியல் உண்டான்\n1) பண்பாகுபெயர்\n2) தொழிலாகுபெயர்\n3) இடவாகுபெயர்\n4) காலவாகுபெயர்",
+"q_en": "Match the phrases with the type of aagupeyar:\na) oor siriththathu b) kaar aruththaan c) vellai adiththaan d) poriyal undaan\n1) panbu 2) thozhil 3) idam 4) kaalam",
+"o_ta": [
+"a-3, b-4, c-1, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-1, c-4, d-2"
+],
+"o_en": [
+"a-3, b-4, c-1, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-1, c-4, d-2"
+]
+},
+{
+"id": "P08-TET-10",
+"subject": "Tamil Grammar",
+"q_ta": "'கண்' என்னும் உருபு எந்த வேற்றுமைக்கு உரியது?",
+"q_en": "The case marker 'kan' belongs to which case (vetrumai)?",
+"o_ta": [
+"ஆறாம் வேற்றுமை",
+"மூன்றாம் வேற்றுமை",
+"ஐந்தாம் வேற்றுமை",
+"ஏழாம் வேற்றுமை"
+],
+"o_en": [
+"Sixth case",
+"Third case",
+"Fifth case",
+"Seventh case"
+]
+},
+{
+"id": "P08-TET-11",
+"subject": "Tamil Grammar",
+"q_ta": "அன்மொழித்தொகைக்கு எடுத்துக்காட்டு எது?",
+"q_en": "Which is an example of anmozhiththogai?",
+"o_ta": [
+"மலர்க்கை",
+"செந்தாமரை",
+"பொற்றொடி",
+"ஊறுகாய்"
+],
+"o_en": [
+"malarkkai",
+"senthaamarai",
+"porrodi",
+"oorukaai"
+]
+},
+{
+"id": "P08-TET-12",
+"subject": "Tamil Grammar",
+"q_ta": "பொருத்துக:\na) கண்ணா வா\nb) வந்தான் கண்ணன்\nc) சாலச் சிறந்தது\nd) வருக வருக\n1) அடுக்குத் தொடர்\n2) விளித் தொடர்\n3) உரிச்சொல் தொடர்\n4) வினைமுற்றுத் தொடர்",
+"q_en": "Match the phrases with the type of thogaanilai thodar:\na) kanna vaa b) vanthaan kannan c) saalach sirandhathu d) varuga varuga\n1) adukku 2) vili 3) urichol 4) vinaimutru",
+"o_ta": [
+"a-4, b-2, c-3, d-1",
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-1, d-3",
+"a-2, b-3, c-4, d-1"
+],
+"o_en": [
+"a-4, b-2, c-3, d-1",
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-1, d-3",
+"a-2, b-3, c-4, d-1"
+]
+},
+{
+"id": "P08-TET-13",
+"subject": "Tamil Grammar",
+"q_ta": "கூற்று 1: 'பாடம் ஆசிரியரால் நடத்தப்பட்டது' என்பது செய்வினை வாக்கியம்.\nகூற்று 2: 'திருந்து' என்பது தன்வினை; 'திருத்து' என்பது பிறவினை.",
+"q_en": "Statement 1: 'The lesson was taught by the teacher' (paadam aasiriyaraal nadaththappattathu) is an active-voice sentence. Statement 2: 'thirundhu' is thanvinai and 'thiruththu' is piravinai.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-14",
+"subject": "Tamil Grammar",
+"q_ta": "'பாசிலை' – பிரித்து எழுதுக.",
+"q_en": "Split 'paasilai' into its parts.",
+"o_ta": [
+"பாசி + இலை",
+"பாசு + இலை",
+"பசு + இலை",
+"பசுமை + இலை"
+],
+"o_en": [
+"paasi + ilai",
+"paasu + ilai",
+"pasu + ilai",
+"pasumai + ilai"
+]
+},
+{
+"id": "P08-TET-15",
+"subject": "Tamil Grammar",
+"q_ta": "செம்மை + தமிழ் → செந்தமிழ். இப்புணர்ச்சியில் பொருந்தும் விதிகள் எவை?",
+"q_en": "semmai + thamizh → senthamizh. Which sandhi rules apply?",
+"o_ta": [
+"ஈறுபோதல், முன்நின்ற மெய் திரிதல்",
+"ஈறுபோதல், ஆதிநீடல்",
+"ஈறுபோதல், இனமிகல்",
+"ஈறுபோதல், தன்னொற்றிரட்டல்"
+],
+"o_en": [
+"Final 'mai' drops; preceding consonant changes",
+"Final 'mai' drops; first vowel lengthens",
+"Final 'mai' drops; homorganic nasal added",
+"Final 'mai' drops; consonant doubles"
+]
+},
+{
+"id": "P08-TET-16",
+"subject": "Tamil Grammar",
+"q_ta": "வகர உடம்படுமெய் பெற்றுப் புணர்ந்த சொல் எது?",
+"q_en": "Which word is formed with the glide 'v' (vakara udambadumei)?",
+"o_ta": [
+"மணியடி",
+"பூவழகு",
+"தீயணை",
+"கலையழகு"
+],
+"o_en": [
+"maniyadi",
+"poovazhagu",
+"theeyanai",
+"kalaiyazhagu"
+]
+},
+{
+"id": "P08-TET-17",
+"subject": "Tamil Grammar",
+"q_ta": "பொன் + குடம் – சேர்த்து எழுதுக.",
+"q_en": "Join: pon + kudam.",
+"o_ta": [
+"பொற்குடம்",
+"பொன்குடம்",
+"பொங்குடம்",
+"பொட்குடம்"
+],
+"o_en": [
+"porkudam",
+"ponkudam",
+"pongudam",
+"potkudam"
+]
+},
+{
+"id": "P08-TET-18",
+"subject": "Tamil Grammar",
+"q_ta": "மரம் + வேர் → மரவேர். இது எவ்வகைப் புணர்ச்சி?",
+"q_en": "maram + ver → maraver. What kind of sandhi is this?",
+"o_ta": [
+"தோன்றல் விகாரம்",
+"திரிதல் விகாரம்",
+"இயல்புப் புணர்ச்சி",
+"கெடுதல் விகாரம்"
+],
+"o_en": [
+"Insertion (thondral)",
+"Change (thirithal)",
+"No change (iyalbu)",
+"Deletion (keduthal)"
+]
+},
+{
+"id": "P08-TET-19",
+"subject": "Tamil Grammar",
+"q_ta": "வெண்பாவின் ஈற்றுச்சீராக வர இயலாத வாய்பாடு எது?",
+"q_en": "Which pattern can NOT be the last foot (eetruch seer) of a venba?",
+"o_ta": [
+"நாள்",
+"காசு",
+"கூவிளம்",
+"பிறப்பு"
+],
+"o_en": [
+"naal",
+"kaasu",
+"koovilam",
+"pirappu"
+]
+},
+{
+"id": "P08-TET-20",
+"subject": "Tamil Grammar",
+"q_ta": "கூற்று 1: சீர்தோறும் இரண்டாம் எழுத்து ஒன்றி வருவது சீர் மோனை.\nகூற்று 2: அடிதோறும் இறுதி எழுத்து ஒன்றி வருவது முரண் தொடை.",
+"q_en": "Statement 1: When the second letter of each foot rhymes, it is seer monai. Statement 2: When the last letter of each line rhymes, it is muran thodai.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-21",
+"subject": "Tamil Grammar",
+"q_ta": "கீழ்க்காணும் சொற்களுள் ஒரே நிரையசையாக அமைவது எது?",
+"q_en": "Which of these words forms a single 'nirai' asai?",
+"o_ta": [
+"படம்",
+"கண்",
+"வா",
+"நாள்"
+],
+"o_en": [
+"padam",
+"kan",
+"vaa",
+"naal"
+]
+},
+{
+"id": "P08-TET-22",
+"subject": "Tamil Grammar",
+"q_ta": "ஒரு சொல்லோ தொடரோ இரண்டு பொருள்கள் தரும்படி அமைவது எந்த அணி?",
+"q_en": "Which figure of speech has a word or phrase giving two meanings?",
+"o_ta": [
+"பின்வருநிலை அணி",
+"தீவக அணி",
+"நிரல்நிறை அணி",
+"இரட்டுறமொழிதல் அணி"
+],
+"o_en": [
+"Pinvarunilai",
+"Theevagam",
+"Niralnirai",
+"Irattura mozhithal (pun / siledai)"
+]
+},
+{
+"id": "P08-TET-23",
+"subject": "Tamil Grammar",
+"q_ta": "'கோட்டை மதில்மேல் காற்றில் அசையும் கொடிகள், கோவலனையும் கண்ணகியையும் \"இங்கு வர வேண்டாம்\" என்று கைகாட்டி மறிப்பது போல் இருந்தன' – இவ்வருணனையில் அமைந்த அணி எது?",
+"q_en": "'The flags fluttering on the fort wall seemed to wave Kovalan and Kannagi away, saying \"do not come\".' Which figure of speech is this?",
+"o_ta": [
+"உவமை அணி",
+"உருவக அணி",
+"தற்குறிப்பேற்ற அணி",
+"வஞ்சப்புகழ்ச்சி அணி"
+],
+"o_en": [
+"Uvamai",
+"Uruvagam",
+"Tharkurippetram",
+"Vanjappugazhchi"
+]
+},
+{
+"id": "P08-TET-24",
+"subject": "Tamil Grammar",
+"q_ta": "கூற்று 1: முன்வந்த சொல்லோ பொருளோ பின்னரும் வருவது பின்வருநிலை அணி.\nகூற்று 2: உவமையும் பொருளும் தனித்தனி வாக்கியங்களாக அமைந்து உவம உருபு மறைந்து வருவது எடுத்துக்காட்டு உவமை அணி.",
+"q_en": "Statement 1: When a word or meaning used earlier recurs, it is pinvarunilai ani. Statement 2: When the comparison and the subject are in separate sentences and the comparison marker is hidden, it is eduththukkaattu uvamai ani.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-25",
+"subject": "Tamil Grammar",
+"q_ta": "திணைக்குரிய சிறுபொழுதைப் பொருத்துக:\na) குறிஞ்சி\nb) முல்லை\nc) மருதம்\nd) நெய்தல்\n1) மாலை\n2) எற்பாடு\n3) யாமம்\n4) வைகறை",
+"q_en": "Match each thinai with its sirupozhudhu (time of day):\na) Kurinji b) Mullai c) Marutham d) Neithal\n1) maalai (evening) 2) erpaadu (afternoon) 3) yaamam (midnight) 4) vaigarai (dawn)",
+"o_ta": [
+"a-3, b-1, c-4, d-2",
+"a-1, b-3, c-4, d-2",
+"a-3, b-1, c-2, d-4",
+"a-3, b-4, c-1, d-2"
+],
+"o_en": [
+"a-3, b-1, c-4, d-2",
+"a-1, b-3, c-4, d-2",
+"a-3, b-1, c-2, d-4",
+"a-3, b-4, c-1, d-2"
+]
+},
+{
+"id": "P08-TET-26",
+"subject": "Tamil Grammar",
+"q_ta": "நெய்தல் நிலத்துக்குரிய மரம் எது?",
+"q_en": "Which tree belongs to the Neithal (coastal) landscape?",
+"o_ta": [
+"வேங்கை",
+"காஞ்சி",
+"கொன்றை",
+"புன்னை"
+],
+"o_en": [
+"Vengai",
+"Kaanji",
+"Kondrai",
+"Punnai"
+]
+},
+{
+"id": "P08-TET-27",
+"subject": "Tamil Grammar",
+"q_ta": "கூற்று 1: பகைவர் முற்றுகையிலிருந்து மதிலைக் காப்பது உழிஞைத் திணை.\nகூற்று 2: பகைவர் கவர்ந்த ஆநிரைகளை மீட்பது கரந்தைத் திணை.",
+"q_en": "Statement 1: Defending one's fort wall against a siege is uzhignai thinai. Statement 2: Recovering cattle seized by enemies is karanthai thinai.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-28",
+"subject": "Tamil Grammar",
+"q_ta": "'ஐயம்' என்பதன் எதிர்ச்சொல்",
+"q_en": "Antonym of 'aiyam' (doubt):",
+"o_ta": [
+"அச்சம்",
+"தெளிவு",
+"மயக்கம்",
+"கலக்கம்"
+],
+"o_en": [
+"achcham (fear)",
+"thelivu (clarity)",
+"mayakkam (confusion)",
+"kalakkam (agitation)"
+]
+},
+{
+"id": "P08-TET-29",
+"subject": "Tamil Grammar",
+"q_ta": "'வன்சொல்' என்பதன் எதிர்ச்சொல்",
+"q_en": "Antonym of 'vanchol' (harsh word):",
+"o_ta": [
+"இன்சொல்",
+"கடுஞ்சொல்",
+"பழிச்சொல்",
+"புன்சொல்"
+],
+"o_en": [
+"inchol (sweet word)",
+"kadunchol",
+"pazhichol",
+"punchol"
+]
+},
+{
+"id": "P08-TET-30",
+"subject": "Tamil Grammar",
+"q_ta": "மலையைக் குறிக்காத சொல் எது?",
+"q_en": "Which word does NOT mean 'hill/mountain'?",
+"o_ta": [
+"வெற்பு",
+"சிலம்பு",
+"குன்று",
+"புனல்"
+],
+"o_en": [
+"verpu",
+"silambu",
+"kundru",
+"punal"
+]
+},
+{
+"id": "P08-TET-31",
+"subject": "Tamil Grammar",
+"q_ta": "'கேண்மை' என்பதன் பொருள்",
+"q_en": "Meaning of 'kenmai':",
+"o_ta": [
+"கேள்வி",
+"பகைமை",
+"நட்பு",
+"பெருமை"
+],
+"o_en": [
+"listening",
+"enmity",
+"friendship",
+"greatness"
+]
+},
+{
+"id": "P08-TET-32",
+"subject": "Tamil Grammar",
+"q_ta": "பொருத்துக:\na) ஞாலம்\nb) மாரி\nc) வேழம்\nd) புரவி\n1) யானை\n2) மழை\n3) குதிரை\n4) உலகம்",
+"q_en": "Match the words with their meanings:\na) gnaalam b) maari c) vezham d) puravi\n1) elephant 2) rain 3) horse 4) world",
+"o_ta": [
+"a-2, b-4, c-1, d-3",
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-3, d-1",
+"a-4, b-1, c-2, d-3"
+],
+"o_en": [
+"a-2, b-4, c-1, d-3",
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-3, d-1",
+"a-4, b-1, c-2, d-3"
+]
+},
+{
+"id": "P08-TET-33",
+"subject": "Tamil Grammar",
+"q_ta": "காற்றைக் குறிக்காத சொல் எது?",
+"q_en": "Which word does NOT mean 'wind'?",
+"o_ta": [
+"அனல்",
+"வளி",
+"கால்",
+"தென்றல்"
+],
+"o_en": [
+"anal",
+"vali",
+"kaal",
+"thendral"
+]
+},
+{
+"id": "P08-TET-34",
+"subject": "Tamil Grammar",
+"q_ta": "சந்திப் பிழை உள்ள தொடரைக் கண்டறிக.",
+"q_en": "Find the sentence with a sandhi (doubling) error.",
+"o_ta": [
+"அந்தப் பையன் பாடம் படித்தான்",
+"தோழி மலர்க்கையால் மாலை தொடுத்தாள்",
+"அவன் கனியைத் தின்றான்",
+"தம்பி படித்தப் பாடம் எளிது"
+],
+"o_en": [
+"anthap paiyan paadam padiththaan",
+"thozhi malarkkaiyaal maalai thoduththaal",
+"avan kaniyaith thindraan",
+"thambi padiththap paadam elithu"
+]
+},
+{
+"id": "P08-TET-35",
+"subject": "Tamil Grammar",
+"q_ta": "பிழையற்ற தொடரைத் தேர்ந்தெடுக்க.",
+"q_en": "Choose the sentence without spelling errors.",
+"o_ta": [
+"மளைக்காலத்தில் வெள்ளம் பெருக்கெடுத்து ஓடியது",
+"மழைக்காலத்தில் வெல்லம் பெருக்கெடுத்து ஓடியது",
+"மழைக்காலத்தில் வெள்ளம் பெருக்கெடுத்து ஓடியது",
+"மழைக்காலத்தில் வெள்ளம் பெருக்கெடுத்து ஒடியது"
+],
+"o_en": [
+"ழ/ள error",
+"ள/ல error",
+"Correct spelling",
+"ஓ/ஒ error"
+]
+},
+{
+"id": "P08-TET-36",
+"subject": "Tamil Grammar",
+"q_ta": "மரபுப் பிழையுள்ள தொடர் எது?",
+"q_en": "Which sentence has an error in traditional usage (marabu) for animal sounds?",
+"o_ta": [
+"யானை பிளிறியது",
+"சிங்கம் கனைத்தது",
+"மயில் அகவியது",
+"குயில் கூவியது"
+],
+"o_en": [
+"The elephant trumpeted",
+"The lion 'neighed' (kanaiththathu)",
+"The peacock called (agaviyathu)",
+"The cuckoo cooed"
+]
+},
+{
+"id": "P08-TET-37",
+"subject": "Tamil Grammar",
+"q_ta": "Lighthouse – என்பதற்கு நிகரான தமிழ்ச் சொல்",
+"q_en": "Tamil equivalent of 'Lighthouse':",
+"o_ta": [
+"கலங்கரை விளக்கம்",
+"குத்துவிளக்கு",
+"அகல்விளக்கு",
+"மின்விளக்கு"
+],
+"o_en": [
+"kalangarai vilakkam",
+"kuththuvilakku",
+"agalvilakku",
+"minvilakku"
+]
+},
+{
+"id": "P08-TET-38",
+"subject": "Tamil Grammar",
+"q_ta": "பொருத்துக:\na) Constitution\nb) Microscope\nc) Satellite\nd) Documentary\n1) செயற்கைக்கோள்\n2) ஆவணப்படம்\n3) அரசமைப்புச் சட்டம்\n4) நுண்ணோக்கி",
+"q_en": "Match the English words with Tamil equivalents:\na) Constitution b) Microscope c) Satellite d) Documentary\n1) seyarkaikkol 2) aavanappadam 3) arasamaippu sattam 4) nunnokki",
+"o_ta": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-1, c-4, d-2",
+"a-3, b-4, c-1, d-2"
+],
+"o_en": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-1, c-4, d-2",
+"a-3, b-4, c-1, d-2"
+]
+},
+{
+"id": "P08-TET-39",
+"subject": "Tamil Grammar",
+"q_ta": "Autobiography – என்பதற்கு நிகரான தமிழ்ச் சொல்",
+"q_en": "Tamil equivalent of 'Autobiography':",
+"o_ta": [
+"வாழ்க்கை வரலாறு",
+"நாட்குறிப்பு",
+"தன்வரலாறு",
+"புனைகதை"
+],
+"o_en": [
+"vaazhkkai varalaaru (biography)",
+"naatkurippu (diary)",
+"thanvaralaaru",
+"punaikathai (fiction)"
+]
+},
+{
+"id": "P08-TET-40",
+"subject": "Tamil Literature",
+"q_ta": "பாரதிதாசனின் இயற்பெயர் என்ன?",
+"q_en": "What was Bharathidasan's real name?",
+"o_ta": [
+"சுப்பிரமணியம்",
+"கனகசுப்புரத்தினம்",
+"முத்தையா",
+"இராமலிங்கம்"
+],
+"o_en": [
+"Subramaniam",
+"Kanakasubburathinam",
+"Muthaiah",
+"Ramalingam"
+]
+},
+{
+"id": "P08-TET-41",
+"subject": "Tamil Literature",
+"q_ta": "கூற்று 1: எட்வின் அர்னால்டின் 'Light of Asia' நூலைத் தழுவிக் கவிமணி 'ஆசிய ஜோதி'யை இயற்றினார்.\nகூற்று 2: 'மருமக்கள்வழி மான்மியம்' நாமக்கல் கவிஞர் இயற்றிய நூல்.",
+"q_en": "Statement 1: Kavimani wrote 'Asiya Jothi' based on Edwin Arnold's 'Light of Asia'. Statement 2: 'Marumakkalvazhi Maanmiyam' was written by Namakkal Kavignar.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-42",
+"subject": "Tamil Literature",
+"q_ta": "'கத்தியின்றி ரத்தமின்றி யுத்தமொன்று வருகுது' – என்று பாடியவர்",
+"q_en": "Who wrote the line 'kaththiyindri raththamindri yuththamondru varuguthu'?",
+"o_ta": [
+"பாரதியார்",
+"பாரதிதாசன்",
+"கவிமணி",
+"நாமக்கல் கவிஞர் வெ. இராமலிங்கம்"
+],
+"o_en": [
+"Bharathiyar",
+"Bharathidasan",
+"Kavimani",
+"Namakkal Kavignar V. Ramalingam"
+]
+},
+{
+"id": "P08-TET-43",
+"subject": "Tamil Literature",
+"q_ta": "'யாமறிந்த மொழிகளிலே தமிழ்மொழி போல் இனிதாவது எங்கும் காணோம்' – என்று பாடியவர்",
+"q_en": "Who wrote 'Yaamarindha mozhigalile thamizhmozhi pol inidhaavadhu engum kaanom'?",
+"o_ta": [
+"பாரதிதாசன்",
+"நாமக்கல் கவிஞர்",
+"பாரதியார்",
+"கவிமணி"
+],
+"o_en": [
+"Bharathidasan",
+"Namakkal Kavignar",
+"Bharathiyar",
+"Kavimani"
+]
+},
+{
+"id": "P08-TET-44",
+"subject": "Tamil Literature",
+"q_ta": "சென்னை மாகாணத்தின் முதல் அரசவைக் கவிஞராக நியமிக்கப்பட்டவர்",
+"q_en": "Who was appointed the first Asthana Kavignar (Poet Laureate) of Madras State?",
+"o_ta": [
+"கண்ணதாசன்",
+"நாமக்கல் கவிஞர் வெ. இராமலிங்கம் பிள்ளை",
+"சுரதா",
+"வாணிதாசன்"
+],
+"o_en": [
+"Kannadasan",
+"Namakkal Kavignar V. Ramalingam Pillai",
+"Suratha",
+"Vanidasan"
+]
+},
+{
+"id": "P08-TET-45",
+"subject": "Tamil Literature",
+"q_ta": "கண்ணதாசன் சாகித்திய அகாதெமி விருது பெற்ற நூல்",
+"q_en": "For which work did Kannadasan receive the Sahitya Akademi award?",
+"o_ta": [
+"சேரமான் காதலி",
+"அர்த்தமுள்ள இந்து மதம்",
+"இயேசு காவியம்",
+"ஆட்டனத்தி ஆதிமந்தி"
+],
+"o_en": [
+"Seraman Kaadhali",
+"Arthamulla Indhu Madham",
+"Yesu Kaaviyam",
+"Aattanaththi Aadhimanthi"
+]
+},
+{
+"id": "P08-TET-46",
+"subject": "Tamil Literature",
+"q_ta": "பொருத்துக:\na) கவிமணி\nb) பாவேந்தர்\nc) உவமைக் கவிஞர்\nd) கவியரசு\n1) கண்ணதாசன்\n2) சுரதா\n3) தேசிக விநாயகம் பிள்ளை\n4) பாரதிதாசன்",
+"q_en": "Match the titles with the poets:\na) Kavimani b) Paavendhar c) Uvamaik Kavignar d) Kaviyarasu\n1) Kannadasan 2) Suratha 3) Desika Vinayagam Pillai 4) Bharathidasan",
+"o_ta": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-4, c-1, d-2",
+"a-3, b-2, c-4, d-1",
+"a-3, b-4, c-2, d-1"
+],
+"o_en": [
+"a-4, b-3, c-2, d-1",
+"a-3, b-4, c-1, d-2",
+"a-3, b-2, c-4, d-1",
+"a-3, b-4, c-2, d-1"
+]
+},
+{
+"id": "P08-TET-47",
+"subject": "Tamil Literature",
+"q_ta": "'தமிழ்நாட்டின் வேர்ட்ஸ்வொர்த்' என்று அழைக்கப்படுபவர்",
+"q_en": "Who is called 'the Wordsworth of Tamil Nadu'?",
+"o_ta": [
+"சுரதா",
+"முடியரசன்",
+"வாணிதாசன்",
+"கண்ணதாசன்"
+],
+"o_en": [
+"Suratha",
+"Mudiyarasan",
+"Vanidasan",
+"Kannadasan"
+]
+},
+{
+"id": "P08-TET-48",
+"subject": "Tamil Literature",
+"q_ta": "கூற்று 1: ஜெயகாந்தன் ஞானபீட விருது பெற்ற தமிழ் எழுத்தாளர்.\nகூற்று 2: ஜெயகாந்தனின் 'சில நேரங்களில் சில மனிதர்கள்' புதினம் சாகித்திய அகாதெமி விருது பெற்றது.",
+"q_en": "Statement 1: Jayakanthan is a Tamil writer who received the Jnanpith award. Statement 2: His novel 'Sila Nerangalil Sila Manidhargal' won the Sahitya Akademi award.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-49",
+"subject": "Tamil Literature",
+"q_ta": "புதுமைப்பித்தனின் இயற்பெயர்",
+"q_en": "The real name of Pudhumaippiththan:",
+"o_ta": [
+"சொ. விருத்தாசலம்",
+"ரா. கிருஷ்ணமூர்த்தி",
+"வ.வே.சு. ஐயர்",
+"சுப்புரத்தினம்"
+],
+"o_en": [
+"So. Viruthachalam",
+"Ra. Krishnamurthy",
+"V.V.S. Iyer",
+"Subburathinam"
+]
+},
+{
+"id": "P08-TET-50",
+"subject": "Tamil Literature",
+"q_ta": "பொருத்துக:\na) பொன்னியின் செல்வன்\nb) அகல் விளக்கு\nc) கோபல்லபுரத்து மக்கள்\nd) குறிஞ்சித் தேன்\n1) மு. வரதராசனார்\n2) ராஜம் கிருஷ்ணன்\n3) கல்கி\n4) கி. ராஜநாராயணன்",
+"q_en": "Match the novels with their authors:\na) Ponniyin Selvan b) Agal Vilakku c) Gopallapurathu Makkal d) Kurinji Then\n1) Mu. Varadarasanar 2) Rajam Krishnan 3) Kalki 4) Ki. Rajanarayanan",
+"o_ta": [
+"a-1, b-3, c-4, d-2",
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-2, d-4",
+"a-3, b-4, c-1, d-2"
+],
+"o_en": [
+"a-1, b-3, c-4, d-2",
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-2, d-4",
+"a-3, b-4, c-1, d-2"
+]
+},
+{
+"id": "P08-TET-51",
+"subject": "Tamil Literature",
+"q_ta": "தமிழின் முதல் சிறுகதையாகக் கருதப்படும் 'குளத்தங்கரை அரசமரம்' கதையை எழுதியவர்",
+"q_en": "Who wrote 'Kulaththangarai Arasamaram', regarded as the first Tamil short story?",
+"o_ta": [
+"புதுமைப்பித்தன்",
+"கு.ப. ராஜகோபாலன்",
+"வ.வே.சு. ஐயர்",
+"மௌனி"
+],
+"o_en": [
+"Pudhumaippiththan",
+"Ku.Pa. Rajagopalan",
+"V.V.S. Iyer",
+"Mouni"
+]
+},
+{
+"id": "P08-TET-52",
+"subject": "Tamil Literature",
+"q_ta": "'கவிக்கோ' என்று அழைக்கப்படுபவர்",
+"q_en": "Who is known as 'Kavikko'?",
+"o_ta": [
+"மு. மேத்தா",
+"அப்துல் ரகுமான்",
+"ஈரோடு தமிழன்பன்",
+"வைரமுத்து"
+],
+"o_en": [
+"Mu. Metha",
+"Abdul Rahman",
+"Erode Thamizhanban",
+"Vairamuthu"
+]
+},
+{
+"id": "P08-TET-53",
+"subject": "Tamil Literature",
+"q_ta": "பத்துப்பாட்டில் இடம்பெறாத நூல் எது?",
+"q_en": "Which work is NOT part of Pathuppaattu?",
+"o_ta": [
+"கலித்தொகை",
+"முல்லைப்பாட்டு",
+"நெடுநல்வாடை",
+"பட்டினப்பாலை"
+],
+"o_en": [
+"Kaliththogai",
+"Mullaippaattu",
+"Nedunalvaadai",
+"Pattinappaalai"
+]
+},
+{
+"id": "P08-TET-54",
+"subject": "Tamil Literature",
+"q_ta": "ஆற்றுப்படை நூலையும் பாட்டுடைத் தலைவனையும் பொருத்துக:\na) பொருநராற்றுப்படை\nb) சிறுபாணாற்றுப்படை\nc) பெரும்பாணாற்றுப்படை\nd) திருமுருகாற்றுப்படை\n1) தொண்டைமான் இளந்திரையன்\n2) கரிகால் பெருவளத்தான்\n3) முருகன்\n4) நல்லியக்கோடன்",
+"q_en": "Match each Aatruppadai with its hero:\na) Porunaraatruppadai b) Sirupaanaatruppadai c) Perumpaanaatruppadai d) Thirumurugaatruppadai\n1) Thondaiman Ilanthiraiyan 2) Karikaal Peruvalaththaan 3) Murugan 4) Nalliyakkodan",
+"o_ta": [
+"a-4, b-2, c-1, d-3",
+"a-2, b-4, c-3, d-1",
+"a-2, b-1, c-4, d-3",
+"a-2, b-4, c-1, d-3"
+],
+"o_en": [
+"a-4, b-2, c-1, d-3",
+"a-2, b-4, c-3, d-1",
+"a-2, b-1, c-4, d-3",
+"a-2, b-4, c-1, d-3"
+]
+},
+{
+"id": "P08-TET-55",
+"subject": "Tamil Literature",
+"q_ta": "'உண்பது நாழி உடுப்பவை இரண்டே ... செல்வத்துப் பயனே ஈதல்' – இவ்வரிகள் இடம்பெறும் நூல்",
+"q_en": "The lines 'unbadhu naazhi uduppavai irande ... selvaththup payane eedhal' are from",
+"o_ta": [
+"அகநானூறு",
+"நற்றிணை",
+"புறநானூறு",
+"குறுந்தொகை"
+],
+"o_en": [
+"Agananooru",
+"Natrinai",
+"Purananooru",
+"Kurunthogai"
+]
+},
+{
+"id": "P08-TET-56",
+"subject": "Tamil Literature",
+"q_ta": "'நிலத்தினும் பெரிதே வானினும் உயர்ந்தன்று' – என்று தொடங்கும் பாடல் இடம்பெறும் நூல்",
+"q_en": "The poem beginning 'nilaththinum perithe vaaninum uyarndhandru' is from",
+"o_ta": [
+"நற்றிணை",
+"குறுந்தொகை",
+"ஐங்குறுநூறு",
+"அகநானூறு"
+],
+"o_en": [
+"Natrinai",
+"Kurunthogai",
+"Ainkurunooru",
+"Agananooru"
+]
+},
+{
+"id": "P08-TET-57",
+"subject": "Tamil Literature",
+"q_ta": "கூற்று 1: பதிற்றுப்பத்து பாண்டிய மன்னர்களின் சிறப்பைப் பாடுகிறது.\nகூற்று 2: ஐங்குறுநூறு நானூறு பாடல்களைக் கொண்டது.",
+"q_en": "Statement 1: Pathitruppaththu praises the Pandya kings. Statement 2: Ainkurunooru has 400 poems.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-58",
+"subject": "Tamil Literature",
+"q_ta": "பத்துப்பாட்டு நூல்களுள் அடிகளால் மிக நீளமானது",
+"q_en": "The longest work (in lines) of Pathuppaattu is",
+"o_ta": [
+"முல்லைப்பாட்டு",
+"பட்டினப்பாலை",
+"நெடுநல்வாடை",
+"மதுரைக்காஞ்சி"
+],
+"o_en": [
+"Mullaippaattu",
+"Pattinappaalai",
+"Nedunalvaadai",
+"Maduraikkaanji"
+]
+},
+{
+"id": "P08-TET-59",
+"subject": "Tamil Literature",
+"q_ta": "ஐம்பெருங்காப்பியங்களுள் இடம்பெறாத நூல் எது?",
+"q_en": "Which is NOT one of the five great epics (Aimperunkaappiyam)?",
+"o_ta": [
+"சூளாமணி",
+"மணிமேகலை",
+"சீவகசிந்தாமணி",
+"வளையாபதி"
+],
+"o_en": [
+"Choolamani",
+"Manimegalai",
+"Seevaka Chinthamani",
+"Valaiyaapathi"
+]
+},
+{
+"id": "P08-TET-60",
+"subject": "Tamil Literature",
+"q_ta": "கூற்று 1: சிலப்பதிகாரத்தின் இறுதிக் காண்டம் மதுரைக் காண்டம்.\nகூற்று 2: சிலப்பதிகாரம் முப்பது காதைகளைக் கொண்டது.",
+"q_en": "Statement 1: The last kaandam of Silappathikaram is Madurai Kaandam. Statement 2: Silappathikaram has 30 kaathais.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-61",
+"subject": "Tamil Literature",
+"q_ta": "கம்பரை ஆதரித்த வள்ளல்",
+"q_en": "The patron who supported Kambar:",
+"o_ta": [
+"சீதக்காதி",
+"பாரி",
+"குமண வள்ளல்",
+"சடையப்ப வள்ளல்"
+],
+"o_en": [
+"Seethakkaathi",
+"Paari",
+"Kumana Vallal",
+"Sadaiyappa Vallal"
+]
+},
+{
+"id": "P08-TET-62",
+"subject": "Tamil Literature",
+"q_ta": "'மணநூல்' என்று அழைக்கப்படும் காப்பியம்",
+"q_en": "Which epic is called 'Mananool' (the book of marriages)?",
+"o_ta": [
+"சிலப்பதிகாரம்",
+"மணிமேகலை",
+"வளையாபதி",
+"சீவகசிந்தாமணி"
+],
+"o_en": [
+"Silappathikaram",
+"Manimegalai",
+"Valaiyaapathi",
+"Seevaka Chinthamani"
+]
+},
+{
+"id": "P08-TET-63",
+"subject": "Tamil Literature",
+"q_ta": "கூற்று 1: குண்டலகேசி ஒரு பௌத்தக் காப்பியம்.\nகூற்று 2: வளையாபதியை இயற்றியவர் நாதகுத்தனார்.",
+"q_en": "Statement 1: Kundalakesi is a Buddhist epic. Statement 2: Valaiyaapathi was written by Naathakuththanaar.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-64",
+"subject": "Tamil Literature",
+"q_ta": "கலம்பக இலக்கியத்தின் உறுப்புகள் எத்தனை?",
+"q_en": "How many component parts (uruppugal) does a Kalambagam have?",
+"o_ta": [
+"பத்து",
+"பதினெட்டு",
+"பன்னிரண்டு",
+"தொண்ணூற்றாறு"
+],
+"o_en": [
+"10",
+"18",
+"12",
+"96"
+]
+},
+{
+"id": "P08-TET-65",
+"subject": "Tamil Literature",
+"q_ta": "உலா இலக்கியத்தில் கூறப்படும் ஏழு பருவ மகளிருள் முதல் நான்கு பருவங்களின் சரியான வரிசை எது?",
+"q_en": "In Ulaa literature, which is the correct order of the first four of the seven stages of women?",
+"o_ta": [
+"பெதும்பை, பேதை, மடந்தை, மங்கை",
+"மங்கை, மடந்தை, பேதை, பெதும்பை",
+"பேதை, பெதும்பை, மங்கை, மடந்தை",
+"பேதை, மங்கை, பெதும்பை, அரிவை"
+],
+"o_en": [
+"Pethumbai, Pethai, Madanthai, Mangai",
+"Mangai, Madanthai, Pethai, Pethumbai",
+"Pethai, Pethumbai, Mangai, Madanthai",
+"Pethai, Mangai, Pethumbai, Arivai"
+]
+},
+{
+"id": "P08-TET-66",
+"subject": "Tamil Literature",
+"q_ta": "கூற்று 1: 'தமிழ்விடு தூது' நூலை இயற்றியவர் குமரகுருபரர்.\nகூற்று 2: தூது இலக்கியம் கலிவெண்பாவால் பாடப்படும்.",
+"q_en": "Statement 1: 'Thamizh Vidu Thoothu' was written by Kumaraguruparar. Statement 2: Thoothu literature is composed in kalivenba.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-67",
+"subject": "Tamil Literature",
+"q_ta": "'அபிராமி அந்தாதி'யை இயற்றியவர்",
+"q_en": "Who composed 'Abirami Anthaathi'?",
+"o_ta": [
+"குமரகுருபரர்",
+"அருணகிரிநாதர்",
+"அபிராமிப் பட்டர்",
+"பட்டினத்தார்"
+],
+"o_en": [
+"Kumaraguruparar",
+"Arunagirinathar",
+"Abirami Pattar",
+"Pattinaththaar"
+]
+},
+{
+"id": "P08-TET-68",
+"subject": "Tamil Literature",
+"q_ta": "கலிங்கத்துப்பரணியை இயற்றியவர்",
+"q_en": "Who wrote Kalingaththupparani?",
+"o_ta": [
+"ஒட்டக்கூத்தர்",
+"செயங்கொண்டார்",
+"புகழேந்தி",
+"கம்பர்"
+],
+"o_en": [
+"Ottakkooththar",
+"Jayankondaar",
+"Pugazhendhi",
+"Kambar"
+]
+},
+{
+"id": "P08-TET-69",
+"subject": "Tamil Literature",
+"q_ta": "'கற்க கசடறக் கற்பவை கற்றபின்\nநிற்க அதற்குத் ______' – விடுபட்ட சொல்",
+"q_en": "Fill in the Kural: 'Karka kasadarak karpavai katrapin / nirka atharkuth ______'",
+"o_ta": [
+"தக",
+"மிக",
+"இனி",
+"உடன்"
+],
+"o_en": [
+"thaga",
+"miga",
+"ini",
+"udan"
+]
+},
+{
+"id": "P08-TET-70",
+"subject": "Tamil Literature",
+"q_ta": "திருக்குறளின் பொருட்பாலில் உள்ள அதிகாரங்களின் எண்ணிக்கை",
+"q_en": "Number of adhigaarams in the Porutpaal of Thirukkural:",
+"o_ta": [
+"38",
+"25",
+"108",
+"70"
+],
+"o_en": [
+"38",
+"25",
+"108",
+"70"
+]
+},
+{
+"id": "P08-TET-71",
+"subject": "Tamil Literature",
+"q_ta": "குறள் தொடரையும் அதிகாரத்தையும் பொருத்துக:\na) தொட்டனைத் தூறும் மணற்கேணி\nb) உள்ளுவதெல்லாம் உயர்வுள்ளல்\nc) யாகாவா ராயினும் நாகாக்க\nd) இனிய உளவாக இன்னாத கூறல்\n1) அடக்கமுடைமை\n2) இனியவைகூறல்\n3) கல்வி\n4) ஊக்கமுடைமை",
+"q_en": "Match the Kural phrases with their adhigaarams:\na) thottanaith thoorum manarkeni b) ulluvathellaam uyarvullal c) yaakaavaaraayinum naakaakka d) iniya ulavaaga innaatha kooral\n1) Adakkamudaimai 2) Iniyavaikooral 3) Kalvi 4) Ookkamudaimai",
+"o_ta": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-1, d-2",
+"a-3, b-1, c-4, d-2"
+],
+"o_en": [
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-1, d-2",
+"a-3, b-1, c-4, d-2"
+]
+},
+{
+"id": "P08-TET-72",
+"subject": "Tamil Literature",
+"q_ta": "கூற்று 1: வீரமாமுனிவர் திருக்குறளை இலத்தீன் மொழியில் மொழிபெயர்த்தார்.\nகூற்று 2: திருக்குறளுக்குப் பழைய உரை எழுதிய பதின்மருள் பரிமேலழகரும் ஒருவர்.",
+"q_en": "Statement 1: Veeramamunivar translated Thirukkural into Latin. Statement 2: Parimelazhagar is one of the ten old commentators of Thirukkural.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-73",
+"subject": "Tamil Literature",
+"q_ta": "திருக்குறளின் வேறு பெயர் அல்லாதது எது?",
+"q_en": "Which is NOT another name of Thirukkural?",
+"o_ta": [
+"நெடுந்தொகை",
+"உத்தரவேதம்",
+"பொய்யாமொழி",
+"வாயுறை வாழ்த்து"
+],
+"o_en": [
+"Nedunthogai",
+"Uththaravedham",
+"Poyyaamozhi",
+"Vaayurai Vaazhththu"
+]
+},
+{
+"id": "P08-TET-74",
+"subject": "Tamil Literature",
+"q_ta": "தேவார மூவருள் ஒருவரான திருஞானசம்பந்தர் பிறந்த ஊர்",
+"q_en": "Where was Thirugnanasambandar, one of the three Thevaram poets, born?",
+"o_ta": [
+"திருவாரூர்",
+"திருவாமூர்",
+"திருநாவலூர்",
+"சீர்காழி"
+],
+"o_en": [
+"Thiruvarur",
+"Thiruvamur",
+"Thirunavalur",
+"Sirkazhi"
+]
+},
+{
+"id": "P08-TET-75",
+"subject": "Tamil Literature",
+"q_ta": "நாலாயிர திவ்வியப் பிரபந்தத்தைத் தொகுத்தவர்",
+"q_en": "Who compiled the Naalaayira Dhivya Prabandham?",
+"o_ta": [
+"நம்பியாண்டார் நம்பி",
+"நாதமுனி",
+"சேக்கிழார்",
+"இராமானுசர்"
+],
+"o_en": [
+"Nambiyandar Nambi",
+"Nathamuni",
+"Sekkizhar",
+"Ramanujar"
+]
+},
+{
+"id": "P08-TET-76",
+"subject": "Tamil Literature",
+"q_ta": "எட்டாம் திருமுறையாக வைக்கப்பட்டுள்ள நூல்",
+"q_en": "Which work forms the Eighth Thirumurai?",
+"o_ta": [
+"தேவாரம்",
+"திருவாசகம்",
+"திருமந்திரம்",
+"பெரியபுராணம்"
+],
+"o_en": [
+"Thevaram",
+"Thiruvasagam",
+"Thirumanthiram",
+"Periyapuranam"
+]
+},
+{
+"id": "P08-TET-77",
+"subject": "Tamil Literature",
+"q_ta": "'கல்வி கரையில கற்பவர் நாள்சில' – இவ்வரி இடம்பெறும் நூல்",
+"q_en": "The line 'kalvi karaiyila karpavar naalsila' is from",
+"o_ta": [
+"நாலடியார்",
+"நான்மணிக்கடிகை",
+"பழமொழி நானூறு",
+"ஏலாதி"
+],
+"o_en": [
+"Naaladiyaar",
+"Naanmanikkadigai",
+"Pazhamozhi Naanooru",
+"Elaathi"
+]
+},
+{
+"id": "P08-TET-78",
+"subject": "Tamil Scholars",
+"q_ta": "கூற்று 1: உ.வே.சாமிநாதையரின் ஆசிரியர் மகாவித்துவான் மீனாட்சிசுந்தரம் பிள்ளை.\nகூற்று 2: உ.வே.சா. முதன்முதலில் பதிப்பித்த காப்பியம் மணிமேகலை.",
+"q_en": "Statement 1: U.Ve. Swaminatha Iyer's teacher was Mahavidwan Meenakshisundaram Pillai. Statement 2: The first epic U.Ve.Sa. published was Manimegalai.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-79",
+"subject": "Tamil Scholars",
+"q_ta": "மறைமலை அடிகள் நடத்திய இதழ் எது?",
+"q_en": "Which journal did Maraimalai Adigal run?",
+"o_ta": [
+"செந்தமிழ்",
+"குயில்",
+"ஞானசாகரம்",
+"தமிழ்ப் பொழில்"
+],
+"o_en": [
+"Senthamizh",
+"Kuyil",
+"Gnanasagaram",
+"Thamizh Pozhil"
+]
+},
+{
+"id": "P08-TET-80",
+"subject": "Tamil Scholars",
+"q_ta": "தம் பெயரைப் 'பரிதிமாற் கலைஞர்' எனத் தனித்தமிழில் மாற்றிக்கொண்டவரின் இயற்பெயர்",
+"q_en": "The original name of the scholar who renamed himself 'Parithimaar Kalaignar':",
+"o_ta": [
+"வேதாசலம்",
+"சொ. விருத்தாசலம்",
+"வெ. இராமலிங்கம்",
+"வி.கோ. சூரியநாராயண சாஸ்திரி"
+],
+"o_en": [
+"Vedachalam",
+"So. Viruthachalam",
+"V. Ramalingam",
+"V.G. Suryanarayana Sastri"
+]
+},
+{
+"id": "P08-TET-81",
+"subject": "Tamil Scholars",
+"q_ta": "'மொழிஞாயிறு' என்று போற்றப்படுபவர்",
+"q_en": "Who is honoured as 'Mozhignaayiru' (Sun of Language)?",
+"o_ta": [
+"மறைமலை அடிகள்",
+"தேவநேயப் பாவாணர்",
+"கால்டுவெல்",
+"பெருஞ்சித்திரனார்"
+],
+"o_en": [
+"Maraimalai Adigal",
+"Devaneya Paavanar",
+"Caldwell",
+"Perunchithiranaar"
+]
+},
+{
+"id": "P08-TET-82",
+"subject": "Tamil Scholars",
+"q_ta": "பொருத்துக:\na) கால்டுவெல்\nb) வீரமாமுனிவர்\nc) ஜி.யு. போப்\nd) சீகன்பால்கு\n1) தேம்பாவணி\n2) திருவாசக ஆங்கில மொழிபெயர்ப்பு\n3) தரங்கம்பாடியில் அச்சுக்கூடம்\n4) திராவிட மொழிகளின் ஒப்பிலக்கணம்",
+"q_en": "Match the scholars with their contributions:\na) Caldwell b) Veeramamunivar c) G.U. Pope d) Ziegenbalg\n1) Thembaavani 2) English translation of Thiruvasagam 3) Printing press at Tharangambadi 4) Comparative Grammar of the Dravidian Languages",
+"o_ta": [
+"a-1, b-4, c-2, d-3",
+"a-4, b-1, c-3, d-2",
+"a-4, b-2, c-1, d-3",
+"a-4, b-1, c-2, d-3"
+],
+"o_en": [
+"a-1, b-4, c-2, d-3",
+"a-4, b-1, c-3, d-2",
+"a-4, b-2, c-1, d-3",
+"a-4, b-1, c-2, d-3"
+]
+},
+{
+"id": "P08-TET-83",
+"subject": "Tamil Scholars",
+"q_ta": "'தமிழ்த் தென்றல்' என்று அழைக்கப்படுபவர்",
+"q_en": "Who is called 'Thamizh Thendral'?",
+"o_ta": [
+"மு. வரதராசனார்",
+"ரா.பி. சேதுப்பிள்ளை",
+"திரு.வி. கலியாணசுந்தரனார்",
+"கி.ஆ.பெ. விசுவநாதம்"
+],
+"o_en": [
+"Mu. Varadarasanar",
+"Ra.Pi. Sethu Pillai",
+"Thiru.Vi. Kalyanasundaranar",
+"Ki.Aa.Pe. Viswanatham"
+]
+},
+{
+"id": "P08-TET-84",
+"subject": "Tamil Grammar",
+"q_ta": "தொல்காப்பியத்துக்குச் சிறப்புப் பாயிரம் பாடியவர்",
+"q_en": "Who composed the 'sirappup paayiram' (preface) of Tholkaappiyam?",
+"o_ta": [
+"அதங்கோட்டாசான்",
+"பனம்பாரனார்",
+"தொல்காப்பியர்",
+"பவணந்தி முனிவர்"
+],
+"o_en": [
+"Athangottaasaan",
+"Panambaaranaar",
+"Tholkaappiyar",
+"Pavananthi Munivar"
+]
+},
+{
+"id": "P08-TET-85",
+"subject": "Tamil Grammar",
+"q_ta": "பொருத்துக:\na) நன்னூல்\nb) தண்டியலங்காரம்\nc) புறப்பொருள் வெண்பாமாலை\nd) யாப்பருங்கலக் காரிகை\n1) ஐயனாரிதனார்\n2) அமிதசாகரர்\n3) பவணந்தி முனிவர்\n4) தண்டி",
+"q_en": "Match the grammar works with their authors:\na) Nannool b) Thandiyalangaaram c) Purapporul Venbaamaalai d) Yaapparungalak Kaarigai\n1) Aiyanaarithanaar 2) Amithasaagarar 3) Pavananthi Munivar 4) Thandi",
+"o_ta": [
+"a-3, b-4, c-1, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-1, c-4, d-2"
+],
+"o_en": [
+"a-3, b-4, c-1, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-3, b-1, c-4, d-2"
+]
+},
+{
+"id": "P08-TET-86",
+"subject": "Tamil Prose GK",
+"q_ta": "வடதிராவிட மொழிகளுள் ஒன்று எது?",
+"q_en": "Which of these is a North Dravidian language?",
+"o_ta": [
+"துளு",
+"கோண்டி",
+"குடகு",
+"பிராகுயி"
+],
+"o_en": [
+"Tulu",
+"Gondi",
+"Kodagu",
+"Brahui"
+]
+},
+{
+"id": "P08-TET-87",
+"subject": "Tamil Prose GK",
+"q_ta": "தமிழுக்கு அடுத்து இந்தியாவில் இரண்டாவதாகச் செம்மொழியாக அறிவிக்கப்பட்ட மொழி",
+"q_en": "Which language was the second, after Tamil, to be declared a classical language in India?",
+"o_ta": [
+"தெலுங்கு",
+"கன்னடம்",
+"சமஸ்கிருதம்",
+"மலையாளம்"
+],
+"o_en": [
+"Telugu",
+"Kannada",
+"Sanskrit",
+"Malayalam"
+]
+},
+{
+"id": "P08-TET-88",
+"subject": "Tamil Prose GK",
+"q_ta": "கீழடி அகழாய்வு நடைபெறும் இடம் எந்த மாவட்டத்தில் உள்ளது?",
+"q_en": "Keezhadi excavation site is in which district?",
+"o_ta": [
+"மதுரை",
+"சிவகங்கை",
+"இராமநாதபுரம்",
+"விருதுநகர்"
+],
+"o_en": [
+"Madurai",
+"Sivaganga",
+"Ramanathapuram",
+"Virudhunagar"
+]
+},
+{
+"id": "P08-TET-89",
+"subject": "Tamil Prose GK",
+"q_ta": "விளக்கொளியின் உதவியால் திரையில் பாவைகளின் நிழலை விழச் செய்து கதை சொல்லும் கலை",
+"q_en": "Which art tells a story by casting the shadows of puppets on a screen using lamplight?",
+"o_ta": [
+"தோல்பாவைக் கூத்து",
+"தெருக்கூத்து",
+"ஒயிலாட்டம்",
+"மயிலாட்டம்"
+],
+"o_en": [
+"Tholpaavai kooththu (leather puppetry)",
+"Therukkooththu",
+"Oyilaattam",
+"Mayilaattam"
+]
+},
+{
+"id": "P08-TET-90",
+"subject": "Tamil Prose GK",
+"q_ta": "தஞ்சைப் பெரிய கோவிலைக் கட்டியவர்",
+"q_en": "Who built the Thanjavur Big Temple?",
+"o_ta": [
+"முதலாம் இராசேந்திர சோழன்",
+"இரண்டாம் நரசிம்மவர்மன்",
+"கரிகால் சோழன்",
+"முதலாம் இராசராச சோழன்"
+],
+"o_en": [
+"Rajendra Chola I",
+"Narasimhavarman II",
+"Karikaal Chola",
+"Rajaraja Chola I"
+]
+},
+{
+"id": "P08-TET-91",
+"subject": "Tamil Prose GK",
+"q_ta": "ஏ.பி.ஜே. அப்துல் கலாமின் தன்வரலாற்று நூலின் தமிழ்ப் பெயர்",
+"q_en": "Tamil title of A.P.J. Abdul Kalam's autobiography:",
+"o_ta": [
+"இந்தியா 2020",
+"எழுச்சி தீபங்கள்",
+"அக்னிச் சிறகுகள்",
+"என் சரித்திரம்"
+],
+"o_en": [
+"India 2020",
+"Ezhuchi Theebangal",
+"Agni Siragugal (Wings of Fire)",
+"En Sarithiram"
+]
+},
+{
+"id": "P08-TET-92",
+"subject": "Tamil Prose GK",
+"q_ta": "1924இல் கேரளத்தில் நடைபெற்ற வைக்கம் போராட்டத்தில் பங்கேற்றதால் 'வைக்கம் வீரர்' எனப் போற்றப்படுபவர்",
+"q_en": "Who is called 'Vaikom Veerar' for his role in the 1924 Vaikom struggle in Kerala?",
+"o_ta": [
+"பேரறிஞர் அண்ணா",
+"தந்தை பெரியார்",
+"திரு.வி.க.",
+"காமராசர்"
+],
+"o_en": [
+"C.N. Annadurai",
+"Periyar E.V. Ramasamy",
+"Thiru.Vi.Ka.",
+"Kamarajar"
+]
+},
+{
+"id": "P08-TET-93",
+"subject": "Tamil Prose GK",
+"q_ta": "'பெருந்தலைவர்', 'கல்விக் கண் திறந்தவர்' எனப் போற்றப்படுபவர்",
+"q_en": "Who is honoured as 'Perunthalaivar' and 'the one who opened the eyes of education'?",
+"o_ta": [
+"காமராசர்",
+"இராசாசி",
+"அண்ணா",
+"பக்தவத்சலம்"
+],
+"o_en": [
+"Kamarajar",
+"Rajaji",
+"Anna",
+"Bhakthavatsalam"
+]
+},
+{
+"id": "P08-TET-94",
+"subject": "Tamil Prose GK",
+"q_ta": "கூற்று 1: வ.உ. சிதம்பரனார் சுதேசி நாவாய்ச் சங்கத்தை (சுதேசிக் கப்பல் நிறுவனம்) தொடங்கினார்.\nகூற்று 2: வ.உ.சி.யின் கப்பல்கள் சென்னைத் துறைமுகத்திலிருந்து ரங்கூனுக்கு இயக்கப்பட்டன.",
+"q_en": "Statement 1: V.O. Chidambaranar started the Swadeshi Steam Navigation Company. Statement 2: His ships sailed from Chennai port to Rangoon.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-95",
+"subject": "Tamil Prose GK",
+"q_ta": "முதல் உலகத் தமிழ் மாநாடு நடைபெற்ற இடம்",
+"q_en": "Where was the first World Tamil Conference held?",
+"o_ta": [
+"சென்னை",
+"மதுரை",
+"யாழ்ப்பாணம்",
+"கோலாலம்பூர்"
+],
+"o_en": [
+"Chennai",
+"Madurai",
+"Jaffna",
+"Kuala Lumpur"
+]
+},
+{
+"id": "P08-TET-96",
+"subject": "Tamil Prose GK",
+"q_ta": "சென்னை சட்டமன்ற மேலவையின் முதல் பெண் துணைத் தலைவர் (Deputy President) என்ற பெருமை பெற்றவர்",
+"q_en": "Who became the first woman Deputy President of the Madras Legislative Council?",
+"o_ta": [
+"மூவலூர் இராமாமிர்தம்",
+"டாக்டர் முத்துலட்சுமி ரெட்டி",
+"அம்புஜம்மாள்",
+"அன்னை மீனாம்பாள்"
+],
+"o_en": [
+"Moovalur Ramamirtham",
+"Dr. Muthulakshmi Reddy",
+"Ambujammal",
+"Annai Meenambal"
+]
+},
+{
+"id": "P08-TET-97",
+"subject": "Tamil Prose GK",
+"q_ta": "கூற்று 1: வேலுநாச்சியார் சிவகங்கைச் சீமையின் அரசி.\nகூற்று 2: ஆங்கிலேயருக்கு எதிரான போரில் வேலுநாச்சியாருக்கு ஹைதர் அலி உதவினார்.",
+"q_en": "Statement 1: Velu Nachiyar was the queen of Sivaganga. Statement 2: Hyder Ali helped her in the war against the British.",
+"o_ta": [
+"கூற்று 1 மட்டும் சரி",
+"கூற்று 2 மட்டும் சரி",
+"இரண்டும் சரி",
+"இரண்டும் தவறு"
+],
+"o_en": [
+"Only statement 1 is correct",
+"Only statement 2 is correct",
+"Both are correct",
+"Both are wrong"
+]
+},
+{
+"id": "P08-TET-98",
+"subject": "Tamil Prose GK",
+"q_ta": "பொருத்துக:\na) யாழ்\nb) முழவு\nc) குழல்\nd) தாளம்\n1) தோல் கருவி\n2) நரம்புக் கருவி\n3) கஞ்சக் கருவி\n4) துளைக் கருவி",
+"q_en": "Match the instruments with their class:\na) Yaazh b) Muzhavu c) Kuzhal d) Thaalam\n1) skin (thol) 2) string (narambu) 3) metal (kanjam) 4) wind (thulai)",
+"o_ta": [
+"a-1, b-2, c-4, d-3",
+"a-2, b-1, c-3, d-4",
+"a-2, b-4, c-1, d-3",
+"a-2, b-1, c-4, d-3"
+],
+"o_en": [
+"a-1, b-2, c-4, d-3",
+"a-2, b-1, c-3, d-4",
+"a-2, b-4, c-1, d-3",
+"a-2, b-1, c-4, d-3"
+]
+},
+{
+"id": "P08-TET-99",
+"subject": "Tamil Prose GK",
+"q_ta": "தமிழ்நாட்டின் மாநில மலர்",
+"q_en": "The state flower of Tamil Nadu:",
+"o_ta": [
+"தாமரை",
+"மல்லிகை",
+"செங்காந்தள்",
+"குறிஞ்சி"
+],
+"o_en": [
+"Lotus",
+"Jasmine",
+"Senkaanthal (glory lily)",
+"Kurinji"
+]
+},
+{
+"id": "P08-TET-100",
+"subject": "Tamil Prose GK",
+"q_ta": "பாரதியார் துணை ஆசிரியராகப் பணியாற்றிய இதழ்",
+"q_en": "The journal in which Bharathiyar worked as sub-editor:",
+"o_ta": [
+"சுதேசமித்திரன்",
+"குடியரசு",
+"நவசக்தி",
+"விடுதலை"
+],
+"o_en": [
+"Swadesamitran",
+"Kudiyarasu",
+"Navasakthi",
+"Viduthalai"
+]
+}
+]

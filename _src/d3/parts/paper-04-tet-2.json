@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Tamil Grammar",
+  "topic": "யாப்பு – வெண்பா ஈற்றுச்சீர்",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "வெண்பா முடியும் ஈற்றுச்சீர் வாய்பாடுகளுள் இடம்பெறாதது எது?",
+  "q_en": "Which is NOT one of the closing-foot patterns of a venba?",
+  "o_ta": [
+   "பிறப்பு",
+   "மலர்",
+   "கூவிளம்",
+   "நாள்"
+  ],
+  "o_en": [
+   "Pirappu",
+   "Malar",
+   "Koovilam",
+   "Naal"
+  ],
+  "ans": "C",
+  "exp_en": "A venba ends in naal, malar, kaasu or pirappu. Koovilam is a two-asai foot (ner-nirai) and cannot close a venba.",
+  "exp_ta": "வெண்பா 'நாள், மலர், காசு, பிறப்பு' என்னும் வாய்பாடுகளுள் ஒன்றில் முடியும். கூவிளம் என்பது ஈரசைச்சீர் (நேர்நிரை) வாய்பாடு; அது ஈற்றுச்சீர் ஆகாது."
+ },
+ {
+  "n": 22,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – உருவகம்",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "உவமையையும் உவமேயத்தையும் வேறுபாடின்றி ஒன்றாகக் கூறுவது எவ்வணி?",
+  "q_en": "Which figure treats the comparison and the thing compared as one and the same?",
+  "o_ta": [
+   "பின்வருநிலை அணி",
+   "உருவக அணி",
+   "தீவக அணி",
+   "உவமை அணி"
+  ],
+  "o_en": [
+   "Repetition (pinvarunilai)",
+   "Metaphor (uruvagam)",
+   "Lamp figure (theevagam)",
+   "Simile (uvamai)"
+  ],
+  "ans": "B",
+  "exp_en": "Metaphor identifies the two (முகமலர் = the face that is a flower). A simile compares them with words like போல.",
+  "exp_ta": "உவமேயத்தையே உவமையாக ஏற்றிக் கூறுவது உருவக அணி (எ.கா. 'முகமலர்' – முகமாகிய மலர்). 'போல', 'அன்ன' போன்ற உவம உருபுகளுடன் ஒப்பிடுவது உவமை அணி."
+ },
+ {
+  "n": 23,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – தற்குறிப்பேற்றம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "இயல்பாக நிகழும் ஒரு நிகழ்ச்சியின் மீது கவிஞர் தம் கற்பனைக் குறிப்பை ஏற்றிக் கூறுவது எவ்வணி?",
+  "q_en": "Which figure attributes the poet's own imagined motive to a natural event?",
+  "o_ta": [
+   "நிரல்நிறை அணி",
+   "வஞ்சப்புகழ்ச்சி அணி",
+   "இரட்டுறமொழிதல் அணி",
+   "தற்குறிப்பேற்ற அணி"
+  ],
+  "o_en": [
+   "Ordered sequence",
+   "Ironic praise",
+   "Pun (double meaning)",
+   "Poetic fancy (tharkurippetram)"
+  ],
+  "ans": "D",
+  "exp_en": "Saying a flag swaying in the wind is waving someone away is tharkurippetram. Vanjappugazhchi is praise that is really blame, or the reverse.",
+  "exp_ta": "காற்றில் அசையும் கொடி 'வர வேண்டாம்' எனக் கைகாட்டுவதாகக் கூறுவது போன்றவை தற்குறிப்பேற்ற அணி. வஞ்சப்புகழ்ச்சி என்பது புகழ்வது போலப் பழிப்பதும் பழிப்பது போலப் புகழ்வதும்."
+ },
+ {
+  "n": 24,
+  "subject": "Tamil Grammar",
+  "topic": "அணி – இரட்டுறமொழிதல்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "ஒரு சொல் அல்லது தொடர் இரண்டு பொருள்கள் தருமாறு அமைவது எவ்வணி? இதனைச் 'சிலேடை' என்றும் கூறுவர்.",
+  "q_en": "Which figure, also called siledai, makes a word or phrase carry two meanings?",
+  "o_ta": [
+   "உவமை அணி",
+   "தற்குறிப்பேற்ற அணி",
+   "இரட்டுறமொழிதல் அணி",
+   "ஏகதேச உருவக அணி"
+  ],
+  "o_en": [
+   "Simile",
+   "Poetic fancy",
+   "Double meaning (irattura mozhithal)",
+   "Partial metaphor"
+  ],
+  "ans": "C",
+  "exp_en": "A word or phrase that yields two meanings is irattura mozhithal, also called siledai (pun).",
+  "exp_ta": "ஒரு சொல்லோ தொடரோ இரு பொருள் பட நிற்பது இரட்டுறமொழிதல் அணி; இதன் மற்றொரு பெயர் சிலேடை."
+ },
+ {
+  "n": 25,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் – சிறுபொழுது",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "குறிஞ்சித் திணைக்குரிய சிறுபொழுது எது?",
+  "q_en": "Which time of day (சிறுபொழுது) belongs to Kurinji?",
+  "o_ta": [
+   "நண்பகல்",
+   "யாமம்",
+   "மாலை",
+   "வைகறை"
+  ],
+  "o_en": [
+   "Midday",
+   "Midnight (yaamam)",
+   "Evening",
+   "Dawn"
+  ],
+  "ans": "B",
+  "exp_en": "Kurinji – yaamam; Mullai – evening; Marutham – dawn; Neythal – late afternoon; Paalai – midday.",
+  "exp_ta": "குறிஞ்சிக்கு யாமம்; முல்லைக்கு மாலை; மருதத்துக்கு வைகறை; நெய்தலுக்கு எற்பாடு; பாலைக்கு நண்பகல்."
+ },
+ {
+  "n": 26,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் – உரிப்பொருள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மருதத் திணையின் உரிப்பொருள் எது?",
+  "q_en": "What is the theme (உரிப்பொருள்) of Marutham?",
+  "o_ta": [
+   "இருத்தலும் இருத்தல் நிமித்தமும்",
+   "புணர்தலும் புணர்தல் நிமித்தமும்",
+   "ஊடலும் ஊடல் நிமித்தமும்",
+   "இரங்கலும் இரங்கல் நிமித்தமும்"
+  ],
+  "o_en": [
+   "Patient waiting",
+   "Union",
+   "Lovers' quarrel",
+   "Lament"
+  ],
+  "ans": "C",
+  "exp_en": "Kurinji – union; Mullai – waiting; Marutham – sulking/quarrel; Neythal – lament; Paalai – separation.",
+  "exp_ta": "குறிஞ்சி – புணர்தல்; முல்லை – இருத்தல்; மருதம் – ஊடல்; நெய்தல் – இரங்கல்; பாலை – பிரிதல்."
+ },
+ {
+  "n": 27,
+  "subject": "Tamil Grammar",
+  "topic": "பொருள் – புறத்திணை",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) வெட்சி – 1) வெற்றி பெறுதல்\nb) உழிஞை – 2) ஆநிரை கவர்தல்\nc) தும்பை – 3) மதில் வளைத்தல்\nd) வாகை – 4) இரு வேந்தர் நேருக்குநேர் போரிடுதல்",
+  "q_en": "Match the puram themes:\na) Vetchi b) Uzhinai c) Thumbai d) Vaagai\n1) victory 2) seizing cattle 3) besieging a fort 4) two kings fighting face to face",
+  "o_ta": [
+   "a-2, b-3, c-4, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-3, c-1, d-4"
+  ],
+  "o_en": [
+   "a-2, b-3, c-4, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-3, c-1, d-4"
+  ],
+  "ans": "A",
+  "exp_en": "Vetchi – seizing the enemy's cattle; Uzhinai – besieging the fort; Thumbai – pitched battle of two kings; Vaagai – victory.",
+  "exp_ta": "வெட்சி – பகைவரின் ஆநிரை கவர்தல்; உழிஞை – பகைவரின் மதிலை வளைத்தல்; தும்பை – இரு வேந்தரும் எதிர்நின்று போரிடுதல்; வாகை – வெற்றி பெற்றோர் வாகைப்பூ சூடுதல்."
+ },
+ {
+  "n": 28,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'மேன்மை' என்பதன் எதிர்ச்சொல் எது?",
+  "q_en": "Antonym of 'மேன்மை' (excellence)?",
+  "o_ta": [
+   "வன்மை",
+   "கீழ்மை",
+   "பெருமை",
+   "மென்மை"
+  ],
+  "o_en": [
+   "Hardness",
+   "Lowliness",
+   "Greatness",
+   "Softness"
+  ],
+  "ans": "B",
+  "exp_en": "மேன்மை × கீழ்மை. மென்மை × வன்மை is a different pair; பெருமை is close to a synonym.",
+  "exp_ta": "மேன்மை × கீழ்மை. மென்மைக்கு எதிர்ச்சொல் வன்மை; பெருமை என்பது மேன்மைக்கு ஏறத்தாழ ஒத்த பொருள் உடையது."
+ },
+ {
+  "n": 29,
+  "subject": "Tamil Grammar",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'பழைமை' என்பதன் எதிர்ச்சொல் எது?",
+  "q_en": "Antonym of 'பழைமை' (oldness)?",
+  "o_ta": [
+   "புதுமை",
+   "முதுமை",
+   "தொன்மை",
+   "இளமை"
+  ],
+  "o_en": [
+   "Newness",
+   "Old age",
+   "Antiquity",
+   "Youth"
+  ],
+  "ans": "A",
+  "exp_en": "பழைமை × புதுமை. தொன்மை is a synonym; முதுமை × இளமை is the age pair.",
+  "exp_ta": "பழைமை × புதுமை. தொன்மை பழைமையின் ஒத்த பொருள்ச் சொல்; முதுமை × இளமை என்பது வயதைக் குறிக்கும் இணை."
+ },
+ {
+  "n": 30,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக: தென்றல், வாடை, அருவி, கொண்டல்",
+  "q_en": "Find the odd one: thendral, vaadai, aruvi, kondal",
+  "o_ta": [
+   "தென்றல்",
+   "வாடை",
+   "அருவி",
+   "கொண்டல்"
+  ],
+  "o_en": [
+   "Thendral",
+   "Vaadai",
+   "Aruvi (waterfall)",
+   "Kondal"
+  ],
+  "ans": "C",
+  "exp_en": "Thendral (south), vaadai (north) and kondal (east) are winds; aruvi is a waterfall.",
+  "exp_ta": "தென்றல் (தெற்கு), வாடை (வடக்கு), கொண்டல் (கிழக்கு) ஆகியவை காற்றின் பெயர்கள். அருவி நீர்நிலை; எனவே அது பொருந்தாது."
+ },
+ {
+  "n": 31,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'மடி' என்னும் சொல் 'மடியின்மை' அதிகாரத்தில் உணர்த்தும் பொருள் யாது?",
+  "q_en": "What does 'மடி' mean in the Kural chapter 'மடியின்மை'?",
+  "o_ta": [
+   "சோம்பல்",
+   "பெருமை",
+   "சினம்",
+   "உழைப்பு"
+  ],
+  "o_en": [
+   "Laziness",
+   "Pride",
+   "Anger",
+   "Hard work"
+  ],
+  "ans": "A",
+  "exp_en": "மடி means laziness; மடியின்மை means freedom from laziness.",
+  "exp_ta": "மடி என்பது சோம்பல். 'மடியின்மை' என்றால் சோம்பல் இல்லாமை."
+ },
+ {
+  "n": 32,
+  "subject": "Tamil Grammar",
+  "topic": "சொற்பொருள்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கேண்மை' என்னும் சொல்லின் பொருள் யாது?",
+  "q_en": "Meaning of 'கேண்மை'?",
+  "o_ta": [
+   "கேள்வி",
+   "பொறுமை",
+   "பகைமை",
+   "நட்பு"
+  ],
+  "o_en": [
+   "Learning by listening",
+   "Patience",
+   "Enmity",
+   "Friendship"
+  ],
+  "ans": "D",
+  "exp_en": "கேண்மை means friendship or kinship. கேள்வி (learning by listening) only sounds similar.",
+  "exp_ta": "கேண்மை என்றால் நட்பு அல்லது உறவு. 'கேள்வி' என்பது கேட்டு அறியும் கல்வி; ஒலி ஒற்றுமையால் குழப்பம் ஏற்படலாம்."
+ },
+ {
+  "n": 33,
+  "subject": "Tamil Grammar",
+  "topic": "பொருந்தாச் சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பொருந்தாச் சொல்லைக் கண்டறிக: ஓடினான், பாடினாள், மரம், வந்தது",
+  "q_en": "Find the odd one: ஓடினான், பாடினாள், மரம், வந்தது",
+  "o_ta": [
+   "பாடினாள்",
+   "ஓடினான்",
+   "மரம்",
+   "வந்தது"
+  ],
+  "o_en": [
+   "பாடினாள்",
+   "ஓடினான்",
+   "மரம் (tree)",
+   "வந்தது"
+  ],
+  "ans": "C",
+  "exp_en": "The other three are finite verbs; மரம் is a noun.",
+  "exp_ta": "ஓடினான், பாடினாள், வந்தது ஆகியவை வினைமுற்றுகள். மரம் என்பது பெயர்ச்சொல்."
+ },
+ {
+  "n": 34,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – வல்லினம் மிகுதல்",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "சந்திப்பிழை இல்லாத தொடர் எது?",
+  "q_en": "Which sentence has no sandhi error?",
+  "o_ta": [
+   "அந்த பையன் வந்தான்",
+   "அந்தப் பய்யன் வந்தான்",
+   "அந்தப் பையண் வந்தான்",
+   "அந்தப் பையன் வந்தான்"
+  ],
+  "o_en": [
+   "அந்த பையன் வந்தான்",
+   "அந்தப் பய்யன் வந்தான்",
+   "அந்தப் பையண் வந்தான்",
+   "அந்தப் பையன் வந்தான்"
+  ],
+  "ans": "D",
+  "exp_en": "A hard consonant doubles after அந்த/இந்த: அந்தப் பையன். The other two contain spelling errors.",
+  "exp_ta": "அந்த, இந்த என்னும் சுட்டுகளின் பின் வரும் வல்லினம் மிகும்: அந்தப் பையன். பய்யன், பையண் ஆகியவை எழுத்துப்பிழைகள்."
+ },
+ {
+  "n": 35,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – வல்லினம் மிகா இடம்",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "பின்வருவனவற்றுள் வல்லினம் மிகாத இடம் எது?",
+  "q_en": "In which of these does the hard consonant NOT double?",
+  "o_ta": [
+   "வினைத்தொகை (எ.கா. சுடுசோறு)",
+   "இரண்டாம் வேற்றுமை விரி (எ.கா. பாலைக் குடித்தான்)",
+   "நான்காம் வேற்றுமை விரி (எ.கா. எனக்குக் கொடு)",
+   "அகர ஈற்று வினையெச்சம் (எ.கா. வரச் சொன்னான்)"
+  ],
+  "o_en": [
+   "Verbal compound (சுடுசோறு)",
+   "2nd case expanded (பாலைக் குடித்தான்)",
+   "4th case expanded (எனக்குக் கொடு)",
+   "Infinitive in அ (வரச் சொன்னான்)"
+  ],
+  "ans": "A",
+  "exp_en": "No doubling in a verbal compound (சுடுசோறு). It doubles after expanded 2nd and 4th case forms and after infinitives in அ.",
+  "exp_ta": "வினைத்தொகையில் வல்லினம் மிகாது (சுடுசோறு, ஊறுகாய்). இரண்டாம், நான்காம் வேற்றுமை விரியிலும் அகர ஈற்று வினையெச்சத்திலும் வல்லினம் மிகும்."
+ },
+ {
+  "n": 36,
+  "subject": "Tamil Grammar",
+  "topic": "பிழை திருத்தம் – ஒருமை பன்மை",
+  "diff": "E",
+  "type": "application",
+  "q_ta": "பிழையற்ற தொடர் எது?",
+  "q_en": "Which sentence is correct?",
+  "o_ta": [
+   "பறவைகள் வானில் பறந்தான்",
+   "பறவைகள் வானில் பறந்தன",
+   "பறவைகள் வானில் பறந்தது",
+   "பறவை வானில் பறந்தன"
+  ],
+  "o_en": [
+   "Birds flew (masculine verb)",
+   "Birds flew (plural verb)",
+   "Birds flew (singular verb)",
+   "Bird flew (plural verb)"
+  ],
+  "ans": "B",
+  "exp_en": "பறவைகள் is non-human plural, so the verb must be the non-human plural பறந்தன.",
+  "exp_ta": "எழுவாய் 'பறவைகள்' அஃறிணைப் பன்மை; எனவே பயனிலையும் அஃறிணைப் பன்மை 'பறந்தன' ஆக வேண்டும்."
+ },
+ {
+  "n": 37,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'Passport' – இதற்கு நிகரான தமிழ்ச்சொல் எது?",
+  "q_en": "Tamil equivalent of 'Passport'?",
+  "o_ta": [
+   "கடவுச்சீட்டு",
+   "நுழைவுச்சீட்டு",
+   "பயணச்சீட்டு",
+   "அடையாள அட்டை"
+  ],
+  "o_en": [
+   "Kadavuchcheettu",
+   "Entry pass",
+   "Ticket",
+   "Identity card"
+  ],
+  "ans": "A",
+  "exp_en": "Passport = கடவுச்சீட்டு; ticket = பயணச்சீட்டு; ID card = அடையாள அட்டை.",
+  "exp_ta": "Passport – கடவுச்சீட்டு. Ticket – பயணச்சீட்டு; Identity card – அடையாள அட்டை."
+ },
+ {
+  "n": 38,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'Microscope' – இதற்கு நிகரான தமிழ்ச்சொல் எது?",
+  "q_en": "Tamil equivalent of 'Microscope'?",
+  "o_ta": [
+   "தொலைநோக்கி",
+   "நுண்ணோக்கி",
+   "அலைபேசி",
+   "கணிப்பொறி"
+  ],
+  "o_en": [
+   "Telescope",
+   "Nunnokki",
+   "Mobile phone",
+   "Computer"
+  ],
+  "ans": "B",
+  "exp_en": "Microscope = நுண்ணோக்கி; telescope = தொலைநோக்கி.",
+  "exp_ta": "Microscope – நுண்ணோக்கி; Telescope – தொலைநோக்கி."
+ },
+ {
+  "n": 39,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கில நிகர்ச்சொல்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'Autobiography' – இதற்கு நிகரான தமிழ்ச்சொல் எது?",
+  "q_en": "Tamil equivalent of 'Autobiography'?",
+  "o_ta": [
+   "சிறுகதை",
+   "நாட்குறிப்பு",
+   "வாழ்க்கை வரலாறு",
+   "தன்வரலாறு"
+  ],
+  "o_en": [
+   "Short story",
+   "Diary",
+   "Biography",
+   "Thanvaralaru"
+  ],
+  "ans": "D",
+  "exp_en": "Autobiography = தன்வரலாறு; biography = வாழ்க்கை வரலாறு; diary = நாட்குறிப்பு.",
+  "exp_ta": "Autobiography – தன்வரலாறு (தன் வாழ்க்கையைத் தானே எழுதுவது). Biography – வாழ்க்கை வரலாறு; Diary – நாட்குறிப்பு."
+ },
+ {
+  "n": 40,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கண்ணதாசன்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "கவிஞர் கண்ணதாசனின் இயற்பெயர் யாது?",
+  "q_en": "What was poet Kannadasan's real name?",
+  "o_ta": [
+   "கனகசுப்புரத்தினம்",
+   "துரைராசு",
+   "இராசகோபாலன்",
+   "முத்தையா"
+  ],
+  "o_en": [
+   "Kanakasubburathinam",
+   "Durairasu",
+   "Rajagopalan",
+   "Muthiah"
+  ],
+  "ans": "D",
+  "exp_en": "Kannadasan = Muthiah. Durairasu is Mudiyarasan, Rajagopalan is Suratha, Kanakasubburathinam is Bharathidasan.",
+  "exp_ta": "கண்ணதாசனின் இயற்பெயர் முத்தையா. துரைராசு – முடியரசன்; இராசகோபாலன் – சுரதா; கனகசுப்புரத்தினம் – பாரதிதாசன்."
+ }
+]

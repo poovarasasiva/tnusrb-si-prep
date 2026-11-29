@@ -1,0 +1,377 @@
+[
+ {
+  "n": 81,
+  "subject": "Communication – English",
+  "topic": "Articles – a / an",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Fill in the blank with the correct article:\nHe is ___ honest man.",
+  "o_en": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "ans": "B",
+  "exp_en": "The 'h' in 'honest' is silent, so the word begins with a vowel sound – use 'an'. The choice depends on sound, not spelling.",
+  "exp_ta": "'honest' இல் 'h' ஒலிக்காது; உயிர் ஒலியில் தொடங்குவதால் 'an'. எழுத்தை அல்ல, ஒலியைப் பார்க்க வேண்டும்."
+ },
+ {
+  "n": 82,
+  "subject": "Communication – English",
+  "topic": "Articles – the with rivers",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Fill in the blank:\n___ Ganga is a holy river.",
+  "o_en": [
+   "A",
+   "An",
+   "The",
+   "No article"
+  ],
+  "ans": "C",
+  "exp_en": "Names of rivers, seas, oceans and mountain ranges take 'the' (the Ganga, the Indian Ocean, the Himalayas).",
+  "exp_ta": "ஆறுகள், கடல்கள், பெருங்கடல்கள், மலைத்தொடர்களின் பெயர்களுக்கு முன் 'the' வரும்."
+ },
+ {
+  "n": 83,
+  "subject": "Communication – English",
+  "topic": "Articles – the with musical instruments",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Fill in the blank:\nShe plays ___ violin beautifully.",
+  "o_en": [
+   "the",
+   "a",
+   "an",
+   "no article"
+  ],
+  "ans": "A",
+  "exp_en": "With 'play' + a musical instrument we use 'the' (play the violin, play the veena). With games, no article is used (play cricket).",
+  "exp_ta": "இசைக்கருவியை வாசிப்பதைக் குறிக்க 'the' (play the violin); விளையாட்டுகளுக்கு article இல்லை (play cricket)."
+ },
+ {
+  "n": 84,
+  "subject": "Communication – English",
+  "topic": "Determiners – few / a few",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Choose the correct determiner:\nI have ___ friends in this new city, so I often feel lonely.",
+  "o_en": [
+   "a few",
+   "few",
+   "little",
+   "a little"
+  ],
+  "ans": "B",
+  "exp_en": "'Friends' is countable, so few/a few. 'Few' means hardly any (negative sense), which matches 'feel lonely'. 'A few' means some (positive sense). Little/a little go with uncountable nouns.",
+  "exp_ta": "'friends' எண்ணக்கூடியது – few/a few. 'few' = கிட்டத்தட்ட இல்லை (எதிர்மறைப் பொருள்) – 'தனிமை' என்பதற்குப் பொருந்தும். little/a little எண்ண இயலாத பெயர்களுக்கு."
+ },
+ {
+  "n": 85,
+  "subject": "Communication – English",
+  "topic": "Subject–verb agreement – each",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Fill in the blank:\nEach of the students ___ given a book.",
+  "o_en": [
+   "are",
+   "were",
+   "have",
+   "was"
+  ],
+  "ans": "D",
+  "exp_en": "'Each of + plural noun' takes a singular verb, because the subject is 'each'. So 'Each of the students was given a book.'",
+  "exp_ta": "'Each of + பன்மைப் பெயர்' வந்தாலும் எழுவாய் 'each' என்பதால் ஒருமை வினை – 'was'."
+ },
+ {
+  "n": 86,
+  "subject": "Communication – English",
+  "topic": "Articles – error-free sentence",
+  "diff": "M",
+  "type": "analytical",
+  "q_en": "Choose the grammatically correct sentence.",
+  "o_en": [
+   "He is an European.",
+   "She is an university student.",
+   "He waited for an hour.",
+   "It was a honour to meet you."
+  ],
+  "ans": "C",
+  "exp_en": "'Hour' begins with a vowel sound (silent h), so 'an hour' is correct. 'European' and 'university' begin with a 'yu' sound, so they take 'a'; 'honour' has a silent h, so it takes 'an'.",
+  "exp_ta": "'hour' – h ஒலிக்காது, எனவே 'an hour' சரி. 'European', 'university' 'யு' ஒலியில் தொடங்குவதால் 'a'; 'honour' – h ஒலிக்காததால் 'an'."
+ },
+ {
+  "n": 87,
+  "subject": "Communication – English",
+  "topic": "Articles with abbreviations",
+  "diff": "M",
+  "type": "factual",
+  "q_en": "Fill in the blank:\nMy uncle is ___ MLA.",
+  "o_en": [
+   "an",
+   "a",
+   "the",
+   "no article"
+  ],
+  "ans": "A",
+  "exp_en": "'MLA' is read letter by letter, and 'M' is pronounced 'em' – a vowel sound. So 'an MLA' (similarly an MBA, an SI, but a UNESCO officer).",
+  "exp_ta": "'MLA' எழுத்து எழுத்தாக வாசிக்கப்படுகிறது; 'M' = 'எம்' – உயிர் ஒலி. எனவே 'an MLA' (அதேபோல் an SI)."
+ },
+ {
+  "n": 88,
+  "subject": "Communication – English",
+  "topic": "Tenses – present perfect continuous",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Fill in the blank:\nShe ___ in Chennai since 2020.",
+  "o_en": [
+   "is living",
+   "lives",
+   "has been living",
+   "was living"
+  ],
+  "ans": "C",
+  "exp_en": "An action that began in the past and is still continuing, with 'since' + point of time, takes the present perfect continuous: 'has been living'.",
+  "exp_ta": "கடந்த காலத்தில் தொடங்கி இன்னும் தொடரும் செயல் + 'since' – present perfect continuous: 'has been living'."
+ },
+ {
+  "n": 89,
+  "subject": "Communication – English",
+  "topic": "Synonyms",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "Choose the word nearest in meaning to 'DILIGENT'.",
+  "o_en": [
+   "Lazy",
+   "Hardworking",
+   "Careless",
+   "Clever"
+  ],
+  "ans": "B",
+  "exp_en": "Diligent = showing steady care and effort, i.e. hardworking. 'Lazy' and 'careless' are its opposites.",
+  "exp_ta": "Diligent = விடாமுயற்சியுடைய, கடின உழைப்பாளி. Lazy, careless – எதிர்ச்சொற்கள்."
+ },
+ {
+  "n": 90,
+  "subject": "Communication – English",
+  "topic": "Idioms",
+  "diff": "E",
+  "type": "factual",
+  "q_en": "What is the meaning of the idiom 'a piece of cake'?",
+  "o_en": [
+   "A delicious food",
+   "A small reward",
+   "A difficult job",
+   "A very easy task"
+  ],
+  "ans": "D",
+  "exp_en": "'A piece of cake' means something very easy to do, e.g. 'The first question was a piece of cake.'",
+  "exp_ta": "'A piece of cake' = மிக எளிதான செயல்."
+ },
+ {
+  "n": 91,
+  "subject": "Communication – Tamil",
+  "topic": "பிரித்து எழுதுதல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'பூங்கொடி' – பிரித்து எழுதுக.",
+  "o_ta": [
+   "பூ + கொடி",
+   "பூங் + கொடி",
+   "பூம் + கொடி",
+   "பூங்கு + ஒடி"
+  ],
+  "ans": "A",
+  "exp_ta": "பூ + கொடி → பூங்கொடி. 'பூ' என்ற நிலைமொழியின் முன் வல்லினம் (க) வரும்போது அதன் இனமெல்லெழுத்தான 'ங்' தோன்றியது (பூப்பெயர் முன் இனமென்மையும் தோன்றும்).",
+  "exp_en": "poo + kodi → poongkodi: before a hard consonant, the nasal of the same class (ng) is inserted after 'poo' (flower)."
+ },
+ {
+  "n": 92,
+  "subject": "Communication – Tamil",
+  "topic": "எதிர்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'உயர்வு' என்ற சொல்லின் எதிர்ச்சொல் எது?",
+  "o_ta": [
+   "மேன்மை",
+   "சிறப்பு",
+   "தாழ்வு",
+   "பெருமை"
+  ],
+  "ans": "C",
+  "exp_ta": "உயர்வு × தாழ்வு. மேன்மை, சிறப்பு, பெருமை ஆகியவை உயர்வுக்கு ஒத்த பொருளுடைய சொற்கள்.",
+  "exp_en": "The antonym of uyarvu (rise/high) is thāzhvu (low). The other options are near-synonyms."
+ },
+ {
+  "n": 93,
+  "subject": "Communication – Tamil",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'Evidence' என்ற ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச் சொல் எது?",
+  "o_ta": [
+   "தீர்ப்பு",
+   "வழக்கு",
+   "குற்றம்",
+   "சான்று"
+  ],
+  "ans": "D",
+  "exp_ta": "Evidence – சான்று. Judgement – தீர்ப்பு; Case – வழக்கு; Crime/Offence – குற்றம்.",
+  "exp_en": "Evidence – சான்று. The others: judgement, case, crime."
+ },
+ {
+  "n": 94,
+  "subject": "Communication – Tamil",
+  "topic": "வாக்கிய வகைகள்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "'அடடா! என்ன அழகான காட்சி!' – இது எவ்வகை வாக்கியம்?",
+  "o_ta": [
+   "செய்தி வாக்கியம்",
+   "உணர்ச்சி வாக்கியம்",
+   "வினா வாக்கியம்",
+   "கட்டளை வாக்கியம்"
+  ],
+  "ans": "B",
+  "exp_ta": "வியப்பு, மகிழ்ச்சி போன்ற உணர்வுகளை வெளிப்படுத்துவதால் இது உணர்ச்சி வாக்கியம்; 'அடடா!' என்ற வியப்பிடைச்சொல்லும் வியப்புக்குறியும் இதைக் காட்டுகின்றன.",
+  "exp_en": "It expresses wonder, so it is an exclamatory (unarchi) sentence."
+ },
+ {
+  "n": 95,
+  "subject": "Communication – Tamil",
+  "topic": "பிழை திருத்தம் – ஒருமை பன்மை",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பிழையற்ற தொடரைத் தேர்ந்தெடு.",
+  "o_ta": [
+   "மாணவர்கள் பள்ளிக்குச் சென்றான்.",
+   "மாணவன் பள்ளிக்குச் சென்றனர்.",
+   "மாணவர்கள் பள்ளிக்குச் சென்றது.",
+   "மாணவர்கள் பள்ளிக்குச் சென்றனர்."
+  ],
+  "ans": "D",
+  "exp_ta": "பன்மை எழுவாய் 'மாணவர்கள்' – பலர்பால் வினைமுற்று 'சென்றனர்' வர வேண்டும். 'சென்றான்' ஆண்பால் ஒருமை; 'சென்றது' அஃறிணை.",
+  "exp_en": "A plural human subject (mānavargal) needs the plural verb 'sendranar'."
+ },
+ {
+  "n": 96,
+  "subject": "Numerical Analysis",
+  "topic": "Simplification – BODMAS",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "சுருக்குக: 48 ÷ 6 × 4 + 10 − 2",
+  "q_en": "Simplify: 48 ÷ 6 × 4 + 10 − 2",
+  "o_ta": [
+   "40",
+   "24",
+   "36",
+   "56"
+  ],
+  "o_en": [
+   "40",
+   "24",
+   "36",
+   "56"
+  ],
+  "ans": "A",
+  "exp_en": "Division and multiplication from left to right first: 48 ÷ 6 = 8, 8 × 4 = 32. Then 32 + 10 − 2 = 40. (Doing 6 × 4 first gives the trap answer.)",
+  "exp_ta": "வகுத்தல், பெருக்கல் இடமிருந்து வலமாக: 48 ÷ 6 = 8; 8 × 4 = 32. பிறகு 32 + 10 − 2 = 40."
+ },
+ {
+  "n": 97,
+  "subject": "Mental Ability",
+  "topic": "Analogy – worker and workplace",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "மருத்துவர் : மருத்துவமனை :: ஆசிரியர் : ?",
+  "q_en": "Doctor : Hospital :: Teacher : ?",
+  "o_ta": [
+   "மாணவர்",
+   "புத்தகம்",
+   "பள்ளி",
+   "பாடம்"
+  ],
+  "o_en": [
+   "Student",
+   "Book",
+   "School",
+   "Lesson"
+  ],
+  "ans": "C",
+  "exp_en": "The relation is 'person – place of work'. A doctor works in a hospital; a teacher works in a school.",
+  "exp_ta": "தொடர்பு: 'நபர் – பணியிடம்'. மருத்துவர் மருத்துவமனையில், ஆசிரியர் பள்ளியில் பணியாற்றுகிறார்."
+ },
+ {
+  "n": 98,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லாப் பேனாக்களும் புத்தகங்கள். சில புத்தகங்கள் பைகள்.\nமுடிவுகள்: I. சில பேனாக்கள் பைகள். II. சில பைகள் புத்தகங்கள்.\nஎந்த முடிவு(கள்) பின்பற்றுகிறது?",
+  "q_en": "Statements: All pens are books. Some books are bags.\nConclusions: I. Some pens are bags. II. Some bags are books.\nWhich conclusion(s) follow?",
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "எதுவும் இல்லை"
+  ],
+  "o_en": [
+   "Only I",
+   "Only II",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "B",
+  "exp_en": "Venn method: the 'bags' circle may touch only the part of 'books' outside 'pens', so I is not certain. 'Some books are bags' converts to 'Some bags are books', so II follows.",
+  "exp_ta": "வென் படமுறை: 'பைகள்' வட்டம் 'பேனாக்கள்' இல்லாத புத்தகப் பகுதியை மட்டும் தொடலாம்; எனவே I உறுதியில்லை. 'சில புத்தகங்கள் பைகள்' ⇒ 'சில பைகள் புத்தகங்கள்'; எனவே II பின்பற்றும்."
+ },
+ {
+  "n": 99,
+  "subject": "Numerical Analysis",
+  "topic": "Divisibility by 11",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "பின்வருவனவற்றுள் 11-ஆல் மீதியின்றி வகுபடும் எண் எது?",
+  "q_en": "Which of the following numbers is divisible by 11?",
+  "o_ta": [
+   "4652",
+   "3724",
+   "5172",
+   "2783"
+  ],
+  "o_en": [
+   "4652",
+   "3724",
+   "5172",
+   "2783"
+  ],
+  "ans": "D",
+  "exp_en": "Rule: (sum of digits in odd places) − (sum in even places) must be 0 or a multiple of 11. For 2783: (2 + 8) − (7 + 3) = 0, so it is divisible (2783 = 11 × 253). The others give 1, −6 and 9.",
+  "exp_ta": "விதி: ஒற்றை இட இலக்கங்களின் கூட்டல் − இரட்டை இட இலக்கங்களின் கூட்டல் = 0 அல்லது 11-இன் மடங்கு. 2783: (2 + 8) − (7 + 3) = 0; எனவே வகுபடும் (11 × 253)."
+ },
+ {
+  "n": 100,
+  "subject": "Information Handling",
+  "topic": "Data table – average",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "ஒரு காவல் நிலையத்தில் பதிவான முதல் தகவல் அறிக்கைகள் (FIR) எண்ணிக்கை கீழே தரப்பட்டுள்ளது. மாதத்துக்குச் சராசரியாக எத்தனை FIR பதிவாயின?\nஜனவரி – 40, பிப்ரவரி – 55, மார்ச் – 45, ஏப்ரல் – 65, மே – 50",
+  "q_en": "The number of FIRs registered at a police station is given below. What is the average number of FIRs per month?\nJanuary – 40, February – 55, March – 45, April – 65, May – 50",
+  "o_ta": [
+   "51",
+   "50",
+   "52",
+   "55"
+  ],
+  "o_en": [
+   "51",
+   "50",
+   "52",
+   "55"
+  ],
+  "ans": "A",
+  "exp_en": "Total = 40 + 55 + 45 + 65 + 50 = 255; average = 255 ÷ 5 = 51. Quick check: deviations from 50 are −10, +5, −5, +15, 0 = +5, so the average is 50 + 5/5 = 51.",
+  "exp_ta": "மொத்தம் = 255; சராசரி = 255 ÷ 5 = 51. விரைவு முறை: 50-இலிருந்து விலக்கங்கள் −10, +5, −5, +15, 0 = +5; சராசரி = 50 + 1 = 51."
+ }
+]

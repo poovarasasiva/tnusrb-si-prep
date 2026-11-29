@@ -1,0 +1,482 @@
+[
+ {
+  "n": 21,
+  "subject": "Chemistry",
+  "topic": "Oxidation and reduction",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "CuO + H₂ → Cu + H₂O என்ற வினையில் ஆக்ஸிஜனேற்றி எது?",
+  "q_en": "In the reaction CuO + H₂ → Cu + H₂O, the oxidising agent is",
+  "o_en": [
+   "H₂",
+   "Cu",
+   "H₂O",
+   "CuO"
+  ],
+  "o_ta": [
+   "H₂",
+   "Cu",
+   "H₂O",
+   "CuO"
+  ],
+  "ans": "D",
+  "exp_en": "CuO loses oxygen (it is reduced) and in doing so oxidises H₂ to H₂O, so CuO is the oxidising agent. H₂ is oxidised and is the reducing agent.",
+  "exp_ta": "CuO ஆக்ஸிஜனை இழந்து ஒடுக்கமடைகிறது; அதே நேரம் H₂-ஐ H₂O ஆக ஆக்ஸிஜனேற்றுகிறது. எனவே CuO ஆக்ஸிஜனேற்றி; H₂ ஒடுக்கி."
+ },
+ {
+  "n": 22,
+  "subject": "Chemistry",
+  "topic": "Industrial catalysts",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "Which of the following pairs on industrial processes and their catalysts is NOT correctly matched?",
+  "q_ta": "தொழிற்சாலை முறைகள், அவற்றின் வினையூக்கிகள் தொடர்பான பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+  "o_en": [
+   "Ostwald process (nitric acid) – platinum gauze",
+   "Contact process (sulphuric acid) – vanadium pentoxide",
+   "Hydrogenation of vegetable oils – vanadium pentoxide",
+   "Haber process (ammonia) – finely divided iron"
+  ],
+  "o_ta": [
+   "ஆஸ்ட்வால்டு முறை (நைட்ரிக் அமிலம்) – பிளாட்டினம் வலை",
+   "தொடு முறை (கந்தக அமிலம்) – வனடியம் பென்டாக்சைடு",
+   "தாவர எண்ணெய்களின் ஹைட்ரஜனேற்றம் – வனடியம் பென்டாக்சைடு",
+   "ஹேபர் முறை (அம்மோனியா) – நுண்ணிய இரும்பு"
+  ],
+  "ans": "C",
+  "exp_en": "Vegetable oils are hydrogenated (to make vanaspati) using finely divided NICKEL. V₂O₅ is the catalyst of the Contact process; iron for Haber; platinum for Ostwald.",
+  "exp_ta": "தாவர எண்ணெய்களை ஹைட்ரஜனேற்ற (வனஸ்பதி தயாரிக்க) நுண்ணிய நிக்கல் வினையூக்கி. V₂O₅ தொடு முறைக்கு; இரும்பு ஹேபர் முறைக்கு; பிளாட்டினம் ஆஸ்ட்வால்டு முறைக்கு."
+ },
+ {
+  "n": 23,
+  "subject": "Chemistry",
+  "topic": "Chemical equilibrium – Le Chatelier's principle",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "N₂ + 3H₂ ⇌ 2NH₃ (வெப்ப உமிழ் வினை) – சமநிலையில் அம்மோனியா விளைச்சலை அதிகரிப்பது",
+  "q_en": "For N₂ + 3H₂ ⇌ 2NH₃ (exothermic), the equilibrium yield of ammonia is increased by",
+  "o_en": [
+   "high pressure and low temperature",
+   "high pressure and high temperature",
+   "low pressure and low temperature",
+   "low pressure and high temperature"
+  ],
+  "o_ta": [
+   "உயர் அழுத்தம், குறைந்த வெப்பநிலை",
+   "உயர் அழுத்தம், உயர் வெப்பநிலை",
+   "குறைந்த அழுத்தம், குறைந்த வெப்பநிலை",
+   "குறைந்த அழுத்தம், உயர் வெப்பநிலை"
+  ],
+  "ans": "A",
+  "exp_en": "4 moles of gas give 2 moles, so high pressure shifts the equilibrium forward; the forward reaction is exothermic, so a lower temperature favours it (Le Chatelier). Industry uses about 450 °C only to keep the rate reasonable.",
+  "exp_ta": "4 மோல் வாயு 2 மோலாக மாறுவதால் உயர் அழுத்தம் முன்னோக்கு வினையை ஆதரிக்கும்; முன்னோக்கு வினை வெப்ப உமிழ்வு என்பதால் குறைந்த வெப்பநிலை சாதகம் (லீ-சாட்லியர்). வினைவேகத்திற்காகத் தொழிற்சாலையில் சுமார் 450 °C பயன்படுகிறது."
+ },
+ {
+  "n": 24,
+  "subject": "Biology",
+  "topic": "Ecological pyramids",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "எல்லாச் சூழல் மண்டலங்களிலும் எப்போதும் நேராக (upright) இருக்கும் சூழியல் பிரமிடு எது?",
+  "q_en": "Which ecological pyramid is ALWAYS upright in every ecosystem?",
+  "o_en": [
+   "Pyramid of numbers",
+   "Pyramid of energy",
+   "Both biomass and numbers",
+   "Pyramid of biomass"
+  ],
+  "o_ta": [
+   "எண்ணிக்கைப் பிரமிடு",
+   "ஆற்றல் பிரமிடு",
+   "உயிர்த்திரள், எண்ணிக்கை இரண்டும்",
+   "உயிர்த்திரள் பிரமிடு"
+  ],
+  "ans": "B",
+  "exp_en": "Energy is lost at every trophic level, so the energy pyramid can never be inverted. The biomass pyramid is inverted in the sea (phytoplankton < zooplankton) and the number pyramid is inverted in a tree ecosystem.",
+  "exp_ta": "ஒவ்வொரு ஊட்டநிலையிலும் ஆற்றல் இழக்கப்படுவதால் ஆற்றல் பிரமிடு ஒருபோதும் தலைகீழாகாது. கடலில் உயிர்த்திரள் பிரமிடும், மர சூழல் மண்டலத்தில் எண்ணிக்கைப் பிரமிடும் தலைகீழாக இருக்கும்."
+ },
+ {
+  "n": 25,
+  "subject": "Biology",
+  "topic": "Ten per cent law",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு உணவுச் சங்கிலியில் உற்பத்தியாளர்கள் 10,000 J ஆற்றலைப் பெற்றால், லிண்டேமனின் 10% விதிப்படி மூன்றாம்நிலை நுகர்வோருக்கு (நான்காம் ஊட்டநிலை: உற்பத்தியாளர் → முதல்நிலை → இரண்டாம்நிலை → மூன்றாம்நிலை நுகர்வோர்) கிடைக்கும் ஆற்றல் எவ்வளவு?",
+  "q_en": "If producers in a food chain trap 10,000 J of energy, how much energy is available to the tertiary consumers (the fourth trophic level: producer → primary → secondary → tertiary consumer) according to Lindeman's 10% law?",
+  "o_en": [
+   "1 J",
+   "10 J",
+   "100 J",
+   "1,000 J"
+  ],
+  "o_ta": [
+   "1 J",
+   "10 J",
+   "100 J",
+   "1,000 J"
+  ],
+  "ans": "B",
+  "exp_en": "Producers 10,000 → primary 1,000 → secondary 100 → tertiary 10 J. 100 J belongs to the secondary consumers.",
+  "exp_ta": "உற்பத்தியாளர் 10,000 → முதல்நிலை 1,000 → இரண்டாம்நிலை 100 → மூன்றாம்நிலை 10 J. 100 J இரண்டாம்நிலை நுகர்வோருக்கு உரியது."
+ },
+ {
+  "n": 26,
+  "subject": "Biology",
+  "topic": "Ecology terms",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the ecological term with its meaning:\na. Pioneer species – 1. Lichens colonising bare rock\nb. Ecotone – 2. Large regional community shaped by climate\nc. Niche – 3. Functional role of a species in its habitat\nd. Biome – 4. Transition zone between two communities",
+  "q_ta": "சூழியல் சொல்லை அதன் பொருளுடன் பொருத்துக:\na. முன்னோடி இனம் – 1. வெற்றுப் பாறையில் முதலில் குடியேறும் லைக்கன்கள்\nb. சூழல் இடைமண்டலம் (Ecotone) – 2. காலநிலையால் அமையும் பெரிய பிராந்திய சமுதாயம்\nc. வாழிடப் பங்கு (Niche) – 3. வாழிடத்தில் ஓர் இனத்தின் செயல்பாட்டுப் பங்கு\nd. உயிர்ச்சூழல் மண்டலம் (Biome) – 4. இரு சமுதாயங்களுக்கு இடையிலான மாற்றுப் பகுதி",
+  "o_en": [
+   "a-1, b-4, c-3, d-2",
+   "a-4, b-1, c-2, d-3",
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-3, c-1, d-4"
+  ],
+  "o_ta": [
+   "a-1, b-4, c-3, d-2",
+   "a-4, b-1, c-2, d-3",
+   "a-3, b-1, c-4, d-2",
+   "a-2, b-3, c-1, d-4"
+  ],
+  "ans": "A",
+  "exp_en": "Lichens are the pioneers of primary succession on rock; an ecotone (e.g. mangroves between land and sea) is a transition zone; a niche is the species' functional role; a biome (e.g. tropical rainforest, desert) is a large climate-defined community.",
+  "exp_ta": "பாறையில் முதன்மை வழிமுறை வளர்ச்சியின் முன்னோடிகள் லைக்கன்கள்; ecotone – இரு சமுதாயங்களின் இடைப்பகுதி (எ.கா. அலையாத்திக் காடு); niche – இனத்தின் செயல்பாட்டுப் பங்கு; biome – காலநிலையால் வரையறுக்கப்படும் பெரிய சமுதாயம் (எ.கா. மழைக்காடு, பாலைவனம்)."
+ },
+ {
+  "n": 27,
+  "subject": "Biology",
+  "topic": "Population interactions",
+  "diff": "H",
+  "type": "factual",
+  "q_en": "Which of the following pairs on population interactions and their examples is NOT correctly matched?",
+  "q_ta": "உயிரினத் தொடர்புகள், அவற்றின் எடுத்துக்காட்டுகள் தொடர்பான பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+  "o_en": [
+   "Commensalism – orchid growing on a mango tree",
+   "Mutualism – lichen (alga + fungus)",
+   "Predation – clownfish and sea anemone",
+   "Parasitism – Cuscuta on a host plant"
+  ],
+  "o_ta": [
+   "உடன் உண்ணும் வாழ்க்கை – மாமரத்தில் வளரும் ஆர்க்கிட்",
+   "ஒருங்குயிரி வாழ்க்கை – லைக்கன் (பாசி + பூஞ்சை)",
+   "கொன்றுண்ணல் – கோமாளி மீனும் கடல் சாமந்தியும்",
+   "ஒட்டுண்ணி வாழ்க்கை – விருந்தோம்பித் தாவரத்தின் மீது கஸ்குட்டா"
+  ],
+  "ans": "C",
+  "exp_en": "The clownfish lives among the stinging tentacles of the sea anemone for protection – a mutualistic (often described as commensal) association, not predation. The other pairs are standard textbook examples.",
+  "exp_ta": "கோமாளி மீன் கடல் சாமந்தியின் கொட்டும் உணர்கொம்புகளிடையே பாதுகாப்பாக வாழ்கிறது – இது ஒருங்குயிரி/உடனுண்ணும் வாழ்க்கை, கொன்றுண்ணல் அல்ல. மற்ற இணைகள் சரியான பாடநூல் எடுத்துக்காட்டுகள்."
+ },
+ {
+  "n": 28,
+  "subject": "Biology",
+  "topic": "Biological nitrogen fixation",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. Rhizobium fixes atmospheric nitrogen in the root nodules of leguminous plants.\nII. The enzyme nitrogenase works best in an oxygen-rich environment.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ரைசோபியம் பயறுவகைத் தாவரங்களின் வேர் முடிச்சுகளில் வளிமண்டல நைட்ரஜனை நிலைநிறுத்துகிறது.\nII. நைட்ரோஜினேஸ் நொதி ஆக்ஸிஜன் மிகுந்த சூழலில் சிறப்பாகச் செயல்படும்.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "A",
+  "exp_en": "Nitrogenase is inactivated by oxygen; the pink pigment leghaemoglobin in root nodules binds oxygen to protect it. So only I is correct.",
+  "exp_ta": "நைட்ரோஜினேஸ் ஆக்ஸிஜனால் செயலிழக்கும்; வேர் முடிச்சுகளிலுள்ள இளஞ்சிவப்பு நிறமி லெக்ஹீமோகுளோபின் ஆக்ஸிஜனைப் பிணைத்து அதைக் காக்கிறது. எனவே I மட்டும் சரி."
+ },
+ {
+  "n": 29,
+  "subject": "Biology",
+  "topic": "Mendelian genetics – test cross",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "மாற்றுப்பண்பிணைவு நெட்டை பட்டாணிச் செடி (Tt), குட்டைச் செடியுடன் (tt) கலப்பு செய்யப்படுகிறது. சந்ததியில் எதிர்பார்க்கப்படும் புறத்தோற்ற விகிதம்",
+  "q_en": "A heterozygous tall pea plant (Tt) is crossed with a dwarf plant (tt). The expected phenotypic ratio of the offspring is",
+  "o_en": [
+   "1 : 2 : 1",
+   "All tall",
+   "3 tall : 1 dwarf",
+   "1 tall : 1 dwarf"
+  ],
+  "o_ta": [
+   "1 : 2 : 1",
+   "அனைத்தும் நெட்டை",
+   "3 நெட்டை : 1 குட்டை",
+   "1 நெட்டை : 1 குட்டை"
+  ],
+  "ans": "D",
+  "exp_en": "Tt × tt gives Tt and tt in equal numbers → 1 tall : 1 dwarf. This is a test cross; 3 : 1 is the result of Tt × Tt.",
+  "exp_ta": "Tt × tt → Tt, tt சம எண்ணிக்கையில் → 1 நெட்டை : 1 குட்டை (சோதனைக் கலப்பு). 3 : 1 என்பது Tt × Tt கலப்பின் விளைவு."
+ },
+ {
+  "n": 30,
+  "subject": "Biology",
+  "topic": "Human brain",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "மனித மூளையின் எந்தப் பகுதி உடல் நிலைப்பாட்டையும் சமநிலையையும் பராமரிக்கிறது?",
+  "q_en": "Which part of the human brain maintains body posture and balance?",
+  "o_en": [
+   "Medulla oblongata",
+   "Cerebrum",
+   "Hypothalamus",
+   "Cerebellum"
+  ],
+  "o_ta": [
+   "முகுளம்",
+   "பெருமூளை",
+   "ஹைப்போதலாமஸ்",
+   "சிறுமூளை"
+  ],
+  "ans": "D",
+  "exp_en": "The cerebellum coordinates voluntary movements and keeps posture and balance. The medulla controls involuntary actions such as heartbeat and breathing.",
+  "exp_ta": "சிறுமூளை இயக்கங்களை ஒருங்கிணைத்து உடல் சமநிலையைப் பேணுகிறது. முகுளம் இதயத்துடிப்பு, சுவாசம் போன்ற தன்னிச்சையற்ற செயல்களைக் கட்டுப்படுத்துகிறது."
+ },
+ {
+  "n": 31,
+  "subject": "Biology",
+  "topic": "Semi-autonomous organelles",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பசுங்கணிகத்தைத் தவிர, தனக்கென வட்ட வடிவ DNA-வும் 70S ரைபோசோம்களும் கொண்ட செல் நுண்ணுறுப்பு எது?",
+  "q_en": "Apart from the chloroplast, which cell organelle contains its own circular DNA and 70S ribosomes?",
+  "o_en": [
+   "Lysosome",
+   "Golgi apparatus",
+   "Mitochondrion",
+   "Endoplasmic reticulum"
+  ],
+  "o_ta": [
+   "லைசோசோம்",
+   "கோல்கை உறுப்புகள்",
+   "மைட்டோகாண்ட்ரியா",
+   "எண்டோபிளாச வலைப்பின்னல்"
+  ],
+  "ans": "C",
+  "exp_en": "Mitochondria and chloroplasts are semi-autonomous: they have their own DNA and prokaryote-like 70S ribosomes, which supports the endosymbiotic theory.",
+  "exp_ta": "மைட்டோகாண்ட்ரியாவும் பசுங்கணிகமும் பகுதித் தன்னாட்சி கொண்டவை: சொந்த DNA-வும் 70S ரைபோசோம்களும் உள்ளன. இது அகக்கூட்டுயிர்க் கொள்கைக்குச் சான்று."
+ },
+ {
+  "n": 32,
+  "subject": "Diet & Nutrition",
+  "topic": "Minerals and their roles",
+  "diff": "E",
+  "type": "match",
+  "q_en": "Match the mineral with its main role in the body:\na. Iodine – 1. Nerve impulses and fluid balance\nb. Iron – 2. Bones, teeth and blood clotting\nc. Calcium – 3. Formation of haemoglobin\nd. Sodium – 4. Synthesis of thyroxine",
+  "q_ta": "கனிமத்தை உடலில் அதன் முக்கியப் பணியுடன் பொருத்துக:\na. அயோடின் – 1. நரம்புத் தூண்டல், நீர்ச் சமநிலை\nb. இரும்பு – 2. எலும்பு, பல், இரத்த உறைதல்\nc. கால்சியம் – 3. ஹீமோகுளோபின் உருவாக்கம்\nd. சோடியம் – 4. தைராக்ஸின் உற்பத்தி",
+  "o_en": [
+   "a-4, b-1, c-3, d-2",
+   "a-4, b-3, c-2, d-1",
+   "a-1, b-4, c-2, d-3",
+   "a-1, b-2, c-3, d-4"
+  ],
+  "o_ta": [
+   "a-4, b-1, c-3, d-2",
+   "a-4, b-3, c-2, d-1",
+   "a-1, b-4, c-2, d-3",
+   "a-1, b-2, c-3, d-4"
+  ],
+  "ans": "B",
+  "exp_en": "Iodine is needed for thyroxine (deficiency → goitre); iron for haemoglobin (deficiency → anaemia); calcium for bones, teeth and clotting; sodium for nerve conduction and water–electrolyte balance.",
+  "exp_ta": "அயோடின் – தைராக்ஸின் (குறைபாடு → முன்கழுத்துக் கழலை); இரும்பு – ஹீமோகுளோபின் (குறைபாடு → இரத்தசோகை); கால்சியம் – எலும்பு, பல், உறைதல்; சோடியம் – நரம்புத் தூண்டல், நீர்ச் சமநிலை."
+ },
+ {
+  "n": 33,
+  "subject": "Environment",
+  "topic": "Biodiversity hotspots of India",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியாவின் பகுதிகளை உள்ளடக்கிய பல்லுயிர் வெப்பப் பகுதிகளில் (hotspots) இடம்பெறாதது எது?",
+  "q_en": "Which of the following is NOT one of the biodiversity hotspots that cover parts of India?",
+  "o_en": [
+   "Eastern Ghats",
+   "Indo-Burma",
+   "Sundaland",
+   "Western Ghats and Sri Lanka"
+  ],
+  "o_ta": [
+   "கிழக்குத் தொடர்ச்சி மலைகள்",
+   "இந்தோ-பர்மா",
+   "சுந்தாலாந்து",
+   "மேற்குத் தொடர்ச்சி மலைகள் மற்றும் இலங்கை"
+  ],
+  "ans": "A",
+  "exp_en": "India has parts of four hotspots: the Himalaya, Indo-Burma, Western Ghats–Sri Lanka and Sundaland (Nicobar Islands). The Eastern Ghats are not a recognised hotspot.",
+  "exp_ta": "இந்தியா நான்கு வெப்பப் பகுதிகளின் பகுதிகளைக் கொண்டுள்ளது: இமயமலை, இந்தோ-பர்மா, மேற்குத் தொடர்ச்சி மலை–இலங்கை, சுந்தாலாந்து (நிக்கோபார் தீவுகள்). கிழக்குத் தொடர்ச்சி மலைகள் அதில் இல்லை."
+ },
+ {
+  "n": 34,
+  "subject": "Environment",
+  "topic": "Water pollution – BOD and eutrophication",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. A LOW biochemical oxygen demand (BOD) indicates heavily polluted water.\nII. Eutrophication increases the dissolved oxygen in the deeper water of a lake.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. குறைந்த உயிர்வேதி ஆக்ஸிஜன் தேவை (BOD) அதிக மாசடைந்த நீரைக் குறிக்கும்.\nII. மிகை ஊட்டமடைதல் (Eutrophication) ஏரியின் ஆழ்நீரில் கரைந்த ஆக்ஸிஜனை அதிகரிக்கும்.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "D",
+  "exp_en": "A HIGH BOD means much organic matter for microbes to decompose, i.e. heavy pollution. In eutrophication, algal blooms die and their decomposition DEPLETES dissolved oxygen, killing fish. Both statements are wrong.",
+  "exp_ta": "அதிக BOD என்றால் சிதைக்க வேண்டிய கரிமப் பொருள் அதிகம், அதாவது அதிக மாசு. மிகை ஊட்டமடைதலில் பாசிப் பெருக்கம் மடிந்து சிதைவதால் கரைந்த ஆக்ஸிஜன் குறைந்து மீன்கள் இறக்கின்றன. இரண்டும் தவறு."
+ },
+ {
+  "n": 35,
+  "subject": "Environment",
+  "topic": "International environmental agreements",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the agreement with its focus:\na. Montreal Protocol (1987) – 1. Ozone-depleting substances\nb. Kyoto Protocol (1997) – 2. Trade in endangered wild species\nc. Ramsar Convention (1971) – 3. Wetlands of international importance\nd. CITES (1973) – 4. Binding greenhouse-gas reduction targets",
+  "q_ta": "ஒப்பந்தத்தை அதன் நோக்கத்துடன் பொருத்துக:\na. மான்ட்ரியல் நெறிமுறை (1987) – 1. ஓசோனைச் சிதைக்கும் பொருள்கள்\nb. கியோட்டோ நெறிமுறை (1997) – 2. அழியும் நிலையிலுள்ள காட்டுயிர் வணிகம்\nc. ராம்சர் உடன்படிக்கை (1971) – 3. பன்னாட்டு முக்கியத்துவம் வாய்ந்த ஈரநிலங்கள்\nd. CITES (1973) – 4. பசுமைக்குடில் வாயு குறைப்பு இலக்குகள்",
+  "o_en": [
+   "a-4, b-2, c-3, d-1",
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-2, c-1, d-4",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "o_ta": [
+   "a-4, b-2, c-3, d-1",
+   "a-1, b-4, c-3, d-2",
+   "a-3, b-2, c-1, d-4",
+   "a-2, b-4, c-1, d-3"
+  ],
+  "ans": "B",
+  "exp_en": "Montreal – phasing out CFCs and other ozone-depleting substances; Kyoto – emission targets for developed countries; Ramsar (Iran) – wetlands; CITES – international trade in endangered flora and fauna.",
+  "exp_ta": "மான்ட்ரியல் – CFC போன்ற ஓசோன் சிதைப்பான்களை ஒழித்தல்; கியோட்டோ – வளர்ந்த நாடுகளின் உமிழ்வு இலக்குகள்; ராம்சர் (ஈரான்) – ஈரநிலங்கள்; CITES – அழியும் உயிரினங்களின் பன்னாட்டு வணிகம்."
+ },
+ {
+  "n": 36,
+  "subject": "Environment",
+  "topic": "Biomagnification",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "DDT-யால் மாசடைந்த நீர்வாழ் உணவுச் சங்கிலியில் DDT செறிவு மிக அதிகமாகக் காணப்படுவது",
+  "q_en": "In an aquatic food chain contaminated with DDT, the highest concentration of DDT is found in",
+  "o_en": [
+   "phytoplankton",
+   "zooplankton",
+   "fish-eating birds",
+   "small fish"
+  ],
+  "o_ta": [
+   "தாவர மிதவை உயிரிகள்",
+   "விலங்கு மிதவை உயிரிகள்",
+   "மீன் உண்ணும் பறவைகள்",
+   "சிறு மீன்கள்"
+  ],
+  "ans": "C",
+  "exp_en": "DDT is fat-soluble and not excreted, so its concentration increases at each higher trophic level (biomagnification). Top carnivores such as fish-eating birds get the highest dose, which thins their eggshells.",
+  "exp_ta": "DDT கொழுப்பில் கரைந்து வெளியேற்றப்படாததால் ஒவ்வொரு உயர் ஊட்டநிலையிலும் அதன் செறிவு பெருகுகிறது (உயிரிப் பெருக்கம்). மீன் உண்ணும் பறவைகளில் இது மிக அதிகம்; அவற்றின் முட்டை ஓடுகள் மெலிகின்றன."
+ },
+ {
+  "n": 37,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – major ports",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. Kamarajar Port at Ennore was India's first corporatised major port.\nII. V.O. Chidambaranar Port is located in Nagapattinam district.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. எண்ணூரிலுள்ள காமராஜர் துறைமுகம் இந்தியாவின் முதல் நிறுமமாக்கப்பட்ட (corporatised) பெருந்துறைமுகம்.\nII. வ.உ.சிதம்பரனார் துறைமுகம் நாகப்பட்டினம் மாவட்டத்தில் அமைந்துள்ளது.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "A",
+  "exp_en": "Kamarajar Port Ltd (Ennore) was set up as a company and is India's first corporatised major port. V.O. Chidambaranar Port is at Thoothukudi, not Nagapattinam (Nagapattinam has only a minor port).",
+  "exp_ta": "காமராஜர் துறைமுகம் (எண்ணூர்) நிறுமமாக அமைக்கப்பட்ட இந்தியாவின் முதல் பெருந்துறைமுகம். வ.உ.சி. துறைமுகம் தூத்துக்குடியில் உள்ளது; நாகப்பட்டினத்தில் சிறு துறைமுகம் மட்டுமே."
+ },
+ {
+  "n": 38,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – tiger reserves",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the tiger reserve of Tamil Nadu with its district(s):\na. Mudumalai – 1. Virudhunagar and Theni\nb. Kalakad–Mundanthurai – 2. The Nilgiris\nc. Sathyamangalam – 3. Erode\nd. Srivilliputhur–Megamalai – 4. Tirunelveli",
+  "q_ta": "தமிழ்நாட்டின் புலிகள் காப்பகத்தை அது அமைந்த மாவட்டத்துடன் பொருத்துக:\na. முதுமலை – 1. விருதுநகர், தேனி\nb. களக்காடு–முண்டந்துறை – 2. நீலகிரி\nc. சத்தியமங்கலம் – 3. ஈரோடு\nd. ஸ்ரீவில்லிபுத்தூர்–மேகமலை – 4. திருநெல்வேலி",
+  "o_en": [
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-1, b-3, c-4, d-2",
+   "a-1, b-2, c-3, d-4"
+  ],
+  "o_ta": [
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-1, b-3, c-4, d-2",
+   "a-1, b-2, c-3, d-4"
+  ],
+  "ans": "B",
+  "exp_en": "Mudumalai – Nilgiris; Kalakad–Mundanthurai (TN's first tiger reserve, 1988) – Tirunelveli; Sathyamangalam – Erode; Srivilliputhur–Megamalai (notified 2021, TN's fifth) – Virudhunagar and Theni. Anamalai (Coimbatore–Tiruppur) is the remaining one.",
+  "exp_ta": "முதுமலை – நீலகிரி; களக்காடு–முண்டந்துறை (1988, தமிழகத்தின் முதல் புலிகள் காப்பகம்) – திருநெல்வேலி; சத்தியமங்கலம் – ஈரோடு; ஸ்ரீவில்லிபுத்தூர்–மேகமலை (2021, ஐந்தாவது) – விருதுநகர், தேனி. ஆனைமலை (கோவை–திருப்பூர்) மீதமுள்ளது."
+ },
+ {
+  "n": 39,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – biosphere reserves",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The Gulf of Mannar Biosphere Reserve was the first biosphere reserve of India.\nII. All three biosphere reserves of Tamil Nadu – Nilgiri, Gulf of Mannar and Agasthiyamalai – are in UNESCO's World Network of Biosphere Reserves.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. மன்னார் வளைகுடா உயிர்க்கோள காப்பகமே இந்தியாவின் முதல் உயிர்க்கோள காப்பகம்.\nII. தமிழ்நாட்டின் மூன்று உயிர்க்கோள காப்பகங்களும் – நீலகிரி, மன்னார் வளைகுடா, அகத்தியமலை – யுனெஸ்கோவின் உலக உயிர்க்கோள காப்பக வலையமைப்பில் உள்ளன.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "B",
+  "exp_en": "India's first biosphere reserve is the Nilgiri BR (1986), not Gulf of Mannar (1989). UNESCO added Nilgiri (2000), Gulf of Mannar (2001) and Agasthyamala (2016) to its network, so only II is correct.",
+  "exp_ta": "இந்தியாவின் முதல் உயிர்க்கோள காப்பகம் நீலகிரி (1986); மன்னார் வளைகுடா 1989. யுனெஸ்கோ வலையமைப்பில் நீலகிரி (2000), மன்னார் வளைகுடா (2001), அகத்தியமலை (2016) சேர்க்கப்பட்டுள்ளன; II மட்டும் சரி."
+ },
+ {
+  "n": 40,
+  "subject": "Geography",
+  "topic": "Tamil Nadu – Census 2011",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. According to Census 2011, Tamil Nadu's sex ratio was below 950 females per 1,000 males.\nII. According to Census 2011, Tamil Nadu's literacy rate was below the national average.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. 2011 மக்கள்தொகைக் கணக்கெடுப்பின்படி தமிழ்நாட்டின் பாலின விகிதம் 1,000 ஆண்களுக்கு 950 பெண்களுக்கும் குறைவு.\nII. 2011 கணக்கெடுப்பின்படி தமிழ்நாட்டின் எழுத்தறிவு விகிதம் தேசிய சராசரியை விடக் குறைவு.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "D",
+  "exp_en": "Census 2011: TN sex ratio = 996 (India 943) and TN literacy = 80.09% (India 74.04%). Both are ABOVE the national level, so both statements are wrong.",
+  "exp_ta": "2011 கணக்கெடுப்பு: தமிழ்நாட்டின் பாலின விகிதம் 996 (இந்தியா 943); எழுத்தறிவு 80.09% (இந்தியா 74.04%). இரண்டும் தேசிய அளவை விட அதிகம்; எனவே இரண்டு கூற்றுகளும் தவறு."
+ }
+]

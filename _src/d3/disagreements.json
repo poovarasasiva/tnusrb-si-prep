@@ -1,0 +1,342 @@
+[
+ {
+  "id": "P01-TET-42",
+  "key": "B",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Literature",
+  "topic": "இக்கால இலக்கியம் – கவிஞர்களின் சிறப்புப் பெயர்கள்",
+  "q": "Match the title with the poet: a) People's poet b) Poet of similes c) Kavikko d) Gandhian poet 1) Namakkal Kav"
+ },
+ {
+  "id": "P02-GK-9",
+  "key": "B",
+  "verifier": "C",
+  "conf": "high",
+  "note": "",
+  "subject": "History",
+  "topic": "Jainism and Buddhism",
+  "q": "Statement I: Right faith, right knowledge and right conduct are called the 'Triratna' of Buddhism. Statement I"
+ },
+ {
+  "id": "P02-GK-74",
+  "key": "C",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Misc",
+  "topic": "Books and authors",
+  "q": "Match the book with its author: a) Wings of Fire – 1) Kalki b) The Discovery of India – 2) Maulana Abul Kalam "
+ },
+ {
+  "id": "P03-TET-24",
+  "key": "A",
+  "verifier": "B",
+  "conf": "medium",
+  "note": "சொல் vs சொற்பொருள் பின்வருநிலை definitions overlap; textbook-dependent.",
+  "subject": "Tamil Grammar",
+  "topic": "அணி – பின்வருநிலை அணி",
+  "q": "When the same word recurs with the same meaning, which ani is it?"
+ },
+ {
+  "id": "P03-TET-75",
+  "key": "A",
+  "verifier": "C",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – மக்கள் கவிஞர்",
+  "q": "Who is called 'Makkal Kavignar' (the people's poet)?"
+ },
+ {
+  "id": "P03-TET-76",
+  "key": "C",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதுக்கவிதை",
+  "q": "Who wrote the new-poetry collection 'Kanneer Pookkal'?"
+ },
+ {
+  "id": "P03-TET-77",
+  "key": "A",
+  "verifier": "B",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – சிறப்புப் பெயர்கள்",
+  "q": "Match poet with title. a) Bharathiyaar – 1) Puratchikkavi b) Bharathidaasan – 2) Mahaakavi c) Naamakkal Kavign"
+ },
+ {
+  "id": "P03-TET-78",
+  "key": "B",
+  "verifier": "C",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – ஏறுதழுவுதல்",
+  "q": "Which Sangam work describes the bull-embracing sport (eruthazhuvuthal) in detail?"
+ },
+ {
+  "id": "P03-TET-79",
+  "key": "C",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – நாட்டுப்புறக் கலைகள்",
+  "q": "Which art moves leather puppets before a lamp to cast shadows on a screen?"
+ },
+ {
+  "id": "P03-TET-80",
+  "key": "A",
+  "verifier": "C",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – தமிழ்நாட்டு இயற்கை",
+  "q": "What is the state tree of Tamil Nadu?"
+ },
+ {
+  "id": "P03-TET-82",
+  "key": "B",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – அறிவியல் அறிஞர்",
+  "q": "What is the Tamil version of Abdul Kalam's 'Wings of Fire'?"
+ },
+ {
+  "id": "P03-TET-83",
+  "key": "C",
+  "verifier": "B",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – விண்வெளி அறிவியல்",
+  "q": "Which Tamil Nadu scientist was project director of Chandrayaan-1?"
+ },
+ {
+  "id": "P03-TET-84",
+  "key": "A",
+  "verifier": "C",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – கலை, பண்பாடு",
+  "q": "Who built the Big Temple at Thanjavur?"
+ },
+ {
+  "id": "P03-TET-85",
+  "key": "D",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – கலை, பண்பாடு",
+  "q": "Which Pallava king built the Shore Temple at Mamallapuram?"
+ },
+ {
+  "id": "P03-TET-86",
+  "key": "B",
+  "verifier": "D",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – தமிழ்நாட்டு இயற்கை",
+  "q": "Vedanthaangal is famous as a …"
+ },
+ {
+  "id": "P03-TET-87",
+  "key": "A",
+  "verifier": "B",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – தற்காப்புக் கலை",
+  "q": "Which Tamil martial art uses a bamboo staff?"
+ },
+ {
+  "id": "P03-TET-88",
+  "key": "B",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – விடுதலைப் போராட்டம்",
+  "q": "Who is called 'Kappalottiya Thamizhar' (the Tamil who sailed ships)?"
+ },
+ {
+  "id": "P03-TET-89",
+  "key": "A",
+  "verifier": "B",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "உரைநடை – அறிவியல் அறிஞர்",
+  "q": "Which Tamil scientist won the 1930 Nobel Prize for the Raman Effect?"
+ },
+ {
+  "id": "P03-TET-100",
+  "key": "C",
+  "verifier": "B",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Scholars",
+  "topic": "தமிழ் அறிஞர்கள் – ஜி.யு. போப்",
+  "q": "Who wished 'A Tamil student' to be written on his tomb?"
+ },
+ {
+  "id": "P05-PSY-125",
+  "key": "A",
+  "verifier": "B",
+  "conf": "high",
+  "note": "",
+  "subject": "Mental Ability",
+  "topic": "Direction sense – shadow",
+  "q": "In the morning, Kumar's shadow falls exactly to his right. Which direction is he facing?"
+ },
+ {
+  "id": "P05-TET-23",
+  "key": "C",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Grammar",
+  "topic": "அணி – பின்வருநிலை",
+  "q": "The same word repeated with the SAME meaning in a verse is …"
+ },
+ {
+  "id": "P06-TET-1",
+  "key": "C",
+  "verifier": "B",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Grammar",
+  "topic": "எழுத்து – ஐகாரக் குறுக்கம்",
+  "q": "Matra of aikarak kurukkam at the end of a word (e.g. 'malai')?"
+ },
+ {
+  "id": "P07-PSY-123",
+  "key": "C",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Information Handling",
+  "topic": "Table – average",
+  "q": "What is the average number of cases per year registered at station Q over the three years? (Table: Station | 2"
+ },
+ {
+  "id": "P07-TET-14",
+  "key": "C",
+  "verifier": "D",
+  "conf": "medium",
+  "note": "பூம்+கொடி (ம்>ங்) is grammatical; பூ+கொடி also arguable.",
+  "subject": "Tamil Grammar",
+  "topic": "புணர்ச்சி – பிரித்து எழுதுதல்",
+  "q": "Split 'பூங்கொடி'."
+ },
+ {
+  "id": "P08-GK-78",
+  "key": "C",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Misc",
+  "topic": "Emergency helpline numbers",
+  "q": "Match the helpline numbers: a. 112 – 1. Women helpline b. 1930 – 2. Ambulance c. 181 – 3. Single emergency num"
+ },
+ {
+  "id": "P08-TET-96",
+  "key": "B",
+  "verifier": "C",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "சமூகச் சீர்திருத்தம் – முத்துலட்சுமி ரெட்டி",
+  "q": "Who became the first woman Deputy President of the Madras Legislative Council?"
+ },
+ {
+  "id": "P08-TET-97",
+  "key": "C",
+  "verifier": "B",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Prose GK",
+  "topic": "விடுதலைப் போராட்டம் – வேலுநாச்சியார்",
+  "q": "Statement 1: Velu Nachiyar was the queen of Sivaganga. Statement 2: Hyder Ali helped her in the war against th"
+ },
+ {
+  "id": "P09-GK-66",
+  "key": "D",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Economy",
+  "topic": "Tamil Nadu – welfare schemes",
+  "q": "Match the Tamil Nadu scheme with its target group/purpose: a. Pudhumai Penn (Moovalur Ramamirtham Ammaiyar sch"
+ },
+ {
+  "id": "P09-TET-8",
+  "key": "B",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Grammar",
+  "topic": "சொல் – ஆகுபெயர்",
+  "q": "Match the sentences with the type of ākupeyar (metonymy): a) 'the town laughed' – 1. time b) 'he whitewashed' "
+ },
+ {
+  "id": "P09-TET-64",
+  "key": "B",
+  "verifier": "D",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Literature",
+  "topic": "அற இலக்கியம் – நாலடியார்",
+  "q": "Which work is honoured as 'Vēḷāṇ Vētam'?"
+ },
+ {
+  "id": "P10-GK-71",
+  "key": "B",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Economy",
+  "topic": "Taxation – GST Council",
+  "q": "The GST Council is constituted under which Article of the Constitution?"
+ },
+ {
+  "id": "P10-TET-46",
+  "key": "D",
+  "verifier": "B",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Literature",
+  "topic": "சங்க இலக்கியம் – புறநானூறு",
+  "q": "Who first published Purananuru in print?"
+ },
+ {
+  "id": "P10-TET-87",
+  "key": "D",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Literature",
+  "topic": "காப்பியங்கள் – கம்பராமாயணம்",
+  "q": "The name Kambar gave his Ramayana?"
+ },
+ {
+  "id": "P10-TET-99",
+  "key": "D",
+  "verifier": "A",
+  "conf": "high",
+  "note": "",
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – ஞானபீடம்",
+  "q": "Who won the Jnanpith for 'Chithirappavai'?"
+ }
+]

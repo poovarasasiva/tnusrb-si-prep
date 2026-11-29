@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Indian Polity",
+  "topic": "Constitutional vs statutory bodies",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பின்வருவனவற்றுள் அரசியலமைப்பு அமைப்பு அல்லாத, சட்டப்பூர்வ (statutory) அமைப்பு எது?",
+  "q_en": "Which of the following is a STATUTORY body and not a constitutional body?",
+  "o_en": [
+   "Union Public Service Commission",
+   "Finance Commission",
+   "Election Commission of India",
+   "National Human Rights Commission"
+  ],
+  "o_ta": [
+   "மத்தியப் பணியாளர் தேர்வாணையம்",
+   "நிதி ஆணையம்",
+   "இந்தியத் தேர்தல் ஆணையம்",
+   "தேசிய மனித உரிமைகள் ஆணையம்"
+  ],
+  "ans": "D",
+  "exp_en": "The NHRC was created by the Protection of Human Rights Act, 1993, so it is statutory. The other three are created by the Constitution (Arts 324, 280, 315).",
+  "exp_ta": "NHRC மனித உரிமைகள் பாதுகாப்புச் சட்டம் 1993 மூலம் உருவானது – சட்டப்பூர்வ அமைப்பு. மற்ற மூன்றும் அரசியலமைப்பால் உருவாக்கப்பட்டவை (324, 280, 315)."
+ },
+ {
+  "n": 62,
+  "subject": "Indian Polity",
+  "topic": "Anti-defection law",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "கட்சித் தாவல் தடை விதிகளைக் கொண்ட பத்தாவது அட்டவணை எந்தத் திருத்தத்தால் சேர்க்கப்பட்டது?",
+  "q_en": "The Tenth Schedule (anti-defection provisions) was added to the Constitution by which Amendment?",
+  "o_en": [
+   "91st Amendment, 2003",
+   "52nd Amendment, 1985",
+   "42nd Amendment, 1976",
+   "61st Amendment, 1989"
+  ],
+  "o_ta": [
+   "91ஆவது திருத்தம், 2003",
+   "52ஆவது திருத்தம், 1985",
+   "42ஆவது திருத்தம், 1976",
+   "61ஆவது திருத்தம், 1989"
+  ],
+  "ans": "B",
+  "exp_en": "The 52nd Amendment (1985) added the Tenth Schedule. The 91st Amendment (2003) later removed the 'split' exception and capped the size of ministries; the 61st lowered the voting age to 18.",
+  "exp_ta": "52ஆவது திருத்தம் (1985) பத்தாவது அட்டவணையைச் சேர்த்தது. 91ஆவது திருத்தம் (2003) 'பிளவு' விதிவிலக்கை நீக்கி அமைச்சரவை அளவை வரம்பிட்டது; 61ஆவது திருத்தம் வாக்களிக்கும் வயதை 18 ஆகக் குறைத்தது."
+ },
+ {
+  "n": 63,
+  "subject": "Indian Polity",
+  "topic": "Right to Education",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "6–14 வயதுக் குழந்தைகளுக்கான கல்வி உரிமை – உறுப்பு 21A எந்த அரசியலமைப்புத் திருத்தத்தால் சேர்க்கப்பட்டது?",
+  "q_en": "Article 21A (Right to Education for children aged 6–14 years) was inserted by which Constitutional Amendment?",
+  "o_en": [
+   "44th Amendment, 1978",
+   "93rd Amendment, 2005",
+   "73rd Amendment, 1992",
+   "86th Amendment, 2002"
+  ],
+  "o_ta": [
+   "44ஆவது திருத்தம், 1978",
+   "93ஆவது திருத்தம், 2005",
+   "73ஆவது திருத்தம், 1992",
+   "86ஆவது திருத்தம், 2002"
+  ],
+  "ans": "D",
+  "exp_en": "The 86th Amendment (2002) inserted Art. 21A, changed Art. 45 and added Fundamental Duty 51A(k). The RTE Act came into force on 1 April 2010.",
+  "exp_ta": "86ஆவது திருத்தம் (2002) உறுப்பு 21A-வைச் சேர்த்து, உறுப்பு 45-ஐ மாற்றி, அடிப்படைக் கடமை 51A(k)-வைச் சேர்த்தது. கல்வி உரிமைச் சட்டம் 1 ஏப்ரல் 2010 முதல் நடைமுறை."
+ },
+ {
+  "n": 64,
+  "subject": "Indian Polity",
+  "topic": "State Election Commission",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "ஊராட்சிகளுக்கான தேர்தலை நடத்த மாநிலத் தேர்தல் ஆணையம் அமைக்க வழிசெய்யும் உறுப்பு எது?",
+  "q_en": "Which Article provides for the State Election Commission to conduct elections to the Panchayats?",
+  "o_en": [
+   "Article 243K",
+   "Article 243ZA",
+   "Article 324",
+   "Article 243G"
+  ],
+  "o_ta": [
+   "உறுப்பு 243K",
+   "உறுப்பு 243ZA",
+   "உறுப்பு 324",
+   "உறுப்பு 243G"
+  ],
+  "ans": "A",
+  "exp_en": "Art. 243K – State Election Commission for Panchayats; Art. 243ZA applies it to municipalities; Art. 324 is the Election Commission of India; Art. 243G lists powers of Panchayats.",
+  "exp_ta": "243K – ஊராட்சிகளுக்கான மாநிலத் தேர்தல் ஆணையம்; 243ZA – நகராட்சிகளுக்கு; 324 – இந்தியத் தேர்தல் ஆணையம்; 243G – ஊராட்சிகளின் அதிகாரங்கள்."
+ },
+ {
+  "n": 65,
+  "subject": "Economy",
+  "topic": "Tamil Nadu – nutrition schemes",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The Chief Minister's Breakfast Scheme for government primary school students was launched in Madurai in September 2022.\nII. The Nutritious Noon Meal Programme was extended across Tamil Nadu in 1982 under Chief Minister M.G. Ramachandran.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. அரசுத் தொடக்கப்பள்ளி மாணவர்களுக்கான முதலமைச்சரின் காலை உணவுத் திட்டம் செப்டம்பர் 2022-ல் மதுரையில் தொடங்கப்பட்டது.\nII. சத்துணவுத் திட்டம் 1982-ல் முதலமைச்சர் எம்.ஜி.இராமச்சந்திரன் ஆட்சியில் தமிழ்நாடு முழுவதும் விரிவுபடுத்தப்பட்டது.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "C",
+  "exp_en": "The breakfast scheme was launched on 15 September 2022 at Madurai. The Puratchi Thalaivar MGR Nutritious Meal Programme began on 1 July 1982, building on the mid-day meal started under Kamaraj. Both are correct.",
+  "exp_ta": "காலை உணவுத் திட்டம் 15 செப்டம்பர் 2022 அன்று மதுரையில் தொடங்கப்பட்டது. காமராஜர் காலத்து மதிய உணவுத் திட்டத்தின் தொடர்ச்சியாக எம்.ஜி.ஆர். சத்துணவுத் திட்டம் 1 ஜூலை 1982-ல் தொடங்கியது. இரண்டும் சரி."
+ },
+ {
+  "n": 66,
+  "subject": "Economy",
+  "topic": "Tamil Nadu – welfare schemes",
+  "diff": "H",
+  "type": "match",
+  "q_en": "Match the Tamil Nadu scheme with its target group/purpose:\na. Pudhumai Penn (Moovalur Ramamirtham Ammaiyar scheme) – 1. Skill development of college students and youth\nb. Kalaignar Magalir Urimai Thogai – 2. Doorstep health care for non-communicable diseases\nc. Naan Mudhalvan – 3. Monthly assistance to women heads of families\nd. Makkalai Thedi Maruthuvam – 4. Government-school girls pursuing higher education",
+  "q_ta": "தமிழ்நாட்டுத் திட்டத்தை அதன் பயனாளி/நோக்கத்துடன் பொருத்துக:\na. புதுமைப் பெண் (மூவலூர் இராமாமிர்தம் அம்மையார் திட்டம்) – 1. கல்லூரி மாணவர், இளைஞர் திறன் மேம்பாடு\nb. கலைஞர் மகளிர் உரிமைத் தொகை – 2. தொற்றா நோய்களுக்கு வீடுதேடி மருத்துவம்\nc. நான் முதல்வன் – 3. குடும்பத் தலைவிகளுக்கு மாத உதவித்தொகை\nd. மக்களைத் தேடி மருத்துவம் – 4. உயர்கல்வி பயிலும் அரசுப் பள்ளி மாணவிகள்",
+  "o_en": [
+   "a-1, b-4, c-3, d-2",
+   "a-2, b-4, c-3, d-1",
+   "a-4, b-1, c-2, d-3",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "o_ta": [
+   "a-1, b-4, c-3, d-2",
+   "a-2, b-4, c-3, d-1",
+   "a-4, b-1, c-2, d-3",
+   "a-4, b-3, c-1, d-2"
+  ],
+  "ans": "D",
+  "exp_en": "Pudhumai Penn (2022) gives ₹1,000 a month to girls who studied Classes 6–12 in government schools while in higher education; Magalir Urimai Thogai (2023) gives ₹1,000 a month to women heads of families; Naan Mudhalvan (2022) – skilling; Makkalai Thedi Maruthuvam (2021) – home-based care for diabetes, hypertension etc.",
+  "exp_ta": "புதுமைப் பெண் (2022) – அரசுப் பள்ளியில் 6–12 படித்து உயர்கல்வி பயிலும் மாணவிகளுக்கு மாதம் ₹1,000; மகளிர் உரிமைத் தொகை (2023) – குடும்பத் தலைவிகளுக்கு மாதம் ₹1,000; நான் முதல்வன் (2022) – திறன் மேம்பாடு; மக்களைத் தேடி மருத்துவம் (2021) – நீரிழிவு, இரத்த அழுத்தம் போன்றவற்றுக்கு வீடுதேடி சிகிச்சை."
+ },
+ {
+  "n": 67,
+  "subject": "Economy",
+  "topic": "Tamil Nadu – Uzhavar Sandhai",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "1999-ல் தொடங்கப்பட்ட தமிழ்நாட்டின் உழவர் சந்தைத் திட்டத்தின் முக்கிய நோக்கம்",
+  "q_en": "The main objective of the Uzhavar Sandhai (farmers' market) scheme of Tamil Nadu, started in 1999, is",
+  "o_en": [
+   "export of farm produce through cooperatives",
+   "direct sale of produce by farmers to consumers without middlemen",
+   "crop insurance for small farmers",
+   "free supply of seeds and fertilisers"
+  ],
+  "o_ta": [
+   "கூட்டுறவுகள் மூலம் விளைபொருள் ஏற்றுமதி",
+   "இடைத்தரகர் இன்றி உழவர்கள் நேரடியாக நுகர்வோருக்கு விற்பனை செய்தல்",
+   "சிறு விவசாயிகளுக்குப் பயிர்க் காப்பீடு",
+   "விதை, உரம் இலவசமாக வழங்குதல்"
+  ],
+  "ans": "B",
+  "exp_en": "Uzhavar Sandhais let farmers sell vegetables and fruits directly to consumers at fair prices, cutting out commission agents; the first one opened in Madurai in 1999.",
+  "exp_ta": "உழவர் சந்தைகள் விவசாயிகள் காய்கறி, பழங்களை நேரடியாக நுகர்வோருக்கு நியாய விலையில் விற்க வழிசெய்கின்றன; இடைத்தரகர்கள் நீக்கப்படுகின்றனர். முதல் சந்தை 1999-ல் மதுரையில் திறக்கப்பட்டது."
+ },
+ {
+  "n": 68,
+  "subject": "Economy",
+  "topic": "RBI – monetary policy tools",
+  "diff": "H",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. Repo rate is the rate at which commercial banks lend money to the Reserve Bank of India.\nII. An increase in the Cash Reserve Ratio (CRR) reduces the lending capacity of banks.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. ரெப்போ விகிதம் என்பது வணிக வங்கிகள் இந்திய ரிசர்வ் வங்கிக்குக் கடன் தரும் வட்டி விகிதம்.\nII. ரொக்க இருப்பு விகிதத்தை (CRR) உயர்த்தினால் வங்கிகளின் கடன் வழங்கும் திறன் குறையும்.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "B",
+  "exp_en": "Repo rate is the rate at which the RBI lends to banks against government securities; the rate banks earn on money parked with the RBI is the reverse repo / SDF rate. A higher CRR locks more deposits with the RBI, so banks can lend less – only II is correct.",
+  "exp_ta": "ரெப்போ விகிதம் – ரிசர்வ் வங்கி வங்கிகளுக்குக் கடன் தரும் விகிதம்; வங்கிகள் ரிசர்வ் வங்கியில் பணம் வைக்கும் விகிதம் ரிவர்ஸ் ரெப்போ/SDF. CRR உயர்ந்தால் அதிக வைப்புத்தொகை முடங்குவதால் கடன் திறன் குறையும் – II மட்டும் சரி."
+ },
+ {
+  "n": 69,
+  "subject": "Economy",
+  "topic": "GST Council",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "மத்திய நிதியமைச்சர் தலைமையிலான GST மன்றம் அரசியலமைப்பின் எந்த உறுப்பின் கீழ் அமைக்கப்படுகிறது?",
+  "q_en": "The GST Council, chaired by the Union Finance Minister, is constituted under which Article of the Constitution?",
+  "o_en": [
+   "Article 279A",
+   "Article 280",
+   "Article 246A",
+   "Article 269A"
+  ],
+  "o_ta": [
+   "உறுப்பு 279A",
+   "உறுப்பு 280",
+   "உறுப்பு 246A",
+   "உறுப்பு 269A"
+  ],
+  "ans": "A",
+  "exp_en": "The 101st Amendment (2016) inserted Art. 279A (GST Council), Art. 246A (concurrent power to levy GST) and Art. 269A (IGST on inter-state supply). Art. 280 is the Finance Commission.",
+  "exp_ta": "101ஆவது திருத்தம் (2016) 279A (GST மன்றம்), 246A (GST விதிக்கும் இணை அதிகாரம்), 269A (மாநிலங்களுக்கிடையிலான IGST) ஆகியவற்றைச் சேர்த்தது. 280 – நிதி ஆணையம்."
+ },
+ {
+  "n": 70,
+  "subject": "Current Affairs",
+  "topic": "Nobel Prize in Literature 2025 and 2026",
+  "diff": "M",
+  "type": "statement",
+  "q_en": "Consider the following statements:\nI. The Nobel Prize in Literature 2025 was awarded to the Hungarian writer László Krasznahorkai.\nII. The Nobel Prize in Literature 2026 was awarded to the Canadian poet Anne Carson.\nWhich of the statements given above is/are correct?",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. 2025 இலக்கிய நோபல் பரிசு ஹங்கேரிய எழுத்தாளர் லாஸ்லோ க்ராஸ்னஹோர்காய்க்கு வழங்கப்பட்டது.\nII. 2026 இலக்கிய நோபல் பரிசு கனடியக் கவிஞர் ஆன் கார்சனுக்கு வழங்கப்பட்டது.\nமேற்கண்டவற்றுள் சரியான கூற்று/கூற்றுகள் எது/எவை?",
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I மற்றும் II இரண்டும்",
+   "I, II இரண்டும் இல்லை"
+  ],
+  "ans": "C",
+  "exp_en": "Both are correct. László Krasznahorkai (Hungary) won the 2025 Literature prize; Anne Carson, the Canadian poet and essayist known for her dialogue with the classical tradition, won in 2026 (announced 8 October 2026).",
+  "exp_ta": "இரண்டும் சரி. 2025 இலக்கிய நோபல் – ஹங்கேரியின் லாஸ்லோ க்ராஸ்னஹோர்காய்; 2026 – செவ்வியல் மரபுடன் உரையாடும் படைப்புகளுக்குப் பெயர்பெற்ற கனடியக் கவிஞர், கட்டுரையாளர் ஆன் கார்சன் (8 அக்டோபர் 2026 அறிவிப்பு)."
+ },
+ {
+  "n": 71,
+  "subject": "Current Affairs",
+  "topic": "VB-G RAM G Act, 2025",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "MGNREGA-வுக்குப் பதிலாக வந்த VB-G RAM G சட்டம், 2025 (விக்சித் பாரத் – ரோஜ்கார், அஜீவிகா மிஷன் (கிராமின்) உத்தரவாதம்) ஒரு கிராமப்புறக் குடும்பத்திற்கு ஆண்டுக்கு எத்தனை நாள் கூலி வேலைக்கு உத்தரவாதம் அளிக்கிறது?",
+  "q_en": "The VB-G RAM G Act, 2025 (Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin)), which replaced MGNREGA, guarantees how many days of wage employment per rural household per year?",
+  "o_en": [
+   "125 days",
+   "100 days",
+   "150 days",
+   "120 days"
+  ],
+  "o_ta": [
+   "125 நாட்கள்",
+   "100 நாட்கள்",
+   "150 நாட்கள்",
+   "120 நாட்கள்"
+  ],
+  "ans": "A",
+  "exp_en": "Passed by Parliament on 18 Dec 2025 (assent 21 Dec 2025), the VB-G RAM G Act raises the guarantee from MGNREGA's 100 days to 125 days per rural household per year, with the states sharing the cost.",
+  "exp_ta": "18 டிசம்பர் 2025-ல் நிறைவேறிய (ஒப்புதல் 21 டிசம்பர் 2025) VB-G RAM G சட்டம், MGNREGA-வின் 100 நாள் உத்தரவாதத்தை 125 நாட்களாக உயர்த்துகிறது; செலவில் மாநிலங்களும் பங்கேற்கின்றன."
+ },
+ {
+  "n": 72,
+  "subject": "Current Affairs",
+  "topic": "Nobel Prize in Physics 2026",
+  "diff": "H",
+  "type": "factual",
+  "q_ta": "IceCube நியூட்ரினோ ஆய்வகம் மூலம் உயர் ஆற்றல் வானியல் நியூட்ரினோக்களைக் கண்டறிந்ததற்காக 2026 இயற்பியல் நோபல் பரிசு பிரான்சிஸ் ஹால்சனுக்கு வழங்கப்பட்டது. IceCube எங்கு அமைந்துள்ளது?",
+  "q_en": "The 2026 Nobel Prize in Physics went to Francis Halzen for the discovery of high-energy astrophysical neutrinos with the IceCube Neutrino Observatory. Where is IceCube located?",
+  "o_en": [
+   "Kamioka mine, Japan",
+   "Under the Mediterranean Sea",
+   "Theni, Tamil Nadu",
+   "At the South Pole, Antarctica"
+  ],
+  "o_ta": [
+   "காமியோகா சுரங்கம், ஜப்பான்",
+   "மத்தியதரைக் கடலுக்கு அடியில்",
+   "தேனி, தமிழ்நாடு",
+   "அண்டார்டிகா, தென் துருவம்"
+  ],
+  "ans": "D",
+  "exp_en": "IceCube uses a cubic kilometre of Antarctic ice at the South Pole to detect neutrinos. Kamioka (Japan) hosts Super-Kamiokande, and the India-based Neutrino Observatory is proposed near Theni – both tempting distractors.",
+  "exp_ta": "IceCube தென் துருவத்தில் ஒரு கன கிலோமீட்டர் அண்டார்டிக் பனியைப் பயன்படுத்தி நியூட்ரினோக்களைக் கண்டறிகிறது. ஜப்பானின் காமியோகாவில் சூப்பர்-காமியோகாண்டே உள்ளது; இந்திய நியூட்ரினோ ஆய்வகம் தேனி அருகே முன்மொழியப்பட்டுள்ளது."
+ },
+ {
+  "n": 73,
+  "subject": "Current Affairs",
+  "topic": "Booker Prize 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'The End of Everything' நாவலுக்காக 2026 புக்கர் பரிசை (9 நவம்பர் 2026 அறிவிப்பு) வென்றவர் யார்?",
+  "q_en": "Who won the Booker Prize 2026 (announced on 9 November 2026) for the novel 'The End of Everything'?",
+  "o_en": [
+   "M. John Harrison",
+   "Samantha Harvey",
+   "David Szalay",
+   "Anne Carson"
+  ],
+  "o_ta": [
+   "எம். ஜான் ஹாரிசன்",
+   "சமந்தா ஹார்வி",
+   "டேவிட் சலாய்",
+   "ஆன் கார்சன்"
+  ],
+  "ans": "A",
+  "exp_en": "British writer M. John Harrison won the 2026 Booker Prize; at 81 he is the oldest winner and the first science-fiction writer to win it. Samantha Harvey (2024) and David Szalay (2025) are earlier winners; Anne Carson won the Nobel Prize in Literature 2026.",
+  "exp_ta": "பிரிட்டிஷ் எழுத்தாளர் எம். ஜான் ஹாரிசன் 2026 புக்கர் பரிசை வென்றார்; 81 வயதில் வென்ற மிக மூத்தவர், அறிவியல் புனைகதை எழுத்தாளராக வென்ற முதல்வர். சமந்தா ஹார்வி (2024), டேவிட் சலாய் (2025) முந்தைய வெற்றியாளர்கள்; ஆன் கார்சன் – 2026 இலக்கிய நோபல்."
+ },
+ {
+  "n": 74,
+  "subject": "Current Affairs",
+  "topic": "Winter Olympics 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மிலானோ கோர்டினா 2026 குளிர்கால ஒலிம்பிக்கில் பதக்கப் பட்டியலில் முதலிடம் பிடித்த நாடு எது?",
+  "q_en": "Which country topped the medal table at the Milano Cortina 2026 Winter Olympics?",
+  "o_en": [
+   "Germany",
+   "Norway",
+   "United States",
+   "Italy"
+  ],
+  "o_ta": [
+   "ஜெர்மனி",
+   "நார்வே",
+   "அமெரிக்கா",
+   "இத்தாலி"
+  ],
+  "ans": "B",
+  "exp_en": "Norway finished first with 18 gold and 41 medals in all; Johannes Høsflot Klæbo became the first athlete to win six golds at one Winter Games. The USA was second.",
+  "exp_ta": "நார்வே 18 தங்கம் உட்பட 41 பதக்கங்களுடன் முதலிடம்; யோஹன்னஸ் ஹோஸ்ஃப்லோட் க்லேபோ ஒரே குளிர்கால ஒலிம்பிக்கில் ஆறு தங்கம் வென்ற முதல் வீரர். அமெரிக்கா இரண்டாம் இடம்."
+ },
+ {
+  "n": 75,
+  "subject": "Misc",
+  "topic": "Emergency helpline numbers",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the helpline number with its service:\na. 112 – 1. Women helpline\nb. 1930 – 2. National cyber-crime (financial fraud) helpline\nc. 181 – 3. Emergency ambulance service\nd. 108 – 4. Single all-emergency number (ERSS)",
+  "q_ta": "உதவி எண்ணை அதன் சேவையுடன் பொருத்துக:\na. 112 – 1. மகளிர் உதவி எண்\nb. 1930 – 2. தேசிய சைபர் குற்ற (நிதி மோசடி) உதவி எண்\nc. 181 – 3. அவசர ஆம்புலன்ஸ் சேவை\nd. 108 – 4. ஒருங்கிணைந்த அவசர உதவி எண் (ERSS)",
+  "o_en": [
+   "a-2, b-3, c-1, d-4",
+   "a-3, b-2, c-4, d-1",
+   "a-4, b-2, c-1, d-3",
+   "a-1, b-3, c-4, d-2"
+  ],
+  "o_ta": [
+   "a-2, b-3, c-1, d-4",
+   "a-3, b-2, c-4, d-1",
+   "a-4, b-2, c-1, d-3",
+   "a-1, b-3, c-4, d-2"
+  ],
+  "ans": "C",
+  "exp_en": "112 – Emergency Response Support System (police, fire, health); 1930 – report online financial fraud (National Cyber Crime Reporting Portal); 181 – women helpline; 108 – emergency ambulance. (1098 is Childline.)",
+  "exp_ta": "112 – ஒருங்கிணைந்த அவசர உதவி (காவல், தீயணைப்பு, மருத்துவம்); 1930 – இணைய நிதி மோசடி புகார்; 181 – மகளிர் உதவி; 108 – அவசர ஆம்புலன்ஸ். (1098 – குழந்தைகள் உதவி.)"
+ },
+ {
+  "n": 76,
+  "subject": "Misc",
+  "topic": "Books and authors",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'சாதி ஒழிப்பு' (Annihilation of Caste, 1936) நூலை எழுதியவர் யார்?",
+  "q_en": "Who wrote 'Annihilation of Caste' (1936)?",
+  "o_en": [
+   "E.V. Ramasamy (Periyar)",
+   "Iyothee Thass",
+   "Jyotirao Phule",
+   "B.R. Ambedkar"
+  ],
+  "o_ta": [
+   "ஈ.வெ. இராமசாமி (பெரியார்)",
+   "அயோத்திதாசர்",
+   "ஜோதிராவ் பூலே",
+   "பி.ஆர். அம்பேத்கர்"
+  ],
+  "ans": "D",
+  "exp_en": "Ambedkar prepared 'Annihilation of Caste' as a speech in 1936 and published it himself when the organisers cancelled the event. Phule wrote 'Gulamgiri'; Periyar's movement published a Tamil translation, which makes him a tempting option.",
+  "exp_ta": "1936-ல் அம்பேத்கர் தயாரித்த உரை ஏற்பாட்டாளர்களால் ரத்து செய்யப்பட்டதால் அவரே அதை நூலாக வெளியிட்டார். பூலே 'குலாம்கிரி' எழுதினார்; பெரியார் இயக்கம் இதன் தமிழாக்கத்தை வெளியிட்டது."
+ },
+ {
+  "n": 77,
+  "subject": "Misc",
+  "topic": "Sports trophies",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "சந்தோஷ் கோப்பை எந்த விளையாட்டுடன் தொடர்புடையது?",
+  "q_en": "The Santosh Trophy is associated with which sport?",
+  "o_en": [
+   "Hockey",
+   "Cricket",
+   "Volleyball",
+   "Football"
+  ],
+  "o_ta": [
+   "ஹாக்கி",
+   "கிரிக்கெட்",
+   "கைப்பந்து",
+   "கால்பந்து"
+  ],
+  "ans": "D",
+  "exp_en": "The Santosh Trophy is India's national football championship for state teams. The Ranji Trophy is cricket; the Beighton Cup is hockey.",
+  "exp_ta": "சந்தோஷ் கோப்பை – மாநில அணிகளுக்கான தேசியக் கால்பந்து சாம்பியன்ஷிப். ரஞ்சி – கிரிக்கெட்; பெய்டன் கோப்பை – ஹாக்கி."
+ },
+ {
+  "n": 78,
+  "subject": "Misc",
+  "topic": "National symbols",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்தியாவின் தேசிய நீர்வாழ் விலங்கு எது?",
+  "q_en": "Which animal is India's National Aquatic Animal?",
+  "o_en": [
+   "Dugong",
+   "Gharial",
+   "Ganges river dolphin",
+   "Olive Ridley turtle"
+  ],
+  "o_ta": [
+   "கடல் பசு (ஆவுளியா)",
+   "கரியால் முதலை",
+   "கங்கை ஆற்று ஓங்கில் (டால்பின்)",
+   "ஆலிவ் ரிட்லி ஆமை"
+  ],
+  "ans": "C",
+  "exp_en": "The Ganges river dolphin was declared the National Aquatic Animal in 2009. The dugong is protected in the Gulf of Mannar and Palk Bay; the elephant is the National Heritage Animal.",
+  "exp_ta": "கங்கை ஆற்று ஓங்கில் 2009-ல் தேசிய நீர்வாழ் விலங்காக அறிவிக்கப்பட்டது. கடல் பசு மன்னார் வளைகுடா, பாக் விரிகுடாவில் பாதுகாக்கப்படுகிறது; யானை தேசிய பாரம்பரிய விலங்கு."
+ },
+ {
+  "n": 79,
+  "subject": "Misc",
+  "topic": "Important days",
+  "diff": "M",
+  "type": "match",
+  "q_en": "Match the day with its date:\na. National Voters' Day – 1. 25 January\nb. Police Commemoration Day – 2. 5 June\nc. World Environment Day – 3. 24 April\nd. National Panchayati Raj Day – 4. 21 October",
+  "q_ta": "நாளை அதன் தேதியுடன் பொருத்துக:\na. தேசிய வாக்காளர் தினம் – 1. ஜனவரி 25\nb. காவலர் நினைவு தினம் – 2. ஜூன் 5\nc. உலகச் சுற்றுச்சூழல் தினம் – 3. ஏப்ரல் 24\nd. தேசிய பஞ்சாயத்து ராஜ் தினம் – 4. அக்டோபர் 21",
+  "o_en": [
+   "a-1, b-4, c-2, d-3",
+   "a-1, b-2, c-3, d-4",
+   "a-4, b-2, c-3, d-1",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "o_ta": [
+   "a-1, b-4, c-2, d-3",
+   "a-1, b-2, c-3, d-4",
+   "a-4, b-2, c-3, d-1",
+   "a-4, b-3, c-2, d-1"
+  ],
+  "ans": "A",
+  "exp_en": "National Voters' Day (25 Jan) marks the founding of the Election Commission in 1950; Police Commemoration Day (21 Oct) honours the CRPF men killed at Hot Springs, Ladakh, in 1959; World Environment Day – 5 June; Panchayati Raj Day (24 Apr) – the 73rd Amendment came into force in 1993.",
+  "exp_ta": "வாக்காளர் தினம் (ஜன. 25) – 1950-ல் தேர்தல் ஆணையம் தொடக்கம்; காவலர் நினைவு தினம் (அக். 21) – 1959 லடாக் ஹாட் ஸ்பிரிங்ஸில் உயிர்நீத்த காவலர்கள் நினைவு; சுற்றுச்சூழல் தினம் – ஜூன் 5; பஞ்சாயத்து ராஜ் தினம் (ஏப். 24) – 73ஆவது திருத்தம் 1993-ல் நடைமுறைக்கு வந்தது."
+ },
+ {
+  "n": 80,
+  "subject": "Misc",
+  "topic": "International organisations – headquarters",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இன்டர்போலின் பொதுச் செயலகம் (தலைமையகம்) எங்கு அமைந்துள்ளது?",
+  "q_en": "Where is the General Secretariat (headquarters) of INTERPOL located?",
+  "o_en": [
+   "Geneva, Switzerland",
+   "Lyon, France",
+   "Vienna, Austria",
+   "The Hague, Netherlands"
+  ],
+  "o_ta": [
+   "ஜெனீவா, சுவிட்சர்லாந்து",
+   "லியோன், பிரான்ஸ்",
+   "வியன்னா, ஆஸ்திரியா",
+   "தி ஹேக், நெதர்லாந்து"
+  ],
+  "ans": "B",
+  "exp_en": "INTERPOL's General Secretariat is in Lyon, France; in India the CBI is its National Central Bureau. The Hague hosts Europol and the International Court of Justice.",
+  "exp_ta": "இன்டர்போல் பொதுச் செயலகம் பிரான்சின் லியோனில் உள்ளது; இந்தியாவில் CBI அதன் தேசிய மையப் பணியகம். தி ஹேக்கில் யூரோபோல், பன்னாட்டு நீதிமன்றம் உள்ளன."
+ }
+]

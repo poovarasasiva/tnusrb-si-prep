@@ -1,0 +1,440 @@
+[
+ {
+  "n": 101,
+  "subject": "Tamil",
+  "topic": "இலக்கணக் குறிப்பு – தொகைநிலைத் தொடர்",
+  "diff": "H",
+  "type": "conceptual",
+  "q_ta": "'செங்கதிர்' – இலக்கணக் குறிப்புத் தருக.",
+  "o_ta": [
+   "பண்புத்தொகை",
+   "வினைத்தொகை",
+   "உவமைத்தொகை",
+   "உம்மைத்தொகை"
+  ],
+  "ans": "A",
+  "exp_en": "Sengathir = semmai (redness, a quality) + kathir, with the quality suffix 'mai' hidden – a panbuththogai.",
+  "exp_ta": "செம்மை + கதிர்: பண்பை உணர்த்தும் 'மை' விகுதி மறைந்து நிற்பதால் பண்புத்தொகை."
+ },
+ {
+  "n": 102,
+  "subject": "Tamil",
+  "topic": "வாக்கிய வகை",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "'எவ்வளவு அழகான காட்சி!' – இது எவ்வகை வாக்கியம்?",
+  "o_ta": [
+   "செய்தி வாக்கியம்",
+   "வினா வாக்கியம்",
+   "விழைவு வாக்கியம்",
+   "உணர்ச்சி வாக்கியம்"
+  ],
+  "ans": "D",
+  "exp_en": "It expresses wonder and ends with an exclamation mark – an exclamatory sentence (unarchchi vakkiyam).",
+  "exp_ta": "வியப்பை வெளிப்படுத்தி வியப்புக்குறியுடன் முடிவதால் உணர்ச்சி வாக்கியம்."
+ },
+ {
+  "n": 103,
+  "subject": "Tamil",
+  "topic": "தன்வினை – பிறவினை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "'படித்தான்' – இதன் பிறவினை வடிவம் எது?",
+  "o_ta": [
+   "படித்தான்",
+   "படிக்கப்பட்டான்",
+   "படிப்பித்தான்",
+   "படிக்கிறான்"
+  ],
+  "ans": "C",
+  "exp_en": "A causative (piravinai) verb means making someone else do the action: padiththan → padippiththan (made someone study).",
+  "exp_ta": "பிறரைச் செய்ய வைப்பது பிறவினை: படித்தான் → படிப்பித்தான். 'படிக்கப்பட்டான்' – செயப்பாட்டுவினை."
+ },
+ {
+  "n": 104,
+  "subject": "Tamil",
+  "topic": "செய்வினை – செயப்பாட்டுவினை",
+  "diff": "H",
+  "type": "application",
+  "q_ta": "'காவலர் திருடனைப் பிடித்தார்.' – இதன் செயப்பாட்டுவினை வாக்கியம் எது?",
+  "o_ta": [
+   "காவலர் திருடனால் பிடிக்கப்பட்டார்.",
+   "திருடன் காவலரைப் பிடித்தான்.",
+   "காவலர் திருடனைப் பிடிப்பித்தார்.",
+   "காவலரால் திருடன் பிடிக்கப்பட்டான்."
+  ],
+  "ans": "D",
+  "exp_en": "In the passive the object (thirudan) becomes the subject, the doer takes '-aal', and 'pattu' is added: kavalaraal thirudan pidikkappattan.",
+  "exp_ta": "செயப்படுபொருள் (திருடன்) எழுவாயாகி, செய்பவர் 'ஆல்' உருபு பெற்று, 'படு' துணைவினை சேரும்: காவலரால் திருடன் பிடிக்கப்பட்டான்."
+ },
+ {
+  "n": 105,
+  "subject": "Tamil",
+  "topic": "மரபுத்தொடர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'கை கொடுத்தல்' – என்ற மரபுத்தொடரின் பொருள்:",
+  "o_ta": [
+   "அடித்தல்",
+   "உதவி செய்தல்",
+   "ஏமாற்றுதல்",
+   "கைவிடுதல்"
+  ],
+  "ans": "B",
+  "exp_en": "The idiom 'kai koduththal' means to help someone in need. 'Kaividuthal' (abandoning) is its opposite.",
+  "exp_ta": "'கை கொடுத்தல்' – தேவைப்படும்போது உதவுதல். 'கைவிடுதல்' அதற்கு எதிரான பொருள்."
+ },
+ {
+  "n": 106,
+  "subject": "Tamil",
+  "topic": "பிழை திருத்தம் – ஒருமை பன்மை",
+  "diff": "H",
+  "type": "application",
+  "q_ta": "பிழையற்ற தொடரைத் தேர்ந்தெடு.",
+  "o_ta": [
+   "மாணவர்கள் விளையாடினர்.",
+   "மாணவர்கள் விளையாடினான்.",
+   "மாணவன் விளையாடினர்.",
+   "மாணவர்கள் விளையாடியது."
+  ],
+  "ans": "A",
+  "exp_en": "A plural human subject (manavargal) needs the plural rational verb ending '-ar': vilaiyadinar.",
+  "exp_ta": "பன்மை உயர்திணை எழுவாய் (மாணவர்கள்) பலர்பால் வினைமுற்றைப் (விளையாடினர்) பெறும்; 'விளையாடியது' அஃறிணை."
+ },
+ {
+  "n": 107,
+  "subject": "Numerical Analysis",
+  "topic": "Simple interest",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "₹7,500-க்கு ஆண்டுக்கு 6% தனிவட்டி வீதத்தில் 4 ஆண்டுகளுக்கான வட்டி எவ்வளவு?",
+  "q_en": "What is the simple interest on ₹7,500 at 6% per annum for 4 years?",
+  "o_ta": [
+   "₹1,500",
+   "₹1,650",
+   "₹1,800",
+   "₹2,000"
+  ],
+  "o_en": [
+   "₹1,500",
+   "₹1,650",
+   "₹1,800",
+   "₹2,000"
+  ],
+  "ans": "C",
+  "exp_en": "SI = PRT/100 = 7500 × 6 × 4 / 100 = ₹1,800.",
+  "exp_ta": "தனிவட்டி = 7500 × 6 × 4 / 100 = ₹1,800."
+ },
+ {
+  "n": 108,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லாக் காவலர்களும் பயிற்சி பெற்றவர்கள். சில பயிற்சி பெற்றவர்கள் ஓட்டுநர்கள்.\nமுடிவுகள்:\nI. சில காவலர்கள் ஓட்டுநர்கள்.\nII. சில ஓட்டுநர்கள் பயிற்சி பெற்றவர்கள்.",
+  "q_en": "Statements: All constables are trained. Some trained persons are drivers.\nConclusions:\nI. Some constables are drivers.\nII. Some drivers are trained.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டுமே பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "B",
+  "exp_en": "'Some trained are drivers' converts to 'some drivers are trained' (II follows). The drivers among the trained need not be constables, so I does not follow.",
+  "exp_ta": "'சில பயிற்சி பெற்றவர்கள் ஓட்டுநர்கள்' → 'சில ஓட்டுநர்கள் பயிற்சி பெற்றவர்கள்' (II சரி). அந்த ஓட்டுநர்கள் காவலர்களாக இருக்க வேண்டியதில்லை; I பின்பற்றாது."
+ },
+ {
+  "n": 109,
+  "subject": "Mental Ability",
+  "topic": "Ranking",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "ஒரு வகுப்பில் அருண் மேலிருந்து 9-ஆவது இடத்திலும் கீழிருந்து 16-ஆவது இடத்திலும் உள்ளான். வகுப்பில் மொத்தம் எத்தனை மாணவர்கள்?",
+  "q_en": "In a class, Arun is 9th from the top and 16th from the bottom. How many students are in the class?",
+  "o_ta": [
+   "24",
+   "25",
+   "23",
+   "26"
+  ],
+  "o_en": [
+   "24",
+   "25",
+   "23",
+   "26"
+  ],
+  "ans": "A",
+  "exp_en": "Total = 9 + 16 − 1 = 24 (Arun is counted twice).",
+  "exp_ta": "மொத்தம் = 9 + 16 − 1 = 24 (அருண் இருமுறை எண்ணப்படுவதால் 1 கழி)."
+ },
+ {
+  "n": 110,
+  "subject": "Numerical Analysis",
+  "topic": "Compound interest",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "₹10,000-க்கு ஆண்டுக்கு 10% கூட்டுவட்டி (ஆண்டுதோறும் கூட்டப்படும்) வீதத்தில் 2 ஆண்டுகளுக்கான கூட்டுவட்டி எவ்வளவு?",
+  "q_en": "What is the compound interest on ₹10,000 at 10% per annum for 2 years, compounded annually?",
+  "o_ta": [
+   "₹2,000",
+   "₹2,200",
+   "₹2,010",
+   "₹2,100"
+  ],
+  "o_en": [
+   "₹2,000",
+   "₹2,200",
+   "₹2,010",
+   "₹2,100"
+  ],
+  "ans": "D",
+  "exp_en": "A = 10000 × 1.1² = ₹12,100, so CI = ₹2,100. (₹2,000 would be simple interest.)",
+  "exp_ta": "தொகை = 10000 × 1.1² = ₹12,100; கூட்டுவட்டி = ₹2,100. (₹2,000 என்பது தனிவட்டி.)"
+ },
+ {
+  "n": 111,
+  "subject": "Information Handling",
+  "topic": "Linear seating arrangement",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "R-க்கும் P-க்கும் இடையில் அமர்ந்திருப்பவர் யார்?\nP, Q, R, S, T, U என்ற ஆறு அலுவலர்கள் வடக்கு நோக்கி ஒரே வரிசையில் அமர்ந்துள்ளனர். Q இடது கோடியில் உள்ளார். R, Q-க்கு வலப்புறம் இரண்டாவது இடத்தில் உள்ளார். S வலது கோடியில் உள்ளார். P, S-க்கு உடனடி இடப்புறம் உள்ளார். U, Q-க்கு அடுத்து அமரவில்லை.",
+  "q_en": "Who sits between R and P?\nSix officers P, Q, R, S, T and U sit in a row facing north. Q sits at the left end. R sits second to the right of Q. S sits at the right end. P sits immediately to the left of S. U does not sit next to Q.",
+  "o_ta": [
+   "T",
+   "P",
+   "U",
+   "S"
+  ],
+  "o_en": [
+   "T",
+   "P",
+   "U",
+   "S"
+  ],
+  "ans": "C",
+  "exp_en": "Positions (left→right): Q1, R3, S6, P5. T and U fill 2 and 4; U is not next to Q, so U = 4, T = 2. Order: Q T R U P S. Between R and P is U.",
+  "exp_ta": "இடமிருந்து வலம்: Q-1, R-3, S-6, P-5. T, U-க்கு 2, 4; U, Q-க்கு அருகில் இல்லை எனவே U-4, T-2. வரிசை: Q T R U P S. R, P இடையே U."
+ },
+ {
+  "n": 112,
+  "subject": "Information Handling",
+  "topic": "Linear seating arrangement",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "S-க்கு இடப்புறம் மூன்றாவது இடத்தில் இருப்பவர் யார்?\nP, Q, R, S, T, U என்ற ஆறு அலுவலர்கள் வடக்கு நோக்கி ஒரே வரிசையில் அமர்ந்துள்ளனர். Q இடது கோடியில் உள்ளார். R, Q-க்கு வலப்புறம் இரண்டாவது இடத்தில் உள்ளார். S வலது கோடியில் உள்ளார். P, S-க்கு உடனடி இடப்புறம் உள்ளார். U, Q-க்கு அடுத்து அமரவில்லை.",
+  "q_en": "Who sits third to the left of S?\nSix officers P, Q, R, S, T and U sit in a row facing north. Q sits at the left end. R sits second to the right of Q. S sits at the right end. P sits immediately to the left of S. U does not sit next to Q.",
+  "o_ta": [
+   "R",
+   "T",
+   "U",
+   "Q"
+  ],
+  "o_en": [
+   "R",
+   "T",
+   "U",
+   "Q"
+  ],
+  "ans": "A",
+  "exp_en": "Order Q T R U P S: S is 6th, so third to its left is position 3 = R.",
+  "exp_ta": "வரிசை Q T R U P S; S-6, அதற்கு இடப்புறம் மூன்றாவது இடம் 3 = R."
+ },
+ {
+  "n": 113,
+  "subject": "Information Handling",
+  "topic": "Linear seating arrangement",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "Q-க்கும் S-க்கும் இடையில் எத்தனை பேர் அமர்ந்துள்ளனர்?\nP, Q, R, S, T, U என்ற ஆறு அலுவலர்கள் வடக்கு நோக்கி ஒரே வரிசையில் அமர்ந்துள்ளனர். Q இடது கோடியில் உள்ளார். R, Q-க்கு வலப்புறம் இரண்டாவது இடத்தில் உள்ளார். S வலது கோடியில் உள்ளார். P, S-க்கு உடனடி இடப்புறம் உள்ளார். U, Q-க்கு அடுத்து அமரவில்லை.",
+  "q_en": "How many persons sit between Q and S?\nSix officers P, Q, R, S, T and U sit in a row facing north. Q sits at the left end. R sits second to the right of Q. S sits at the right end. P sits immediately to the left of S. U does not sit next to Q.",
+  "o_ta": [
+   "3",
+   "5",
+   "2",
+   "4"
+  ],
+  "o_en": [
+   "3",
+   "5",
+   "2",
+   "4"
+  ],
+  "ans": "D",
+  "exp_en": "Q and S occupy the two ends of a row of six, so 6 − 2 = 4 persons sit between them.",
+  "exp_ta": "ஆறு பேர் வரிசையின் இரு கோடிகளில் Q, S; இடையே 6 − 2 = 4 பேர்."
+ },
+ {
+  "n": 114,
+  "subject": "Mental Ability",
+  "topic": "Position in a row",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "30 பேர் கொண்ட ஒரு வரிசையில் மீனா இடமிருந்து 12-ஆவது இடத்தில் உள்ளாள். வலமிருந்து அவளது இடம் என்ன?",
+  "q_en": "In a row of 30 people, Meena is 12th from the left. What is her position from the right?",
+  "o_ta": [
+   "18",
+   "19",
+   "20",
+   "17"
+  ],
+  "o_en": [
+   "18",
+   "19",
+   "20",
+   "17"
+  ],
+  "ans": "B",
+  "exp_en": "Position from right = 30 − 12 + 1 = 19.",
+  "exp_ta": "வலமிருந்து இடம் = 30 − 12 + 1 = 19."
+ },
+ {
+  "n": 115,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – negative",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எந்தக் கோப்பும் பேனா அல்ல. எல்லாப் பேனாக்களும் கிளிப்புகள்.\nமுடிவுகள்:\nI. சில கிளிப்புகள் கோப்புகள் அல்ல.\nII. எந்தக் கிளிப்பும் கோப்பு அல்ல.",
+  "q_en": "Statements: No file is a pen. All pens are clips.\nConclusions:\nI. Some clips are not files.\nII. No clip is a file.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டுமே பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "A",
+  "exp_en": "The clips that are pens cannot be files, so 'some clips are not files' is certain (I). Other clips may or may not be files, so II is not certain.",
+  "exp_ta": "பேனாக்களாக உள்ள கிளிப்புகள் கோப்புகள் ஆக முடியாது; எனவே I உறுதி. மற்ற கிளிப்புகள் கோப்புகளாக இருக்கலாம்; II உறுதியல்ல."
+ },
+ {
+  "n": 116,
+  "subject": "Numerical Analysis",
+  "topic": "CI – SI difference",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "₹8,000-க்கு ஆண்டுக்கு 5% வீதத்தில் 2 ஆண்டுகளுக்கான கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வேறுபாடு எவ்வளவு?",
+  "q_en": "What is the difference between compound interest and simple interest on ₹8,000 at 5% per annum for 2 years?",
+  "o_ta": [
+   "₹10",
+   "₹40",
+   "₹20",
+   "₹25"
+  ],
+  "o_en": [
+   "₹10",
+   "₹40",
+   "₹20",
+   "₹25"
+  ],
+  "ans": "C",
+  "exp_en": "For 2 years, CI − SI = P(R/100)² = 8000 × (0.05)² = ₹20. (CI = 820, SI = 800.)",
+  "exp_ta": "2 ஆண்டுகளுக்கு வேறுபாடு = P(R/100)² = 8000 × 0.0025 = ₹20. (கூ.வ = 820, த.வ = 800.)"
+ },
+ {
+  "n": 117,
+  "subject": "Mental Ability",
+  "topic": "Linear arrangement",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஐந்து பேர் வடக்கு நோக்கி ஒரு வரிசையில் உள்ளனர். நிலா இடது கோடியில் உள்ளாள். கவி, லதாவுக்கு வலப்புறமும் மோகனுக்கு இடப்புறமும் உள்ளான். ஓவியா, நிலாவுக்கும் லதாவுக்கும் இடையில் உள்ளாள். நடுவில் இருப்பவர் யார்?",
+  "q_en": "Five persons stand in a row facing north. Nila is at the left end. Kavi is to the right of Lata and to the left of Mohan. Oviya is between Nila and Lata. Who is in the middle?",
+  "o_ta": [
+   "ஓவியா",
+   "கவி",
+   "மோகன்",
+   "லதா"
+  ],
+  "o_en": [
+   "Oviya",
+   "Kavi",
+   "Mohan",
+   "Lata"
+  ],
+  "ans": "D",
+  "exp_en": "Nila is 1st. Oviya lies between Nila and Lata, and Lata < Kavi < Mohan, so the only fit is Nila, Oviya, Lata, Kavi, Mohan. Middle (3rd) = Lata.",
+  "exp_ta": "நிலா-1. ஓவியா நிலா–லதா இடையே; லதா < கவி < மோகன். எனவே நிலா, ஓவியா, லதா, கவி, மோகன். நடுவில் (3) லதா."
+ },
+ {
+  "n": 118,
+  "subject": "Logical Analysis",
+  "topic": "Ordering – statements and conclusions",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: ரவி, குமாரை விட உயரமானவன். குமார், பாலாவை விட உயரமானவன்.\nமுடிவுகள்:\nI. ரவி, பாலாவை விட உயரமானவன்.\nII. மூவரில் பாலா மிகக் குட்டையானவன்.",
+  "q_en": "Statements: Ravi is taller than Kumar. Kumar is taller than Bala.\nConclusions:\nI. Ravi is taller than Bala.\nII. Bala is the shortest of the three.",
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டுமே பின்பற்றவில்லை"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "C",
+  "exp_en": "Ravi > Kumar > Bala, so Ravi > Bala and Bala is the shortest. Both follow.",
+  "exp_ta": "ரவி > குமார் > பாலா; எனவே ரவி > பாலா, பாலா மிகக் குட்டை. இரண்டும் பின்பற்றும்."
+ },
+ {
+  "n": 119,
+  "subject": "Numerical Analysis",
+  "topic": "SI – rate for doubling",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு தொகை தனிவட்டியில் 8 ஆண்டுகளில் இருமடங்காகிறது. ஆண்டு வட்டி வீதம் என்ன?",
+  "q_en": "A sum doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+  "o_ta": [
+   "10%",
+   "12.5%",
+   "8%",
+   "15%"
+  ],
+  "o_en": [
+   "10%",
+   "12.5%",
+   "8%",
+   "15%"
+  ],
+  "ans": "B",
+  "exp_en": "Doubling means SI = P in 8 years: R = 100/8 = 12.5% per annum.",
+  "exp_ta": "இருமடங்கு என்றால் 8 ஆண்டில் வட்டி = அசல்; R = 100/8 = 12.5%."
+ },
+ {
+  "n": 120,
+  "subject": "Information Handling",
+  "topic": "Table – cases registered",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "2024-இல் நான்கு நிலையங்களிலும் பதிவான மொத்த வழக்குகள் எத்தனை?\nநான்கு காவல் நிலையங்களில் பதிவான வழக்குகள்:\nநிலையம் | 2023 | 2024 | 2025\nவடக்கு | 120 | 150 | 180\nதெற்கு | 180 | 180 | 210\nகிழக்கு | 90 | 120 | 150\nமேற்கு | 160 | 160 | 140",
+  "q_en": "What is the total number of cases registered in all four stations in 2024?\nCases registered in four police stations:\nStation | 2023 | 2024 | 2025\nNorth | 120 | 150 | 180\nSouth | 180 | 180 | 210\nEast | 90 | 120 | 150\nWest | 160 | 160 | 140",
+  "o_ta": [
+   "600",
+   "620",
+   "610",
+   "590"
+  ],
+  "o_en": [
+   "600",
+   "620",
+   "610",
+   "590"
+  ],
+  "ans": "C",
+  "exp_en": "2024 total = 150 + 180 + 120 + 160 = 610.",
+  "exp_ta": "2024 மொத்தம் = 150 + 180 + 120 + 160 = 610."
+ }
+]

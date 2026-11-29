@@ -1,0 +1,14 @@
+{
+  "name": "TNUSRB SI Prep",
+  "short_name": "SI Prep",
+  "description": "TNUSRB Sub-Inspector exam preparation: study notes, mock papers, flashcards and progress tracking.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

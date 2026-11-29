@@ -1,0 +1,482 @@
+[
+ {
+  "n": 61,
+  "subject": "Geography",
+  "topic": "Natural vegetation – typical trees",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக (காடு வகை – சிறப்பு மரம்):\na. அயனமண்டலப் பசுமைமாறாக் காடுகள்\nb. அயனமண்டல இலையுதிர் காடுகள்\nc. முட்புதர்க் காடுகள்\nd. மலைக் (மிதவெப்ப) காடுகள்\n1. தேவதாரு\n2. தேக்கு\n3. கருங்காலி (எபனி)\n4. கருவேலம் (பபூல்)",
+  "q_en": "Match (Forest type – Typical tree):\na. Tropical evergreen\nb. Tropical deciduous\nc. Thorn forest\nd. Montane (temperate) forest\n1. Deodar\n2. Teak\n3. Ebony\n4. Babool (Acacia)",
+  "o_ta": [
+   "a-2, b-3, c-4, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-1, b-2, c-4, d-3"
+  ],
+  "o_en": [
+   "a-2, b-3, c-4, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-2, d-1",
+   "a-1, b-2, c-4, d-3"
+  ],
+  "ans": "B",
+  "exp_en": "Evergreen – ebony, rosewood, mahogany; deciduous – teak, sal; thorn – babool, khair; montane – deodar, pine, fir.",
+  "exp_ta": "பசுமைமாறா – கருங்காலி, ரோஸ்வுட்; இலையுதிர் – தேக்கு, சால்; முட்புதர் – கருவேலம்; மலைக் காடுகள் – தேவதாரு, பைன்."
+ },
+ {
+  "n": 62,
+  "subject": "Geography",
+  "topic": "Local winds of India",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "மே–ஜூன் மாதங்களில் வட இந்தியச் சமவெளிகளில் வீசும் வெப்பமான, வறண்ட காற்று எது?",
+  "q_en": "Which hot, dry wind blows over the plains of north India in May–June?",
+  "o_ta": [
+   "மிஸ்ட்ரல்",
+   "ஃபான்",
+   "லூ",
+   "சினூக்"
+  ],
+  "o_en": [
+   "Mistral",
+   "Foehn",
+   "Loo",
+   "Chinook"
+  ],
+  "ans": "C",
+  "exp_en": "The Loo is the hot, dry summer wind of the north Indian plains. Mistral (France), Foehn (Alps) and Chinook (Rockies) are foreign local winds.",
+  "exp_ta": "லூ – வட இந்தியச் சமவெளிகளின் கோடைகால வெப்ப வறண்ட காற்று. மிஸ்ட்ரல் (பிரான்ஸ்), ஃபான் (ஆல்ப்ஸ்), சினூக் (ராக்கி மலை) – வெளிநாட்டுக் காற்றுகள்."
+ },
+ {
+  "n": 63,
+  "subject": "Geography",
+  "topic": "Alluvial soil – Bhangar and Khadar",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. 'காதர்' (Khadar) என்பது பழைய வண்டல் மண்.\nII. 'பாங்கர்' (Bhangar) மண்ணில் 'கங்கர்' (kankar) எனும் சுண்ணாம்புக் கட்டிகள் காணப்படும்.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. 'Khadar' is the older alluvium.\nII. 'Bhangar' soil contains calcareous nodules called 'kankar'.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "B",
+  "exp_en": "Bhangar is the OLDER alluvium on higher ground and contains kankar nodules; Khadar is the newer, more fertile alluvium of the flood plains. Only II is correct.",
+  "exp_ta": "பாங்கர் – மேட்டுப்பகுதியில் உள்ள பழைய வண்டல், கங்கர் கட்டிகள் கொண்டது; காதர் – வெள்ளச் சமவெளியின் புதிய, வளமான வண்டல். II மட்டும் சரி."
+ },
+ {
+  "n": 64,
+  "subject": "Geography",
+  "topic": "Forest cover in India",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "இந்திய வன நிலை அறிக்கையின்படி (ISFR), பரப்பளவு அடிப்படையில் அதிக வனப்பரப்பைக் கொண்ட மாநிலம் எது?",
+  "q_en": "According to the India State of Forest Report (ISFR), which state has the largest forest cover by area?",
+  "o_ta": [
+   "அருணாச்சலப் பிரதேசம்",
+   "சத்தீஸ்கர்",
+   "ஒடிசா",
+   "மத்தியப் பிரதேசம்"
+  ],
+  "o_en": [
+   "Arunachal Pradesh",
+   "Chhattisgarh",
+   "Odisha",
+   "Madhya Pradesh"
+  ],
+  "ans": "D",
+  "exp_en": "Madhya Pradesh has the largest forest cover by area (followed by Arunachal Pradesh and Chhattisgarh). By percentage of geographical area, Mizoram and Lakshadweep lead.",
+  "exp_ta": "பரப்பளவில் மத்தியப் பிரதேசம் முதலிடம் (அடுத்து அருணாச்சலம், சத்தீஸ்கர்). மொத்தப் பரப்பில் சதவீத அடிப்படையில் மிசோரம், லட்சத்தீவு முன்னிலை."
+ },
+ {
+  "n": 65,
+  "subject": "Geography",
+  "topic": "Seasons – October heat",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "'அக்டோபர் வெப்பம்' (October heat) எந்தக் காலத்துடன் தொடர்புடையது?",
+  "q_en": "'October heat' is associated with which season?",
+  "o_ta": [
+   "பின்னடையும் பருவக்காற்றுக் காலம்",
+   "முன்னேறும் பருவக்காற்றுக் காலம்",
+   "குளிர்காலம்",
+   "பருவமழைக்கு முந்தைய கோடை"
+  ],
+  "o_en": [
+   "Retreating monsoon season",
+   "Advancing monsoon season",
+   "Winter season",
+   "Pre-monsoon summer"
+  ],
+  "ans": "A",
+  "exp_en": "In October–November, as the monsoon retreats, clear skies, high temperature and moist ground make the weather hot and humid – called 'October heat'.",
+  "exp_ta": "அக்டோபர்–நவம்பரில் பருவக்காற்று பின்னடையும்போது தெளிவான வானம், அதிக வெப்பம், ஈர நிலம் காரணமாக வெப்பமும் புழுக்கமும் ஏற்படுகிறது – இதுவே 'அக்டோபர் வெப்பம்'."
+ },
+ {
+  "n": 66,
+  "subject": "History",
+  "topic": "Vijayanagar – capital Hampi",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "விஜயநகரப் பேரரசின் தலைநகரான ஹம்பி எந்த ஆற்றின் கரையில் அமைந்துள்ளது?",
+  "q_en": "Hampi, the capital of the Vijayanagar Empire, lies on the banks of which river?",
+  "o_ta": [
+   "கிருஷ்ணா",
+   "காவிரி",
+   "துங்கபத்திரை",
+   "கோதாவரி"
+  ],
+  "o_en": [
+   "Krishna",
+   "Kaveri",
+   "Tungabhadra",
+   "Godavari"
+  ],
+  "ans": "C",
+  "exp_en": "Hampi stands on the southern bank of the Tungabhadra in present-day Karnataka; it is a UNESCO World Heritage Site.",
+  "exp_ta": "இன்றைய கர்நாடகாவில் துங்கபத்திரை ஆற்றின் தென்கரையில் ஹம்பி உள்ளது; இது யுனெஸ்கோ உலகப் பாரம்பரியச் சின்னம்."
+ },
+ {
+  "n": 67,
+  "subject": "History",
+  "topic": "Delhi Sultanate – Khalji dynasty",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "டெல்லியில் கில்ஜி மரபைத் தோற்றுவித்தவர் யார்?",
+  "q_en": "Who founded the Khalji dynasty at Delhi?",
+  "o_ta": [
+   "ஜலாலுதீன் கில்ஜி",
+   "அலாவுதீன் கில்ஜி",
+   "கியாசுதீன் துக்ளக்",
+   "கிசர் கான்"
+  ],
+  "o_en": [
+   "Jalaluddin Khalji",
+   "Alauddin Khalji",
+   "Ghiyasuddin Tughlaq",
+   "Khizr Khan"
+  ],
+  "ans": "A",
+  "exp_en": "Jalaluddin Firoz Khalji founded the Khalji dynasty in 1290; his nephew Alauddin killed him and took the throne in 1296. Ghiyasuddin founded the Tughlaqs; Khizr Khan the Sayyids.",
+  "exp_ta": "1290-இல் ஜலாலுதீன் ஃபிரோஸ் கில்ஜி கில்ஜி மரபைத் தோற்றுவித்தார்; 1296-இல் அவரது மருமகன் அலாவுதீன் அரியணை ஏறினார். கியாசுதீன் – துக்ளக் மரபு; கிசர் கான் – சையது மரபு."
+ },
+ {
+  "n": 68,
+  "subject": "Polity",
+  "topic": "Jurisdiction of the Supreme Court",
+  "diff": "M",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. மத்திய அரசுக்கும் மாநிலங்களுக்கும் இடையிலான பிணக்குகள் உறுப்பு 131-இன் கீழ் உச்ச நீதிமன்றத்தின் தொடக்க அதிகார வரம்பில் வருகின்றன.\nII. உறுப்பு 143-இன் கீழ் உச்ச நீதிமன்றம் வழங்கும் ஆலோசனை குடியரசுத் தலைவரைக் கட்டுப்படுத்தும்.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. Disputes between the Centre and the States fall under the original jurisdiction of the Supreme Court under Article 131.\nII. The advice given by the Supreme Court under Article 143 is binding on the President.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "A",
+  "exp_en": "Art. 131 gives the Supreme Court exclusive original jurisdiction in Centre–State and inter-State disputes. Advisory opinions under Art. 143 are NOT binding on the President.",
+  "exp_ta": "மத்திய–மாநில, மாநிலங்களுக்கிடையிலான பிணக்குகள் உறுப்பு 131-இன் கீழ் உச்ச நீதிமன்றத் தொடக்க அதிகாரத்தில் வருகின்றன. உறுப்பு 143 ஆலோசனை குடியரசுத் தலைவரைக் கட்டுப்படுத்தாது."
+ },
+ {
+  "n": 69,
+  "subject": "Polity",
+  "topic": "Public Interest Litigation",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "இந்தியாவில் பொதுநல வழக்கு (PIL) என்ற கருத்தை வளர்த்ததில் முக்கியப் பங்கு வகித்த நீதிபதி யார்?",
+  "q_en": "Which judge is chiefly associated with developing Public Interest Litigation (PIL) in India?",
+  "o_ta": [
+   "நீதிபதி எச்.ஜே. கனியா",
+   "நீதிபதி எம். பாத்திமா பீவி",
+   "நீதிபதி ஒய்.வி. சந்திரசூட்",
+   "நீதிபதி பி.என். பகவதி"
+  ],
+  "o_en": [
+   "Justice H.J. Kania",
+   "Justice M. Fathima Beevi",
+   "Justice Y.V. Chandrachud",
+   "Justice P.N. Bhagwati"
+  ],
+  "ans": "D",
+  "exp_en": "Justices P.N. Bhagwati and V.R. Krishna Iyer relaxed the rule of locus standi in the late 1970s–80s, giving rise to PIL. H.J. Kania was the first CJI; Fathima Beevi the first woman SC judge.",
+  "exp_ta": "1970–80களில் நீதிபதிகள் பி.என். பகவதி, வி.ஆர். கிருஷ்ண ஐயர் 'வழக்குத் தொடுக்கும் தகுதி' விதியைத் தளர்த்தியதால் PIL உருவானது. எச்.ஜே. கனியா – முதல் தலைமை நீதிபதி; பாத்திமா பீவி – முதல் பெண் உச்ச நீதிமன்ற நீதிபதி."
+ },
+ {
+  "n": 70,
+  "subject": "Economy",
+  "topic": "DAY-NRLM (Aajeevika)",
+  "diff": "M",
+  "type": "conceptual",
+  "q_ta": "2011-இல் தொடங்கப்பட்ட தேசிய ஊரக வாழ்வாதார இயக்கம் (DAY-NRLM / 'ஆஜீவிகா') முதன்மையாக எதன் வழியாகச் செயல்படுகிறது?",
+  "q_en": "The National Rural Livelihoods Mission (DAY-NRLM / 'Aajeevika'), launched in 2011, mainly works through:",
+  "o_ta": [
+   "ஏழைப் பெண்களின் சுய உதவிக் குழுக்கள்",
+   "கூட்டுறவு வங்கிகள் மட்டும்",
+   "பன்னாட்டு நிறுவனங்கள்",
+   "ஊராட்சி அளவிலான ஒப்பந்ததாரர்கள்"
+  ],
+  "o_en": [
+   "Self-Help Groups of poor women",
+   "Cooperative banks only",
+   "Multinational companies",
+   "Panchayat-level contractors"
+  ],
+  "ans": "A",
+  "exp_en": "NRLM (restructured from SGSY in 2011) mobilises rural poor women into Self-Help Groups and their federations, linking them to bank credit and livelihoods.",
+  "exp_ta": "SGSY-ஐ மாற்றி 2011-இல் உருவான NRLM ஊரக ஏழைப் பெண்களைச் சுய உதவிக் குழுக்களாகவும் கூட்டமைப்புகளாகவும் திரட்டி வங்கிக் கடன், வாழ்வாதாரத்துடன் இணைக்கிறது."
+ },
+ {
+  "n": 71,
+  "subject": "Economy",
+  "topic": "Poverty – plans and indices",
+  "diff": "H",
+  "type": "statement",
+  "q_ta": "பின்வரும் கூற்றுகளைக் கவனி:\nI. 'கரிபி ஹடாவோ' (வறுமையை ஒழிப்போம்) முழக்கம் ஐந்தாம் ஐந்தாண்டுத் திட்டக் காலத்துடன் தொடர்புடையது.\nII. உலகளாவிய பல்பரிமாண வறுமைக் குறியீட்டை (Global MPI) UNDP-யும் ஆக்ஸ்போர்டு OPHI-யும் இணைந்து வெளியிடுகின்றன.\nஇவற்றில் சரியானது எது?",
+  "q_en": "Consider the statements:\nI. The slogan 'Garibi Hatao' is associated with the period of the Fifth Five-Year Plan.\nII. The Global Multidimensional Poverty Index (MPI) is published jointly by UNDP and Oxford's OPHI.\nWhich is/are correct?",
+  "o_ta": [
+   "I மட்டும் சரி",
+   "II மட்டும் சரி",
+   "I, II இரண்டும் சரி",
+   "I, II இரண்டும் தவறு"
+  ],
+  "o_en": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "ans": "C",
+  "exp_en": "'Garibi Hatao' (Indira Gandhi, 1971) became the theme of the Fifth Plan (1974–79), which aimed at poverty removal. The Global MPI is produced by UNDP and the Oxford Poverty and Human Development Initiative. Both correct.",
+  "exp_ta": "இந்திரா காந்தியின் 'கரிபி ஹடாவோ' (1971) முழக்கம் வறுமை ஒழிப்பை நோக்கமாகக் கொண்ட ஐந்தாம் திட்டத்தின் (1974–79) மையக்கருத்து ஆனது. Global MPI-ஐ UNDP-யும் OPHI-யும் வெளியிடுகின்றன. இரண்டும் சரி."
+ },
+ {
+  "n": 72,
+  "subject": "Physics",
+  "topic": "Critical angle",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒளிவிலகல் எண் 1.5 உள்ள கண்ணாடி–காற்று இடைமுகத்திற்கான மாறுநிலைக் கோணம் (critical angle) ஏறத்தாழ எவ்வளவு?",
+  "q_en": "What is the approximate critical angle for a glass–air interface if the refractive index of glass is 1.5?",
+  "o_ta": [
+   "30°",
+   "41.8°",
+   "48.6°",
+   "60°"
+  ],
+  "o_en": [
+   "30°",
+   "41.8°",
+   "48.6°",
+   "60°"
+  ],
+  "ans": "B",
+  "exp_en": "sin C = 1/n = 1/1.5 = 0.667, so C ≈ 41.8°. 48.6° is the critical angle for water (n = 1.33).",
+  "exp_ta": "sin C = 1/n = 1/1.5 = 0.667; C ≈ 41.8°. 48.6° என்பது நீருக்கான (n = 1.33) மாறுநிலைக் கோணம்."
+ },
+ {
+  "n": 73,
+  "subject": "Chemistry",
+  "topic": "pH calculation",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "25 °C-இல் ஒரு கரைசலின் ஹைட்ராக்சைடு அயனிச் செறிவு [OH⁻] = 10⁻⁴ M எனில் அதன் pH என்ன?",
+  "q_en": "At 25 °C, a solution has a hydroxide ion concentration [OH⁻] = 10⁻⁴ M. What is its pH?",
+  "o_ta": [
+   "4",
+   "14",
+   "10",
+   "7"
+  ],
+  "o_en": [
+   "4",
+   "14",
+   "10",
+   "7"
+  ],
+  "ans": "C",
+  "exp_en": "pOH = −log(10⁻⁴) = 4; pH = 14 − pOH = 10 (basic). Choosing 4 confuses pOH with pH.",
+  "exp_ta": "pOH = −log(10⁻⁴) = 4; pH = 14 − 4 = 10 (காரம்). 4 என்பது pOH; pH அல்ல."
+ },
+ {
+  "n": 74,
+  "subject": "Biology",
+  "topic": "History of immunology",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "பெரியம்மைக்கு எதிரான முதல் தடுப்பூசியை உருவாக்கியவர் யார்?",
+  "q_en": "Who developed the first vaccine, against smallpox?",
+  "o_ta": [
+   "லூயி பாஸ்டர்",
+   "எட்வர்ட் ஜென்னர்",
+   "ராபர்ட் கோச்",
+   "அலெக்சாண்டர் ஃபிளெமிங்"
+  ],
+  "o_en": [
+   "Louis Pasteur",
+   "Edward Jenner",
+   "Robert Koch",
+   "Alexander Fleming"
+  ],
+  "ans": "B",
+  "exp_en": "Edward Jenner (1796) used cowpox material to protect against smallpox. Pasteur made the rabies vaccine; Koch identified the TB bacillus; Fleming discovered penicillin.",
+  "exp_ta": "எட்வர்ட் ஜென்னர் (1796) பசு அம்மைப் பொருளைக் கொண்டு பெரியம்மைக்குத் தடுப்பூசி உருவாக்கினார். பாஸ்டர் – ரேபிஸ் தடுப்பூசி; கோச் – காசநோய்க் கிருமி; ஃபிளெமிங் – பெனிசிலின்."
+ },
+ {
+  "n": 75,
+  "subject": "Diet & Nutrition",
+  "topic": "Minerals – fluoride",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "குடிநீரில் ஃபுளூரைடு அளவுக்கு மிகுதியாக இருந்தால் ஏற்படும் நோய் எது?",
+  "q_en": "Excess fluoride in drinking water causes:",
+  "o_ta": [
+   "ஃபுளூரோசிஸ்",
+   "முன்கழுத்துக் கழலை (காய்டர்)",
+   "இரத்தசோகை",
+   "ஸ்கர்வி"
+  ],
+  "o_en": [
+   "Fluorosis",
+   "Goitre",
+   "Anaemia",
+   "Scurvy"
+  ],
+  "ans": "A",
+  "exp_en": "Too much fluoride (above about 1.5 mg/L) causes dental and skeletal fluorosis. Goitre – iodine deficiency; scurvy – vitamin C deficiency.",
+  "exp_ta": "ஃபுளூரைடு மிகுதி (சுமார் 1.5 mg/L-க்கு மேல்) பல், எலும்பு ஃபுளூரோசிஸை ஏற்படுத்தும். காய்டர் – அயோடின் குறைபாடு; ஸ்கர்வி – வைட்டமின் C குறைபாடு."
+ },
+ {
+  "n": 76,
+  "subject": "Environment",
+  "topic": "Greenhouse gases – methane sources",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "நீர் தேங்கிய நெல் வயல்களும் கால்நடைகளும் எந்தப் பசுமைக்குடில் வாயுவின் முக்கிய மூலங்கள்?",
+  "q_en": "Waterlogged paddy fields and cattle are major sources of which greenhouse gas?",
+  "o_ta": [
+   "கார்பன் டை ஆக்சைடு",
+   "நைட்ரஸ் ஆக்சைடு",
+   "குளோரோஃபுளூரோ கார்பன்",
+   "மீத்தேன்"
+  ],
+  "o_en": [
+   "Carbon dioxide",
+   "Nitrous oxide",
+   "Chlorofluorocarbons",
+   "Methane"
+  ],
+  "ans": "D",
+  "exp_en": "Anaerobic bacteria in flooded paddy soils and in the rumen of cattle produce methane (CH₄). Nitrous oxide comes mainly from nitrogen fertilisers.",
+  "exp_ta": "நீர் தேங்கிய நெல் வயல் மண்ணிலும் கால்நடைகளின் இரைப்பையிலும் உள்ள காற்றில்லா பாக்டீரியாக்கள் மீத்தேனை (CH₄) உருவாக்குகின்றன. நைட்ரஸ் ஆக்சைடு முக்கியமாக நைட்ரஜன் உரங்களிலிருந்து வருகிறது."
+ },
+ {
+  "n": 77,
+  "subject": "Current Affairs",
+  "topic": "Commonwealth Games 2026",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "2026 காமன்வெல்த் விளையாட்டுப் போட்டிகள் (இந்தியா 39 பதக்கங்களுடன் 4-ஆம் இடம்) எந்த நகரில் நடைபெற்றன?",
+  "q_en": "Which city hosted the 2026 Commonwealth Games, where India finished fourth with 39 medals?",
+  "o_ta": [
+   "பர்மிங்ஹாம்",
+   "கிளாஸ்கோ",
+   "கோல்ட் கோஸ்ட்",
+   "விக்டோரியா"
+  ],
+  "o_en": [
+   "Birmingham",
+   "Glasgow",
+   "Gold Coast",
+   "Victoria"
+  ],
+  "ans": "B",
+  "exp_en": "Glasgow (Scotland) hosted the 2026 Games, which ended on 2 August 2026; India won 13 gold, 17 silver and 9 bronze. Birmingham hosted 2022 and Gold Coast 2018. (Source: Outlook India; Deccan Herald, 2–3 Aug 2026 – final medal table)",
+  "exp_ta": "2 ஆகஸ்ட் 2026-இல் நிறைவுற்ற போட்டிகளை ஸ்காட்லாந்தின் கிளாஸ்கோ நடத்தியது; இந்தியா 13 தங்கம், 17 வெள்ளி, 9 வெண்கலம் வென்றது. 2022 – பர்மிங்ஹாம்; 2018 – கோல்ட் கோஸ்ட். (ஆதாரம்: அவுட்லுக் இந்தியா; டெக்கான் ஹெரால்டு, 2–3 ஆக. 2026 – இறுதிப் பதக்கப் பட்டியல்)"
+ },
+ {
+  "n": 78,
+  "subject": "Misc",
+  "topic": "Emergency helplines",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "அவசர உதவிக்கான ஒருங்கிணைந்த நாடுதழுவிய எண் (ERSS) எது?",
+  "q_en": "What is the single pan-India emergency number under the Emergency Response Support System (ERSS)?",
+  "o_ta": [
+   "100",
+   "108",
+   "112",
+   "101"
+  ],
+  "o_en": [
+   "100",
+   "108",
+   "112",
+   "101"
+  ],
+  "ans": "C",
+  "exp_en": "112 integrates police, fire and ambulance help under ERSS. 100 was the old police number, 101 is fire, and 108 is the ambulance service.",
+  "exp_ta": "112 காவல், தீயணைப்பு, ஆம்புலன்ஸ் உதவிகளை ERSS-இன் கீழ் ஒருங்கிணைக்கிறது. 100 – பழைய காவல் எண்; 101 – தீயணைப்பு; 108 – ஆம்புலன்ஸ்."
+ },
+ {
+  "n": 79,
+  "subject": "Misc",
+  "topic": "Books and authors",
+  "diff": "M",
+  "type": "match",
+  "q_ta": "பொருத்துக (நூல் – ஆசிரியர்):\na. அக்னிச் சிறகுகள் (Wings of Fire)\nb. இந்தியாவின் கண்டுபிடிப்பு (The Discovery of India)\nc. சத்திய சோதனை (The Story of My Experiments with Truth)\nd. கீதாஞ்சலி\n1. ரவீந்திரநாத் தாகூர்\n2. மகாத்மா காந்தி\n3. ஏ.பி.ஜே. அப்துல் கலாம்\n4. ஜவஹர்லால் நேரு",
+  "q_en": "Match (Book – Author):\na. Wings of Fire\nb. The Discovery of India\nc. The Story of My Experiments with Truth\nd. Gitanjali\n1. Rabindranath Tagore\n2. Mahatma Gandhi\n3. A.P.J. Abdul Kalam\n4. Jawaharlal Nehru",
+  "o_ta": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "o_en": [
+   "a-4, b-3, c-2, d-1",
+   "a-3, b-2, c-4, d-1",
+   "a-3, b-4, c-1, d-2",
+   "a-3, b-4, c-2, d-1"
+  ],
+  "ans": "D",
+  "exp_en": "Wings of Fire – Kalam; The Discovery of India – Nehru (written in Ahmednagar Fort jail); My Experiments with Truth – Gandhi; Gitanjali – Tagore (Nobel 1913).",
+  "exp_ta": "அக்னிச் சிறகுகள் – கலாம்; இந்தியாவின் கண்டுபிடிப்பு – நேரு (அகமதுநகர் கோட்டைச் சிறையில்); சத்திய சோதனை – காந்தி; கீதாஞ்சலி – தாகூர் (நோபல் 1913)."
+ },
+ {
+  "n": 80,
+  "subject": "Misc",
+  "topic": "Sports trophies",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "'டுராண்ட் கோப்பை' (Durand Cup) எந்த விளையாட்டுடன் தொடர்புடையது?",
+  "q_en": "The Durand Cup is associated with which sport?",
+  "o_ta": [
+   "கிரிக்கெட்",
+   "ஹாக்கி",
+   "பூப்பந்து",
+   "கால்பந்து"
+  ],
+  "o_en": [
+   "Cricket",
+   "Hockey",
+   "Badminton",
+   "Football"
+  ],
+  "ans": "D",
+  "exp_en": "The Durand Cup (started 1888) is one of the oldest football tournaments in Asia. Hockey trophies include the Beighton Cup; cricket's include the Ranji Trophy.",
+  "exp_ta": "1888-இல் தொடங்கிய டுராண்ட் கோப்பை ஆசியாவின் மிகப் பழமையான கால்பந்துப் போட்டிகளில் ஒன்று. ஹாக்கி – பெய்டன் கோப்பை; கிரிக்கெட் – ரஞ்சி கோப்பை."
+ }
+]

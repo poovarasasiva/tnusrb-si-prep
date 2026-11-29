@@ -1,0 +1,482 @@
+[
+ {
+  "n": 121,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency – ages",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "வினா: இரவியின் வயது என்ன?\nI. இரவி, மணியைவிட 4 வயது மூத்தவர்.\nII. மணியின் வயது இரவியின் வயதில் பாதி.\nவினாவுக்கு விடையளிக்க எந்தத் தரவு போதுமானது?",
+  "q_en": "Question: What is Ravi's age?\nI. Ravi is 4 years older than Mani.\nII. Mani's age is half of Ravi's age.\nWhich data are sufficient to answer the question?",
+  "o_ta": [
+   "I மட்டுமே போதும்",
+   "II மட்டுமே போதும்",
+   "I, II இரண்டும் சேர்ந்தால்தான் போதும்",
+   "இரண்டும் சேர்ந்தாலும் போதாது"
+  ],
+  "o_en": [
+   "I alone is sufficient",
+   "II alone is sufficient",
+   "I and II together are needed",
+   "Even I and II together are not sufficient"
+  ],
+  "ans": "C",
+  "exp_en": "Each statement alone gives one equation with two unknowns. Together: R = M + 4 and M = R/2 → R = R/2 + 4 → R = 8 years. So both are needed.",
+  "exp_ta": "ஒவ்வொரு தரவும் தனியாக இரண்டு தெரியாதவற்றுக்கு ஒரு சமன்பாடு மட்டுமே தரும். சேர்த்தால் R = M + 4, M = R/2 → R = 8. இரண்டும் தேவை."
+ },
+ {
+  "n": 122,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency – even/odd",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "வினா: முழு எண் x ஓர் இரட்டை எண்ணா?\nI. 3x ஓர் இரட்டை எண்.\nII. x² + x ஓர் இரட்டை எண்.\nவினாவுக்கு விடையளிக்க எந்தத் தரவு போதுமானது?",
+  "q_en": "Question: Is the integer x even?\nI. 3x is even.\nII. x² + x is even.\nWhich data are sufficient to answer the question?",
+  "o_ta": [
+   "I மட்டுமே போதும்",
+   "II மட்டுமே போதும்",
+   "I அல்லது II ஏதேனும் ஒன்று தனியாகப் போதும்",
+   "I, II இரண்டும் சேர்ந்தால்தான் போதும்"
+  ],
+  "o_en": [
+   "I alone is sufficient",
+   "II alone is sufficient",
+   "Either I or II alone is sufficient",
+   "I and II together are needed"
+  ],
+  "ans": "A",
+  "exp_en": "I: 3 is odd, so 3x is even only when x is even — sufficient. II: x² + x = x(x + 1) is a product of consecutive integers and is ALWAYS even, so it tells nothing about x — not sufficient.",
+  "exp_ta": "I: 3 ஒற்றை எண்; 3x இரட்டை எனில் x இரட்டை – போதும். II: x² + x = x(x + 1) அடுத்தடுத்த எண்களின் பெருக்கல், எப்போதும் இரட்டை – x பற்றி எதுவும் கூறாது."
+ },
+ {
+  "n": 123,
+  "subject": "Mental Ability",
+  "topic": "Direction sense – distance",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "இரவி வடக்கே 5 கி.மீ நடந்து, வலப்புறம் திரும்பி 3 கி.மீ நடந்தார். மீண்டும் வலப்புறம் திரும்பி 9 கி.மீ நடந்தார். தொடக்க இடத்திலிருந்து அவர் எவ்வளவு தொலைவில், எத்திசையில் உள்ளார்?",
+  "q_en": "Ravi walks 5 km north, turns right and walks 3 km, then turns right again and walks 9 km. How far and in which direction is he from his starting point?",
+  "o_ta": [
+   "தெற்கே 4 கி.மீ",
+   "தென்கிழக்கே 5 கி.மீ",
+   "வடகிழக்கே 5 கி.மீ",
+   "தென்கிழக்கே 7 கி.மீ"
+  ],
+  "o_en": [
+   "4 km south",
+   "5 km south-east",
+   "5 km north-east",
+   "7 km south-east"
+  ],
+  "ans": "B",
+  "exp_en": "North 5 → right = east 3 → right = south 9. Net: 3 km east and 9 − 5 = 4 km south. Distance = √(3² + 4²) = 5 km, towards the south-east.",
+  "exp_ta": "வடக்கு 5 → வலம் = கிழக்கு 3 → வலம் = தெற்கு 9. நிகரம்: கிழக்கே 3, தெற்கே 4. தொலைவு = √(9 + 16) = 5 கி.மீ, தென்கிழக்கு."
+ },
+ {
+  "n": 124,
+  "subject": "Mental Ability",
+  "topic": "Direction sense – turns",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கிழக்கு நோக்கி நிற்கும் ஒருவர் கடிகாரச் சுற்றில் 90° திரும்பி, பின் கடிகார எதிர்ச்சுற்றில் 180° திரும்புகிறார். இப்போது அவர் எத்திசை நோக்கி நிற்கிறார்?",
+  "q_en": "A man facing east turns 90° clockwise and then 180° anticlockwise. Which direction is he facing now?",
+  "o_ta": [
+   "தெற்கு",
+   "கிழக்கு",
+   "மேற்கு",
+   "வடக்கு"
+  ],
+  "o_en": [
+   "South",
+   "East",
+   "West",
+   "North"
+  ],
+  "ans": "D",
+  "exp_en": "East + 90° clockwise = south; south + 180° anticlockwise = north. (Net turn = 90° anticlockwise from east = north.)",
+  "exp_ta": "கிழக்கு → கடிகாரச் சுற்றில் 90° = தெற்கு → எதிர்ச்சுற்றில் 180° = வடக்கு."
+ },
+ {
+  "n": 125,
+  "subject": "Mental Ability",
+  "topic": "Direction sense – shadow",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "காலை நேரத்தில் குமாரின் நிழல் அவருக்குச் சரியாக வலப்புறம் விழுகிறது. அவர் எத்திசை நோக்கி நிற்கிறார்?",
+  "q_en": "In the morning, Kumar's shadow falls exactly to his right. Which direction is he facing?",
+  "o_ta": [
+   "தெற்கு",
+   "வடக்கு",
+   "கிழக்கு",
+   "மேற்கு"
+  ],
+  "o_en": [
+   "South",
+   "North",
+   "East",
+   "West"
+  ],
+  "ans": "A",
+  "exp_en": "In the morning the Sun is in the east, so shadows fall to the west. If west is on his right, he is facing south (facing south, the right hand points west).",
+  "exp_ta": "காலையில் சூரியன் கிழக்கே, நிழல் மேற்கே விழும். மேற்கு வலப்புறம் எனில் அவர் தெற்கு நோக்கி நிற்கிறார்."
+ },
+ {
+  "n": 126,
+  "subject": "Mental Ability",
+  "topic": "Direction sense – relative position",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "A என்பது B-க்கு 10 மீ மேற்கே உள்ளது. C என்பது B-க்கு 10 மீ வடக்கே உள்ளது. A-ஐப் பொறுத்து C எத்திசையில் உள்ளது?",
+  "q_en": "A is 10 m west of B. C is 10 m north of B. In which direction is C with respect to A?",
+  "o_ta": [
+   "வடமேற்கு",
+   "தென்கிழக்கு",
+   "வடகிழக்கு",
+   "வடக்கு"
+  ],
+  "o_en": [
+   "North-west",
+   "South-east",
+   "North-east",
+   "North"
+  ],
+  "ans": "C",
+  "exp_en": "Take B at (0, 0): A = (−10, 0), C = (0, 10). From A, C is 10 m east and 10 m north, i.e. north-east. (A from C would be the opposite, south-west.)",
+  "exp_ta": "B = (0, 0) எனில் A = (−10, 0), C = (0, 10). A-இலிருந்து C கிழக்கே 10, வடக்கே 10 – வடகிழக்கு."
+ },
+ {
+  "n": 127,
+  "subject": "Mental Ability",
+  "topic": "Blood relations",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "ஒருவரைச் சுட்டிக்காட்டி மீனா, \"இவர் என் தாத்தாவின் ஒரே மகனின் மகன்\" என்றார். அவர் மீனாவுக்கு என்ன உறவு?",
+  "q_en": "Pointing to a man, Meena says, \"He is the son of my grandfather's only son.\" How is the man related to Meena?",
+  "o_ta": [
+   "ஒன்றுவிட்ட சகோதரர்",
+   "சகோதரர்",
+   "மாமா",
+   "தந்தை"
+  ],
+  "o_en": [
+   "Cousin",
+   "Brother",
+   "Uncle",
+   "Father"
+  ],
+  "ans": "B",
+  "exp_en": "Meena's (paternal) grandfather's only son is Meena's father. The son of Meena's father is her brother.",
+  "exp_ta": "மீனாவின் தாத்தாவின் ஒரே மகன் = மீனாவின் தந்தை; அவரின் மகன் = மீனாவின் சகோதரர்."
+ },
+ {
+  "n": 128,
+  "subject": "Mental Ability",
+  "topic": "Coded blood relations",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "P + Q என்றால் P என்பவர் Q-இன் தாய்; P × Q என்றால் P என்பவர் Q-இன் சகோதரர்; P − Q என்றால் P என்பவர் Q-இன் மனைவி. A × B + C − D எனில் A என்பவர் C-க்கு என்ன உறவு?",
+  "q_en": "P + Q means P is the mother of Q; P × Q means P is the brother of Q; P − Q means P is the wife of Q. If A × B + C − D, how is A related to C?",
+  "o_ta": [
+   "தந்தை",
+   "சகோதரர்",
+   "மாமனார்",
+   "தாய்மாமன்"
+  ],
+  "o_en": [
+   "Father",
+   "Brother",
+   "Father-in-law",
+   "Maternal uncle"
+  ],
+  "ans": "D",
+  "exp_en": "A × B: A is B's brother. B + C: B is C's mother. C − D: C is D's wife. So A is the brother of C's mother, i.e. C's maternal uncle. D is only C's husband and does not change A–C.",
+  "exp_ta": "A, B-இன் சகோதரர்; B, C-இன் தாய்; C, D-இன் மனைவி. எனவே A என்பவர் C-இன் தாயின் சகோதரர் = தாய்மாமன்."
+ },
+ {
+  "n": 129,
+  "subject": "Mental Ability",
+  "topic": "Coding – letter shift",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டு மொழியில் POLICE என்பது QPMJDF என எழுதப்படுகிறது. அதே மொழியில் THIEF எவ்வாறு எழுதப்படும்?",
+  "q_en": "In a certain code, POLICE is written as QPMJDF. How is THIEF written in that code?",
+  "o_ta": [
+   "UHJFG",
+   "SGHDE",
+   "UIJFG",
+   "UIJGF"
+  ],
+  "o_en": [
+   "UHJFG",
+   "SGHDE",
+   "UIJFG",
+   "UIJGF"
+  ],
+  "ans": "C",
+  "exp_en": "Each letter moves one step forward (P→Q, O→P, L→M …). THIEF → T+1 = U, H+1 = I, I+1 = J, E+1 = F, F+1 = G → UIJFG. SGHDE is a backward shift.",
+  "exp_ta": "ஒவ்வொரு எழுத்தும் ஓர் இடம் முன்னே (P→Q, O→P …). THIEF → UIJFG."
+ },
+ {
+  "n": 130,
+  "subject": "Mental Ability",
+  "topic": "Coding – reversal",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டில் CRIME என்பது EMIRC என எழுதப்படுகிறது. அதே குறியீட்டில் ARREST எவ்வாறு எழுதப்படும்?",
+  "q_en": "In a code, CRIME is written as EMIRC. How is ARREST written in the same code?",
+  "o_ta": [
+   "TSERRA",
+   "TSERAR",
+   "TESRRA",
+   "STERRA"
+  ],
+  "o_en": [
+   "TSERRA",
+   "TSERAR",
+   "TESRRA",
+   "STERRA"
+  ],
+  "ans": "A",
+  "exp_en": "The word is simply written in reverse order (CRIME → EMIRC). ARREST reversed: T-S-E-R-R-A → TSERRA.",
+  "exp_ta": "சொல் தலைகீழாக எழுதப்படுகிறது. ARREST → TSERRA."
+ },
+ {
+  "n": 131,
+  "subject": "Mental Ability",
+  "topic": "Coding – letter values",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டில் CAT = 24 எனில், DOG = ?",
+  "q_en": "In a code, CAT = 24. What is DOG?",
+  "o_ta": [
+   "24",
+   "25",
+   "27",
+   "26"
+  ],
+  "o_en": [
+   "24",
+   "25",
+   "27",
+   "26"
+  ],
+  "ans": "D",
+  "exp_en": "Each letter takes its alphabet position and they are added: CAT = 3 + 1 + 20 = 24. DOG = 4 + 15 + 7 = 26.",
+  "exp_ta": "எழுத்துகளின் அகர வரிசை எண்களின் கூடுதல்: CAT = 3 + 1 + 20 = 24; DOG = 4 + 15 + 7 = 26."
+ },
+ {
+  "n": 132,
+  "subject": "Mental Ability",
+  "topic": "Linear seating",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "A, B, C, D, E என்ற ஐவர் வடக்கு நோக்கி ஒரே வரிசையில் அமர்ந்துள்ளனர். C நடுவில் உள்ளார். A, C-க்கு உடனடி இடப்புறம் உள்ளார். B வலது ஓரத்தில் உள்ளார். E ஓரத்தில் இல்லை. இடது ஓரத்தில் அமர்ந்திருப்பவர் யார்?",
+  "q_en": "Five friends A, B, C, D and E sit in a row facing north. C is in the middle. A is to the immediate left of C. B is at the right end. E is not at an end. Who sits at the left end?",
+  "o_ta": [
+   "A",
+   "D",
+   "E",
+   "C"
+  ],
+  "o_en": [
+   "A",
+   "D",
+   "E",
+   "C"
+  ],
+  "ans": "B",
+  "exp_en": "Number seats 1–5 from left: C = 3, A = 2, B = 5. D and E take seats 1 and 4; E is not at an end, so E = 4 and D = 1. Order: D A C E B — D is at the left end.",
+  "exp_ta": "இடமிருந்து 1–5: C = 3, A = 2, B = 5. E ஓரத்தில் இல்லை என்பதால் E = 4, D = 1. வரிசை: D A C E B."
+ },
+ {
+  "n": 133,
+  "subject": "Mental Ability",
+  "topic": "Circular seating",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "P, Q, R, S, T, U என்ற அறுவர் ஒரு வட்ட மேசையைச் சுற்றி மையத்தை நோக்கி அமர்ந்துள்ளனர். P-க்கு நேர் எதிரே S. P-க்கு உடனடி வலப்புறம் Q. Q-க்கு நேர் எதிரே R. T, P-க்கு அடுத்து அமரவில்லை. P-க்கு உடனடி இடப்புறம் அமர்ந்திருப்பவர் யார்?",
+  "q_en": "Six persons P, Q, R, S, T and U sit around a circular table facing the centre. S is opposite P. Q is to the immediate right of P. R is opposite Q. T is not next to P. Who is to the immediate left of P?",
+  "o_ta": [
+   "T",
+   "R",
+   "U",
+   "S"
+  ],
+  "o_en": [
+   "T",
+   "R",
+   "U",
+   "S"
+  ],
+  "ans": "C",
+  "exp_en": "P's two neighbours are Q (right) and the seat on P's left. Seats opposite P and Q are taken by S and R, leaving two seats for T and U: one next to P (on P's left) and one between R and S. T is not next to P, so U is on P's immediate left.",
+  "exp_ta": "P-இன் இரு பக்கத்தவர்: வலம் Q, இடம் ஓர் இருக்கை. P, Q-க்கு எதிரே S, R. மீதி இரு இருக்கைகள் – ஒன்று P-இன் இடப்புறம், மற்றது R–S இடையே. T, P-க்கு அடுத்து இல்லை; எனவே P-இன் இடப்புறம் U."
+ },
+ {
+  "n": 134,
+  "subject": "Mental Ability",
+  "topic": "Ranking",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "40 மாணவர்கள் உள்ள ஒரு வரிசையில் அருண் இடமிருந்து 12ஆவது இடத்தில் உள்ளார். வலமிருந்து அவரது இடம் என்ன?",
+  "q_en": "In a row of 40 students, Arun is 12th from the left. What is his position from the right?",
+  "o_ta": [
+   "29",
+   "28",
+   "30",
+   "27"
+  ],
+  "o_en": [
+   "29",
+   "28",
+   "30",
+   "27"
+  ],
+  "ans": "A",
+  "exp_en": "Position from right = Total − position from left + 1 = 40 − 12 + 1 = 29. Forgetting the +1 gives 28.",
+  "exp_ta": "வலமிருந்து இடம் = மொத்தம் − இடமிருந்து இடம் + 1 = 40 − 12 + 1 = 29."
+ },
+ {
+  "n": 135,
+  "subject": "Mental Ability",
+  "topic": "Ranking – total count",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "தேர்ச்சி பெற்றவர்களில் ராஜா மேலிருந்து 15ஆவது, கீழிருந்து 26ஆவது இடத்தில் உள்ளார். 5 பேர் தேர்ச்சி பெறவில்லை. வகுப்பில் மொத்த மாணவர்கள் எத்தனை?",
+  "q_en": "Among those who passed, Raja ranks 15th from the top and 26th from the bottom. 5 students failed. How many students are in the class?",
+  "o_ta": [
+   "41",
+   "45",
+   "40",
+   "46"
+  ],
+  "o_en": [
+   "41",
+   "45",
+   "40",
+   "46"
+  ],
+  "ans": "B",
+  "exp_en": "Passed students = 15 + 26 − 1 = 40. Total = 40 + 5 failed = 45. 40 is only the number who passed.",
+  "exp_ta": "தேர்ச்சி பெற்றோர் = 15 + 26 − 1 = 40; மொத்தம் = 40 + 5 = 45."
+ },
+ {
+  "n": 136,
+  "subject": "Mental Ability",
+  "topic": "Calendar",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "15 ஆகஸ்ட் 2026 சனிக்கிழமை எனில், 15 ஆகஸ்ட் 2027 என்ன கிழமை?",
+  "q_en": "If 15 August 2026 is a Saturday, what day of the week is 15 August 2027?",
+  "o_ta": [
+   "வெள்ளிக்கிழமை",
+   "திங்கள்கிழமை",
+   "சனிக்கிழமை",
+   "ஞாயிற்றுக்கிழமை"
+  ],
+  "o_en": [
+   "Friday",
+   "Monday",
+   "Saturday",
+   "Sunday"
+  ],
+  "ans": "D",
+  "exp_en": "The period contains February 2027, which has 28 days (2027 is not a leap year), so it is 365 days = 52 weeks + 1 odd day. Saturday + 1 = Sunday.",
+  "exp_ta": "இடையில் வரும் பிப்ரவரி 2027-க்கு 28 நாள்கள் (நெட்டாண்டு அல்ல); 365 நாள் = 52 வாரம் + 1 ஒற்றை நாள். சனி + 1 = ஞாயிறு."
+ },
+ {
+  "n": 137,
+  "subject": "Mental Ability",
+  "topic": "Clock – angle",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "கடிகாரத்தில் நேரம் 4:20 எனும்போது மணி முள்ளுக்கும் நிமிட முள்ளுக்கும் இடையிலான கோணம்",
+  "q_en": "What is the angle between the hour hand and the minute hand of a clock at 4:20?",
+  "o_ta": [
+   "0°",
+   "5°",
+   "10°",
+   "20°"
+  ],
+  "o_en": [
+   "0°",
+   "5°",
+   "10°",
+   "20°"
+  ],
+  "ans": "C",
+  "exp_en": "Angle = |30H − 5.5M| = |30 × 4 − 5.5 × 20| = |120 − 110| = 10°. The hour hand has moved 10° past the 4, so it is not 0°.",
+  "exp_ta": "கோணம் = |30H − 5.5M| = |120 − 110| = 10°. மணி முள் 4-ஐத் தாண்டி 10° நகர்ந்திருக்கும்."
+ },
+ {
+  "n": 138,
+  "subject": "Mental Ability",
+  "topic": "Number series",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "தொடரில் அடுத்த எண் எது? 4, 6, 10, 18, 34, ?",
+  "q_en": "Find the next number: 4, 6, 10, 18, 34, ?",
+  "o_ta": [
+   "66",
+   "62",
+   "68",
+   "50"
+  ],
+  "o_en": [
+   "66",
+   "62",
+   "68",
+   "50"
+  ],
+  "ans": "A",
+  "exp_en": "The differences double each time: +2, +4, +8, +16, so the next difference is +32 and 34 + 32 = 66. (Equivalently, each term = previous × 2 − 2.)",
+  "exp_ta": "வேறுபாடுகள் இருமடங்காகின்றன: +2, +4, +8, +16; அடுத்தது +32 → 34 + 32 = 66 (அல்லது முந்தையது × 2 − 2)."
+ },
+ {
+  "n": 139,
+  "subject": "Mental Ability",
+  "topic": "Number analogy",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "8 : 512 :: 6 : ?",
+  "q_en": "8 : 512 :: 6 : ?",
+  "o_ta": [
+   "36",
+   "196",
+   "256",
+   "216"
+  ],
+  "o_en": [
+   "36",
+   "196",
+   "256",
+   "216"
+  ],
+  "ans": "D",
+  "exp_en": "512 = 8³, so the rule is 'cube of the number'. 6³ = 216. 36 is only the square.",
+  "exp_ta": "512 = 8³; எனவே கனம். 6³ = 216."
+ },
+ {
+  "n": 140,
+  "subject": "Mental Ability",
+  "topic": "Odd one out",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பொருந்தாத எண்ணைக் கண்டறிக: 121, 290, 169, 225",
+  "q_en": "Find the odd one out: 121, 290, 169, 225",
+  "o_ta": [
+   "121",
+   "290",
+   "169",
+   "225"
+  ],
+  "o_en": [
+   "121",
+   "290",
+   "169",
+   "225"
+  ],
+  "ans": "B",
+  "exp_en": "121 = 11², 169 = 13², 225 = 15² are perfect squares (of odd numbers). 290 is not a perfect square (17² = 289).",
+  "exp_ta": "121 = 11², 169 = 13², 225 = 15² – முழு வர்க்கங்கள். 290 வர்க்கம் அல்ல (17² = 289)."
+ }
+]

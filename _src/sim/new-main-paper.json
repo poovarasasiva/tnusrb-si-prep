@@ -1,0 +1,1824 @@
+{
+ "questions": [
+  {
+   "id": "GK-1",
+   "q": "Statement I: When a ray of light passes from air into glass, it bends away from the normal.\nStatement II: The speed of light in glass is less than its speed in air.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "B",
+   "subject": "Physics",
+   "topic": "Refraction"
+  },
+  {
+   "id": "GK-2",
+   "q": "A force of 20 N acts on a door at a perpendicular distance of 0.3 m from the hinge. The moment of the force about the hinge is",
+   "o": [
+    "0.6 N m",
+    "60 N m",
+    "600 N m",
+    "6 N m"
+   ],
+   "ans": "D",
+   "subject": "Physics",
+   "topic": "Moment of force"
+  },
+  {
+   "id": "GK-3",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) Pressure | (1) Tesla\n(b) Power | (2) Candela\n(c) Luminous intensity | (3) Watt\n(d) Magnetic flux density | (4) Pascal",
+   "o": [
+    "a-4, b-3, c-2, d-1",
+    "a-3, b-4, c-1, d-2",
+    "a-4, b-3, c-1, d-2",
+    "a-3, b-4, c-2, d-1"
+   ],
+   "ans": "A",
+   "subject": "Physics",
+   "topic": "Units"
+  },
+  {
+   "id": "GK-4",
+   "q": "Convex mirrors are used as rear-view mirrors in vehicles because they",
+   "o": [
+    "give a magnified real image of the traffic behind",
+    "give an erect, diminished image with a wider field of view",
+    "form a real image behind the mirror",
+    "always form an inverted image of nearby vehicles"
+   ],
+   "ans": "B",
+   "subject": "Physics",
+   "topic": "Reflection by mirrors"
+  },
+  {
+   "id": "GK-5",
+   "q": "Statement I: Sound waves cannot travel through a vacuum.\nStatement II: The speed of sound is generally higher in solids than in gases.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "C",
+   "subject": "Physics",
+   "topic": "Sound"
+  },
+  {
+   "id": "GK-6",
+   "q": "Three resistors of 2 ohm, 3 ohm and 6 ohm are connected in parallel. The equivalent resistance is",
+   "o": [
+    "2 ohm",
+    "3 ohm",
+    "1 ohm",
+    "11 ohm"
+   ],
+   "ans": "C",
+   "subject": "Physics",
+   "topic": "Current electricity"
+  },
+  {
+   "id": "GK-7",
+   "q": "Which of the following pairs relating to a nuclear reactor is NOT correctly matched?",
+   "o": [
+    "Control rod - Boron",
+    "Coolant - Graphite",
+    "Moderator - Heavy water",
+    "Fuel - Enriched uranium"
+   ],
+   "ans": "B",
+   "subject": "Physics",
+   "topic": "Nuclear physics"
+  },
+  {
+   "id": "GK-8",
+   "q": "Lenz's law is a consequence of the law of conservation of",
+   "o": [
+    "energy",
+    "mass",
+    "charge",
+    "linear momentum"
+   ],
+   "ans": "A",
+   "subject": "Physics",
+   "topic": "Electromagnetic induction"
+  },
+  {
+   "id": "GK-9",
+   "q": "The specific heat capacity of water is 4200 J per kg per K. The heat required to raise the temperature of 2 kg of water by 5 K is",
+   "o": [
+    "21000 J",
+    "4200 J",
+    "84000 J",
+    "42000 J"
+   ],
+   "ans": "D",
+   "subject": "Physics",
+   "topic": "Heat"
+  },
+  {
+   "id": "GK-10",
+   "q": "Statement I: The photoelectric effect can be explained by the wave theory of light.\nStatement II: Interference and diffraction of light can be explained only by the particle nature of light.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "D",
+   "subject": "Physics",
+   "topic": "Dual nature of light"
+  },
+  {
+   "id": "GK-11",
+   "q": "A stone is dropped from rest from a tower 80 m high. Taking g = 10 m/s squared and neglecting air resistance, the time taken to reach the ground is",
+   "o": [
+    "16 s",
+    "2 s",
+    "4 s",
+    "8 s"
+   ],
+   "ans": "C",
+   "subject": "Physics",
+   "topic": "Kinematics"
+  },
+  {
+   "id": "GK-12",
+   "q": "The hybridisation of each carbon atom in ethene (C2H4) is",
+   "o": [
+    "dsp2",
+    "sp3",
+    "sp",
+    "sp2"
+   ],
+   "ans": "D",
+   "subject": "Chemistry",
+   "topic": "Hybridisation"
+  },
+  {
+   "id": "GK-13",
+   "q": "Statement I: Molality of a solution does not change with temperature.\nStatement II: Molarity of a solution changes with temperature.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "C",
+   "subject": "Chemistry",
+   "topic": "Solutions"
+  },
+  {
+   "id": "GK-14",
+   "q": "Which of the following pairs is NOT correctly matched?",
+   "o": [
+    "Washing soda - Na2CO3.10H2O",
+    "Plaster of Paris - CaSO4.2H2O",
+    "Bleaching powder - CaOCl2",
+    "Baking soda - NaHCO3"
+   ],
+   "ans": "B",
+   "subject": "Chemistry",
+   "topic": "Common chemicals"
+  },
+  {
+   "id": "GK-15",
+   "q": "The number of sigma and pi bonds in a molecule of ethyne (acetylene) are respectively",
+   "o": [
+    "3 and 2",
+    "2 and 3",
+    "4 and 1",
+    "5 and 0"
+   ],
+   "ans": "A",
+   "subject": "Chemistry",
+   "topic": "Chemical bonding"
+  },
+  {
+   "id": "GK-16",
+   "q": "The hydroxide ion concentration of a solution is 1 x 10^-3 M at 25 degree C. Its pH is",
+   "o": [
+    "10",
+    "3",
+    "11",
+    "7"
+   ],
+   "ans": "C",
+   "subject": "Chemistry",
+   "topic": "Ionic equilibrium"
+  },
+  {
+   "id": "GK-17",
+   "q": "Which of the following carbocations is the most stable?",
+   "o": [
+    "(CH3)2CH+ (isopropyl)",
+    "CH3CH2+ (ethyl)",
+    "CH3+ (methyl)",
+    "(CH3)3C+ (tert-butyl)"
+   ],
+   "ans": "D",
+   "subject": "Chemistry",
+   "topic": "Organic chemistry - reaction intermediates"
+  },
+  {
+   "id": "GK-18",
+   "q": "Statement I: Atomic radius generally decreases from left to right across a period.\nStatement II: Metallic character generally increases from left to right across a period.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "A",
+   "subject": "Chemistry",
+   "topic": "Periodic trends"
+  },
+  {
+   "id": "GK-19",
+   "q": "The total number of molars in the permanent dentition of an adult human is",
+   "o": [
+    "8",
+    "20",
+    "16",
+    "12"
+   ],
+   "ans": "D",
+   "subject": "Biology",
+   "topic": "Human anatomy"
+  },
+  {
+   "id": "GK-20",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) Insulin | (1) Pineal gland\n(b) Thyroxine | (2) Posterior pituitary\n(c) Oxytocin | (3) Thyroid gland\n(d) Melatonin | (4) Islets of Langerhans",
+   "o": [
+    "a-3, b-4, c-2, d-1",
+    "a-4, b-3, c-2, d-1",
+    "a-4, b-3, c-1, d-2",
+    "a-4, b-2, c-3, d-1"
+   ],
+   "ans": "B",
+   "subject": "Biology",
+   "topic": "Endocrinology"
+  },
+  {
+   "id": "GK-21",
+   "q": "Which of the following disease - causative agent pairs is NOT correct?",
+   "o": [
+    "Cholera - Vibrio cholerae",
+    "Dengue - Bacterium",
+    "Malaria - Plasmodium",
+    "Typhoid - Salmonella typhi"
+   ],
+   "ans": "B",
+   "subject": "Biology",
+   "topic": "Human diseases"
+  },
+  {
+   "id": "GK-22",
+   "q": "The phenotypic ratio obtained in a test cross of an F1 dihybrid (Mendelian, independent assortment) is",
+   "o": [
+    "9 : 3 : 3 : 1",
+    "1 : 1 : 1 : 1",
+    "3 : 1",
+    "1 : 2 : 1"
+   ],
+   "ans": "B",
+   "subject": "Biology",
+   "topic": "Genetics"
+  },
+  {
+   "id": "GK-23",
+   "q": "Statement I: Mature mammalian red blood cells contain a nucleus.\nStatement II: Lymphocytes are produced in the liver.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "D",
+   "subject": "Biology",
+   "topic": "Human blood"
+  },
+  {
+   "id": "GK-24",
+   "q": "In a chloroplast, the dark (light-independent) reactions of photosynthesis take place in the",
+   "o": [
+    "grana",
+    "stroma",
+    "thylakoid membrane",
+    "outer membrane"
+   ],
+   "ans": "B",
+   "subject": "Biology",
+   "topic": "Photosynthesis"
+  },
+  {
+   "id": "GK-25",
+   "q": "Which enzyme is used in genetic engineering to join two DNA fragments?",
+   "o": [
+    "Restriction endonuclease",
+    "Reverse transcriptase",
+    "DNA polymerase I only",
+    "DNA ligase"
+   ],
+   "ans": "D",
+   "subject": "Biology",
+   "topic": "Biotechnology"
+  },
+  {
+   "id": "GK-26",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) Vitamin A | (1) Scurvy\n(b) Vitamin D | (2) Rickets\n(c) Vitamin C | (3) Night blindness\n(d) Vitamin K | (4) Delayed blood clotting",
+   "o": [
+    "a-2, b-3, c-1, d-4",
+    "a-3, b-2, c-4, d-1",
+    "a-3, b-2, c-1, d-4",
+    "a-3, b-1, c-2, d-4"
+   ],
+   "ans": "C",
+   "subject": "Diet & Nutrition",
+   "topic": "Vitamins and deficiency diseases"
+  },
+  {
+   "id": "GK-27",
+   "q": "Statement I: Marasmus is caused by the deficiency of protein alone, with adequate calories.\nStatement II: Kwashiorkor results mainly from protein deficiency.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "B",
+   "subject": "Diet & Nutrition",
+   "topic": "Protein-energy malnutrition"
+  },
+  {
+   "id": "GK-28",
+   "q": "Which nutrient yields the highest energy per gram on complete oxidation in the body?",
+   "o": [
+    "Proteins",
+    "Vitamins",
+    "Carbohydrates",
+    "Fats"
+   ],
+   "ans": "D",
+   "subject": "Diet & Nutrition",
+   "topic": "Nutrients"
+  },
+  {
+   "id": "GK-29",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) Montreal Protocol | (1) Wetlands conservation\n(b) Kyoto Protocol | (2) Control of hazardous waste movement\n(c) Ramsar Convention | (3) Ozone-depleting substances\n(d) Basel Convention | (4) Greenhouse gas emission reduction",
+   "o": [
+    "a-3, b-4, c-1, d-2",
+    "a-4, b-3, c-1, d-2",
+    "a-3, b-4, c-2, d-1",
+    "a-1, b-4, c-3, d-2"
+   ],
+   "ans": "A",
+   "subject": "Environment",
+   "topic": "International environmental agreements"
+  },
+  {
+   "id": "GK-30",
+   "q": "Which of the following biosphere reserve - state pairs is NOT correctly matched?",
+   "o": [
+    "Sundarbans - West Bengal",
+    "Nilgiri - Tamil Nadu, Kerala and Karnataka",
+    "Manas - Odisha",
+    "Nokrek - Meghalaya"
+   ],
+   "ans": "C",
+   "subject": "Environment",
+   "topic": "Biosphere reserves"
+  },
+  {
+   "id": "GK-31",
+   "q": "Statement I: Eutrophication is caused by excessive enrichment of water bodies with nutrients such as nitrates and phosphates.\nStatement II: Eutrophication increases the dissolved oxygen content of the water.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "A",
+   "subject": "Environment",
+   "topic": "Water pollution"
+  },
+  {
+   "id": "GK-32",
+   "q": "Which ecological pyramid is always upright in every ecosystem?",
+   "o": [
+    "Pyramid of energy",
+    "Pyramid of biomass in a pond",
+    "Pyramid of numbers in a tree ecosystem",
+    "Pyramid of numbers"
+   ],
+   "ans": "A",
+   "subject": "Environment",
+   "topic": "Ecosystem"
+  },
+  {
+   "id": "GK-33",
+   "q": "Statement I: The Tropic of Cancer passes through eight states of India.\nStatement II: The Tropic of Cancer passes through Tamil Nadu.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "A",
+   "subject": "Geography",
+   "topic": "India - physical"
+  },
+  {
+   "id": "GK-34",
+   "q": "Which of the following river - place of origin pairs is NOT correct?",
+   "o": [
+    "Krishna - Mahabaleshwar",
+    "Narmada - Western Ghats",
+    "Godavari - Trimbakeshwar",
+    "Kaveri - Talakaveri"
+   ],
+   "ans": "B",
+   "subject": "Geography",
+   "topic": "Indian rivers"
+  },
+  {
+   "id": "GK-35",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) Kolli Hills | (1) Dindigul\n(b) Javadhu Hills | (2) Tiruvannamalai\n(c) Palani Hills | (3) Salem\n(d) Shevaroy Hills | (4) Namakkal",
+   "o": [
+    "a-4, b-2, c-1, d-3",
+    "a-2, b-4, c-1, d-3",
+    "a-4, b-2, c-3, d-1",
+    "a-1, b-2, c-4, d-3"
+   ],
+   "ans": "A",
+   "subject": "Geography",
+   "topic": "Tamil Nadu - hills"
+  },
+  {
+   "id": "GK-36",
+   "q": "Vedanthangal Bird Sanctuary, one of the oldest bird sanctuaries in India, is located in which district of Tamil Nadu?",
+   "o": [
+    "Thoothukudi",
+    "Ramanathapuram",
+    "Chengalpattu",
+    "Nagapattinam"
+   ],
+   "ans": "C",
+   "subject": "Geography",
+   "topic": "Tamil Nadu - wildlife"
+  },
+  {
+   "id": "GK-37",
+   "q": "Statement I: Most weather phenomena occur in the stratosphere.\nStatement II: Temperature increases with height in the stratosphere owing to ozone absorbing ultraviolet radiation.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "B",
+   "subject": "Geography",
+   "topic": "Atmosphere"
+  },
+  {
+   "id": "GK-38",
+   "q": "Which of the following landform - agent pairs is NOT correct?",
+   "o": [
+    "U-shaped valley - Glacier",
+    "Barchan - Wind",
+    "Delta - River deposition",
+    "Sea stack - Wind"
+   ],
+   "ans": "D",
+   "subject": "Geography",
+   "topic": "Landforms"
+  },
+  {
+   "id": "GK-39",
+   "q": "Which Indian state has the longest coastline?",
+   "o": [
+    "Gujarat",
+    "Andhra Pradesh",
+    "Maharashtra",
+    "Tamil Nadu"
+   ],
+   "ans": "A",
+   "subject": "Geography",
+   "topic": "India - coasts"
+  },
+  {
+   "id": "GK-40",
+   "q": "Statement I: The windward side of the Western Ghats receives less rainfall than the leeward side.\nStatement II: Tamil Nadu receives most of its annual rainfall from the north-east monsoon.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "B",
+   "subject": "Geography",
+   "topic": "Monsoon and rainfall"
+  },
+  {
+   "id": "GK-41",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) Coimbatore | (1) Mini Japan (Kutty Japan)\n(b) Tiruppur | (2) Steel City\n(c) Sivakasi | (3) Manchester of South India\n(d) Salem | (4) Knitwear capital",
+   "o": [
+    "a-3, b-4, c-1, d-2",
+    "a-3, b-1, c-4, d-2",
+    "a-4, b-3, c-1, d-2",
+    "a-1, b-4, c-3, d-2"
+   ],
+   "ans": "A",
+   "subject": "Geography",
+   "topic": "Tamil Nadu - cities and industries"
+  },
+  {
+   "id": "GK-42",
+   "q": "Which of the following dam - river pairs is NOT correctly matched?",
+   "o": [
+    "Nagarjuna Sagar - Krishna",
+    "Mettur - Kaveri",
+    "Hirakud - Mahanadi",
+    "Tehri - Godavari"
+   ],
+   "ans": "D",
+   "subject": "Geography",
+   "topic": "India - multipurpose projects"
+  },
+  {
+   "id": "GK-43",
+   "q": "According to Census 2011, which Indian state had the highest sex ratio?",
+   "o": [
+    "Tamil Nadu",
+    "Chhattisgarh",
+    "Odisha",
+    "Kerala"
+   ],
+   "ans": "D",
+   "subject": "Geography",
+   "topic": "Population"
+  },
+  {
+   "id": "GK-44",
+   "q": "The V.O. Chidambaranar Port, a major port of India, is located in which district of Tamil Nadu?",
+   "o": [
+    "Thoothukudi",
+    "Nagapattinam",
+    "Cuddalore",
+    "Ramanathapuram"
+   ],
+   "ans": "A",
+   "subject": "Geography",
+   "topic": "Tamil Nadu - ports"
+  },
+  {
+   "id": "GK-45",
+   "q": "Which is the longest river in Europe?",
+   "o": [
+    "Rhine",
+    "Thames",
+    "Volga",
+    "Danube"
+   ],
+   "ans": "C",
+   "subject": "Geography",
+   "topic": "World - rivers"
+  },
+  {
+   "id": "GK-46",
+   "q": "Statement I: The Caspian Sea is the largest inland water body in the world by area.\nStatement II: Lake Victoria is located in South America.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "A",
+   "subject": "Geography",
+   "topic": "World - water bodies"
+  },
+  {
+   "id": "GK-47",
+   "q": "Statement I: The Great Bath was found at Mohenjo-daro.\nStatement II: Lothal, with its dockyard, was a Harappan port city.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "C",
+   "subject": "History",
+   "topic": "Ancient - Indus Valley"
+  },
+  {
+   "id": "GK-48",
+   "q": "The Second Battle of Panipat, fought in 1556, secured the Mughal throne for",
+   "o": [
+    "Akbar",
+    "Babur",
+    "Jahangir",
+    "Humayun"
+   ],
+   "ans": "A",
+   "subject": "History",
+   "topic": "Medieval India"
+  },
+  {
+   "id": "GK-49",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) Lord Wellesley | (1) Doctrine of Lapse\n(b) Lord Dalhousie | (2) Local self-government\n(c) Lord William Bentinck | (3) Subsidiary Alliance\n(d) Lord Ripon | (4) Abolition of Sati",
+   "o": [
+    "a-3, b-1, c-4, d-2",
+    "a-1, b-3, c-4, d-2",
+    "a-3, b-1, c-2, d-4",
+    "a-3, b-4, c-1, d-2"
+   ],
+   "ans": "A",
+   "subject": "History",
+   "topic": "Modern India - Governors-General"
+  },
+  {
+   "id": "GK-50",
+   "q": "Which of the following Indian National Congress session - president pairs is NOT correct?",
+   "o": [
+    "Calcutta 1906 - Dadabhai Naoroji",
+    "Lahore 1929 - Jawaharlal Nehru",
+    "Karachi 1931 - Jawaharlal Nehru",
+    "Belgaum 1924 - Mahatma Gandhi"
+   ],
+   "ans": "C",
+   "subject": "History",
+   "topic": "Freedom movement"
+  },
+  {
+   "id": "GK-51",
+   "q": "Veerapandiya Kattabomman was hanged by the British in 1799 at",
+   "o": [
+    "Madurai",
+    "Panchalankurichi",
+    "Sivaganga",
+    "Kayathar"
+   ],
+   "ans": "D",
+   "subject": "History",
+   "topic": "Tamil Nadu - Poligar revolt"
+  },
+  {
+   "id": "GK-52",
+   "q": "Statement I: The Self-Respect Movement was started by E.V. Ramasamy (Periyar) in 1925.\nStatement II: The Justice Party was originally known as the South Indian Liberal Federation.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "C",
+   "subject": "History",
+   "topic": "Tamil Nadu - Dravidian movement"
+  },
+  {
+   "id": "GK-53",
+   "q": "The treaty that formally ended the First World War with Germany in 1919 was the Treaty of",
+   "o": [
+    "Westphalia",
+    "Sevres",
+    "Vienna",
+    "Versailles"
+   ],
+   "ans": "D",
+   "subject": "History",
+   "topic": "World history"
+  },
+  {
+   "id": "GK-54",
+   "q": "Which Chola king founded the city of Gangaikonda Cholapuram?",
+   "o": [
+    "Vijayalaya",
+    "Rajendra I",
+    "Kulothunga I",
+    "Rajaraja I"
+   ],
+   "ans": "B",
+   "subject": "History",
+   "topic": "Tamil Nadu - Cholas"
+  },
+  {
+   "id": "GK-55",
+   "q": "The Right to Education for children aged 6 to 14 years is provided under which Article of the Constitution of India?",
+   "o": [
+    "Article 29",
+    "Article 45",
+    "Article 21A",
+    "Article 19"
+   ],
+   "ans": "C",
+   "subject": "Polity",
+   "topic": "Fundamental Rights"
+  },
+  {
+   "id": "GK-56",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) Article 280 | (1) Union and State Public Service Commissions\n(b) Article 324 | (2) Comptroller and Auditor General\n(c) Article 315 | (3) Finance Commission\n(d) Article 148 | (4) Election Commission",
+   "o": [
+    "a-3, b-4, c-1, d-2",
+    "a-4, b-3, c-1, d-2",
+    "a-3, b-4, c-2, d-1",
+    "a-1, b-4, c-3, d-2"
+   ],
+   "ans": "A",
+   "subject": "Polity",
+   "topic": "Constitutional bodies"
+  },
+  {
+   "id": "GK-57",
+   "q": "Statement I: The Vice-President of India is the ex-officio Chairman of the Rajya Sabha.\nStatement II: The Vice-President, as Chairman, can vote in the Rajya Sabha only in case of a tie.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "C",
+   "subject": "Polity",
+   "topic": "Parliament"
+  },
+  {
+   "id": "GK-58",
+   "q": "Which of the following Article - subject pairs is NOT correct?",
+   "o": [
+    "Article 21 - Protection of life and personal liberty",
+    "Article 25 - Right against exploitation",
+    "Article 14 - Equality before law",
+    "Article 19 - Freedom of speech and expression"
+   ],
+   "ans": "B",
+   "subject": "Polity",
+   "topic": "Fundamental Rights"
+  },
+  {
+   "id": "GK-59",
+   "q": "Who decides whether a Bill is a Money Bill or not?",
+   "o": [
+    "The Finance Minister",
+    "The Chairman of the Rajya Sabha",
+    "The Speaker of the Lok Sabha",
+    "The President of India"
+   ],
+   "ans": "C",
+   "subject": "Polity",
+   "topic": "Parliament - legislative procedure"
+  },
+  {
+   "id": "GK-60",
+   "q": "Statement I: The 74th Constitutional Amendment Act relates to rural local bodies (Panchayats).\nStatement II: The Eleventh Schedule of the Constitution lists 29 subjects for Panchayats.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "B",
+   "subject": "Polity",
+   "topic": "Local government"
+  },
+  {
+   "id": "GK-61",
+   "q": "The writ of Habeas Corpus literally means",
+   "o": [
+    "to be certified",
+    "we command",
+    "to have the body",
+    "what is your authority"
+   ],
+   "ans": "C",
+   "subject": "Polity",
+   "topic": "Writs"
+  },
+  {
+   "id": "GK-62",
+   "q": "How many Lok Sabha constituencies are there in Tamil Nadu?",
+   "o": [
+    "40",
+    "42",
+    "39",
+    "38"
+   ],
+   "ans": "C",
+   "subject": "Polity",
+   "topic": "Tamil Nadu in Parliament"
+  },
+  {
+   "id": "GK-63",
+   "q": "Which sector contributes the largest share to India's Gross Value Added (GDP)?",
+   "o": [
+    "Industrial sector",
+    "Agriculture sector",
+    "Mining sector",
+    "Services sector"
+   ],
+   "ans": "D",
+   "subject": "Economy",
+   "topic": "Indian economy - sectors"
+  },
+  {
+   "id": "GK-64",
+   "q": "Statement I: The reverse repo rate is the rate at which the RBI lends money to commercial banks.\nStatement II: The Bank Rate is the rate at which the RBI provides long-term loans to commercial banks.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "B",
+   "subject": "Economy",
+   "topic": "Monetary policy"
+  },
+  {
+   "id": "GK-65",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) SIDBI | (1) Agriculture and rural development\n(b) NABARD | (2) Housing finance\n(c) NHB | (3) Foreign trade finance\n(d) EXIM Bank | (4) Small-scale industries",
+   "o": [
+    "a-4, b-1, c-2, d-3",
+    "a-4, b-1, c-3, d-2",
+    "a-1, b-4, c-2, d-3",
+    "a-3, b-1, c-2, d-4"
+   ],
+   "ans": "A",
+   "subject": "Economy",
+   "topic": "Financial institutions"
+  },
+  {
+   "id": "GK-66",
+   "q": "The Mahalanobis model of heavy-industry-led growth was adopted in which Five-Year Plan of India?",
+   "o": [
+    "Third Plan",
+    "First Plan",
+    "Second Plan",
+    "Fifth Plan"
+   ],
+   "ans": "C",
+   "subject": "Economy",
+   "topic": "Planning"
+  },
+  {
+   "id": "GK-67",
+   "q": "Which of the following was NOT a component of the New Economic Policy of 1991?",
+   "o": [
+    "Globalisation",
+    "Liberalisation",
+    "Privatisation",
+    "Nationalisation"
+   ],
+   "ans": "D",
+   "subject": "Economy",
+   "topic": "Economic reforms"
+  },
+  {
+   "id": "GK-68",
+   "q": "India won the ICC Champions Trophy in 2025 by defeating which team in the final held at Dubai?",
+   "o": [
+    "Australia",
+    "Pakistan",
+    "New Zealand",
+    "South Africa"
+   ],
+   "ans": "C",
+   "subject": "Current Affairs",
+   "topic": "Sports - 2025"
+  },
+  {
+   "id": "GK-69",
+   "q": "Group Captain Shubhanshu Shukla, who visited the International Space Station in 2025 on the Axiom-4 mission, belongs to which service?",
+   "o": [
+    "Indian Navy",
+    "Indian Army",
+    "Indian Air Force",
+    "Border Security Force"
+   ],
+   "ans": "C",
+   "subject": "Current Affairs",
+   "topic": "Space - 2025"
+  },
+  {
+   "id": "GK-70",
+   "q": "Pope Leo XIV, elected in May 2025, is a native of which country?",
+   "o": [
+    "Spain",
+    "Argentina",
+    "United States of America",
+    "Italy"
+   ],
+   "ans": "C",
+   "subject": "Current Affairs",
+   "topic": "International - 2025"
+  },
+  {
+   "id": "GK-71",
+   "q": "The Maha Kumbh Mela of 2025 was held at",
+   "o": [
+    "Haridwar",
+    "Prayagraj",
+    "Nashik",
+    "Ujjain"
+   ],
+   "ans": "B",
+   "subject": "Current Affairs",
+   "topic": "Events - 2025"
+  },
+  {
+   "id": "GK-72",
+   "q": "Operation Sindoor, launched by India in May 2025, was a response to a terror attack in",
+   "o": [
+    "Pathankot",
+    "Pahalgam",
+    "Pulwama",
+    "Uri"
+   ],
+   "ans": "B",
+   "subject": "Current Affairs",
+   "topic": "Security - 2025"
+  },
+  {
+   "id": "GK-73",
+   "q": "India won its first ICC Women's ODI World Cup title in 2025 under the captaincy of",
+   "o": [
+    "Jhulan Goswami",
+    "Mithali Raj",
+    "Smriti Mandhana",
+    "Harmanpreet Kaur"
+   ],
+   "ans": "D",
+   "subject": "Current Affairs",
+   "topic": "Sports - 2025"
+  },
+  {
+   "id": "GK-74",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) Ponniyin Selvan | (1) Jawaharlal Nehru\n(b) The Discovery of India | (2) Rabindranath Tagore\n(c) Gitanjali | (3) R.K. Narayan\n(d) Malgudi Days | (4) Kalki Krishnamurthy",
+   "o": [
+    "a-4, b-1, c-2, d-3",
+    "a-1, b-4, c-2, d-3",
+    "a-4, b-1, c-3, d-2",
+    "a-2, b-1, c-4, d-3"
+   ],
+   "ans": "A",
+   "subject": "Misc/Static GK",
+   "topic": "Books and authors"
+  },
+  {
+   "id": "GK-75",
+   "q": "Which is the highest peacetime gallantry award of India?",
+   "o": [
+    "Param Vir Chakra",
+    "Ashoka Chakra",
+    "Kirti Chakra",
+    "Maha Vir Chakra"
+   ],
+   "ans": "B",
+   "subject": "Misc/Static GK",
+   "topic": "Awards"
+  },
+  {
+   "id": "GK-76",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) UNEP | (1) Paris\n(b) IMF | (2) Washington D.C.\n(c) WHO | (3) Geneva\n(d) UNESCO | (4) Nairobi",
+   "o": [
+    "a-4, b-2, c-3, d-1",
+    "a-2, b-4, c-1, d-3",
+    "a-4, b-2, c-1, d-3",
+    "a-1, b-2, c-3, d-4"
+   ],
+   "ans": "A",
+   "subject": "Misc/Static GK",
+   "topic": "International organisations"
+  },
+  {
+   "id": "GK-77",
+   "q": "Statement I: Constitution Day (Samvidhan Divas) is observed on 26 November.\nStatement II: National Unity Day (Rashtriya Ekta Diwas) is observed on 14 November.\nWhich of the above is/are correct?",
+   "o": [
+    "Only statement I is correct",
+    "Only statement II is correct",
+    "Both statements I and II are correct",
+    "Neither statement I nor II is correct"
+   ],
+   "ans": "A",
+   "subject": "Misc/Static GK",
+   "topic": "Important days"
+  },
+  {
+   "id": "GK-78",
+   "q": "Match List I with List II and choose the correct code:\nList I | List II\n(a) Manu Bhaker | (1) Javelin throw\n(b) Mirabai Chanu | (2) Chess\n(c) Neeraj Chopra | (3) Weightlifting\n(d) R. Praggnanandhaa | (4) Shooting",
+   "o": [
+    "a-4, b-3, c-1, d-2",
+    "a-3, b-4, c-1, d-2",
+    "a-4, b-3, c-2, d-1",
+    "a-1, b-3, c-4, d-2"
+   ],
+   "ans": "A",
+   "subject": "Misc/Static GK",
+   "topic": "Sports persons"
+  },
+  {
+   "id": "GK-79",
+   "q": "Which of the following currency - country pairs is NOT correct?",
+   "o": [
+    "Baht - Thailand",
+    "Dirham - Egypt",
+    "Krona - Sweden",
+    "Ringgit - Malaysia"
+   ],
+   "ans": "B",
+   "subject": "Misc/Static GK",
+   "topic": "Currencies"
+  },
+  {
+   "id": "GK-80",
+   "q": "The State animal of Tamil Nadu is the",
+   "o": [
+    "Bengal Tiger",
+    "Nilgiri Tahr",
+    "Blackbuck",
+    "Indian Elephant"
+   ],
+   "ans": "B",
+   "subject": "Misc/Static GK",
+   "topic": "State symbols"
+  },
+  {
+   "id": "PSY-81",
+   "q": "Choose the correct word to fill in the blank: Not only did the constable catch the thief, ___ he also recovered the stolen goods.",
+   "o": [
+    "so",
+    "nor",
+    "but",
+    "and"
+   ],
+   "ans": "C",
+   "subject": "English Usage",
+   "topic": "Correlative conjunctions"
+  },
+  {
+   "id": "PSY-82",
+   "q": "Choose the grammatically correct sentence.",
+   "o": [
+    "He insisted to go to the station.",
+    "He insisted going to the station.",
+    "He insisted on going to the station.",
+    "He insisted for go to the station."
+   ],
+   "ans": "C",
+   "subject": "English Usage",
+   "topic": "Gerund and preposition"
+  },
+  {
+   "id": "PSY-83",
+   "q": "The idiom 'to burn the midnight oil' means",
+   "o": [
+    "to work or study late into the night",
+    "to be angry at midnight",
+    "to waste resources",
+    "to start a fire at night"
+   ],
+   "ans": "A",
+   "subject": "English Usage",
+   "topic": "Idioms"
+  },
+  {
+   "id": "PSY-84",
+   "q": "Choose the correct question tag: Let us walk to the market, ___?",
+   "o": [
+    "don't we",
+    "will we",
+    "shall we",
+    "won't you"
+   ],
+   "ans": "C",
+   "subject": "English Usage",
+   "topic": "Question tags"
+  },
+  {
+   "id": "PSY-85",
+   "q": "Fill in the blank: If the witness had spoken the truth, the accused ___ acquitted.",
+   "o": [
+    "had been",
+    "would be",
+    "will be",
+    "would have been"
+   ],
+   "ans": "D",
+   "subject": "English Usage",
+   "topic": "Conditionals"
+  },
+  {
+   "id": "PSY-86",
+   "q": "Choose the correct passive form of: 'The police are investigating the case.'",
+   "o": [
+    "The case is investigated by the police.",
+    "The case has been investigating by the police.",
+    "The case is being investigated by the police.",
+    "The case was investigated by the police."
+   ],
+   "ans": "C",
+   "subject": "English Usage",
+   "topic": "Active and passive voice"
+  },
+  {
+   "id": "PSY-87",
+   "q": "Change into indirect speech: He said, \"I have finished my work.\"",
+   "o": [
+    "He said that he has finished his work.",
+    "He said that he had finished his work.",
+    "He said that I had finished my work.",
+    "He said that he finished his work."
+   ],
+   "ans": "B",
+   "subject": "English Usage",
+   "topic": "Reported speech"
+  },
+  {
+   "id": "PSY-88",
+   "q": "Change into direct speech: She asked me where I was going.",
+   "o": [
+    "She said to me, \"Where were you going?\"",
+    "She said to me, \"Where I am going?\"",
+    "She said to me, \"Where did you go?\"",
+    "She said to me, \"Where are you going?\""
+   ],
+   "ans": "D",
+   "subject": "English Usage",
+   "topic": "Reported speech"
+  },
+  {
+   "id": "PSY-89",
+   "q": "Choose the word closest in meaning to 'ephemeral'.",
+   "o": [
+    "eternal",
+    "ancient",
+    "fragile",
+    "short-lived"
+   ],
+   "ans": "D",
+   "subject": "English Usage",
+   "topic": "Vocabulary - synonyms"
+  },
+  {
+   "id": "PSY-90",
+   "q": "Choose the correct preposition: Ravi is senior ___ me by three years.",
+   "o": [
+    "than",
+    "from",
+    "over",
+    "to"
+   ],
+   "ans": "D",
+   "subject": "English Usage",
+   "topic": "Prepositions"
+  },
+  {
+   "id": "PSY-91",
+   "q": "Rs. 4200 is divided among three persons in the ratio 2 : 3 : 5. The largest share is",
+   "o": [
+    "Rs. 2520",
+    "Rs. 2100",
+    "Rs. 1680",
+    "Rs. 1260"
+   ],
+   "ans": "B",
+   "subject": "Numerical Analysis",
+   "topic": "Ratio and proportion"
+  },
+  {
+   "id": "PSY-92",
+   "q": "A candidate who scores 45% marks fails by 15 marks, while another who scores 50% passes by 20 marks. The maximum marks of the examination are",
+   "o": [
+    "800",
+    "700",
+    "600",
+    "500"
+   ],
+   "ans": "B",
+   "subject": "Numerical Analysis",
+   "topic": "Percentage"
+  },
+  {
+   "id": "PSY-93",
+   "q": "A vehicle covers the first 60 km at 30 km/h and the next 60 km at 60 km/h. Its average speed for the whole journey is",
+   "o": [
+    "42 km/h",
+    "45 km/h",
+    "40 km/h",
+    "36 km/h"
+   ],
+   "ans": "C",
+   "subject": "Numerical Analysis",
+   "topic": "Time, speed and distance"
+  },
+  {
+   "id": "PSY-94",
+   "q": "A invests Rs. 6000 for 12 months and B invests Rs. 9000 for 10 months. If the total profit is Rs. 18000, A's share is",
+   "o": [
+    "Rs. 8000",
+    "Rs. 7200",
+    "Rs. 9000",
+    "Rs. 10000"
+   ],
+   "ans": "A",
+   "subject": "Numerical Analysis",
+   "topic": "Partnership"
+  },
+  {
+   "id": "PSY-95",
+   "q": "The compound interest on Rs. 10000 for 2 years at 10% per annum, compounded annually, is",
+   "o": [
+    "Rs. 1900",
+    "Rs. 2100",
+    "Rs. 2200",
+    "Rs. 2000"
+   ],
+   "ans": "B",
+   "subject": "Numerical Analysis",
+   "topic": "Compound interest"
+  },
+  {
+   "id": "PSY-96",
+   "q": "An article is sold for Rs. 1080 at a profit of 20%. Its cost price is",
+   "o": [
+    "Rs. 960",
+    "Rs. 900",
+    "Rs. 864",
+    "Rs. 1000"
+   ],
+   "ans": "B",
+   "subject": "Numerical Analysis",
+   "topic": "Profit and loss"
+  },
+  {
+   "id": "PSY-97",
+   "q": "The length of the diagonal of a rectangle with sides 24 m and 10 m is",
+   "o": [
+    "28 m",
+    "25 m",
+    "34 m",
+    "26 m"
+   ],
+   "ans": "D",
+   "subject": "Numerical Analysis",
+   "topic": "Mensuration"
+  },
+  {
+   "id": "PSY-98",
+   "q": "The volume of a right circular cylinder of base radius 7 cm and height 10 cm (take pi = 22/7) is",
+   "o": [
+    "1650 cubic cm",
+    "1540 cubic cm",
+    "1450 cubic cm",
+    "770 cubic cm"
+   ],
+   "ans": "B",
+   "subject": "Numerical Analysis",
+   "topic": "Mensuration"
+  },
+  {
+   "id": "PSY-99",
+   "q": "The average of five numbers is 24. If one of the numbers, 30, is removed, the average of the remaining four numbers is",
+   "o": [
+    "24",
+    "23",
+    "21",
+    "22.5"
+   ],
+   "ans": "D",
+   "subject": "Numerical Analysis",
+   "topic": "Averages"
+  },
+  {
+   "id": "PSY-100",
+   "q": "A can complete a work in 12 days and B can complete it in 24 days. Working together, they will complete it in",
+   "o": [
+    "9 days",
+    "8 days",
+    "18 days",
+    "10 days"
+   ],
+   "ans": "B",
+   "subject": "Numerical Analysis",
+   "topic": "Time and work"
+  },
+  {
+   "id": "PSY-101",
+   "q": "Three bells toll at intervals of 12, 15 and 20 minutes. If they toll together at 9:00 a.m., they will next toll together at",
+   "o": [
+    "10:00 a.m.",
+    "11:00 a.m.",
+    "10:30 a.m.",
+    "9:45 a.m."
+   ],
+   "ans": "A",
+   "subject": "Numerical Analysis",
+   "topic": "LCM"
+  },
+  {
+   "id": "PSY-102",
+   "q": "The value of 0.25 x 0.4 + 1.5 / 0.5 is",
+   "o": [
+    "3.1",
+    "3.5",
+    "31",
+    "0.31"
+   ],
+   "ans": "A",
+   "subject": "Numerical Analysis",
+   "topic": "Simplification"
+  },
+  {
+   "id": "PSY-103",
+   "q": "The ratio of the present ages of a father and his son is 7 : 2 and the sum of their ages is 63 years. The father's present age is",
+   "o": [
+    "54 years",
+    "42 years",
+    "45 years",
+    "49 years"
+   ],
+   "ans": "D",
+   "subject": "Numerical Analysis",
+   "topic": "Ratio and ages"
+  },
+  {
+   "id": "PSY-104",
+   "q": "The price of an article is increased by 20% and then the new price is decreased by 20%. The net change in the original price is",
+   "o": [
+    "4% increase",
+    "2% decrease",
+    "No change",
+    "4% decrease"
+   ],
+   "ans": "D",
+   "subject": "Numerical Analysis",
+   "topic": "Percentage"
+  },
+  {
+   "id": "PSY-105",
+   "q": "Statements:\n1. All pens are books.\n2. Some books are bags.\nConclusions:\nI. Some pens are bags.\nII. Some bags are books.",
+   "o": [
+    "Only conclusion I follows",
+    "Only conclusion II follows",
+    "Both conclusions I and II follow",
+    "Neither conclusion I nor II follows"
+   ],
+   "ans": "B",
+   "subject": "Logical Analysis",
+   "topic": "Syllogism"
+  },
+  {
+   "id": "PSY-106",
+   "q": "Statements:\n1. Some doctors are teachers.\n2. All teachers are writers.\n3. No writer is a singer.\nConclusions:\nI. Some doctors are writers.\nII. No teacher is a singer.\nIII. Some doctors are not singers.\nIV. Some singers are doctors.",
+   "o": [
+    "I and II only",
+    "I, II and III only",
+    "II, III and IV only",
+    "All of I, II, III and IV"
+   ],
+   "ans": "B",
+   "subject": "Logical Analysis",
+   "topic": "Syllogism"
+  },
+  {
+   "id": "PSY-107",
+   "q": "Statements:\n1. Some pens are pencils.\n2. No pencil is a ruler.\nConclusions:\nI. Some pens are not rulers.\nII. No pen is a ruler.",
+   "o": [
+    "Only conclusion I follows",
+    "Only conclusion II follows",
+    "Both conclusions I and II follow",
+    "Neither conclusion I nor II follows"
+   ],
+   "ans": "A",
+   "subject": "Logical Analysis",
+   "topic": "Syllogism"
+  },
+  {
+   "id": "PSY-108",
+   "q": "Statement: 'Visitors must carry an identity card while entering the campus.'\nAssumptions:\nI. An identity card helps in verifying the identity of a person.\nII. Every visitor forgets to carry an identity card.\nWhich of the assumptions is/are implicit?",
+   "o": [
+    "Neither I nor II is implicit",
+    "Both I and II are implicit",
+    "Only assumption II is implicit",
+    "Only assumption I is implicit"
+   ],
+   "ans": "D",
+   "subject": "Logical Analysis",
+   "topic": "Statement and assumption"
+  },
+  {
+   "id": "PSY-109",
+   "q": "Statement: The number of road accidents near a school has increased sharply in the last month.\nCourses of action:\nI. Speed breakers should be built and a traffic warden posted near the school.\nII. The school should be closed permanently.\nWhich course(s) of action follow(s)?",
+   "o": [
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Only II follows",
+    "Only I follows"
+   ],
+   "ans": "D",
+   "subject": "Logical Analysis",
+   "topic": "Statement and course of action"
+  },
+  {
+   "id": "PSY-110",
+   "q": "Statements:\nI. The price of vegetables has shot up in the city.\nII. Heavy rain destroyed crops in the surrounding districts.\nWhich of the following is correct?",
+   "o": [
+    "Both are independent causes of a common effect",
+    "Both are effects of independent causes",
+    "Statement I is the cause and statement II is its effect",
+    "Statement II is the cause and statement I is its effect"
+   ],
+   "ans": "D",
+   "subject": "Logical Analysis",
+   "topic": "Cause and effect"
+  },
+  {
+   "id": "PSY-111",
+   "q": "On receiving information about the commission of a cognizable offence, the primary duty of a police officer is to",
+   "o": [
+    "ask the informant to settle the matter privately",
+    "wait for orders from a magistrate before acting",
+    "inform the media before taking any action",
+    "register the information as an FIR and begin investigation"
+   ],
+   "ans": "D",
+   "subject": "Logical Analysis",
+   "topic": "Situational judgement (police)"
+  },
+  {
+   "id": "PSY-112",
+   "q": "Which of the following best represents the relationship among Lions, Carnivores and Herbivores?",
+   "o": [
+    "Three circles, each partly overlapping the other two",
+    "Lions and Carnivores as two separate circles inside the circle for Herbivores",
+    "A circle for Lions inside Herbivores, with Carnivores separate",
+    "A circle for Lions entirely inside the circle for Carnivores; a separate circle for Herbivores outside both"
+   ],
+   "ans": "D",
+   "subject": "Logical Analysis",
+   "topic": "Venn diagrams"
+  },
+  {
+   "id": "PSY-113",
+   "q": "Statements:\n1. All roses are flowers.\n2. Some flowers are red.\n3. No red thing is cold.\nConclusions:\nI. Some roses are red.\nII. Some flowers are not cold.\nIII. No rose is cold.\nWhich conclusion(s) follow(s)?",
+   "o": [
+    "I and III follow",
+    "Only II follows",
+    "Only I follows",
+    "II and III follow"
+   ],
+   "ans": "B",
+   "subject": "Logical Analysis",
+   "topic": "Syllogism"
+  },
+  {
+   "id": "PSY-114",
+   "q": "If it rains, the match will be cancelled. The match was not cancelled. Which conclusion must be true?",
+   "o": [
+    "It did not rain.",
+    "It may or may not have rained.",
+    "It rained heavily.",
+    "The match was played in the rain."
+   ],
+   "ans": "A",
+   "subject": "Logical Analysis",
+   "topic": "Conditional reasoning"
+  },
+  {
+   "id": "PSY-115",
+   "q": "Statements:\n1. All cars are vehicles.\n2. Some vehicles are not cycles.\nConclusions:\nI. Some cars are not cycles.\nII. Some vehicles are cars.",
+   "o": [
+    "Neither conclusion I nor II follows",
+    "Only conclusion I follows",
+    "Only conclusion II follows",
+    "Both conclusions I and II follow"
+   ],
+   "ans": "C",
+   "subject": "Logical Analysis",
+   "topic": "Syllogism"
+  },
+  {
+   "id": "PSY-116",
+   "q": "Statements:\n1. All thieves are criminals.\n2. All criminals are punished.\n3. Some punished persons are old.\nConclusions:\nI. All thieves are punished.\nII. Some criminals are old.\nIII. Some old persons are thieves.\nIV. Some punished persons are thieves.",
+   "o": [
+    "I and IV only",
+    "I, II and IV only",
+    "II and III only",
+    "All of I, II, III and IV"
+   ],
+   "ans": "A",
+   "subject": "Logical Analysis",
+   "topic": "Syllogism"
+  },
+  {
+   "id": "PSY-117",
+   "q": "The table gives the number of cases registered and solved in five districts in 2023 and 2024. Answer the four questions (Q117 to Q120) based on it.\nDistrict | Registered 2023 | Solved 2023 | Registered 2024 | Solved 2024\nChennai | 1200 | 900 | 1500 | 1200\nMadurai | 800 | 640 | 900 | 810\nCoimbatore | 1000 | 700 | 1100 | 880\nSalem | 600 | 450 | 750 | 600\nTrichy | 900 | 675 | 1000 | 750\n\nQ117. The total number of cases registered in the five districts in 2024 is",
+   "o": [
+    "4900",
+    "5150",
+    "5350",
+    "5250"
+   ],
+   "ans": "D",
+   "subject": "Information Handling",
+   "topic": "Table - totals"
+  },
+  {
+   "id": "PSY-118",
+   "q": "The table gives the number of cases registered and solved in five districts in 2023 and 2024. Answer the four questions (Q117 to Q120) based on it.\nDistrict | Registered 2023 | Solved 2023 | Registered 2024 | Solved 2024\nChennai | 1200 | 900 | 1500 | 1200\nMadurai | 800 | 640 | 900 | 810\nCoimbatore | 1000 | 700 | 1100 | 880\nSalem | 600 | 450 | 750 | 600\nTrichy | 900 | 675 | 1000 | 750\n\nQ118. In 2023, which district had the highest percentage of cases solved?",
+   "o": [
+    "Chennai",
+    "Trichy",
+    "Madurai",
+    "Salem"
+   ],
+   "ans": "C",
+   "subject": "Information Handling",
+   "topic": "Table - percentages"
+  },
+  {
+   "id": "PSY-119",
+   "q": "The table gives the number of cases registered and solved in five districts in 2023 and 2024. Answer the four questions (Q117 to Q120) based on it.\nDistrict | Registered 2023 | Solved 2023 | Registered 2024 | Solved 2024\nChennai | 1200 | 900 | 1500 | 1200\nMadurai | 800 | 640 | 900 | 810\nCoimbatore | 1000 | 700 | 1100 | 880\nSalem | 600 | 450 | 750 | 600\nTrichy | 900 | 675 | 1000 | 750\n\nQ119. The percentage increase in the number of cases registered in Chennai from 2023 to 2024 is",
+   "o": [
+    "300%",
+    "30%",
+    "25%",
+    "20%"
+   ],
+   "ans": "C",
+   "subject": "Information Handling",
+   "topic": "Table - percentage change"
+  },
+  {
+   "id": "PSY-120",
+   "q": "The table gives the number of cases registered and solved in five districts in 2023 and 2024. Answer the four questions (Q117 to Q120) based on it.\nDistrict | Registered 2023 | Solved 2023 | Registered 2024 | Solved 2024\nChennai | 1200 | 900 | 1500 | 1200\nMadurai | 800 | 640 | 900 | 810\nCoimbatore | 1000 | 700 | 1100 | 880\nSalem | 600 | 450 | 750 | 600\nTrichy | 900 | 675 | 1000 | 750\n\nQ120. The ratio of cases solved in Salem in 2024 to cases solved in Coimbatore in 2023 is",
+   "o": [
+    "5 : 6",
+    "3 : 4",
+    "7 : 6",
+    "6 : 7"
+   ],
+   "ans": "D",
+   "subject": "Information Handling",
+   "topic": "Table - ratio"
+  },
+  {
+   "id": "PSY-121",
+   "q": "In a class of 60 students, 35 like cricket, 30 like football and 10 like neither game. How many students like both games?",
+   "o": [
+    "20",
+    "15",
+    "10",
+    "25"
+   ],
+   "ans": "B",
+   "subject": "Information Handling",
+   "topic": "Venn data"
+  },
+  {
+   "id": "PSY-122",
+   "q": "A police station has an annual budget of Rs. 7.2 lakh, distributed as: salaries 40%, vehicles 25%, equipment 15%, training 12% and miscellaneous 8%. The amount by which the allocation for salaries exceeds that for vehicles is",
+   "o": [
+    "Rs. 1,08,000",
+    "Rs. 90,000",
+    "Rs. 72,000",
+    "Rs. 1,44,000"
+   ],
+   "ans": "A",
+   "subject": "Information Handling",
+   "topic": "Pie chart / budget"
+  },
+  {
+   "id": "PSY-123",
+   "q": "What is the area of a square field?\nI. Its perimeter is 80 m.\nII. Its diagonal is 20 x (square root of 2) m.\nChoose the correct option.",
+   "o": [
+    "Statement I alone is sufficient but II alone is not",
+    "Statement II alone is sufficient but I alone is not",
+    "Both I and II together are needed",
+    "Either I alone or II alone is sufficient"
+   ],
+   "ans": "D",
+   "subject": "Information Handling",
+   "topic": "Data sufficiency"
+  },
+  {
+   "id": "PSY-124",
+   "q": "The number of FIRs registered at a police station from 2019 to 2023 is: 2019 - 120, 2020 - 150, 2021 - 90, 2022 - 180, 2023 - 210. In which year was the percentage increase over the previous year the highest?",
+   "o": [
+    "2021",
+    "2023",
+    "2022",
+    "2020"
+   ],
+   "ans": "C",
+   "subject": "Information Handling",
+   "topic": "Line graph / table"
+  },
+  {
+   "id": "PSY-125",
+   "q": "In a certain code, POLICE is written as QPMJDF. How is STATION written in that code?",
+   "o": [
+    "TUBUIPO",
+    "UVCVKQP",
+    "TUBUJPO",
+    "RSZSHNM"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Coding-decoding"
+  },
+  {
+   "id": "PSY-126",
+   "q": "In a certain code, CAT is written as 24 and DOG is written as 26. How is PIG written in that code?",
+   "o": [
+    "32",
+    "30",
+    "34",
+    "36"
+   ],
+   "ans": "A",
+   "subject": "Mental Ability",
+   "topic": "Coding-decoding"
+  },
+  {
+   "id": "PSY-127",
+   "q": "In a certain code, FRIEND is written as GQJDOC. How is MOTHER written in that code?",
+   "o": [
+    "NNUGFQ",
+    "LNSGDQ",
+    "NPUIFS",
+    "NNUGFS"
+   ],
+   "ans": "A",
+   "subject": "Mental Ability",
+   "topic": "Coding-decoding"
+  },
+  {
+   "id": "PSY-128",
+   "q": "Find the next term: 3, 8, 18, 38, 78, ?",
+   "o": [
+    "156",
+    "158",
+    "160",
+    "168"
+   ],
+   "ans": "B",
+   "subject": "Mental Ability",
+   "topic": "Number series"
+  },
+  {
+   "id": "PSY-129",
+   "q": "Find the next term: A, C, F, J, O, ?",
+   "o": [
+    "T",
+    "V",
+    "U",
+    "S"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Letter series"
+  },
+  {
+   "id": "PSY-130",
+   "q": "Find the next term: 2Z, 5W, 10T, 17Q, ?",
+   "o": [
+    "26N",
+    "26M",
+    "25N",
+    "24N"
+   ],
+   "ans": "A",
+   "subject": "Mental Ability",
+   "topic": "Alphanumeric series"
+  },
+  {
+   "id": "PSY-131",
+   "q": "Stethoscope : Doctor :: Gavel : ?",
+   "o": [
+    "Clerk",
+    "Prisoner",
+    "Lawyer",
+    "Judge"
+   ],
+   "ans": "D",
+   "subject": "Mental Ability",
+   "topic": "Analogy"
+  },
+  {
+   "id": "PSY-132",
+   "q": "8 : 512 :: 6 : ?",
+   "o": [
+    "124",
+    "36",
+    "216",
+    "256"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Analogy"
+  },
+  {
+   "id": "PSY-133",
+   "q": "Find the odd one out: 27, 64, 125, 144, 216",
+   "o": [
+    "144",
+    "125",
+    "27",
+    "216"
+   ],
+   "ans": "A",
+   "subject": "Mental Ability",
+   "topic": "Odd one out"
+  },
+  {
+   "id": "PSY-134",
+   "q": "In a row of 40 students, Ravi is 12th from the left end and Mani is 15th from the right end. How many students are there between them?",
+   "o": [
+    "15",
+    "12",
+    "13",
+    "14"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Ranking"
+  },
+  {
+   "id": "PSY-135",
+   "q": "Pointing to a boy, a woman says, \"His mother is the only daughter of my mother.\" How is the woman related to the boy?",
+   "o": [
+    "Mother",
+    "Aunt",
+    "Grandmother",
+    "Sister"
+   ],
+   "ans": "A",
+   "subject": "Mental Ability",
+   "topic": "Blood relation"
+  },
+  {
+   "id": "PSY-136",
+   "q": "Ramesh walks 9 km towards the west, then turns left and walks 12 km. How far is he from the starting point?",
+   "o": [
+    "15 km",
+    "17 km",
+    "21 km",
+    "13 km"
+   ],
+   "ans": "A",
+   "subject": "Mental Ability",
+   "topic": "Direction sense"
+  },
+  {
+   "id": "PSY-137",
+   "q": "What is the angle between the hour hand and the minute hand of a clock at 7:20?",
+   "o": [
+    "120 degrees",
+    "90 degrees",
+    "110 degrees",
+    "100 degrees"
+   ],
+   "ans": "D",
+   "subject": "Mental Ability",
+   "topic": "Clock"
+  },
+  {
+   "id": "PSY-138",
+   "q": "If 5 March 2024 was a Tuesday, what was the day of the week on 5 March 2025?",
+   "o": [
+    "Tuesday",
+    "Thursday",
+    "Wednesday",
+    "Friday"
+   ],
+   "ans": "C",
+   "subject": "Mental Ability",
+   "topic": "Calendar"
+  },
+  {
+   "id": "PSY-139",
+   "q": "Find the missing number in the third row:\nRow 1: 3, 4, 25\nRow 2: 5, 12, 169\nRow 3: 8, 15, ?",
+   "o": [
+    "241",
+    "289",
+    "323",
+    "169"
+   ],
+   "ans": "B",
+   "subject": "Mental Ability",
+   "topic": "Missing number"
+  },
+  {
+   "id": "PSY-140",
+   "q": "In triangle ABC, two straight lines AD and AE are drawn from vertex A to meet the base BC at points D and E (D and E lie between B and C). How many triangles are there in the figure in all?",
+   "o": [
+    "5",
+    "6",
+    "8",
+    "4"
+   ],
+   "ans": "B",
+   "subject": "Mental Ability",
+   "topic": "Figure counting"
+  }
+ ]
+}

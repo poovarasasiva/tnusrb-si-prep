@@ -1,0 +1,482 @@
+[
+ {
+  "n": 101,
+  "subject": "Numerical Analysis",
+  "topic": "Percentage – comparison",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "A-யின் 30%, B-யின் 45%-க்குச் சமம் எனில், A, B-ஐ விட எத்தனை சதவீதம் அதிகம்?",
+  "q_en": "If 30% of A is equal to 45% of B, by what percentage is A greater than B?",
+  "o_en": [
+   "40%",
+   "50%",
+   "33⅓%",
+   "15%"
+  ],
+  "o_ta": [
+   "40%",
+   "50%",
+   "33⅓%",
+   "15%"
+  ],
+  "ans": "B",
+  "exp_en": "0.30A = 0.45B → A/B = 45/30 = 3/2, so A is (3 − 2)/2 × 100 = 50% greater than B. 33⅓% is how much B is LESS than A – the classic base-confusion trap.",
+  "exp_ta": "0.30A = 0.45B → A : B = 3 : 2; A, B-ஐ விட (3 − 2)/2 × 100 = 50% அதிகம். 33⅓% என்பது B, A-ஐ விட எவ்வளவு குறைவு என்பது – அடிப்படை மாற்றும் தவறு."
+ },
+ {
+  "n": 102,
+  "subject": "Numerical Analysis",
+  "topic": "Simple and compound interest",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "₹10,000-க்கு ஆண்டுக்கு 10% வீதம் 2 ஆண்டுகளுக்கான கூட்டு வட்டிக்கும் (ஆண்டுதோறும் கூட்டப்படும்) தனி வட்டிக்கும் உள்ள வேறுபாடு என்ன?",
+  "q_en": "What is the difference between compound interest and simple interest on ₹10,000 for 2 years at 10% per annum (interest compounded annually)?",
+  "o_en": [
+   "₹100",
+   "₹50",
+   "₹110",
+   "₹200"
+  ],
+  "o_ta": [
+   "₹100",
+   "₹50",
+   "₹110",
+   "₹200"
+  ],
+  "ans": "A",
+  "exp_en": "SI = ₹2,000; CI = 10,000 × 1.1² − 10,000 = ₹2,100; difference = ₹100. Shortcut for 2 years: P(r/100)² = 10,000 × 0.01 = ₹100.",
+  "exp_ta": "தனி வட்டி = ₹2,000; கூட்டு வட்டி = ₹2,100; வேறுபாடு = ₹100. சுருக்குவழி (2 ஆண்டு): P(r/100)² = ₹100."
+ },
+ {
+  "n": 103,
+  "subject": "Numerical Analysis",
+  "topic": "Time and work",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு வேலையை A 12 நாட்களிலும் B 18 நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து எத்தனை நாட்களில் முடிப்பர்?",
+  "q_en": "A can finish a work in 12 days and B in 18 days. Working together, in how many days will they finish it?",
+  "o_en": [
+   "7.5 days",
+   "6 days",
+   "7.2 days",
+   "15 days"
+  ],
+  "o_ta": [
+   "7.5 நாட்கள்",
+   "6 நாட்கள்",
+   "7.2 நாட்கள்",
+   "15 நாட்கள்"
+  ],
+  "ans": "C",
+  "exp_en": "One day's work = 1/12 + 1/18 = 5/36, so time = 36/5 = 7.2 days. 15 days is the average, a common mistake.",
+  "exp_ta": "ஒரு நாள் வேலை = 1/12 + 1/18 = 5/36; நேரம் = 36/5 = 7.2 நாட்கள். 15 என்பது சராசரி – தவறு."
+ },
+ {
+  "n": 104,
+  "subject": "Numerical Analysis",
+  "topic": "Trains",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "240 மீ நீளமுள்ள ஒரு தொடர்வண்டி ஒரு சமிக்ஞைக் கம்பத்தை 12 வினாடிகளில் கடக்கிறது. அதன் வேகம் (கி.மீ/மணி)",
+  "q_en": "A train 240 m long passes a signal post in 12 seconds. Its speed in km/h is",
+  "o_en": [
+   "60",
+   "20",
+   "80",
+   "72"
+  ],
+  "o_ta": [
+   "60",
+   "20",
+   "80",
+   "72"
+  ],
+  "ans": "D",
+  "exp_en": "Speed = 240/12 = 20 m/s = 20 × 18/5 = 72 km/h. (20 is the speed in m/s.)",
+  "exp_ta": "வேகம் = 240/12 = 20 மீ/வி = 20 × 18/5 = 72 கி.மீ/மணி. (20 என்பது மீ/வி.)"
+ },
+ {
+  "n": 105,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்:\nசில நாணயங்கள் பதக்கங்கள்.\nஎல்லா பதக்கங்களும் கோப்பைகள்.\nமுடிவுகள்:\nI. எல்லா கோப்பைகளும் நாணயங்கள்.\nII. சில கோப்பைகள் நாணயங்கள்.\nகூற்றுகளிலிருந்து தர்க்கரீதியாகப் பின்பற்றும் முடிவு/முடிவுகள் எது/எவை?",
+  "q_en": "Statements:\nSome coins are medals.\nAll medals are trophies.\nConclusions:\nI. All trophies are coins.\nII. Some trophies are coins.\nWhich conclusion(s) logically follow(s) from the statements?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "B",
+  "exp_en": "Some + All = Some: the coins that are medals are also trophies, so some coins are trophies, which converts to 'Some trophies are coins' – II follows. Trophies may lie outside the coin circle, so I does not follow.",
+  "exp_ta": "சில + எல்லா = சில: பதக்கங்களான நாணயங்கள் கோப்பைகளும் ஆகும்; எனவே சில நாணயங்கள் கோப்பைகள் → 'சில கோப்பைகள் நாணயங்கள்' – II பின்பற்றும். கோப்பைகள் நாணய வட்டத்திற்கு வெளியிலும் இருக்கலாம்; I பின்பற்றாது."
+ },
+ {
+  "n": 106,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "(கூற்றுகளில் குறிப்பிடப்படும் ஒவ்வொரு வகையிலும் குறைந்தது ஒருவர்/ஒன்று உண்டு எனக் கொள்க.)\nகூற்றுகள்:\nஎந்தப் பூனையும் நாய் அல்ல.\nஎல்லா நாய்களும் விலங்குகள்.\nமுடிவுகள்:\nI. சில விலங்குகள் பூனைகள் அல்ல.\nII. எந்த விலங்கும் பூனை அல்ல.\nகூற்றுகளிலிருந்து தர்க்கரீதியாகப் பின்பற்றும் முடிவு/முடிவுகள் எது/எவை?",
+  "q_en": "(Assume every class named in the statements has at least one member.)\nStatements:\nNo cat is a dog.\nAll dogs are animals.\nConclusions:\nI. Some animals are not cats.\nII. No animal is a cat.\nWhich conclusion(s) logically follow(s) from the statements?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "A",
+  "exp_en": "The dogs are animals and none of them is a cat, so some animals (the dogs) are not cats – I follows. Cats may still be animals outside the dog circle, so II does not follow.",
+  "exp_ta": "நாய்கள் விலங்குகள்; அவை பூனைகள் அல்ல; எனவே சில விலங்குகள் பூனைகள் அல்ல – I பின்பற்றும். பூனைகள் நாய் வட்டத்திற்கு வெளியே விலங்குகளாக இருக்கலாம்; II பின்பற்றாது."
+ },
+ {
+  "n": 107,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்:\nசில மருத்துவர்கள் ஆசிரியர்கள்.\nஎல்லா ஆசிரியர்களும் பாடகர்கள்.\nமுடிவுகள்:\nI. சில மருத்துவர்கள் பாடகர்கள்.\nII. சில பாடகர்கள் ஆசிரியர்கள்.\nகூற்றுகளிலிருந்து தர்க்கரீதியாகப் பின்பற்றும் முடிவு/முடிவுகள் எது/எவை?",
+  "q_en": "Statements:\nSome doctors are teachers.\nAll teachers are singers.\nConclusions:\nI. Some doctors are singers.\nII. Some singers are teachers.\nWhich conclusion(s) logically follow(s) from the statements?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "C",
+  "exp_en": "Some + All = Some: the doctors who are teachers are singers, so I follows. All teachers are singers, so some singers are teachers – II follows.",
+  "exp_ta": "சில + எல்லா = சில: ஆசிரியர்களான மருத்துவர்கள் பாடகர்களும் ஆவர் – I பின்பற்றும். எல்லா ஆசிரியர்களும் பாடகர்கள் என்பதால் சில பாடகர்கள் ஆசிரியர்கள் – II பின்பற்றும்."
+ },
+ {
+  "n": 108,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்:\nஎல்லா ரோஜாக்களும் மலர்கள்.\nஎந்த மலரும் மரம் அல்ல.\nமுடிவுகள்:\nI. சில மரங்கள் ரோஜாக்கள்.\nII. எந்த ரோஜாவும் மரம் அல்ல.\nகூற்றுகளிலிருந்து தர்க்கரீதியாகப் பின்பற்றும் முடிவு/முடிவுகள் எது/எவை?",
+  "q_en": "Statements:\nAll roses are flowers.\nNo flower is a tree.\nConclusions:\nI. Some trees are roses.\nII. No rose is a tree.\nWhich conclusion(s) logically follow(s) from the statements?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "B",
+  "exp_en": "All + No = No: roses lie inside flowers, which are completely separate from trees, so II follows and I is impossible.",
+  "exp_ta": "எல்லா + எந்த…அல்ல = எந்த…அல்ல: ரோஜாக்கள் மலர் வட்டத்திற்குள்; மலர்கள் மரங்களிலிருந்து முழுவதும் தனி; II பின்பற்றும், I சாத்தியமே இல்லை."
+ },
+ {
+  "n": 109,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்:\nசில பெட்டிகள் கோப்பைகள்.\nஎந்தக் கோப்பையும் தட்டு அல்ல.\nமுடிவுகள்:\nI. சில பெட்டிகள் தட்டுகள் அல்ல.\nII. சில தட்டுகள் பெட்டிகள்.\nகூற்றுகளிலிருந்து தர்க்கரீதியாகப் பின்பற்றும் முடிவு/முடிவுகள் எது/எவை?",
+  "q_en": "Statements:\nSome boxes are cups.\nNo cup is a plate.\nConclusions:\nI. Some boxes are not plates.\nII. Some plates are boxes.\nWhich conclusion(s) logically follow(s) from the statements?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "A",
+  "exp_en": "Some + No = Some…not: the boxes that are cups cannot be plates, so I follows. Plates may or may not overlap the other boxes, so II is only a possibility, not a conclusion.",
+  "exp_ta": "சில + எந்த…அல்ல = சில…அல்ல: கோப்பைகளாக உள்ள பெட்டிகள் தட்டுகள் ஆக முடியாது – I பின்பற்றும். தட்டுகள் மற்ற பெட்டிகளுடன் சேரலாம் அல்லது சேராமல் இருக்கலாம்; II உறுதியல்ல."
+ },
+ {
+  "n": 110,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்:\nசில ஆப்பிள்கள் மாம்பழங்கள்.\nசில மாம்பழங்கள் திராட்சைகள்.\nமுடிவுகள்:\nI. சில ஆப்பிள்கள் திராட்சைகள்.\nII. எந்த ஆப்பிளும் திராட்சை அல்ல.\nகூற்றுகளிலிருந்து தர்க்கரீதியாகப் பின்பற்றும் முடிவு/முடிவுகள் எது/எவை?",
+  "q_en": "Statements:\nSome apples are mangoes.\nSome mangoes are grapes.\nConclusions:\nI. Some apples are grapes.\nII. No apple is a grape.\nWhich conclusion(s) logically follow(s) from the statements?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either I or II follows",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I அல்லது II ஏதேனும் ஒன்று பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "C",
+  "exp_en": "Some + Some gives no definite conclusion, so neither I nor II follows by itself. But I and II are a complementary pair (one of them must be true about the same two terms), so the answer is 'Either I or II follows'.",
+  "exp_ta": "சில + சில – உறுதியான முடிவு இல்லை; தனித்தனியாக I, II பின்பற்றாது. ஆனால் இவை ஒரே இரு சொற்களைப் பற்றிய நிரப்பு இணை (ஒன்று கட்டாயம் உண்மை); எனவே 'I அல்லது II' சரி."
+ },
+ {
+  "n": 111,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – three statements",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்:\nஎல்லா விமானிகளும் பொறியாளர்கள்.\nஎல்லா பொறியாளர்களும் பட்டதாரிகள்.\nசில பட்டதாரிகள் கலைஞர்கள்.\nமுடிவுகள்:\nI. எல்லா விமானிகளும் பட்டதாரிகள்.\nII. சில கலைஞர்கள் விமானிகள்.\nIII. சில பட்டதாரிகள் பொறியாளர்கள்.\nபின்பற்றும் முடிவு/முடிவுகள் எது/எவை?",
+  "q_en": "Statements:\nAll pilots are engineers.\nAll engineers are graduates.\nSome graduates are artists.\nConclusions:\nI. All pilots are graduates.\nII. Some artists are pilots.\nIII. Some graduates are engineers.\nWhich conclusion(s) follow(s)?",
+  "o_en": [
+   "Only I and III",
+   "Only I",
+   "Only II and III",
+   "I, II and III"
+  ],
+  "o_ta": [
+   "I, III மட்டும்",
+   "I மட்டும்",
+   "II, III மட்டும்",
+   "I, II, III அனைத்தும்"
+  ],
+  "ans": "A",
+  "exp_en": "All + All = All, so I follows. All engineers are graduates, so some graduates are engineers – III follows. The artists among graduates need not include any pilot, so II does not follow.",
+  "exp_ta": "எல்லா + எல்லா = எல்லா – I பின்பற்றும். எல்லா பொறியாளர்களும் பட்டதாரிகள் என்பதால் சில பட்டதாரிகள் பொறியாளர்கள் – III பின்பற்றும். கலைஞர்களான பட்டதாரிகளில் விமானி இருக்க வேண்டியதில்லை – II பின்பற்றாது."
+ },
+ {
+  "n": 112,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "('சில X மட்டுமே Y' என்றால் சில X, Y ஆகும்; சில X, Y அல்ல என்பது பொருள்.)\nகூற்றுகள்:\nசில மாணவர்கள் மட்டுமே விளையாட்டு வீரர்கள்.\nஎல்லா விளையாட்டு வீரர்களும் ஒழுக்கமுடையவர்கள்.\nமுடிவுகள்:\nI. ஒழுக்கமுடைய அனைவரும் மாணவர்கள்.\nII. சில மாணவர்கள் விளையாட்டு வீரர்கள் அல்ல.\nகூற்றுகளிலிருந்து தர்க்கரீதியாகப் பின்பற்றும் முடிவு/முடிவுகள் எது/எவை?",
+  "q_en": "('Only a few X are Y' means some X are Y and some X are not Y.)\nStatements:\nOnly a few students are athletes.\nAll athletes are disciplined.\nConclusions:\nI. All disciplined persons are students.\nII. Some students are not athletes.\nWhich conclusion(s) logically follow(s) from the statements?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "B",
+  "exp_en": "'Only a few students are athletes' means some students are athletes AND some students are not – so II follows directly. Nothing says every disciplined person is a student, so I does not follow.",
+  "exp_ta": "'சில மாணவர்கள் மட்டுமே வீரர்கள்' என்றால் சிலர் வீரர்கள், சிலர் வீரர்கள் அல்ல; எனவே II நேரடியாகப் பின்பற்றும். ஒழுக்கமுடைய அனைவரும் மாணவர் எனச் சொல்லப்படவில்லை; I பின்பற்றாது."
+ },
+ {
+  "n": 113,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்:\nஎந்தக் காவல் அதிகாரியும் ஊழல்வாதி அல்ல.\nசில ஊழல்வாதிகள் செல்வந்தர்கள்.\nமுடிவுகள்:\nI. சில செல்வந்தர்கள் காவல் அதிகாரிகள் அல்ல.\nII. எந்தச் செல்வந்தரும் காவல் அதிகாரி அல்ல.\nகூற்றுகளிலிருந்து தர்க்கரீதியாகப் பின்பற்றும் முடிவு/முடிவுகள் எது/எவை?",
+  "q_en": "Statements:\nNo police officer is corrupt.\nSome corrupt persons are rich.\nConclusions:\nI. Some rich persons are not police officers.\nII. No rich person is a police officer.\nWhich conclusion(s) logically follow(s) from the statements?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "A",
+  "exp_en": "The rich persons who are corrupt cannot be police officers, so some rich persons are not police officers – I follows. Other rich persons may be police officers, so II does not follow.",
+  "exp_ta": "ஊழல்வாதிகளான செல்வந்தர்கள் காவல் அதிகாரிகளாக இருக்க முடியாது – I பின்பற்றும். மற்ற செல்வந்தர்கள் காவல் அதிகாரிகளாக இருக்கலாம் – II பின்பற்றாது."
+ },
+ {
+  "n": 114,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "('சாத்தியம்' என்ற முடிவு கூற்றுகளுக்கு முரண்படவில்லை எனில் பின்பற்றும்.)\nகூற்றுகள்:\nஎல்லா சாவிகளும் பூட்டுகள்.\nசில பூட்டுகள் கதவுகள்.\nமுடிவுகள்:\nI. எல்லா கதவுகளும் பூட்டுகளாக இருப்பது சாத்தியம்.\nII. சில சாவிகள் கதவுகளாக இருப்பது சாத்தியம்.\nகூற்றுகளிலிருந்து தர்க்கரீதியாகப் பின்பற்றும் முடிவு/முடிவுகள் எது/எவை?",
+  "q_en": "(A 'possibility' conclusion follows if it does not contradict the statements.)\nStatements:\nAll keys are locks.\nSome locks are doors.\nConclusions:\nI. All doors being locks is a possibility.\nII. Some keys being doors is a possibility.\nWhich conclusion(s) logically follow(s) from the statements?",
+  "o_en": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "முடிவு I மட்டும் பின்பற்றுகிறது",
+   "முடிவு II மட்டும் பின்பற்றுகிறது",
+   "I, II இரண்டும் பின்பற்றுகின்றன",
+   "I, II இரண்டும் பின்பற்றவில்லை"
+  ],
+  "ans": "C",
+  "exp_en": "The door circle can be drawn wholly inside the lock circle (still only some locks are doors), so I is possible. The key circle can overlap the door circle inside the locks, so II is possible. Neither contradicts the statements, so both follow.",
+  "exp_ta": "கதவு வட்டத்தை முழுவதுமாகப் பூட்டு வட்டத்திற்குள் வரையலாம் – I சாத்தியம். பூட்டு வட்டத்திற்குள் சாவி, கதவு வட்டங்கள் பகுதியாகச் சேரலாம் – II சாத்தியம். இரண்டும் கூற்றுகளுக்கு முரணில்லை; இரண்டும் பின்பற்றும்."
+ },
+ {
+  "n": 115,
+  "subject": "Logical Analysis",
+  "topic": "Statement and assumptions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: \"எந்த அவசரத்திலும் 112-ஐ அழையுங்கள்\" – மாநிலக் காவல்துறை அறிவுறுத்தல்.\nஅனுமானங்கள்:\nI. மற்ற எல்லா அவசர எண்களும் திரும்பப் பெறப்பட்டுவிட்டன.\nII. ஆபத்தில் இருக்கும்போது மக்கள் 112-க்குத் தொலைபேசியில் அழைக்க முடியும்.\nஎந்த அனுமானம்/அனுமானங்கள் உட்கிடையாக உள்ளது/உள்ளன?",
+  "q_en": "Statement: \"In any emergency, dial 112\" – an advisory issued by the State Police.\nAssumptions:\nI. All other emergency numbers have been withdrawn.\nII. People are able to make a phone call to 112 when in trouble.\nWhich assumption(s) is/are implicit?",
+  "o_en": [
+   "Only I is implicit",
+   "Only II is implicit",
+   "Both I and II are implicit",
+   "Neither I nor II is implicit"
+  ],
+  "o_ta": [
+   "I மட்டும் உட்கிடை",
+   "II மட்டும் உட்கிடை",
+   "I, II இரண்டும் உட்கிடை",
+   "I, II இரண்டும் உட்கிடை அல்ல"
+  ],
+  "ans": "B",
+  "exp_en": "Advising people to dial 112 assumes they can do so (II). Promoting one number does not assume the others are abolished; 100, 101, 108 still work (I is not implicit).",
+  "exp_ta": "112-ஐ அழைக்கச் சொல்வது மக்கள் அழைக்க முடியும் என்பதை அனுமானிக்கிறது (II). ஒரு எண்ணை ஊக்குவிப்பது மற்ற எண்கள் நீக்கப்பட்டன என்பதை அனுமானிக்கவில்லை (I இல்லை)."
+ },
+ {
+  "n": 116,
+  "subject": "Logical Analysis",
+  "topic": "Statement and course of action",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: நகரில் சாலை விபத்துகளில் இறந்த இருசக்கர வாகன ஓட்டிகளில் பெரும்பாலோர் தலைக்கவசம் அணியவில்லை.\nசெயல்முறைகள்:\nI. தலைக்கவச விதி கடுமையாகச் செயல்படுத்தப்பட வேண்டும்.\nII. நகரில் இருசக்கர வாகனங்கள் தடை செய்யப்பட வேண்டும்.\nபின்பற்ற வேண்டிய செயல்முறை/செயல்முறைகள் எது/எவை?",
+  "q_en": "Statement: Most two-wheeler riders killed in road accidents in the city were not wearing helmets.\nCourses of action:\nI. The helmet rule should be strictly enforced.\nII. Two-wheelers should be banned in the city.\nWhich course(s) of action follow(s)?",
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "o_ta": [
+   "I மட்டும்",
+   "II மட்டும்",
+   "I, II இரண்டும்",
+   "இரண்டும் இல்லை"
+  ],
+  "ans": "A",
+  "exp_en": "Enforcing helmet use directly addresses the cause of deaths (I). Banning all two-wheelers is extreme and impractical (II).",
+  "exp_ta": "தலைக்கவச விதியைச் செயல்படுத்துவது மரணங்களின் காரணத்தை நேரடியாகத் தீர்க்கும் (I). அனைத்து இருசக்கர வாகனங்களையும் தடை செய்வது மிகையானது, நடைமுறைக்கு ஒவ்வாதது (II)."
+ },
+ {
+  "n": 117,
+  "subject": "Logical Analysis",
+  "topic": "Situational judgement – police duty",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "இரவு ரோந்துப் பணியிலுள்ள காவலர் ஒருவர் சாலையில் கடுமையாகக் காயமடைந்து கிடக்கும் விபத்துக்குள்ளானவரைக் காண்கிறார். அவர் முதலில் செய்ய வேண்டியது?",
+  "q_en": "A police constable on night patrol finds a seriously injured accident victim lying on the road. What should he do FIRST?",
+  "o_en": [
+   "Wait for senior officers before touching anything",
+   "Search for the vehicle that caused the accident",
+   "Record the statements of passers-by",
+   "Arrange immediate medical help (call 108) and secure the spot"
+  ],
+  "o_ta": [
+   "எதையும் தொடாமல் மூத்த அதிகாரிகளுக்காகக் காத்திருத்தல்",
+   "விபத்தை ஏற்படுத்திய வாகனத்தைத் தேடுதல்",
+   "வழிப்போக்கர்களின் வாக்குமூலங்களைப் பதிவு செய்தல்",
+   "உடனடி மருத்துவ உதவிக்கு (108) ஏற்பாடு செய்து, இடத்தைப் பாதுகாத்தல்"
+  ],
+  "ans": "D",
+  "exp_en": "Saving life comes first (the 'golden hour'); the scene is then protected for investigation. Tracing the vehicle and recording statements follow later.",
+  "exp_ta": "உயிர் காப்பதே முதன்மை ('பொன்னான நேரம்'); பின்னர் விசாரணைக்காக இடம் பாதுகாக்கப்படும். வாகனத்தைத் தேடுதல், வாக்குமூலங்கள் பின்னர்."
+ },
+ {
+  "n": 118,
+  "subject": "Information Handling",
+  "topic": "Data interpretation – table",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "2021 முதல் 2025 வரை சைபர் குற்ற வழக்குகள் எத்தனை சதவீதம் அதிகரித்தன?\nஅட்டவணையைப் படித்து விடையளிக்கவும்.\nஒரு மாவட்டத்தில் பதிவான வழக்குகள் (2021–2025):\nஆண்டு: 2021, 2022, 2023, 2024, 2025\nதிருட்டு: 120, 150, 135, 180, 165\nசைபர் குற்றம்: 40, 60, 90, 110, 150",
+  "q_en": "By what percentage did cyber-crime cases increase from 2021 to 2025?\nStudy the table and answer.\nCases registered in a district (2021–2025):\nYear: 2021, 2022, 2023, 2024, 2025\nTheft: 120, 150, 135, 180, 165\nCyber crime: 40, 60, 90, 110, 150",
+  "o_en": [
+   "73.3%",
+   "110%",
+   "375%",
+   "275%"
+  ],
+  "o_ta": [
+   "73.3%",
+   "110%",
+   "375%",
+   "275%"
+  ],
+  "ans": "D",
+  "exp_en": "Increase = 150 − 40 = 110; 110/40 × 100 = 275%. (375% is 150/40 × 100, the 2025 value as a % of 2021; 73.3% wrongly divides by 150.)",
+  "exp_ta": "அதிகரிப்பு = 110; 110/40 × 100 = 275%. (375% என்பது 150/40 × 100; 73.3% என்பது 150-ஆல் வகுத்த தவறு.)"
+ },
+ {
+  "n": 119,
+  "subject": "Information Handling",
+  "topic": "Data interpretation – table",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "ஐந்து ஆண்டுகளில் ஆண்டுக்குச் சராசரி திருட்டு வழக்குகள் எத்தனை?\nஅட்டவணையைப் படித்து விடையளிக்கவும்.\nஒரு மாவட்டத்தில் பதிவான வழக்குகள் (2021–2025):\nஆண்டு: 2021, 2022, 2023, 2024, 2025\nதிருட்டு: 120, 150, 135, 180, 165\nசைபர் குற்றம்: 40, 60, 90, 110, 150",
+  "q_en": "What is the average number of theft cases per year over the five years?\nStudy the table and answer.\nCases registered in a district (2021–2025):\nYear: 2021, 2022, 2023, 2024, 2025\nTheft: 120, 150, 135, 180, 165\nCyber crime: 40, 60, 90, 110, 150",
+  "o_en": [
+   "145",
+   "165",
+   "155",
+   "150"
+  ],
+  "o_ta": [
+   "145",
+   "165",
+   "155",
+   "150"
+  ],
+  "ans": "D",
+  "exp_en": "(120 + 150 + 135 + 180 + 165)/5 = 750/5 = 150.",
+  "exp_ta": "(120 + 150 + 135 + 180 + 165)/5 = 750/5 = 150."
+ },
+ {
+  "n": 120,
+  "subject": "Information Handling",
+  "topic": "Data interpretation – table",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "எந்த ஆண்டில் சைபர் குற்றம் : திருட்டு விகிதம் மிக அதிகமாக இருந்தது?\nஅட்டவணையைப் படித்து விடையளிக்கவும்.\nஒரு மாவட்டத்தில் பதிவான வழக்குகள் (2021–2025):\nஆண்டு: 2021, 2022, 2023, 2024, 2025\nதிருட்டு: 120, 150, 135, 180, 165\nசைபர் குற்றம்: 40, 60, 90, 110, 150",
+  "q_en": "In which year was the ratio of cyber-crime cases to theft cases the highest?\nStudy the table and answer.\nCases registered in a district (2021–2025):\nYear: 2021, 2022, 2023, 2024, 2025\nTheft: 120, 150, 135, 180, 165\nCyber crime: 40, 60, 90, 110, 150",
+  "o_en": [
+   "2022",
+   "2024",
+   "2025",
+   "2023"
+  ],
+  "o_ta": [
+   "2022",
+   "2024",
+   "2025",
+   "2023"
+  ],
+  "ans": "C",
+  "exp_en": "Ratios: 2021 0.33, 2022 0.40, 2023 0.67, 2024 0.61, 2025 0.91 – highest in 2025.",
+  "exp_ta": "விகிதங்கள்: 2021 – 0.33, 2022 – 0.40, 2023 – 0.67, 2024 – 0.61, 2025 – 0.91; அதிகம் 2025."
+ }
+]

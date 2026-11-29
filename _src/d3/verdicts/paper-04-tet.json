@@ -1,0 +1,602 @@
+[
+{
+"id": "P04-TET-1",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-2",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-3",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-4",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-5",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-6",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-7",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-8",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-9",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-10",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-11",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-12",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-13",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-14",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-15",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-16",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-17",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-18",
+"pick": "B",
+"conf": "medium",
+"note": "Tamil: 'காடு + அதிர' odd stem; also gives காடதிர (vowel-initial verb after kutriyalugaram)."
+},
+{
+"id": "P04-TET-19",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-20",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-21",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-22",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-23",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-24",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-25",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-26",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-27",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-28",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-29",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-30",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-31",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-32",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-33",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-34",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-35",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-36",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-37",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-38",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-39",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-40",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-41",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-42",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-43",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-44",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-45",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-46",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-47",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-48",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-49",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-50",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-51",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-52",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-53",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-54",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-55",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-56",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-57",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-58",
+"pick": "B",
+"conf": "medium",
+"note": "Compiler of Kalithokai: Nallanthuvanar per tradition; some sources dispute."
+},
+{
+"id": "P04-TET-59",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-60",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-61",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-62",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-63",
+"pick": "C",
+"conf": "high",
+"note": "Tamil: 'ஐஞ்சிறுங்காப்பியங்கள்' spelling should be ஐஞ்சிறுகாப்பியங்கள்."
+},
+{
+"id": "P04-TET-64",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-65",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-66",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-67",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-68",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-69",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-70",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-71",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-72",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-73",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-74",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-75",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-76",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-77",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-78",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-79",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-80",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-81",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-82",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-83",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-84",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-85",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-86",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-87",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-88",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-89",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-90",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-91",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-92",
+"pick": "A",
+"conf": "high",
+"note": "Tamil: question syntax clumsy (semicolon fragment, 'Who proposed' not clearly stated); name Periyar."
+},
+{
+"id": "P04-TET-93",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-94",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-95",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-96",
+"pick": "A",
+"conf": "medium",
+"note": "Maraimalai Adigal also Tamilised name; Parithimar Kalaignar is the classical-language pioneer, ambiguous."
+},
+{
+"id": "P04-TET-97",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-98",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-99",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P04-TET-100",
+"pick": "A",
+"conf": "high",
+"note": ""
+}
+]

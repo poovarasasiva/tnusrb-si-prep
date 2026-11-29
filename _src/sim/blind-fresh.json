@@ -1,0 +1,1402 @@
+[
+{
+"id": "GK-1",
+"q": "The SI unit of magnetic flux is",
+"o": [
+"tesla",
+"gauss",
+"weber",
+"henry"
+]
+},
+{
+"id": "GK-2",
+"q": "Consider the following statements:\nI. Sound waves in air are longitudinal in nature.\nII. Sound waves can propagate through a perfect vacuum.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Both I and II are correct",
+"Only I is correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-3",
+"q": "Which one of the following pairs is NOT correctly matched?",
+"o": [
+"Joule - Energy",
+"Hertz - Frequency",
+"Farad - Inductance",
+"Pascal - Pressure"
+]
+},
+{
+"id": "GK-4",
+"q": "Total internal reflection of light occurs when light travels from",
+"o": [
+"a denser to a rarer medium with angle of incidence greater than the critical angle",
+"a denser to a rarer medium with angle of incidence less than the critical angle",
+"a rarer to a denser medium with angle of incidence less than the critical angle",
+"a rarer to a denser medium with angle of incidence greater than the critical angle"
+]
+},
+{
+"id": "GK-5",
+"q": "The escape velocity from the surface of the Earth is approximately",
+"o": [
+"9.8 km/s",
+"7.9 km/s",
+"11.2 km/s",
+"15.2 km/s"
+]
+},
+{
+"id": "GK-6",
+"q": "The energy of the Sun is produced mainly by the proton-proton chain, in which hydrogen nuclei are converted into",
+"o": [
+"helium nuclei",
+"oxygen nuclei",
+"lithium nuclei",
+"carbon nuclei"
+]
+},
+{
+"id": "GK-7",
+"q": "A current of 2 A flows through a resistor of 20 ohm. The power dissipated in it is",
+"o": [
+"40 W",
+"10 W",
+"160 W",
+"80 W"
+]
+},
+{
+"id": "GK-8",
+"q": "The power of a convex lens of focal length 25 cm is",
+"o": [
+"+2.5 D",
+"-4 D",
+"+0.25 D",
+"+4 D"
+]
+},
+{
+"id": "GK-9",
+"q": "Consider the following statements:\nI. For light of frequency above the threshold frequency, the saturation photoelectric current is proportional to the intensity of incident light.\nII. The maximum kinetic energy of the emitted photoelectrons depends on the intensity of incident light.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Both I and II are correct",
+"Only I is correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-10",
+"q": "Match List I with List II and choose the correct answer:\nList I: (a) Ammeter; (b) Hygrometer; (c) Seismograph; (d) Lactometer\nList II: 1. Humidity; 2. Earthquake waves; 3. Electric current; 4. Purity of milk",
+"o": [
+"a-1, b-3, c-2, d-4",
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-4, d-2",
+"a-3, b-2, c-1, d-4"
+]
+},
+{
+"id": "GK-11",
+"q": "Consider the following statements:\nI. In the absence of air resistance, a projectile launched from level ground has maximum horizontal range when the angle of projection is 45 degrees.\nII. Two projectiles launched with the same speed at angles of 30 degrees and 60 degrees have equal horizontal ranges.\nWhich of the statements given above is/are correct?",
+"o": [
+"Both I and II are correct",
+"Only I is correct",
+"Only II is correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-12",
+"q": "An element with the electronic configuration 1s2 2s2 2p6 3s2 3p5 belongs to the group of",
+"o": [
+"noble gases",
+"alkali metals",
+"halogens",
+"chalcogens"
+]
+},
+{
+"id": "GK-13",
+"q": "The pH of a 0.001 M aqueous solution of hydrochloric acid (assume complete ionisation) is",
+"o": [
+"2.7",
+"3",
+"1",
+"11"
+]
+},
+{
+"id": "GK-14",
+"q": "The hybridisation of each carbon atom in ethene (C2H4) is",
+"o": [
+"sp3",
+"sp2",
+"sp",
+"sp3d"
+]
+},
+{
+"id": "GK-15",
+"q": "Which one of the following pairs is NOT correctly matched?",
+"o": [
+"Galena - Lead",
+"Bauxite - Aluminium",
+"Cinnabar - Copper",
+"Haematite - Iron"
+]
+},
+{
+"id": "GK-16",
+"q": "Consider the following statements:\nI. Noble gases are chemically inert chiefly because of their completely filled outermost shells.\nII. Helium has eight electrons in its outermost shell.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Both I and II are correct",
+"Only I is correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-17",
+"q": "For the exothermic reaction N2 + 3H2 <-> 2NH3, increasing the pressure at constant temperature shifts the equilibrium",
+"o": [
+"neither direction, as the pressure has no effect",
+"towards the formation of ammonia",
+"towards the formation of nitrogen and hydrogen",
+"towards the right only if temperature is also raised"
+]
+},
+{
+"id": "GK-18",
+"q": "The number of moles present in 36 g of water (molar mass 18 g/mol) is",
+"o": [
+"1",
+"2",
+"0.5",
+"4"
+]
+},
+{
+"id": "GK-19",
+"q": "In eukaryotic cells, the Krebs (citric acid) cycle takes place in the",
+"o": [
+"cytoplasm",
+"mitochondrial matrix",
+"inner membrane of chloroplast",
+"cristae of mitochondria"
+]
+},
+{
+"id": "GK-20",
+"q": "Consider the following statements:\nI. Insulin is secreted by the beta cells of the islets of Langerhans.\nII. Glucagon acts to lower the blood glucose level.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Both I and II are correct",
+"Only I is correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-21",
+"q": "Which one of the following pairs is NOT correctly matched?",
+"o": [
+"Malaria - Protozoan",
+"Dengue - Bacterium",
+"Rabies - Virus",
+"Ringworm - Fungus"
+]
+},
+{
+"id": "GK-22",
+"q": "The universal donor of red blood cells in the ABO-Rh system is",
+"o": [
+"B positive",
+"AB positive",
+"O negative",
+"A negative"
+]
+},
+{
+"id": "GK-23",
+"q": "A cross between two heterozygous tall pea plants (Tt x Tt) gives a phenotypic ratio of",
+"o": [
+"9 : 3 : 3 : 1",
+"3 tall : 1 dwarf",
+"1 tall : 1 dwarf",
+"1 : 2 : 1"
+]
+},
+{
+"id": "GK-24",
+"q": "The first stable product of CO2 fixation in the Calvin cycle is",
+"o": [
+"3-phosphoglyceric acid",
+"ribulose bisphosphate",
+"glucose-6-phosphate",
+"oxaloacetic acid"
+]
+},
+{
+"id": "GK-25",
+"q": "Okazaki fragments are formed during",
+"o": [
+"lagging strand synthesis in DNA replication",
+"translation at the ribosome",
+"transcription of mRNA",
+"leading strand synthesis in DNA replication"
+]
+},
+{
+"id": "GK-26",
+"q": "Deficiency of vitamin B12 mainly causes",
+"o": [
+"pellagra",
+"beriberi",
+"pernicious anaemia",
+"scurvy"
+]
+},
+{
+"id": "GK-27",
+"q": "Which one of the following pairs is NOT correctly matched?",
+"o": [
+"Vitamin B1 - Beriberi",
+"Vitamin B3 - Pellagra",
+"Vitamin D - Night blindness",
+"Vitamin C - Scurvy"
+]
+},
+{
+"id": "GK-28",
+"q": "Consider the following statements:\nI. Kwashiorkor is caused mainly by protein deficiency in the diet.\nII. Goitre is caused mainly by iron deficiency.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Only I is correct",
+"Both I and II are correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-29",
+"q": "The Ramsar Convention is concerned with the conservation of",
+"o": [
+"migratory birds only",
+"tropical forests",
+"coral reefs only",
+"wetlands"
+]
+},
+{
+"id": "GK-30",
+"q": "Which one of the following pairs is NOT correctly matched?",
+"o": [
+"Gir - Gujarat",
+"Silent Valley - Kerala",
+"Bandipur - Tamil Nadu",
+"Kaziranga - Assam"
+]
+},
+{
+"id": "GK-31",
+"q": "The Kigali Amendment to the Montreal Protocol relates to phasing down",
+"o": [
+"hydrofluorocarbons (HFCs)",
+"methane emissions from livestock",
+"chlorofluorocarbons (CFCs)",
+"persistent organic pollutants"
+]
+},
+{
+"id": "GK-32",
+"q": "The largest reservoir of nitrogen in the nitrogen cycle is",
+"o": [
+"the atmosphere",
+"the oceans",
+"living organisms",
+"the soil organic matter"
+]
+},
+{
+"id": "GK-33",
+"q": "The longest river in Asia is the",
+"o": [
+"Indus",
+"Ganga",
+"Mekong",
+"Yangtze"
+]
+},
+{
+"id": "GK-34",
+"q": "The Bering Strait separates",
+"o": [
+"North and South America",
+"Europe and Africa",
+"Asia and North America",
+"Asia and Australia"
+]
+},
+{
+"id": "GK-35",
+"q": "The Atacama Desert, one of the driest places on Earth, is located in",
+"o": [
+"Namibia",
+"Mongolia",
+"Argentina",
+"Chile"
+]
+},
+{
+"id": "GK-36",
+"q": "Which one of the following states is NOT crossed by the Tropic of Cancer?",
+"o": [
+"Mizoram",
+"Odisha",
+"Jharkhand",
+"Chhattisgarh"
+]
+},
+{
+"id": "GK-37",
+"q": "Match List I with List II and choose the correct answer:\nList I: (a) Godavari; (b) Krishna; (c) Narmada; (d) Kaveri\nList II: 1. Amarkantak; 2. Talakaveri; 3. Trimbak; 4. Mahabaleshwar",
+"o": [
+"a-3, b-4, c-1, d-2",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-1, b-4, c-3, d-2"
+]
+},
+{
+"id": "GK-38",
+"q": "Consider the following statements:\nI. Black soils are rich in lime, iron, magnesia and alumina.\nII. Black soils have very poor moisture-retention capacity.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Both I and II are correct",
+"Only I is correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-39",
+"q": "Consider the following statements:\nI. Anamudi is the highest peak of the Western Ghats.\nII. Anamudi is located in the state of Karnataka.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Both I and II are correct",
+"Only I is correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-40",
+"q": "Among Indian states, the longest coastline is that of",
+"o": [
+"Andhra Pradesh",
+"Maharashtra",
+"Tamil Nadu",
+"Gujarat"
+]
+},
+{
+"id": "GK-41",
+"q": "The highest peak in Tamil Nadu is",
+"o": [
+"Doddabetta",
+"Mahendragiri",
+"Kolukkumalai",
+"Anamudi"
+]
+},
+{
+"id": "GK-42",
+"q": "The Thamirabarani river originates in the",
+"o": [
+"Shevaroy hills",
+"Pothigai (Agasthyamalai) hills",
+"Palani hills",
+"Anamalai hills"
+]
+},
+{
+"id": "GK-43",
+"q": "Which one of the following pairs is NOT correctly matched?",
+"o": [
+"Yercaud - Salem",
+"Kolli Hills - Namakkal",
+"Kodaikanal - Dindigul",
+"Valparai - Nilgiris"
+]
+},
+{
+"id": "GK-44",
+"q": "The Mettur Dam across the river Kaveri is located in the district of",
+"o": [
+"Salem",
+"Dharmapuri",
+"Erode",
+"Tiruchirappalli"
+]
+},
+{
+"id": "GK-45",
+"q": "Pulicat Lake, a brackish-water lagoon, is shared by Tamil Nadu and",
+"o": [
+"Odisha",
+"Andhra Pradesh",
+"Karnataka",
+"Kerala"
+]
+},
+{
+"id": "GK-46",
+"q": "The largest wind-farm cluster of Tamil Nadu, Muppandal, lies in the district of",
+"o": [
+"Tirunelveli",
+"Coimbatore",
+"Theni",
+"Kanniyakumari"
+]
+},
+{
+"id": "GK-47",
+"q": "Lothal, an Indus Valley site in Gujarat, is noted for its",
+"o": [
+"dockyard",
+"stepwell-like tank",
+"Great Bath",
+"granary with citadel"
+]
+},
+{
+"id": "GK-48",
+"q": "Consider the following statements:\nI. Ashoka fought the Kalinga War in about 261 BCE.\nII. All the edicts of Ashoka were inscribed only in the Brahmi script.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Only I is correct",
+"Both I and II are correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-49",
+"q": "Which one of the following pairs is NOT correctly matched?",
+"o": [
+"Battle of Buxar - 1764",
+"Battle of Wandiwash - 1757",
+"Battle of Plassey - 1757",
+"Third Battle of Panipat - 1761"
+]
+},
+{
+"id": "GK-50",
+"q": "The Poona Pact of 1932 was signed between",
+"o": [
+"Tilak and Jinnah",
+"Nehru and Jinnah",
+"Gandhi and Lord Irwin",
+"Gandhi and B. R. Ambedkar"
+]
+},
+{
+"id": "GK-51",
+"q": "The Governor-General of India at the time of the Revolt of 1857 was",
+"o": [
+"Lord Dalhousie",
+"Lord Canning",
+"Lord Ripon",
+"Lord Lytton"
+]
+},
+{
+"id": "GK-52",
+"q": "The Brihadisvara temple at Thanjavur was built by",
+"o": [
+"Rajaraja I",
+"Kulottunga I",
+"Aditya I",
+"Rajendra I"
+]
+},
+{
+"id": "GK-53",
+"q": "Consider the following statements:\nI. The Vellore Mutiny took place in 1806.\nII. Veerapandiya Kattabomman was a palayakkarar of Sivagangai.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Both I and II are correct",
+"Neither I nor II is correct",
+"Only I is correct"
+]
+},
+{
+"id": "GK-54",
+"q": "The Self-Respect Movement was started in 1925 by",
+"o": [
+"Theagaraya Chetty",
+"T. M. Nair",
+"E. V. Ramasamy (Periyar)",
+"C. N. Annadurai"
+]
+},
+{
+"id": "GK-55",
+"q": "Consider the following statements:\nI. Article 21A provides free and compulsory education to children aged 6 to 14 years and was inserted by the 86th Amendment.\nII. Article 21A is a Directive Principle of State Policy.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Only I is correct",
+"Both I and II are correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-56",
+"q": "Fundamental Duties were added to the Constitution (Part IVA) by the",
+"o": [
+"61st Amendment",
+"44th Amendment",
+"42nd Amendment",
+"52nd Amendment"
+]
+},
+{
+"id": "GK-57",
+"q": "Consider the following statements:\nI. Elected members of State Legislative Assemblies take part in the election of the President.\nII. Members of State Legislative Councils take part in the election of the President.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Both I and II are correct",
+"Neither I nor II is correct",
+"Only I is correct"
+]
+},
+{
+"id": "GK-58",
+"q": "Which one of the following pairs is NOT correctly matched?",
+"o": [
+"Article 324 - Election Commission",
+"Article 76 - Governor",
+"Article 280 - Finance Commission",
+"Article 148 - Comptroller and Auditor General"
+]
+},
+{
+"id": "GK-59",
+"q": "The Eleventh Schedule of the Constitution lists the functions of",
+"o": [
+"Panchayats",
+"Union Territories",
+"Municipalities",
+"State Public Service Commissions"
+]
+},
+{
+"id": "GK-60",
+"q": "The writ issued by a higher court to quash an order passed by a lower court or tribunal is",
+"o": [
+"certiorari",
+"quo warranto",
+"habeas corpus",
+"mandamus"
+]
+},
+{
+"id": "GK-61",
+"q": "The anti-defection law (Tenth Schedule) was added by the",
+"o": [
+"52nd Amendment",
+"42nd Amendment",
+"91st Amendment",
+"73rd Amendment"
+]
+},
+{
+"id": "GK-62",
+"q": "The Directive Principle relating to the organisation of village panchayats is contained in",
+"o": [
+"Article 48",
+"Article 44",
+"Article 40",
+"Article 51"
+]
+},
+{
+"id": "GK-63",
+"q": "The Reserve Bank of India was nationalised in",
+"o": [
+"1949",
+"1947",
+"1935",
+"1955"
+]
+},
+{
+"id": "GK-64",
+"q": "The repo rate is the rate at which",
+"o": [
+"commercial banks lend to the public",
+"the government borrows from the RBI",
+"the RBI lends short-term funds to commercial banks",
+"the RBI borrows from commercial banks"
+]
+},
+{
+"id": "GK-65",
+"q": "Match List I with List II and choose the correct answer:\nList I: (a) First Five Year Plan; (b) Second Five Year Plan; (c) Fifth Five Year Plan; (d) Eighth Five Year Plan\nList II: 1. Mahalanobis model, heavy industries; 2. Harrod-Domar model; 3. Garibi Hatao; 4. Human resource development",
+"o": [
+"a-1, b-2, c-3, d-4",
+"a-2, b-1, c-4, d-3",
+"a-3, b-1, c-2, d-4",
+"a-2, b-1, c-3, d-4"
+]
+},
+{
+"id": "GK-66",
+"q": "The Planning Commission was replaced by NITI Aayog in the year",
+"o": [
+"2017",
+"2015",
+"2014",
+"2012"
+]
+},
+{
+"id": "GK-67",
+"q": "Consider the following statements:\nI. NABARD was established in 1982 on the recommendation of the Shivaraman Committee.\nII. NABARD is the regulator of all commercial banks in India.\nWhich of the statements given above is/are correct?",
+"o": [
+"Only II is correct",
+"Both I and II are correct",
+"Only I is correct",
+"Neither I nor II is correct"
+]
+},
+{
+"id": "GK-68",
+"q": "Which team won the ICC Men's T20 World Cup 2024, played in the West Indies and the USA?",
+"o": [
+"England",
+"Australia",
+"India",
+"South Africa"
+]
+},
+{
+"id": "GK-69",
+"q": "Who won India's first medal at the Paris 2024 Olympics, a bronze in the 10 m air pistol event?",
+"o": [
+"Swapnil Kusale",
+"Manu Bhaker",
+"Sarabjot Singh",
+"Neeraj Chopra"
+]
+},
+{
+"id": "GK-70",
+"q": "The 2024 Nobel Peace Prize was awarded to",
+"o": [
+"Alexei Navalny",
+"Maria Ressa",
+"UNHCR",
+"Nihon Hidankyo"
+]
+},
+{
+"id": "GK-71",
+"q": "In December 2024, who became the youngest undisputed World Chess Champion by defeating Ding Liren?",
+"o": [
+"R. Praggnanandhaa",
+"D. Gukesh",
+"Viswanathan Anand",
+"Arjun Erigaisi"
+]
+},
+{
+"id": "GK-72",
+"q": "The ICC Champions Trophy 2025, with the final played in Dubai, was won by",
+"o": [
+"Australia",
+"New Zealand",
+"Pakistan",
+"India"
+]
+},
+{
+"id": "GK-73",
+"q": "Who became the first Indian astronaut to visit the International Space Station (Axiom-4 mission, 2025)?",
+"o": [
+"Prasanth Balakrishnan Nair",
+"Shubhanshu Shukla",
+"Rakesh Sharma",
+"Ajit Krishnan"
+]
+},
+{
+"id": "GK-74",
+"q": "Which one of the following organisation-headquarters pairs is NOT correct?",
+"o": [
+"WTO - New York",
+"IMF - Washington, D.C.",
+"UNEP - Nairobi",
+"WHO - Geneva"
+]
+},
+{
+"id": "GK-75",
+"q": "Match List I with List II and choose the correct answer:\nList I: (a) Gitanjali; (b) Wings of Fire; (c) Anandamath; (d) Godan\nList II: 1. Bankim Chandra Chatterjee; 2. Premchand; 3. Rabindranath Tagore; 4. A. P. J. Abdul Kalam",
+"o": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-1, b-4, c-3, d-2",
+"a-3, b-4, c-1, d-2"
+]
+},
+{
+"id": "GK-76",
+"q": "Who was the first Indian woman to win an Olympic medal?",
+"o": [
+"Mary Kom",
+"Karnam Malleswari",
+"P. T. Usha",
+"P. V. Sindhu"
+]
+},
+{
+"id": "GK-77",
+"q": "The largest lake in the world by surface area is the",
+"o": [
+"Lake Superior",
+"Lake Victoria",
+"Lake Baikal",
+"Caspian Sea"
+]
+},
+{
+"id": "GK-78",
+"q": "The capital of Myanmar is",
+"o": [
+"Yangon",
+"Naypyidaw",
+"Mandalay",
+"Bago"
+]
+},
+{
+"id": "GK-79",
+"q": "Which of the following was NOT among the first recipients of the Bharat Ratna in 1954?",
+"o": [
+"C. Rajagopalachari",
+"B. R. Ambedkar",
+"C. V. Raman",
+"S. Radhakrishnan"
+]
+},
+{
+"id": "GK-80",
+"q": "The world's highest uninterrupted waterfall, Angel Falls, is in",
+"o": [
+"Venezuela",
+"Brazil",
+"Canada",
+"Zambia"
+]
+},
+{
+"id": "PSY-81",
+"q": "Choose the word closest in meaning to 'EPHEMERAL'.",
+"o": [
+"short-lived",
+"fragile",
+"eternal",
+"harmful"
+]
+},
+{
+"id": "PSY-82",
+"q": "Choose the word opposite in meaning to 'BENEVOLENT'.",
+"o": [
+"benign",
+"generous",
+"tolerant",
+"malevolent"
+]
+},
+{
+"id": "PSY-83",
+"q": "Choose the grammatically correct sentence.",
+"o": [
+"The committee have announced its decisions yesterday.",
+"The committee have announced it's decision.",
+"The committee has announced its decision.",
+"The committee has announced it's decision."
+]
+},
+{
+"id": "PSY-84",
+"q": "The idiom 'to burn the midnight oil' means",
+"o": [
+"to work late into the night",
+"to wake up very early",
+"to waste resources",
+"to set fire to something"
+]
+},
+{
+"id": "PSY-85",
+"q": "One word for 'a person who can speak many languages':",
+"o": [
+"bilingual",
+"orator",
+"linguist",
+"polyglot"
+]
+},
+{
+"id": "PSY-86",
+"q": "Choose the correctly spelt word.",
+"o": [
+"Acommodation",
+"Acomodation",
+"Accomodation",
+"Accommodation"
+]
+},
+{
+"id": "PSY-87",
+"q": "Fill in the blank: She has been working in this office ____ 2019.",
+"o": [
+"by",
+"for",
+"since",
+"from"
+]
+},
+{
+"id": "PSY-88",
+"q": "Change into passive voice: 'The police arrested the thief.'",
+"o": [
+"The thief is arrested by the police.",
+"The thief has been arrested by police.",
+"The thief was arrested by the police.",
+"The thief had arrested the police."
+]
+},
+{
+"id": "PSY-89",
+"q": "Fill in the blank: He is senior ____ me by two years.",
+"o": [
+"to",
+"from",
+"over",
+"than"
+]
+},
+{
+"id": "PSY-90",
+"q": "Change into indirect speech: He said, \"I am tired.\"",
+"o": [
+"He said that he was tired.",
+"He said that he is tired.",
+"He said that I am tired.",
+"He said me that he was tired."
+]
+},
+{
+"id": "PSY-91",
+"q": "The simple interest on Rs. 8,000 at 7.5% per annum for 4 years is",
+"o": [
+"Rs. 2,000",
+"Rs. 3,000",
+"Rs. 2,800",
+"Rs. 2,400"
+]
+},
+{
+"id": "PSY-92",
+"q": "The compound interest on Rs. 10,000 at 10% per annum for 2 years (compounded annually) is",
+"o": [
+"Rs. 2,400",
+"Rs. 2,100",
+"Rs. 2,000",
+"Rs. 2,200"
+]
+},
+{
+"id": "PSY-93",
+"q": "A train 180 m long running at 54 km/h takes how much time to cross a platform 270 m long?",
+"o": [
+"30 seconds",
+"18 seconds",
+"36 seconds",
+"25 seconds"
+]
+},
+{
+"id": "PSY-94",
+"q": "A can complete a work in 15 days and B in 10 days. Working together, they will finish it in",
+"o": [
+"5 days",
+"6 days",
+"7.5 days",
+"8 days"
+]
+},
+{
+"id": "PSY-95",
+"q": "The average of five numbers is 24. When one number is removed, the average of the remaining four becomes 22. The removed number is",
+"o": [
+"36",
+"34",
+"32",
+"30"
+]
+},
+{
+"id": "PSY-96",
+"q": "An article costing Rs. 800 is marked 25% above cost and sold at a 10% discount. The profit percentage is",
+"o": [
+"15%",
+"12.5%",
+"11.25%",
+"10%"
+]
+},
+{
+"id": "PSY-97",
+"q": "A 60-litre mixture contains milk and water in the ratio 3 : 2. How much water must be added to make the ratio 1 : 1?",
+"o": [
+"15 litres",
+"8 litres",
+"10 litres",
+"12 litres"
+]
+},
+{
+"id": "PSY-98",
+"q": "A boat with speed 12 km/h in still water goes 45 km downstream in a stream flowing at 3 km/h. The time taken is",
+"o": [
+"3 hours",
+"4 hours",
+"5 hours",
+"3.75 hours"
+]
+},
+{
+"id": "PSY-99",
+"q": "A number is first increased by 20% and then decreased by 20%. The net change is",
+"o": [
+"4% increase",
+"4% decrease",
+"2% decrease",
+"no change"
+]
+},
+{
+"id": "PSY-100",
+"q": "The LCM of 12, 18 and 30 is",
+"o": [
+"120",
+"360",
+"90",
+"180"
+]
+},
+{
+"id": "PSY-101",
+"q": "The perimeter of a rectangle is 56 cm and its length and breadth are in the ratio 4 : 3. Its area is",
+"o": [
+"208 cm2",
+"168 cm2",
+"224 cm2",
+"192 cm2"
+]
+},
+{
+"id": "PSY-102",
+"q": "A father is three times as old as his son. After 12 years he will be twice as old as his son. The son's present age is",
+"o": [
+"14 years",
+"10 years",
+"15 years",
+"12 years"
+]
+},
+{
+"id": "PSY-103",
+"q": "The volume of a cylinder of radius 7 cm and height 10 cm (take pi = 22/7) is",
+"o": [
+"3080 cm3",
+"1450 cm3",
+"1540 cm3",
+"1650 cm3"
+]
+},
+{
+"id": "PSY-104",
+"q": "Two fair dice are thrown. The probability that the sum of the numbers is 8 is",
+"o": [
+"7/36",
+"1/9",
+"5/36",
+"1/6"
+]
+},
+{
+"id": "PSY-105",
+"q": "Statements: All pens are books. Some books are tables.\nConclusions: I. Some pens are tables. II. Some tables are books.",
+"o": [
+"Only conclusion II follows",
+"Only conclusion I follows",
+"Neither I nor II follows",
+"Both I and II follow"
+]
+},
+{
+"id": "PSY-106",
+"q": "Pointing to a man, a woman said, \"His mother is the only daughter of my mother.\" How is the woman related to the man?",
+"o": [
+"Mother",
+"Grandmother",
+"Aunt",
+"Sister"
+]
+},
+{
+"id": "PSY-107",
+"q": "A man walks 5 km north, turns right and walks 3 km, turns right again and walks 5 km, then turns left and walks 2 km. Where is he now with respect to the starting point?",
+"o": [
+"3 km east",
+"5 km north",
+"2 km west",
+"5 km east"
+]
+},
+{
+"id": "PSY-108",
+"q": "In a row of 40 students, Ravi is 15th from the left. What is his position from the right?",
+"o": [
+"26th",
+"24th",
+"25th",
+"27th"
+]
+},
+{
+"id": "PSY-109",
+"q": "If each letter is replaced by its position in the alphabet and CAT is coded as the sum of its letters, i.e. 24, then DOG is coded as",
+"o": [
+"24",
+"28",
+"25",
+"26"
+]
+},
+{
+"id": "PSY-110",
+"q": "Statement: Use of mobile phones is banned inside the examination hall.\nAssumptions: I. Mobile phones can be used for malpractice. II. All candidates carry mobile phones.",
+"o": [
+"Neither is implicit",
+"Only assumption II is implicit",
+"Only assumption I is implicit",
+"Both are implicit"
+]
+},
+{
+"id": "PSY-111",
+"q": "Five friends P, Q, R, S and T sit in a row facing north. P is at the left end and T at the right end. Q sits immediately to the right of P, and R sits to the left of S. Who sits in the middle?",
+"o": [
+"T",
+"R",
+"S",
+"Q"
+]
+},
+{
+"id": "PSY-112",
+"q": "A is taller than B, B is taller than C, and D is taller than A. Who is the second tallest?",
+"o": [
+"C",
+"B",
+"D",
+"A"
+]
+},
+{
+"id": "PSY-113",
+"q": "If it rains, the match is cancelled. The match was not cancelled. Which conclusion is valid?",
+"o": [
+"It did not rain.",
+"It rained.",
+"It rained but the match was played.",
+"Nothing can be concluded about the rain, but the match was played because it was sunny."
+]
+},
+{
+"id": "PSY-114",
+"q": "If MADRAS is coded as NBESBT, then CHENNAI is coded as",
+"o": [
+"DIFOOBJ",
+"BGDMMZH",
+"DIGOOBJ",
+"DIFPOBJ"
+]
+},
+{
+"id": "PSY-115",
+"q": "Arrange in a meaningful order: 1. Seed 2. Plant 3. Flower 4. Fruit 5. Sapling",
+"o": [
+"5, 1, 2, 3, 4",
+"1, 2, 5, 3, 4",
+"1, 5, 2, 3, 4",
+"1, 5, 3, 2, 4"
+]
+},
+{
+"id": "PSY-116",
+"q": "Statements: P > Q >= R, R > S.\nConclusions: I. P > S II. Q > S",
+"o": [
+"Only II follows",
+"Only I follows",
+"Both I and II follow",
+"Neither I nor II follows"
+]
+},
+{
+"id": "PSY-117",
+"q": "Rice production (in thousand tonnes):\nDistrict | 2021 | 2022 | 2023 | 2024\nThanjavur | 120 | 135 | 150 | 165\nNagapattinam | 80 | 90 | 85 | 100\nTiruvarur | 95 | 100 | 110 | 115\nCuddalore | 70 | 75 | 90 | 95\n\nThe total production of the four districts in 2023 was",
+"o": [
+"425 thousand tonnes",
+"430 thousand tonnes",
+"445 thousand tonnes",
+"435 thousand tonnes"
+]
+},
+{
+"id": "PSY-118",
+"q": "Rice production (in thousand tonnes):\nDistrict | 2021 | 2022 | 2023 | 2024\nThanjavur | 120 | 135 | 150 | 165\nNagapattinam | 80 | 90 | 85 | 100\nTiruvarur | 95 | 100 | 110 | 115\nCuddalore | 70 | 75 | 90 | 95\n\nThe percentage increase in Thanjavur's production from 2021 to 2024 is",
+"o": [
+"40%",
+"37.5%",
+"45%",
+"35%"
+]
+},
+{
+"id": "PSY-119",
+"q": "Rice production (in thousand tonnes):\nDistrict | 2021 | 2022 | 2023 | 2024\nThanjavur | 120 | 135 | 150 | 165\nNagapattinam | 80 | 90 | 85 | 100\nTiruvarur | 95 | 100 | 110 | 115\nCuddalore | 70 | 75 | 90 | 95\n\nWhich district recorded a fall in production in any year?",
+"o": [
+"Cuddalore",
+"Thanjavur",
+"Nagapattinam",
+"Tiruvarur"
+]
+},
+{
+"id": "PSY-120",
+"q": "Rice production (in thousand tonnes):\nDistrict | 2021 | 2022 | 2023 | 2024\nThanjavur | 120 | 135 | 150 | 165\nNagapattinam | 80 | 90 | 85 | 100\nTiruvarur | 95 | 100 | 110 | 115\nCuddalore | 70 | 75 | 90 | 95\n\nThe average annual production of Tiruvarur over the four years is",
+"o": [
+"105 thousand tonnes",
+"102.5 thousand tonnes",
+"107.5 thousand tonnes",
+"100 thousand tonnes"
+]
+},
+{
+"id": "PSY-121",
+"q": "What is the speed of a car?\nI. The car covers 120 km in 2 hours.\nII. The car is faster than a bus.",
+"o": [
+"Both statements together are needed",
+"Statement I alone is sufficient",
+"Statement II alone is sufficient",
+"Even both together are not sufficient"
+]
+},
+{
+"id": "PSY-122",
+"q": "What is the value of x + y?\nI. x - y = 2.\nII. x = 6.",
+"o": [
+"Even both together are not sufficient",
+"Both statements together are needed",
+"Statement I alone is sufficient",
+"Statement II alone is sufficient"
+]
+},
+{
+"id": "PSY-123",
+"q": "In a class of 60 students, 40% play cricket, 25% play football and 10% play both. How many play neither game?",
+"o": [
+"27",
+"24",
+"21",
+"33"
+]
+},
+{
+"id": "PSY-124",
+"q": "A family with a monthly income of Rs. 60,000 spends 30% on food, 25% on rent, 20% on education, 15% on savings and 10% on miscellaneous items. The amount spent on education and miscellaneous items together is",
+"o": [
+"Rs. 15,000",
+"Rs. 18,000",
+"Rs. 21,000",
+"Rs. 12,000"
+]
+},
+{
+"id": "PSY-125",
+"q": "Find the next term: 3, 8, 15, 24, 35, ?",
+"o": [
+"50",
+"49",
+"45",
+"48"
+]
+},
+{
+"id": "PSY-126",
+"q": "Find the next term: 2, 6, 12, 20, 30, ?",
+"o": [
+"42",
+"36",
+"40",
+"44"
+]
+},
+{
+"id": "PSY-127",
+"q": "Find the next pair: AZ, BY, CX, DW, ?",
+"o": [
+"EU",
+"FU",
+"DV",
+"EV"
+]
+},
+{
+"id": "PSY-128",
+"q": "Choose the odd one out: 27, 64, 125, 150, 216",
+"o": [
+"150",
+"216",
+"27",
+"125"
+]
+},
+{
+"id": "PSY-129",
+"q": "Pen : Write :: Knife : ?",
+"o": [
+"Kitchen",
+"Cut",
+"Steel",
+"Sharp"
+]
+},
+{
+"id": "PSY-130",
+"q": "15 August 2026 is a Saturday. What day of the week will 15 August 2027 be?",
+"o": [
+"Saturday",
+"Tuesday",
+"Sunday",
+"Monday"
+]
+},
+{
+"id": "PSY-131",
+"q": "The angle between the hands of a clock at 3:40 is",
+"o": [
+"130 degrees",
+"140 degrees",
+"120 degrees",
+"150 degrees"
+]
+},
+{
+"id": "PSY-132",
+"q": "A solid cube with all faces painted is cut into 64 equal small cubes. How many small cubes have exactly two faces painted?",
+"o": [
+"32",
+"8",
+"24",
+"16"
+]
+},
+{
+"id": "PSY-133",
+"q": "6 : 42 :: 7 : ?",
+"o": [
+"54",
+"56",
+"63",
+"49"
+]
+},
+{
+"id": "PSY-134",
+"q": "Find the missing number in the third row.\n2  4  8\n3  9  27\n4  16  ?",
+"o": [
+"32",
+"48",
+"256",
+"64"
+]
+},
+{
+"id": "PSY-135",
+"q": "One morning Raju stood facing the rising Sun. In which direction was his right hand pointing?",
+"o": [
+"West",
+"East",
+"North",
+"South"
+]
+},
+{
+"id": "PSY-136",
+"q": "Find the next group: ABD, EFH, IJL, ?",
+"o": [
+"MNP",
+"NOQ",
+"MNO",
+"LMO"
+]
+},
+{
+"id": "PSY-137",
+"q": "If 3 # 2 = 11 and 4 # 3 = 19, then 5 # 4 = ?",
+"o": [
+"31",
+"24",
+"29",
+"36"
+]
+},
+{
+"id": "PSY-138",
+"q": "Find the next term: 2, 3, 5, 7, 11, 13, ?",
+"o": [
+"15",
+"16",
+"19",
+"17"
+]
+},
+{
+"id": "PSY-139",
+"q": "In a class, Mohan ranks 12th from the top and 28th from the bottom. The total number of students is",
+"o": [
+"40",
+"41",
+"38",
+"39"
+]
+},
+{
+"id": "PSY-140",
+"q": "How many times do the hands of a clock coincide in 12 hours?",
+"o": [
+"10",
+"12",
+"22",
+"11"
+]
+}
+]

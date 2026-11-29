@@ -1,0 +1,482 @@
+[
+ {
+  "n": 41,
+  "subject": "Tamil Grammar",
+  "topic": "ஆங்கிலச் சொல்லுக்கு நிகரான தமிழ்ச்சொல்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘Dictionary’ – இணையான தமிழ்ச்சொல் எது?",
+  "q_en": "Tamil equivalent of 'Dictionary'.",
+  "o_ta": [
+   "களஞ்சியம்",
+   "நாட்குறிப்பு",
+   "அட்டவணை",
+   "அகராதி"
+  ],
+  "o_en": [
+   "Encyclopaedia",
+   "Diary",
+   "Table / index",
+   "Agarathi"
+  ],
+  "ans": "D",
+  "exp_en": "Dictionary = அகராதி; encyclopaedia = கலைக்களஞ்சியம்; diary = நாட்குறிப்பு.",
+  "exp_ta": "Dictionary – அகராதி; Encyclopaedia – கலைக்களஞ்சியம்."
+ },
+ {
+  "n": 42,
+  "subject": "Tamil Grammar",
+  "topic": "மரபுத்தொடர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘கண்ணும் கருத்துமாக’ – மரபுத்தொடரின் பொருள் யாது?",
+  "q_en": "Meaning of the idiom 'kannum karuthumaaka'?",
+  "o_ta": [
+   "அரைகுறையாக",
+   "அச்சத்துடன்",
+   "விரைவாக",
+   "மிகுந்த கவனத்துடன்"
+  ],
+  "o_en": [
+   "Half-heartedly",
+   "With fear",
+   "Quickly",
+   "With great care"
+  ],
+  "ans": "D",
+  "exp_en": "It means doing something with full attention and care.",
+  "exp_ta": "கண்ணும் கருத்துமாக – மிகுந்த கவனத்துடன்."
+ },
+ {
+  "n": 43,
+  "subject": "Tamil Grammar",
+  "topic": "மரபுத்தொடர்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘எட்டாக்கனி’ – மரபுத்தொடரின் பொருள் யாது?",
+  "q_en": "Meaning of the idiom 'ettaakkani'?",
+  "o_ta": [
+   "எளிதில் கிடைப்பது",
+   "கிடைக்காத ஒன்று",
+   "இனிய பழம்",
+   "பழுத்த கனி"
+  ],
+  "o_en": [
+   "Easily got",
+   "Something unattainable",
+   "Sweet fruit",
+   "Ripe fruit"
+  ],
+  "ans": "B",
+  "exp_en": "A fruit out of reach = something that cannot be obtained.",
+  "exp_ta": "எட்டாக்கனி – எட்ட முடியாத, கிடைக்காத ஒன்று."
+ },
+ {
+  "n": 44,
+  "subject": "Tamil Grammar",
+  "topic": "மரபுத்தொடர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘முதலைக் கண்ணீர்’ – மரபுத்தொடரின் பொருள் யாது?",
+  "q_en": "Meaning of the idiom 'muthalaik kanneer'?",
+  "o_ta": [
+   "உண்மையான துயரம்",
+   "மிகுந்த மகிழ்ச்சி",
+   "பொய்யான இரக்கம்",
+   "அளவற்ற கோபம்"
+  ],
+  "o_en": [
+   "Real grief",
+   "Great joy",
+   "False sympathy",
+   "Boundless anger"
+  ],
+  "ans": "C",
+  "exp_en": "Crocodile tears = pretended sorrow or false sympathy.",
+  "exp_ta": "முதலைக் கண்ணீர் – போலியான இரக்கம்."
+ },
+ {
+  "n": 45,
+  "subject": "Tamil Grammar",
+  "topic": "பழமொழி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "பழமொழியை நிறைவு செய்க: ‘ஆற்றில் போட்டாலும் ______ போடு’",
+  "q_en": "Complete the proverb: 'Aatril pottaalum ____ podu'.",
+  "o_ta": [
+   "பார்த்து",
+   "எண்ணி",
+   "மெதுவாக",
+   "அளந்து"
+  ],
+  "o_en": [
+   "Looking",
+   "Counting",
+   "Slowly",
+   "Measured"
+  ],
+  "ans": "D",
+  "exp_en": "'Even if you throw it in the river, measure it' – be careful even with waste.",
+  "exp_ta": "ஆற்றில் போட்டாலும் அளந்து போடு – எதையும் அளவறிந்து செய்ய வேண்டும்."
+ },
+ {
+  "n": 46,
+  "subject": "Tamil Grammar",
+  "topic": "பழமொழி",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "‘சிறு துரும்பும் பல் குத்த உதவும்’ – இப்பழமொழி உணர்த்துவது யாது?",
+  "q_en": "What does 'Siru thurumbum pal kutha uthavum' convey?",
+  "o_ta": [
+   "சிறிய பொருளும் ஏதேனும் ஒருவகையில் பயன்படும்",
+   "பல் துலக்குவது நல்லது",
+   "சிறியவர்களை மதிக்கக் கூடாது",
+   "துரும்பு பயனற்றது"
+  ],
+  "o_en": [
+   "Even a small thing is useful",
+   "Brushing is good",
+   "Don't respect the small",
+   "A straw is useless"
+  ],
+  "ans": "A",
+  "exp_en": "Even a tiny straw can pick the teeth: nothing is wholly useless.",
+  "exp_ta": "சிறிய பொருளையும் இகழாதே; அதுவும் பயன்படும்."
+ },
+ {
+  "n": 47,
+  "subject": "Tamil Grammar",
+  "topic": "பழமொழி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘கற்றது கைம்மண் அளவு; கல்லாதது ______ அளவு’ – நிறைவு செய்க.",
+  "q_en": "Complete: 'Katrathu kaimman alavu, kallaathathu ____ alavu'.",
+  "o_ta": [
+   "கடல்",
+   "உலகு",
+   "மலை",
+   "வான்"
+  ],
+  "o_en": [
+   "Sea",
+   "World",
+   "Mountain",
+   "Sky"
+  ],
+  "ans": "B",
+  "exp_en": "What is learnt is a handful of sand; what is not learnt is the size of the world.",
+  "exp_ta": "கற்றது கைம்மண் அளவு; கல்லாதது உலகளவு."
+ },
+ {
+  "n": 48,
+  "subject": "Tamil Grammar",
+  "topic": "ஒலி வேறுபாடு – ல/ள/ழ",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘வாளை’ என்னும் சொல்லின் பொருள் யாது?",
+  "q_en": "Meaning of 'vaalai' (with ள)?",
+  "o_ta": [
+   "ஒருவகை மரம்",
+   "ஒருவகைப் பறவை",
+   "ஒருவகை மீன்",
+   "ஒருவகைப் பூ"
+  ],
+  "o_en": [
+   "A tree",
+   "A bird",
+   "A fish",
+   "A flower"
+  ],
+  "ans": "C",
+  "exp_en": "வாளை is a kind of fish; வாழை (with ழ) is the plantain tree.",
+  "exp_ta": "வாளை – ஒருவகை மீன்; வாழை – மரம்."
+ },
+ {
+  "n": 49,
+  "subject": "Tamil Grammar",
+  "topic": "ஒலி வேறுபாடு – ர/ற",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘அரம்’ என்னும் சொல்லின் பொருள் யாது?",
+  "q_en": "Meaning of 'aram' (with ர)?",
+  "o_ta": [
+   "தருமம்",
+   "அரசன்",
+   "அழகு",
+   "இரும்பை அராவும் கருவி"
+  ],
+  "o_en": [
+   "Virtue",
+   "King",
+   "Beauty",
+   "A file (tool)"
+  ],
+  "ans": "D",
+  "exp_en": "அரம் (ர) = a file for metal; அறம் (ற) = virtue/dharma.",
+  "exp_ta": "அரம் – அராவும் கருவி; அறம் – தருமம்."
+ },
+ {
+  "n": 50,
+  "subject": "Tamil Grammar",
+  "topic": "ஒலி வேறுபாடு – ண/ன",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘கணை’ என்னும் சொல்லின் பொருள் யாது?",
+  "q_en": "Meaning of 'kanai' (with ண)?",
+  "o_ta": [
+   "அம்பு",
+   "ஒலி",
+   "காம்பு",
+   "முத்து"
+  ],
+  "o_en": [
+   "Arrow",
+   "Sound",
+   "Stalk",
+   "Pearl"
+  ],
+  "ans": "A",
+  "exp_en": "கணை (ண) = arrow; கனை (ன) = to make a sound (கனைத்தல்).",
+  "exp_ta": "கணை – அம்பு; கனை – ஒலி (கனைத்தல்)."
+ },
+ {
+  "n": 51,
+  "subject": "Tamil Grammar",
+  "topic": "வாக்கிய வகை",
+  "diff": "E",
+  "type": "conceptual",
+  "q_ta": "‘அடடா! எவ்வளவு அழகான காட்சி!’ – இஃது எவ்வகை வாக்கியம்?",
+  "q_en": "'Adadaa! What a beautiful sight!' – which sentence type?",
+  "o_ta": [
+   "செய்தி வாக்கியம்",
+   "வினா வாக்கியம்",
+   "உணர்ச்சி வாக்கியம்",
+   "விழைவு வாக்கியம்"
+  ],
+  "o_en": [
+   "Statement",
+   "Question",
+   "Exclamatory",
+   "Imperative/optative"
+  ],
+  "ans": "C",
+  "exp_en": "It expresses wonder, so it is an unarchi (exclamatory) sentence.",
+  "exp_ta": "வியப்பை வெளிப்படுத்துவதால் உணர்ச்சி வாக்கியம்."
+ },
+ {
+  "n": 52,
+  "subject": "Tamil Grammar",
+  "topic": "வாக்கிய வகை – செயப்பாட்டுவினை",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "பின்வருவனவற்றுள் செயப்பாட்டுவினை வாக்கியம் எது?",
+  "q_en": "Which is a passive-voice (seyappaattu vinai) sentence?",
+  "o_ta": [
+   "கம்பர் இராமாயணத்தை இயற்றினார்",
+   "கம்பராமாயணம் கம்பரால் இயற்றப்பட்டது",
+   "இராமாயணத்தை இயற்றியவர் கம்பர்",
+   "கம்பர் இராமாயணத்தை இயற்றினாரா?"
+  ],
+  "o_en": [
+   "Kambar wrote the Ramayana",
+   "Kambaramayanam was written by Kambar",
+   "The one who wrote it is Kambar",
+   "Did Kambar write it?"
+  ],
+  "ans": "B",
+  "exp_en": "The object becomes the subject, the doer takes ஆல், and the verb takes 'பட்டது': passive voice.",
+  "exp_ta": "செயப்படுபொருள் எழுவாயாகி, செய்பவர் ‘ஆல்’ உருபு பெற்று, ‘பட்டது’ வினையுடன் வருவதால் செயப்பாட்டுவினை."
+ },
+ {
+  "n": 53,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதிதாசன்",
+  "diff": "E",
+  "type": "factual",
+  "q_ta": "‘குடும்ப விளக்கு’ என்னும் நூலை இயற்றியவர் யார்?",
+  "q_en": "Who wrote 'Kudumba Vilakku'?",
+  "o_ta": [
+   "பாரதிதாசன்",
+   "பாரதியார்",
+   "கவிமணி",
+   "வாணிதாசன்"
+  ],
+  "o_en": [
+   "Bharathidasan",
+   "Bharathiyar",
+   "Kavimani",
+   "Vanidasan"
+  ],
+  "ans": "A",
+  "exp_en": "Kudumba Vilakku is by Bharathidasan (Paavendhar).",
+  "exp_ta": "குடும்ப விளக்கு – பாவேந்தர் பாரதிதாசன்."
+ },
+ {
+  "n": 54,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கவிமணி",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘ஆசிய ஜோதி’ என்னும் நூலை இயற்றியவர் யார்?",
+  "q_en": "Who wrote 'Asiya Jothi'?",
+  "o_ta": [
+   "பாரதிதாசன்",
+   "கவிமணி தேசிக விநாயகம் பிள்ளை",
+   "நாமக்கல் கவிஞர்",
+   "முடியரசன்"
+  ],
+  "o_en": [
+   "Bharathidasan",
+   "Kavimani Desika Vinayagam Pillai",
+   "Namakkal Kavignar",
+   "Mudiyarasan"
+  ],
+  "ans": "B",
+  "exp_en": "Kavimani rendered Edwin Arnold's 'The Light of Asia' (life of the Buddha) as Asiya Jothi.",
+  "exp_ta": "எட்வின் அர்னால்டின் ‘லைட் ஆஃப் ஆசியா’வைத் தழுவிக் கவிமணி எழுதியது ஆசிய ஜோதி."
+ },
+ {
+  "n": 55,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – நாமக்கல் கவிஞர்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘தமிழன் என்றோர் இனமுண்டு; தனியே அவற்கொரு குணமுண்டு’ – இவ்வரிகளைப் பாடியவர் யார்?",
+  "q_en": "Who wrote 'Thamizhan endror inamundu...'?",
+  "o_ta": [
+   "பாரதியார்",
+   "கவிமணி",
+   "நாமக்கல் கவிஞர் வெ. இராமலிங்கம்",
+   "சுரதா"
+  ],
+  "o_en": [
+   "Bharathiyar",
+   "Kavimani",
+   "Namakkal Kavignar V. Ramalingam",
+   "Suratha"
+  ],
+  "ans": "C",
+  "exp_en": "These lines are by Namakkal Kavignar V. Ramalingam Pillai.",
+  "exp_ta": "இவ்வரிகள் நாமக்கல் கவிஞர் வெ. இராமலிங்கனாருடையவை."
+ },
+ {
+  "n": 56,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – பாரதியார்",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "பாரதியாரின் படைப்பு அல்லாதது எது?",
+  "q_en": "Which is NOT a work of Bharathiyar?",
+  "o_ta": [
+   "பாஞ்சாலி சபதம்",
+   "குயில் பாட்டு",
+   "கண்ணன் பாட்டு",
+   "பாண்டியன் பரிசு"
+  ],
+  "o_en": [
+   "Panchali Sabatham",
+   "Kuyil Paattu",
+   "Kannan Paattu",
+   "Pandiyan Parisu"
+  ],
+  "ans": "D",
+  "exp_en": "Pandiyan Parisu is by Bharathidasan; the other three are Bharathi's.",
+  "exp_ta": "பாண்டியன் பரிசு – பாரதிதாசன்; மற்ற மூன்றும் பாரதியாருடையவை."
+ },
+ {
+  "n": 57,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – கண்ணதாசன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "கவிஞர் கண்ணதாசன் பிறந்த ஊர் எது?",
+  "q_en": "Poet Kannadasan's birthplace?",
+  "o_ta": [
+   "சிறுகூடல்பட்டி",
+   "எட்டயபுரம்",
+   "புதுச்சேரி",
+   "தேரூர்"
+  ],
+  "o_en": [
+   "Sirukoodalpatti",
+   "Ettayapuram",
+   "Puducherry",
+   "Theroor"
+  ],
+  "ans": "A",
+  "exp_en": "Kannadasan was born at Sirukoodalpatti (Sivaganga district). Ettayapuram – Bharathiyar; Puducherry – Bharathidasan; Theroor – Kavimani.",
+  "exp_ta": "கண்ணதாசன் பிறந்தது சிவகங்கை மாவட்டச் சிறுகூடல்பட்டி. எட்டயபுரம் – பாரதியார்; புதுச்சேரி – பாரதிதாசன்; தேரூர் – கவிமணி."
+ },
+ {
+  "n": 58,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – முடியரசன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘வீரகாவியம்’ என்னும் நூலை இயற்றியவர் யார்?",
+  "q_en": "Who wrote 'Veerakaaviyam'?",
+  "o_ta": [
+   "சுரதா",
+   "முடியரசன்",
+   "கண்ணதாசன்",
+   "வாணிதாசன்"
+  ],
+  "o_en": [
+   "Suratha",
+   "Mudiyarasan",
+   "Kannadasan",
+   "Vanidasan"
+  ],
+  "ans": "B",
+  "exp_en": "Veerakaaviyam is by Mudiyarasan, a poet of the Bharathidasan school (he also wrote Poongodi).",
+  "exp_ta": "வீரகாவியம் – பாரதிதாசன் பரம்பரைக் கவிஞர் முடியரசன் (பூங்கொடியும் இவருடையதே)."
+ },
+ {
+  "n": 59,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – ஜெயகாந்தன்",
+  "diff": "M",
+  "type": "factual",
+  "q_ta": "‘ஒரு மனிதன் ஒரு வீடு ஒரு உலகம்’ என்னும் புதினத்தின் ஆசிரியர் யார்?",
+  "q_en": "Author of the novel 'Oru Manithan Oru Veedu Oru Ulagam'?",
+  "o_ta": [
+   "அகிலன்",
+   "கல்கி",
+   "ஜெயகாந்தன்",
+   "புதுமைப்பித்தன்"
+  ],
+  "o_en": [
+   "Akilan",
+   "Kalki",
+   "Jayakanthan",
+   "Pudhumaipithan"
+  ],
+  "ans": "C",
+  "exp_en": "This novel is by Jayakanthan. Akilan wrote Chithirappaavai; Kalki wrote Ponniyin Selvan.",
+  "exp_ta": "இப்புதினம் ஜெயகாந்தனுடையது. சித்திரப்பாவை – அகிலன்; பொன்னியின் செல்வன் – கல்கி."
+ },
+ {
+  "n": 60,
+  "subject": "Tamil Literature",
+  "topic": "நவீன இலக்கியம் – புதினங்கள்",
+  "diff": "H",
+  "type": "match",
+  "q_ta": "பொருத்துக:\na) அலை ஓசை – 1) அகிலன்\nb) அகல் விளக்கு – 2) கல்கி\nc) குறிஞ்சி மலர் – 3) மு. வரதராசனார்\nd) சித்திரப்பாவை – 4) நா. பார்த்தசாரதி",
+  "q_en": "Match novel – author:\na) Alai Osai 1) Akilan\nb) Agal Vilakku 2) Kalki\nc) Kurinji Malar 3) Mu. Varadarasanar\nd) Chithirappaavai 4) Na. Parthasarathy",
+  "o_ta": [
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-3, c-1, d-4",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "o_en": [
+   "a-3, b-2, c-4, d-1",
+   "a-2, b-4, c-3, d-1",
+   "a-2, b-3, c-1, d-4",
+   "a-2, b-3, c-4, d-1"
+  ],
+  "ans": "D",
+  "exp_en": "Alai Osai – Kalki; Agal Vilakku – Mu.Va.; Kurinji Malar – Na. Parthasarathy; Chithirappaavai – Akilan.",
+  "exp_ta": "அலை ஓசை – கல்கி; அகல் விளக்கு – மு.வ.; குறிஞ்சி மலர் – நா. பார்த்தசாரதி; சித்திரப்பாவை – அகிலன்."
+ }
+]

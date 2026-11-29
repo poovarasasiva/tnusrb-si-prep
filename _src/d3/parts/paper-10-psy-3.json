@@ -1,0 +1,482 @@
+[
+ {
+  "n": 121,
+  "subject": "Information Handling",
+  "topic": "Puzzle – floor arrangement",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "A, B, C, D, E ஆகிய ஐந்து அதிகாரிகள் ஒரு கட்டடத்தின் 1 (கீழ்) முதல் 5 (மேல்) வரையிலான தளங்களில் தளத்திற்கு ஒருவராக வசிக்கின்றனர். B தளம் 1 இல் உள்ளார். D, B க்கு உடனடி மேலே உள்ளார். A, C க்கு மேலேயும் E க்குக் கீழேயும் உள்ளார். தளம் 4 இல் வசிப்பவர் யார்?",
+  "q_en": "Five officers A, B, C, D and E live on the five floors of a building, one on each floor, numbered 1 (lowest) to 5 (top). B lives on floor 1. D lives immediately above B. A lives above C but below E. Who lives on floor 4?",
+  "o_ta": [
+   "C",
+   "E",
+   "D",
+   "A"
+  ],
+  "o_en": [
+   "C",
+   "E",
+   "D",
+   "A"
+  ],
+  "ans": "D",
+  "exp_en": "B = 1 and D = 2. Floors 3, 4, 5 remain for C < A < E, so C = 3, A = 4, E = 5.",
+  "exp_ta": "B = 1, D = 2. மீதமுள்ள 3, 4, 5 இல் C < A < E; எனவே C = 3, A = 4, E = 5."
+ },
+ {
+  "n": 122,
+  "subject": "Mental Ability",
+  "topic": "Classification – odd one out",
+  "diff": "E",
+  "type": "analytical",
+  "q_ta": "பொருந்தாத எண்ணைக் காண்க: 23, 29, 33, 41",
+  "q_en": "Find the odd one out: 23, 29, 33, 41",
+  "o_ta": [
+   "23",
+   "29",
+   "33",
+   "41"
+  ],
+  "o_en": [
+   "23",
+   "29",
+   "33",
+   "41"
+  ],
+  "ans": "C",
+  "exp_en": "23, 29 and 41 are prime numbers; 33 = 3 × 11 is not.",
+  "exp_ta": "23, 29, 41 பகா எண்கள்; 33 = 3 × 11 பகா எண் அல்ல."
+ },
+ {
+  "n": 123,
+  "subject": "Logical Analysis",
+  "topic": "Situational judgement – police procedure",
+  "diff": "M",
+  "type": "application",
+  "q_ta": "இரவு நேரத்தில் ஒரு பெண் காவல் நிலையத்திற்கு வந்து, வேறொரு காவல் நிலைய எல்லையில் நடந்த பிடியாணையின்றிக் கைது செய்யத்தக்க குற்றம் (துன்புறுத்தல்) குறித்துப் புகார் அளிக்கிறார். பணியிலுள்ள அதிகாரி என்ன செய்ய வேண்டும்?",
+  "q_en": "Late at night a woman walks into a police station and reports a cognizable offence (harassment) that took place in the jurisdiction of another police station. What should the officer on duty do?",
+  "o_ta": [
+   "அந்தப் பகுதிக் காவல் நிலையத்திற்குச் செல்லுமாறு கூறுவது",
+   "புகாரை 'ஜீரோ FIR' ஆகப் பதிவு செய்து உரிய காவல் நிலையத்திற்கு மாற்றுவது",
+   "மறுநாள் காலை எழுத்துப்பூர்வப் புகாருடன் வரச் சொல்வது",
+   "அவரது குடும்பத்தினருக்குத் தெரிவித்து விவகாரத்தை முடிப்பது"
+  ],
+  "o_en": [
+   "Tell her to go to the police station of that area",
+   "Register the complaint as a Zero FIR and transfer it to the police station concerned",
+   "Ask her to come back the next morning with a written complaint",
+   "Inform her family and close the matter"
+  ],
+  "ans": "B",
+  "exp_en": "Information about a cognizable offence must be recorded irrespective of where it occurred (Zero FIR, now expressly provided in Section 173 of the BNSS); the case is then transferred. Sending her away delays justice.",
+  "exp_ta": "குற்றம் எங்கு நடந்தாலும் பிடியாணையின்றிக் கைது செய்யத்தக்க குற்றத் தகவலைப் பதிவு செய்ய வேண்டும் (ஜீரோ FIR – BNSS பிரிவு 173); பின்னர் உரிய நிலையத்திற்கு மாற்றப்படும்."
+ },
+ {
+  "n": 124,
+  "subject": "Numerical Analysis",
+  "topic": "Simple interest",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "₹7,500 க்கு ஆண்டுக்கு 6% வீதம் 2 ஆண்டுகளுக்கான தனிவட்டி எவ்வளவு?",
+  "q_en": "What is the simple interest on ₹7,500 at 6% per annum for 2 years?",
+  "o_ta": [
+   "₹800",
+   "₹950",
+   "₹1,000",
+   "₹900"
+  ],
+  "o_en": [
+   "₹800",
+   "₹950",
+   "₹1,000",
+   "₹900"
+  ],
+  "ans": "D",
+  "exp_en": "SI = P × R × T / 100 = 7500 × 6 × 2 / 100 = ₹900.",
+  "exp_ta": "தனிவட்டி = 7500 × 6 × 2 / 100 = ₹900."
+ },
+ {
+  "n": 125,
+  "subject": "Mental Ability",
+  "topic": "Puzzle – circular seating",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "A, B, C, D, E, F ஆகிய ஆறு நண்பர்கள் வட்ட மேசையைச் சுற்றி மையத்தை நோக்கி அமர்ந்துள்ளனர். A க்கு எதிரே D. A இன் உடனடி இடப்புறம் B. B க்கு எதிரே E. C, A இன் அருகில் இல்லை. A இன் உடனடி வலப்புறம் அமர்ந்திருப்பவர் யார்?",
+  "q_en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. A sits opposite D. B sits immediately to the left of A. E sits opposite B. C does not sit next to A. Who sits immediately to the right of A?",
+  "o_ta": [
+   "B",
+   "C",
+   "E",
+   "F"
+  ],
+  "o_en": [
+   "B",
+   "C",
+   "E",
+   "F"
+  ],
+  "ans": "D",
+  "exp_en": "Number the six seats 1–6 clockwise with A at 1 (for people facing the centre, left is clockwise). Then B = 2, D = 4, E = 5. C and F take seats 3 and 6; seat 6 is next to A, so C = 3 and F = 6. F is on A's right.",
+  "exp_ta": "இருக்கைகளைக் கடிகாரச் சுற்றில் 1–6 என எண்ணுக; A = 1 (மையம் நோக்கியவருக்கு இடப்புறம் = கடிகாரச் சுற்று). B = 2, D = 4, E = 5. C, F க்கு 3, 6; 6 A அருகில் என்பதால் C = 3, F = 6. A இன் வலப்புறம் F."
+ },
+ {
+  "n": 126,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "வினா: முழு எண் x இரட்டை எண்ணா?\nகூற்று I: x² ஓர் இரட்டை எண்.\nகூற்று II: 3x ஓர் இரட்டை எண்.",
+  "q_en": "Question: Is the integer x even?\nStatement I: x² is an even number.\nStatement II: 3x is an even number.",
+  "o_ta": [
+   "கூற்று I மட்டும் போதும்; II போதாது",
+   "கூற்று II மட்டும் போதும்; I போதாது",
+   "ஏதேனும் ஒரு கூற்று தனியாகவே போதும்",
+   "இரண்டும் சேர்ந்தாலும் போதாது"
+  ],
+  "o_en": [
+   "Statement I alone is sufficient, but not II",
+   "Statement II alone is sufficient, but not I",
+   "Either statement alone is sufficient",
+   "Both statements together are not sufficient"
+  ],
+  "ans": "C",
+  "exp_en": "If x were odd, x² and 3x would both be odd. So x² even ⇒ x even, and 3x even ⇒ x even. Each statement alone answers the question.",
+  "exp_ta": "x ஒற்றை எனில் x², 3x இரண்டும் ஒற்றை. எனவே x² இரட்டை ⇒ x இரட்டை; 3x இரட்டை ⇒ x இரட்டை. ஒவ்வொரு கூற்றும் தனியாகப் போதும்."
+ },
+ {
+  "n": 127,
+  "subject": "Mental Ability",
+  "topic": "Coding–decoding – reverse alphabet",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரு குறியீட்டில் ஒவ்வொரு எழுத்தும் ஆங்கில அகரவரிசையில் அதன் எதிர் எழுத்தால் மாற்றப்படுகிறது (A ↔ Z, B ↔ Y, C ↔ X, …). JUDGE இக்குறியீட்டில் எவ்வாறு எழுதப்படும்?",
+  "q_en": "In a code, each letter is replaced by its mirror letter in the alphabet (A ↔ Z, B ↔ Y, C ↔ X, …). How is JUDGE written in this code?",
+  "o_ta": [
+   "QFWTV",
+   "QEWTV",
+   "PFWTU",
+   "QFXTV"
+  ],
+  "o_en": [
+   "QFWTV",
+   "QEWTV",
+   "PFWTU",
+   "QFXTV"
+  ],
+  "ans": "A",
+  "exp_en": "Mirror letter = 27 − position: J(10)→Q(17), U(21)→F(6), D(4)→W(23), G(7)→T(20), E(5)→V(22) = QFWTV.",
+  "exp_ta": "எதிர் எழுத்து = 27 − இடம்: J→Q, U→F, D→W, G→T, E→V = QFWTV."
+ },
+ {
+  "n": 128,
+  "subject": "Numerical Analysis",
+  "topic": "LCM – remainders",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "6, 9, 15 ஆகியவற்றால் வகுக்கும்போது ஒவ்வொன்றிலும் மீதி 2 தரும் மிகச்சிறிய எண் எது?",
+  "q_en": "What is the least number which, when divided by 6, 9 and 15, leaves a remainder of 2 in each case?",
+  "o_ta": [
+   "182",
+   "90",
+   "92",
+   "94"
+  ],
+  "o_en": [
+   "182",
+   "90",
+   "92",
+   "94"
+  ],
+  "ans": "C",
+  "exp_en": "LCM(6, 9, 15) = 90; required number = 90 + 2 = 92.",
+  "exp_ta": "மீ.சி.ம.(6, 9, 15) = 90; தேவையான எண் = 90 + 2 = 92."
+ },
+ {
+  "n": 129,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – three statements",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லாப் பேனாக்களும் புத்தகங்கள். எல்லாப் புத்தகங்களும் பைகள். சில பைகள் பெட்டிகள்.\nமுடிவுகள்:\nI. எல்லாப் பேனாக்களும் பைகள்.\nII. சில பெட்டிகள் பேனாக்கள்.\nIII. சில பைகள் புத்தகங்கள்.",
+  "q_en": "Statements: All pens are books. All books are bags. Some bags are boxes.\nConclusions:\nI. All pens are bags.\nII. Some boxes are pens.\nIII. Some bags are books.",
+  "o_ta": [
+   "I, II மட்டும் பின்பற்றுகின்றன",
+   "I, III மட்டும் பின்பற்றுகின்றன",
+   "II, III மட்டும் பின்பற்றுகின்றன",
+   "I, II, III அனைத்தும் பின்பற்றுகின்றன"
+  ],
+  "o_en": [
+   "Only I and II follow",
+   "Only I and III follow",
+   "Only II and III follow",
+   "All I, II and III follow"
+  ],
+  "ans": "B",
+  "exp_en": "Pens ⊂ books ⊂ bags, so I follows, and III (converse of 'all books are bags') follows. The boxes that are bags need not include any pen, so II does not follow.",
+  "exp_ta": "பேனா ⊂ புத்தகம் ⊂ பை; எனவே I, III பின்பற்றும். பைகளாக உள்ள பெட்டிகளில் பேனா இருக்க வேண்டியதில்லை; II பின்பற்றாது."
+ },
+ {
+  "n": 130,
+  "subject": "Mental Ability",
+  "topic": "Calendar",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "15 ஆகஸ்ட் 2026 சனிக்கிழமை. 15 ஆகஸ்ட் 2027 எந்தக் கிழமை?",
+  "q_en": "15 August 2026 is a Saturday. On which day of the week will 15 August 2027 fall?",
+  "o_ta": [
+   "திங்கள்",
+   "சனி",
+   "வெள்ளி",
+   "ஞாயிறு"
+  ],
+  "o_en": [
+   "Monday",
+   "Saturday",
+   "Friday",
+   "Sunday"
+  ],
+  "ans": "D",
+  "exp_en": "The period includes February 2027, which has 28 days (2027 is not a leap year), so there are 365 days = 52 weeks + 1 odd day. Saturday + 1 = Sunday.",
+  "exp_ta": "இடைப்பட்ட காலத்தில் பிப்ரவரி 2027 (லீப் ஆண்டு அல்ல) உள்ளது; 365 நாள் = 52 வாரம் + 1 ஒற்றை நாள். சனி + 1 = ஞாயிறு."
+ },
+ {
+  "n": 131,
+  "subject": "Information Handling",
+  "topic": "Data interpretation – budget share",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "ஒரு மாவட்டத்தின் ₹80 கோடி ஆண்டு வரவுசெலவுத் திட்டம்: காவல் 25%, சுகாதாரம் 20%, கல்வி 30%, சாலைகள் 15%, பிற 10%. சாலைகளை விடக் கல்விக்கு எவ்வளவு அதிகம் செலவிடப்படுகிறது?",
+  "q_en": "A district's annual budget of ₹80 crore is shared as: Police 25%, Health 20%, Education 30%, Roads 15%, Others 10%. How much more is spent on Education than on Roads?",
+  "o_ta": [
+   "₹12 கோடி",
+   "₹10 கோடி",
+   "₹15 கோடி",
+   "₹24 கோடி"
+  ],
+  "o_en": [
+   "₹12 crore",
+   "₹10 crore",
+   "₹15 crore",
+   "₹24 crore"
+  ],
+  "ans": "A",
+  "exp_en": "Difference = (30% − 15%) of 80 = 15% of 80 = ₹12 crore. ₹24 crore is the Education share alone.",
+  "exp_ta": "வேறுபாடு = 80 இல் 15% = ₹12 கோடி. ₹24 கோடி கல்விக்கான முழுத் தொகை."
+ },
+ {
+  "n": 132,
+  "subject": "Mental Ability",
+  "topic": "Dice",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஒரே பகடையின் பல்வேறு தோற்றங்களில் 4 க்கு அருகிலுள்ள முகங்கள் 1, 2, 5, 6 எனத் தெரிகிறது. 4 க்கு எதிர் முகத்தில் உள்ள எண் எது?",
+  "q_en": "Different views of the same die show that the faces adjacent to 4 are 1, 2, 5 and 6. Which number is on the face opposite 4?",
+  "o_ta": [
+   "3",
+   "2",
+   "5",
+   "6"
+  ],
+  "o_en": [
+   "3",
+   "2",
+   "5",
+   "6"
+  ],
+  "ans": "A",
+  "exp_en": "A face has four adjacent faces and one opposite face. The numbers 1, 2, 5 and 6 touch 4, so the remaining number, 3, is opposite.",
+  "exp_ta": "ஒரு முகத்திற்கு நான்கு அருகு முகங்களும் ஓர் எதிர் முகமும் உண்டு. 1, 2, 5, 6 அருகில் உள்ளதால் 3 எதிர் முகம்."
+ },
+ {
+  "n": 133,
+  "subject": "Numerical Analysis",
+  "topic": "Time and work",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு வேலையை A 12 நாட்களிலும் B 18 நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து எத்தனை நாட்களில் முடிப்பர்?",
+  "q_en": "A can finish a piece of work in 12 days and B in 18 days. In how many days can they finish it working together?",
+  "o_ta": [
+   "7 நாட்கள்",
+   "7.2 நாட்கள்",
+   "7.5 நாட்கள்",
+   "15 நாட்கள்"
+  ],
+  "o_en": [
+   "7 days",
+   "7.2 days",
+   "7.5 days",
+   "15 days"
+  ],
+  "ans": "B",
+  "exp_en": "One day's work = 1/12 + 1/18 = 5/36, so time = 36/5 = 7.2 days. 15 days is the wrong average of 12 and 18.",
+  "exp_ta": "ஒரு நாள் வேலை = 1/12 + 1/18 = 5/36; நேரம் = 36/5 = 7.2 நாட்கள்."
+ },
+ {
+  "n": 134,
+  "subject": "Logical Analysis",
+  "topic": "Courses of action",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: கனமழையால் நகரின் பல தாழ்வான பகுதிகள் வெள்ளத்தில் மூழ்கியுள்ளன.\nசெயல்முறைகள்:\nI. மீட்புக் குழுக்கள் தாழ்வான பகுதி மக்களைப் பாதுகாப்பான முகாம்களுக்கு மாற்ற வேண்டும்.\nII. நகரம் எல்லா இடங்களிலும் அனைத்துக் கட்டுமானங்களையும் நிரந்தரமாகத் தடை செய்ய வேண்டும்.",
+  "q_en": "Statement: Heavy rain has flooded several low-lying areas of the city.\nCourses of action:\nI. Relief teams should move residents of the low-lying areas to safe shelters.\nII. The city should permanently ban all construction everywhere.",
+  "o_ta": [
+   "செயல்முறை I மட்டும் பொருத்தமானது",
+   "செயல்முறை II மட்டும் பொருத்தமானது",
+   "I, II இரண்டும் பொருத்தமானவை",
+   "I, II இரண்டுமே பொருத்தமற்றவை"
+  ],
+  "o_en": [
+   "Only course of action I follows",
+   "Only course of action II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "ans": "A",
+  "exp_en": "Evacuation (I) is a practical step that addresses the problem. A permanent ban on all construction (II) is extreme and impractical.",
+  "exp_ta": "மக்களை வெளியேற்றுதல் (I) நடைமுறைக்கு ஏற்ற தீர்வு. அனைத்துக் கட்டுமானத்திற்கும் நிரந்தரத் தடை (II) மிகைப்பட்டது, நடைமுறைக்கு ஒவ்வாதது."
+ },
+ {
+  "n": 135,
+  "subject": "Mental Ability",
+  "topic": "Alphabet test",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "ஆங்கில அகரவரிசையில் இடமிருந்து 18ஆவது எழுத்துக்கு வலப்புறம் 7ஆவது எழுத்து எது?",
+  "q_en": "Which letter is 7th to the right of the 18th letter from the left in the English alphabet?",
+  "o_ta": [
+   "X",
+   "W",
+   "Z",
+   "Y"
+  ],
+  "o_en": [
+   "X",
+   "W",
+   "Z",
+   "Y"
+  ],
+  "ans": "D",
+  "exp_en": "18th letter from the left is R; 18 + 7 = 25th letter = Y.",
+  "exp_ta": "இடமிருந்து 18ஆவது எழுத்து R; 18 + 7 = 25ஆவது = Y."
+ },
+ {
+  "n": 136,
+  "subject": "Numerical Analysis",
+  "topic": "Time, speed and distance – trains",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "240 மீ. நீளமுள்ள ஒரு தொடர்வண்டி ஒரு சைகைக் கம்பத்தை 16 வினாடிகளில் கடக்கிறது. அதன் வேகம் கி.மீ./மணியில் என்ன?",
+  "q_en": "A train 240 m long crosses a signal pole in 16 seconds. What is its speed in km/h?",
+  "o_ta": [
+   "48 கி.மீ./மணி",
+   "60 கி.மீ./மணி",
+   "54 கி.மீ./மணி",
+   "45 கி.மீ./மணி"
+  ],
+  "o_en": [
+   "48 km/h",
+   "60 km/h",
+   "54 km/h",
+   "45 km/h"
+  ],
+  "ans": "C",
+  "exp_en": "Speed = 240/16 = 15 m/s = 15 × 18/5 = 54 km/h.",
+  "exp_ta": "வேகம் = 240/16 = 15 மீ/வி = 15 × 18/5 = 54 கி.மீ./மணி."
+ },
+ {
+  "n": 137,
+  "subject": "Mental Ability",
+  "topic": "Coded blood relations",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "'A + B' என்றால் A, B இன் தாய்; 'A − B' என்றால் A, B இன் சகோதரன்; 'A × B' என்றால் A, B இன் தந்தை எனில், 'P + Q − R × S' இல் S, P க்கு என்ன உறவு?",
+  "q_en": "If 'A + B' means A is the mother of B, 'A − B' means A is the brother of B and 'A × B' means A is the father of B, then in 'P + Q − R × S', how is S related to P?",
+  "o_ta": [
+   "பேரன்",
+   "பேத்தி",
+   "மருமகன் (சகோதரன் மகன்)",
+   "பேரக்குழந்தை"
+  ],
+  "o_en": [
+   "Grandson",
+   "Granddaughter",
+   "Nephew",
+   "Grandchild"
+  ],
+  "ans": "D",
+  "exp_en": "P is Q's mother; Q is R's brother, so R is also P's child; R is S's father, so S is P's grandchild. S's gender is not given, so 'grandson' or 'granddaughter' cannot be fixed.",
+  "exp_ta": "P, Q இன் தாய்; Q, R இன் சகோதரன் – எனவே R உம் P இன் பிள்ளை; R, S இன் தந்தை; எனவே S, P இன் பேரக்குழந்தை. S இன் பாலினம் தரப்படவில்லை."
+ },
+ {
+  "n": 138,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – three conclusions",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: சில சாவிகள் பூட்டுகள். எல்லாப் பூட்டுகளும் கதவுகள். எந்தக் கதவும் சன்னல் அல்ல.\nமுடிவுகள்:\nI. சில சாவிகள் கதவுகள்.\nII. எந்தப் பூட்டும் சன்னல் அல்ல.\nIII. சில சாவிகள் சன்னல்கள் அல்ல.",
+  "q_en": "Statements: Some keys are locks. All locks are doors. No door is a window.\nConclusions:\nI. Some keys are doors.\nII. No lock is a window.\nIII. Some keys are not windows.",
+  "o_ta": [
+   "I மட்டும் பின்பற்றுகிறது",
+   "I, II மட்டும் பின்பற்றுகின்றன",
+   "II, III மட்டும் பின்பற்றுகின்றன",
+   "I, II, III அனைத்தும் பின்பற்றுகின்றன"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only I and II follow",
+   "Only II and III follow",
+   "All I, II and III follow"
+  ],
+  "ans": "D",
+  "exp_en": "Keys that are locks are doors (I). Locks ⊂ doors and doors share nothing with windows, so no lock is a window (II). The keys that are doors cannot be windows, so some keys are not windows (III).",
+  "exp_ta": "பூட்டான சாவிகள் கதவுகள் (I). பூட்டு ⊂ கதவு; கதவும் சன்னலும் பொதுவற்றவை; எனவே II. கதவான சாவிகள் சன்னல் ஆக முடியாது; எனவே III."
+ },
+ {
+  "n": 139,
+  "subject": "Mental Ability",
+  "topic": "Ranking",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "40 மாணவர்கள் கொண்ட வரிசையில் அருண் இடமிருந்து 15ஆவது இடத்தில் உள்ளார். வலமிருந்து அவரது இடம் என்ன?",
+  "q_en": "In a row of 40 students, Arun is 15th from the left end. What is his position from the right end?",
+  "o_ta": [
+   "24ஆவது",
+   "25ஆவது",
+   "26ஆவது",
+   "27ஆவது"
+  ],
+  "o_en": [
+   "24th",
+   "25th",
+   "26th",
+   "27th"
+  ],
+  "ans": "C",
+  "exp_en": "Position from right = total − position from left + 1 = 40 − 15 + 1 = 26.",
+  "exp_ta": "வலமிருந்து இடம் = 40 − 15 + 1 = 26."
+ },
+ {
+  "n": 140,
+  "subject": "Numerical Analysis",
+  "topic": "Number series – powers",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "அடுத்த எண்ணைக் காண்க: 1, 4, 27, 256, ?",
+  "q_en": "Find the next number: 1, 4, 27, 256, ?",
+  "o_ta": [
+   "3125",
+   "625",
+   "1024",
+   "4096"
+  ],
+  "o_en": [
+   "3125",
+   "625",
+   "1024",
+   "4096"
+  ],
+  "ans": "A",
+  "exp_en": "The terms are 1¹, 2², 3³, 4⁴, so the next is 5⁵ = 3125. 625 is 5⁴.",
+  "exp_ta": "உறுப்புகள் 1¹, 2², 3³, 4⁴; அடுத்தது 5⁵ = 3125."
+ }
+]

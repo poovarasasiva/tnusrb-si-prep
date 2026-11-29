@@ -1,0 +1,842 @@
+[
+{
+"id": "P06-GK-1",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-2",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-3",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-4",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-5",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-6",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-7",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-8",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-9",
+"pick": "C",
+"conf": "high",
+"note": "Tendulkar/Rangarajan statements broadly correct; wording loose."
+},
+{
+"id": "P06-GK-10",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-11",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-12",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-13",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-14",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-15",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-16",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-17",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-18",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-19",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-20",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-21",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-22",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-23",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-24",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-25",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-26",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-27",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-28",
+"pick": "C",
+"conf": "medium",
+"note": "Future-dated premise (Keralam renaming) unverified; Art. 3 is correct regardless."
+},
+{
+"id": "P06-GK-29",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-30",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-31",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-32",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-33",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-34",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-35",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-36",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-37",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-38",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-39",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-40",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-41",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-42",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-43",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-44",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-45",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-46",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-47",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-48",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-49",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-50",
+"pick": "A",
+"conf": "low",
+"note": "VB-G RAM G Act 2025 reportedly repealed/replaced MGNREGA; II likely false."
+},
+{
+"id": "P06-GK-51",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-52",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-53",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-54",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-55",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-56",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-57",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-58",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-59",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-60",
+"pick": "B",
+"conf": "medium",
+"note": "Asian Games 2026 Aichi-Nagoya correct; India's medal tally unverified."
+},
+{
+"id": "P06-GK-61",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-62",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-63",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-64",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-65",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-66",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-67",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-68",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-69",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-70",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-71",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-72",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-73",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-74",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-75",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-76",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-77",
+"pick": "B",
+"conf": "medium",
+"note": "Glasgow 2026 correct; India's 39 medals unverified."
+},
+{
+"id": "P06-GK-78",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-79",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-GK-80",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-81",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-82",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-83",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-84",
+"pick": "D",
+"conf": "medium",
+"note": "All options awkward; D best though adds 'very'."
+},
+{
+"id": "P06-PSY-85",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-86",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-87",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-88",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-89",
+"pick": "D",
+"conf": "high",
+"note": "'proposed that they should' acceptable; no exact textbook form."
+},
+{
+"id": "P06-PSY-90",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-91",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-92",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-93",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-94",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-95",
+"pick": "C",
+"conf": "low",
+"note": "Strictly பெருமை+கடல்; option A 'பெரு+கடல்' is the common textbook split; ambiguous."
+},
+{
+"id": "P06-PSY-96",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-97",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-98",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-99",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-100",
+"pick": "C",
+"conf": "medium",
+"note": "Question wording unclear; C is the only standard written form."
+},
+{
+"id": "P06-PSY-101",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-102",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-103",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-104",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-105",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-106",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-107",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-108",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-109",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-110",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-111",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-112",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-113",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-114",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-115",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-116",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-117",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-118",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-119",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-120",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-121",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-122",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-123",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-124",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-125",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-126",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-127",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-128",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-129",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-130",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-131",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-132",
+"pick": "C",
+"conf": "low",
+"note": "Assumption I debatable; II clearly implicit."
+},
+{
+"id": "P06-PSY-133",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-134",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-135",
+"pick": "C",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-136",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-137",
+"pick": "A",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-138",
+"pick": "D",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-139",
+"pick": "B",
+"conf": "high",
+"note": ""
+},
+{
+"id": "P06-PSY-140",
+"pick": "C",
+"conf": "high",
+"note": ""
+}
+]

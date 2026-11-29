@@ -1,0 +1,482 @@
+[
+ {
+  "n": 101,
+  "subject": "Logical Analysis",
+  "topic": "Statement and assumptions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: “முக்கியச் சந்திப்புகளில் நடக்கும் சங்கிலிப் பறிப்பைக் குறைக்க அங்கெல்லாம் கண்காணிப்புக் கேமராக்கள் (CCTV) பொருத்துங்கள்” – காவல் ஆணையர்.\nஅனுமானங்கள்:\nI. CCTV கேமராக்கள் குற்றவாளிகளைத் தடுக்கவோ அடையாளம் காணவோ உதவும்.\nII. முக்கியச் சந்திப்புகளில் சங்கிலிப் பறிப்பைக் குறைப்பது விரும்பத்தக்கது.",
+  "q_en": "Statement: \"To reduce chain-snatching at major junctions, install CCTV cameras at all of them\" – Commissioner of Police.\nAssumptions:\nI. CCTV cameras help deter or identify offenders.\nII. Reducing chain-snatching at major junctions is desirable.",
+  "o_ta": [
+   "I மட்டும் உள்ளார்ந்தது",
+   "II மட்டும் உள்ளார்ந்தது",
+   "I, II இரண்டும் உள்ளார்ந்தவை",
+   "இரண்டும் உள்ளார்ந்தவை அல்ல"
+  ],
+  "o_en": [
+   "Only I is implicit",
+   "Only II is implicit",
+   "Both I and II are implicit",
+   "Neither I nor II is implicit"
+  ],
+  "ans": "C",
+  "exp_en": "The order aims to reduce chain-snatching at junctions, which presumes that this goal is worth pursuing (II), and it picks cameras as the means, which presumes that they work (I). Both are implicit.",
+  "exp_ta": "சந்திப்புகளில் சங்கிலிப் பறிப்பைக் குறைப்பது விரும்பத்தக்கது (II), அதற்குக் கேமராக்கள் பயன்படும் (I) என்று கருதினால்தான் இந்த ஆணை பொருள் பெறும்; இரண்டும் உள்ளார்ந்தவை."
+ },
+ {
+  "n": 102,
+  "subject": "Numerical Analysis",
+  "topic": "Boats and streams",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு படகு நீரோட்டத்தின் திசையில் 30 கி.மீ-ஐ 2 மணி நேரத்திலும், எதிர்த் திசையில் 18 கி.மீ-ஐ 3 மணி நேரத்திலும் கடக்கிறது. நீரோட்டத்தின் வேகம் என்ன?",
+  "q_en": "A boat covers 30 km downstream in 2 hours and 18 km upstream in 3 hours. What is the speed of the stream?",
+  "o_ta": [
+   "10.5 கி.மீ/மணி",
+   "4.5 கி.மீ/மணி",
+   "3 கி.மீ/மணி",
+   "9 கி.மீ/மணி"
+  ],
+  "o_en": [
+   "10.5 km/h",
+   "4.5 km/h",
+   "3 km/h",
+   "9 km/h"
+  ],
+  "ans": "B",
+  "exp_en": "Downstream = 15 km/h, upstream = 6 km/h. Stream = (15 − 6)/2 = 4.5 km/h; boat in still water = (15 + 6)/2 = 10.5 km/h (the trap).",
+  "exp_ta": "கீழ்நோக்கு வேகம் 15, மேல்நோக்கு 6. நீரோட்டம் = (15 − 6)/2 = 4.5 கி.மீ/மணி; 10.5 என்பது அமைதியான நீரில் படகின் வேகம்."
+ },
+ {
+  "n": 103,
+  "subject": "Mental Ability",
+  "topic": "Calendar – odd days",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "15 ஆகஸ்ட் 1947 வெள்ளிக்கிழமை எனில், 26 ஜனவரி 1950 எந்தக் கிழமை?",
+  "q_en": "If 15 August 1947 was a Friday, what day of the week was 26 January 1950?",
+  "o_ta": [
+   "புதன்",
+   "வெள்ளி",
+   "சனி",
+   "வியாழன்"
+  ],
+  "o_en": [
+   "Wednesday",
+   "Friday",
+   "Saturday",
+   "Thursday"
+  ],
+  "ans": "D",
+  "exp_en": "15 Aug 1947 → 15 Aug 1949 = 731 days (1948 is leap) = 3 odd days → Monday. Then to 26 Jan 1950: 16 + 30 + 31 + 30 + 31 + 26 = 164 days = 3 odd days → Thursday.",
+  "exp_ta": "15.8.1947 → 15.8.1949 = 731 நாள் (1948 லீப்) = 3 மிகு நாள் → திங்கள். அதிலிருந்து 26.1.1950 வரை 164 நாள் = 3 மிகு நாள் → வியாழன்."
+ },
+ {
+  "n": 104,
+  "subject": "Information Handling",
+  "topic": "Venn diagram – two sets",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "60 அலுவலர்கள் கொண்ட குழுவில் 35 பேருக்கு இந்தியும், 30 பேருக்கு ஆங்கிலமும் தெரியும்; 10 பேருக்கு இரண்டும் தெரியாது. இரண்டு மொழிகளும் தெரிந்தவர்கள் எத்தனை பேர்?",
+  "q_en": "In a group of 60 officers, 35 know Hindi, 30 know English and 10 know neither. How many know both languages?",
+  "o_ta": [
+   "15",
+   "5",
+   "25",
+   "20"
+  ],
+  "o_en": [
+   "15",
+   "5",
+   "25",
+   "20"
+  ],
+  "ans": "A",
+  "exp_en": "Officers knowing at least one = 60 − 10 = 50. Both = 35 + 30 − 50 = 15. (5 forgets the 'neither' group.)",
+  "exp_ta": "குறைந்தது ஒன்று தெரிந்தோர் = 50. இரண்டும் = 35 + 30 − 50 = 15."
+ },
+ {
+  "n": 105,
+  "subject": "Mental Ability",
+  "topic": "Coded blood relations",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "P # Q என்றால் P, Q-வின் தந்தை; P $ Q என்றால் P, Q-வின் சகோதரி; P * Q என்றால் P, Q-வின் சகோதரன்; P @ Q என்றால் P, Q-வின் தாய். M என்பவர் N-ன் தாய்மாமன் (தாயின் சகோதரன்) என்பதைக் காட்டுவது எது?",
+  "q_en": "P # Q means P is the father of Q; P $ Q means P is the sister of Q; P * Q means P is the brother of Q; P @ Q means P is the mother of Q. Which expression shows that M is the maternal uncle of N?",
+  "o_ta": [
+   "M # R @ N",
+   "M $ R # N",
+   "M * R # N",
+   "M * R @ N"
+  ],
+  "o_en": [
+   "M # R @ N",
+   "M $ R # N",
+   "M * R # N",
+   "M * R @ N"
+  ],
+  "ans": "D",
+  "exp_en": "M * R → M is R's brother; R @ N → R is N's mother. So M is the brother of N's mother – maternal uncle. Option C gives a paternal uncle; A gives the maternal grandfather; B a paternal aunt.",
+  "exp_ta": "M * R → M, R-ன் சகோதரன்; R @ N → R, N-ன் தாய். எனவே M, N-ன் தாய்மாமன். C – சிற்றப்பா/பெரியப்பா; A – தாய்வழித் தாத்தா; B – அத்தை."
+ },
+ {
+  "n": 106,
+  "subject": "Numerical Analysis",
+  "topic": "Average speed – three equal distances",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு மிதிவண்டி ஓட்டுநர் மொத்தத் தொலைவின் முதல் மூன்றில் ஒரு பங்கை 10 கி.மீ/மணி, அடுத்த பங்கை 20 கி.மீ/மணி, கடைசிப் பங்கை 60 கி.மீ/மணி வேகத்தில் கடக்கிறார். அவரது சராசரி வேகம்:",
+  "q_en": "A cyclist covers the first third of a distance at 10 km/h, the next third at 20 km/h and the last third at 60 km/h. What is the average speed?",
+  "o_ta": [
+   "30 கி.மீ/மணி",
+   "18 கி.மீ/மணி",
+   "20 கி.மீ/மணி",
+   "15 கி.மீ/மணி"
+  ],
+  "o_en": [
+   "30 km/h",
+   "18 km/h",
+   "20 km/h",
+   "15 km/h"
+  ],
+  "ans": "B",
+  "exp_en": "For equal distances, average = 3 / (1/10 + 1/20 + 1/60) = 3 / (10/60) = 18 km/h. 30 km/h is the simple mean – wrong for equal distances.",
+  "exp_ta": "சம தொலைவுகளுக்குச் சராசரி வேகம் = 3 / (1/10 + 1/20 + 1/60) = 18 கி.மீ/மணி. 30 என்பது சாதாரணச் சராசரி – தவறு."
+ },
+ {
+  "n": 107,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – definite conclusions",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எல்லாக் கோப்புகளும் தாள்கள். சில தாள்கள் ஆவணங்கள். எந்த ஆவணமும் பதிவேடு அல்ல.\nமுடிவுகள்:\nI. சில கோப்புகள் ஆவணங்கள்.\nII. சில தாள்கள் பதிவேடுகள் அல்ல.\nIII. எந்தக் கோப்பும் பதிவேடு அல்ல.",
+  "q_en": "Statements: All files are papers. Some papers are records. No record is a register.\nConclusions:\nI. Some files are records.\nII. Some papers are not registers.\nIII. No file is a register.",
+  "o_ta": [
+   "II மட்டும்",
+   "I மட்டும்",
+   "II, III மட்டும்",
+   "எதுவும் இல்லை"
+  ],
+  "o_en": [
+   "Only II follows",
+   "Only I follows",
+   "Only II and III follow",
+   "None follows"
+  ],
+  "ans": "A",
+  "exp_en": "The papers that are records cannot be registers, so II follows. Files may or may not overlap records or registers, so I and III are only possibilities.",
+  "exp_ta": "ஆவணங்களாக உள்ள தாள்கள் பதிவேடுகள் அல்ல; எனவே II பொருந்தும். கோப்புகள் ஆவணங்களுடனோ பதிவேடுகளுடனோ இணையலாம், இணையாமலும் இருக்கலாம்; I, III உறுதியல்ல."
+ },
+ {
+  "n": 108,
+  "subject": "Mental Ability",
+  "topic": "Clock – gaining clock",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "காலை 8 மணிக்குச் சரியாக வைக்கப்பட்ட ஒரு கடிகாரம் ஒவ்வொரு மணி நேரமும் 6 நிமிடம் கூடுதலாக ஓடுகிறது. அதே நாள் சரியான நேரம் மதியம் 2 மணி ஆகும்போது அக்கடிகாரம் காட்டும் நேரம்:",
+  "q_en": "A clock set right at 8 a.m. gains 6 minutes every hour. What time will it show when the correct time is 2 p.m. the same day?",
+  "o_ta": [
+   "மதியம் 2:30",
+   "மதியம் 2:06",
+   "மதியம் 2:36",
+   "மதியம் 1:24"
+  ],
+  "o_en": [
+   "2:30 p.m.",
+   "2:06 p.m.",
+   "2:36 p.m.",
+   "1:24 p.m."
+  ],
+  "ans": "C",
+  "exp_en": "8 a.m. to 2 p.m. = 6 hours; gain = 6 × 6 = 36 minutes, so it shows 2:36 p.m. (1:24 would be a losing clock.)",
+  "exp_ta": "6 மணி நேரத்தில் கூடுதல் = 36 நிமிடம்; காட்டும் நேரம் 2:36. (1:24 – பின்தங்கும் கடிகாரத்திற்கானது.)"
+ },
+ {
+  "n": 109,
+  "subject": "Numerical Analysis",
+  "topic": "Relative speed – chase",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு திருடனை 200 மீ தொலைவில் ஒரு காவலர் பார்க்கிறார். அதே நேரத்தில் திருடன் 8 கி.மீ/மணி வேகத்திலும், காவலர் 10 கி.மீ/மணி வேகத்திலும் ஓடத் தொடங்குகின்றனர். பிடிபடும் முன் திருடன் ஓடிய தொலைவு:",
+  "q_en": "A constable spots a thief 200 m away. At the same moment the thief starts running at 8 km/h and the constable chases at 10 km/h. How far will the thief have run before he is caught?",
+  "o_ta": [
+   "200 மீ",
+   "1000 மீ",
+   "600 மீ",
+   "800 மீ"
+  ],
+  "o_en": [
+   "200 m",
+   "1000 m",
+   "600 m",
+   "800 m"
+  ],
+  "ans": "D",
+  "exp_en": "Relative speed = 2 km/h; gap 0.2 km closes in 0.1 h. Thief runs 8 × 0.1 = 0.8 km = 800 m (the constable runs 1000 m).",
+  "exp_ta": "சார்பு வேகம் 2 கி.மீ/மணி; 0.2 கி.மீ இடைவெளி 0.1 மணியில் குறையும். திருடன் ஓடியது 8 × 0.1 = 800 மீ (காவலர் 1000 மீ)."
+ },
+ {
+  "n": 110,
+  "subject": "Mental Ability",
+  "topic": "Direction sense",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "ஒரு ரோந்து வாகனம் 10 கி.மீ வடக்கே சென்று, வலப்புறம் திரும்பி 6 கி.மீ, மீண்டும் வலப்புறம் திரும்பி 18 கி.மீ, பின் இடப்புறம் திரும்பி 9 கி.மீ செல்கிறது. புறப்பட்ட இடத்திலிருந்து அது எவ்வளவு தொலைவில், எந்தத் திசையில் உள்ளது?",
+  "q_en": "A patrol vehicle goes 10 km north, turns right and goes 6 km, turns right again and goes 18 km, then turns left and goes 9 km. How far and in which direction is it from the starting point?",
+  "o_ta": [
+   "17 கி.மீ, வடகிழக்கு",
+   "17 கி.மீ, தென்கிழக்கு",
+   "23 கி.மீ, தென்கிழக்கு",
+   "15 கி.மீ, கிழக்கு"
+  ],
+  "o_en": [
+   "17 km, North-East",
+   "17 km, South-East",
+   "23 km, South-East",
+   "15 km, East"
+  ],
+  "ans": "B",
+  "exp_en": "North 10 → east 6 → south 18 (net 8 km south) → left from south is east, 9 more (net 15 km east). Distance = √(15² + 8²) = 17 km, towards the south-east.",
+  "exp_ta": "வடக்கு 10 → கிழக்கு 6 → தெற்கு 18 (நிகர 8 தெற்கு) → தெற்கு நோக்கி இடப்புறம் = கிழக்கு 9 (நிகர 15 கிழக்கு). தொலைவு = √(225 + 64) = 17 கி.மீ, தென்கிழக்கு."
+ },
+ {
+  "n": 111,
+  "subject": "Information Handling",
+  "topic": "Data sufficiency – train speed",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "வினா: தொடர்வண்டியின் வேகம் என்ன?\nI. அது 200 மீ நடைமேடையை 20 வினாடிகளில் கடக்கிறது.\nII. அது ஒரு கம்பத்தை 10 வினாடிகளில் கடக்கிறது.",
+  "q_en": "Question: What is the speed of the train?\nI. It crosses a 200 m platform in 20 seconds.\nII. It crosses a pole in 10 seconds.",
+  "o_ta": [
+   "I மட்டும் போதுமானது",
+   "II மட்டும் போதுமானது",
+   "I அல்லது II ஏதேனும் ஒன்று போதுமானது",
+   "I, II இரண்டும் சேர்ந்து தேவை"
+  ],
+  "o_en": [
+   "I alone is sufficient",
+   "II alone is sufficient",
+   "Either I or II alone is sufficient",
+   "Both I and II together are needed"
+  ],
+  "ans": "D",
+  "exp_en": "Train length L is unknown. I: L + 200 = 20v; II: L = 10v. Together, 10v = 200, so v = 20 m/s (72 km/h). Neither alone fixes v.",
+  "exp_ta": "நீளம் L தெரியாது. I: L + 200 = 20v; II: L = 10v. இரண்டையும் சேர்த்தால் v = 20 மீ/வி. தனித்தனியாகப் போதாது."
+ },
+ {
+  "n": 112,
+  "subject": "Mental Ability",
+  "topic": "Number series",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "தொடரில் அடுத்த எண் எது? 3, 7, 16, 41, 90, ?",
+  "q_en": "Find the next number: 3, 7, 16, 41, 90, ?",
+  "o_ta": [
+   "211",
+   "171",
+   "139",
+   "190"
+  ],
+  "o_en": [
+   "211",
+   "171",
+   "139",
+   "190"
+  ],
+  "ans": "A",
+  "exp_en": "Differences are 4, 9, 25, 49 = 2², 3², 5², 7² (squares of primes). Next difference = 11² = 121, so 90 + 121 = 211.",
+  "exp_ta": "வேறுபாடுகள் 2², 3², 5², 7² (பகா எண்களின் வர்க்கங்கள்). அடுத்தது 11² = 121; 90 + 121 = 211."
+ },
+ {
+  "n": 113,
+  "subject": "Numerical Analysis",
+  "topic": "Distance from late/early arrival",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு காவலர் 5 கி.மீ/மணி வேகத்தில் நடந்தால் பணியிடத்திற்கு 7 நிமிடம் தாமதமாகவும், 6 கி.மீ/மணி வேகத்தில் நடந்தால் 5 நிமிடம் முன்னதாகவும் சேர்கிறார். தொலைவு என்ன?",
+  "q_en": "Walking at 5 km/h a constable reaches his post 7 minutes late; walking at 6 km/h he reaches 5 minutes early. What is the distance?",
+  "o_ta": [
+   "5 கி.மீ",
+   "4 கி.மீ",
+   "6 கி.மீ",
+   "7.5 கி.மீ"
+  ],
+  "o_en": [
+   "5 km",
+   "4 km",
+   "6 km",
+   "7.5 km"
+  ],
+  "ans": "C",
+  "exp_en": "Time difference = 7 + 5 = 12 min = 1/5 h. d/5 − d/6 = d/30 = 1/5, so d = 6 km.",
+  "exp_ta": "நேர வேறுபாடு = 12 நிமிடம் = 1/5 மணி. d/5 − d/6 = d/30 = 1/5 → d = 6 கி.மீ."
+ },
+ {
+  "n": 114,
+  "subject": "Logical Analysis",
+  "topic": "Statement and conclusions",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்று: இவ்வாண்டு ஒரு மாவட்ட சைபர் பிரிவுக்கு வந்த புகார்களில் 70% இணையவழி நிதி மோசடி தொடர்பானவை.\nமுடிவுகள்:\nI. இவ்வாண்டு அப்பிரிவில் அதிகம் பதிவான சைபர் புகார் வகை இணையவழி நிதி மோசடி.\nII. இம்மோசடிகளுக்கு வங்கிகளே பொறுப்பு.",
+  "q_en": "Statement: Of the complaints received by a district cyber cell this year, 70% were about online financial fraud.\nConclusions:\nI. Online financial fraud is the most frequently reported type of cyber complaint at that cell this year.\nII. Banks are responsible for these frauds.",
+  "o_ta": [
+   "I மட்டும் பொருந்தும்",
+   "II மட்டும் பொருந்தும்",
+   "இரண்டும் பொருந்தும்",
+   "இரண்டும் பொருந்தாது"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only II follows",
+   "Both follow",
+   "Neither follows"
+  ],
+  "ans": "A",
+  "exp_en": "70% is more than all other types put together, so I follows. Nothing in the statement assigns responsibility, so II does not follow.",
+  "exp_ta": "70% என்பது மற்ற அனைத்தையும் விட அதிகம்; I பொருந்தும். பொறுப்பு பற்றிய தகவல் கூற்றில் இல்லை; II பொருந்தாது."
+ },
+ {
+  "n": 115,
+  "subject": "Mental Ability",
+  "topic": "Calendar – next year",
+  "diff": "E",
+  "type": "numerical",
+  "q_ta": "1 ஜனவரி 2026 வியாழக்கிழமை எனில், 1 ஜனவரி 2027 எந்தக் கிழமை?",
+  "q_en": "If 1 January 2026 is a Thursday, what day is 1 January 2027?",
+  "o_ta": [
+   "வியாழன்",
+   "வெள்ளி",
+   "சனி",
+   "புதன்"
+  ],
+  "o_en": [
+   "Thursday",
+   "Friday",
+   "Saturday",
+   "Wednesday"
+  ],
+  "ans": "B",
+  "exp_en": "2026 is not a leap year: 365 days = 52 weeks + 1 odd day, so the day moves one ahead – Friday.",
+  "exp_ta": "2026 லீப் ஆண்டு அல்ல; 365 நாள் = 1 மிகு நாள். எனவே வெள்ளி."
+ },
+ {
+  "n": 116,
+  "subject": "Numerical Analysis",
+  "topic": "Trains – pole and bridge",
+  "diff": "M",
+  "type": "numerical",
+  "q_ta": "ஒரு தொடர்வண்டி ஒரு கம்பத்தை 12 வினாடிகளிலும், 240 மீ நீளமுள்ள பாலத்தை 28 வினாடிகளிலும் கடக்கிறது. தொடர்வண்டியின் நீளம்:",
+  "q_en": "A train passes a pole in 12 seconds and a 240 m long bridge in 28 seconds. What is the length of the train?",
+  "o_ta": [
+   "240 மீ",
+   "150 மீ",
+   "200 மீ",
+   "180 மீ"
+  ],
+  "o_en": [
+   "240 m",
+   "150 m",
+   "200 m",
+   "180 m"
+  ],
+  "ans": "D",
+  "exp_en": "The extra 16 s covers the 240 m bridge, so speed = 15 m/s. Length = 15 × 12 = 180 m.",
+  "exp_ta": "கூடுதல் 16 வினாடியில் பாலம் 240 மீ கடக்கப்படுகிறது; வேகம் = 15 மீ/வி. நீளம் = 15 × 12 = 180 மீ."
+ },
+ {
+  "n": 117,
+  "subject": "Mental Ability",
+  "topic": "Circular seating arrangement",
+  "diff": "H",
+  "type": "analytical",
+  "q_ta": "A, B, C, D, E, F ஆகிய ஆறு பேர் வட்ட மேசையைச் சுற்றி மையத்தை நோக்கி அமர்ந்துள்ளனர். B, A-வுக்கு வலப்புறம் இரண்டாவது இடத்தில் உள்ளார். D, A-வுக்கு நேர் எதிரே உள்ளார். D, E-க்கு உடனடியாக இடப்புறம் உள்ளார். C, B-க்கோ D-க்கோ அருகில் இல்லை. A-வுக்கு உடனடியாக வலப்புறம் அமர்ந்திருப்பவர் யார்?",
+  "q_en": "Six people A, B, C, D, E and F sit around a circular table facing the centre. B is second to the right of A. D sits exactly opposite A. D is immediately to the left of E. C is not a neighbour of B or D. Who sits immediately to the right of A?",
+  "o_ta": [
+   "C",
+   "E",
+   "F",
+   "D"
+  ],
+  "o_en": [
+   "C",
+   "E",
+   "F",
+   "D"
+  ],
+  "ans": "C",
+  "exp_en": "Going to the right from A: A, _, B, D (opposite A), _, _. E is to D's right, so A, _, B, D, E, _. C cannot sit next to B, so C takes the seat to A's left, and F sits immediately to A's right. Order to the right: A, F, B, D, E, C.",
+  "exp_ta": "A-விலிருந்து வலப்புறமாக: A, _, B, D, E, _. C, B-க்கு அருகில் இருக்க முடியாது; எனவே C கடைசி இடம் (A-வின் இடப்புறம்), F, A-வின் உடனடி வலப்புறம். வரிசை: A, F, B, D, E, C."
+ },
+ {
+  "n": 118,
+  "subject": "Logical Analysis",
+  "topic": "Syllogism – negative statement",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "கூற்றுகள்: எந்தத் துப்பாக்கியும் கத்தி அல்ல. சில கத்திகள் வாள்கள்.\nமுடிவுகள்:\nI. சில வாள்கள் துப்பாக்கிகள் அல்ல.\nII. எல்லா வாள்களும் துப்பாக்கிகள்.\nIII. எந்த வாளும் துப்பாக்கி அல்ல.",
+  "q_en": "Statements: No gun is a knife. Some knives are blades.\nConclusions:\nI. Some blades are not guns.\nII. All blades are guns.\nIII. No blade is a gun.",
+  "o_ta": [
+   "I மட்டும்",
+   "III மட்டும்",
+   "I, III மட்டும்",
+   "எதுவும் இல்லை"
+  ],
+  "o_en": [
+   "Only I follows",
+   "Only III follows",
+   "Only I and III follow",
+   "None follows"
+  ],
+  "ans": "A",
+  "exp_en": "The blades that are knives cannot be guns, so I follows (and II is false). Other blades may still be guns, so III is not certain.",
+  "exp_ta": "கத்திகளாக உள்ள வாள்கள் துப்பாக்கிகள் அல்ல; I பொருந்தும் (II தவறு). மற்ற வாள்கள் துப்பாக்கிகளாக இருக்கலாம்; III உறுதியல்ல."
+ },
+ {
+  "n": 119,
+  "subject": "Numerical Analysis",
+  "topic": "Speed change and time saved",
+  "diff": "H",
+  "type": "numerical",
+  "q_ta": "ஒரு காரின் வேகத்தை 10 கி.மீ/மணி அதிகரித்தால் 100 கி.மீ தொலைவைக் கடக்க 20 நிமிடம் குறைவாக ஆகிறது. காரின் உண்மையான வேகம்:",
+  "q_en": "If a car's speed is increased by 10 km/h, it takes 20 minutes less to cover 100 km. What is its original speed?",
+  "o_ta": [
+   "40 கி.மீ/மணி",
+   "50 கி.மீ/மணி",
+   "60 கி.மீ/மணி",
+   "45 கி.மீ/மணி"
+  ],
+  "o_en": [
+   "40 km/h",
+   "50 km/h",
+   "60 km/h",
+   "45 km/h"
+  ],
+  "ans": "B",
+  "exp_en": "100/v − 100/(v + 10) = 1/3 → v(v + 10) = 3000 → v = 50 km/h. Check: 2 h at 50 km/h vs 1 h 40 min at 60 km/h.",
+  "exp_ta": "100/v − 100/(v + 10) = 1/3 → v² + 10v − 3000 = 0 → v = 50. சரிபார்ப்பு: 50-ல் 2 மணி; 60-ல் 1 மணி 40 நிமிடம்."
+ },
+ {
+  "n": 120,
+  "subject": "Mental Ability",
+  "topic": "Letter series",
+  "diff": "M",
+  "type": "analytical",
+  "q_ta": "தொடரில் அடுத்த எழுத்திணை எது? AZ, CX, FU, JQ, ?",
+  "q_en": "Find the next term: AZ, CX, FU, JQ, ?",
+  "o_ta": [
+   "OM",
+   "NL",
+   "PL",
+   "OL"
+  ],
+  "o_en": [
+   "OM",
+   "NL",
+   "PL",
+   "OL"
+  ],
+  "ans": "D",
+  "exp_en": "First letters: A +2 C +3 F +4 J +5 O. Second letters: Z −2 X −3 U −4 Q −5 L. Next term: OL.",
+  "exp_ta": "முதல் எழுத்து: +2, +3, +4, +5 → O. இரண்டாம் எழுத்து: −2, −3, −4, −5 → L. விடை OL."
+ }
+]
